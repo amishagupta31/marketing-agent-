@@ -1,0 +1,7 @@
+[
+  {"op":"merge","collection":"posts","id":"2026-11-24-reel-galtipakdo","data":{
+    "version":4,"status":"ready",
+    "media":{"src":"media/galtipakdo_v4.mp4","type":"video","poster":"media/galtipakdo_v4_poster.jpg","download":["media/full/galtipakdo_v4.mp4"]}
+  }},
+  {"op":"history","collection":"posts","id":"2026-11-24-reel-galtipakdo","what":"v4: the old 'The Mistri Times' masthead no longer flashes in the first second. Only 'GoMax Mistri Times' shows, from the first frame to the end. Nothing else changed. Needs your Approve.","by":"Claude (claude.ai chat)"}
+]
