@@ -5,7 +5,7 @@
 (function () {
   const SB_URL = "https://dmpyizhgwuogusqoftxr.supabase.co";
   const SB_KEY = "sb_publishable_kR31LcsysarL7ShO21_eLw_GenC6jNx"; // publishable: safe in the browser, access is enforced by row-level security
-  const sb = window.supabase.createClient(SB_URL, SB_KEY, { auth: { persistSession: true, detectSessionInUrl: true, flowType: "pkce" } });
+  const sb = window.supabase.createClient(SB_URL, SB_KEY, { auth: { persistSession: true, detectSessionInUrl: true, flowType: "implicit" } });
   window.__sb = sb;
 
   const err = (code, message) => Object.assign(new Error(message || code), { code });
@@ -24,17 +24,29 @@
       <div style="font-family:var(--serif,Georgia);font-size:26px;color:var(--ink,#141a26);margin-bottom:6px">Control Room</div>${html}</div>`;
     return g;
   }
-  function loginForm(msg) {
-    const g = gate(`<div style="color:var(--ink2,#4a5263);font-size:14px;margin-bottom:14px">${msg || "Enter your email. We'll send a sign-in link."}</div>
-      <form id="crLogin"><input id="crEmail" type="email" required autocomplete="email" placeholder="you@gmail.com"
-        style="width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid var(--line,#e6dfd3);font-size:16px;background:var(--paper,#faf7f1);color:var(--ink,#141a26)">
-      <button style="margin-top:10px;width:100%;padding:12px;border:0;border-radius:10px;background:#1B3352;color:#fff;font-weight:600;font-size:15px">Send sign-in link</button></form>`);
+  const inp = 'style="width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid var(--line,#e6dfd3);font-size:16px;background:var(--paper,#faf7f1);color:var(--ink,#141a26);margin-top:8px"';
+  function loginForm(msg, first) {
+    const g = gate(`<div style="color:var(--ink2,#4a5263);font-size:14px;margin-bottom:6px">${msg || (first ? "First time: choose a password (6+ characters)." : "Sign in with your email and password.")}</div>
+      <form id="crLogin"><input id="crEmail" type="email" required autocomplete="email" placeholder="Email" ${inp}>
+      <input id="crPass" type="password" required minlength="6" autocomplete="${first ? "new-password" : "current-password"}" placeholder="${first ? "Choose a password" : "Password"}" ${inp}>
+      <button style="margin-top:12px;width:100%;padding:12px;border:0;border-radius:10px;background:#1B3352;color:#fff;font-weight:600;font-size:15px">${first ? "Create my login" : "Sign in"}</button></form>
+      <button id="crSwap" style="margin-top:12px;width:100%;padding:8px;border:0;background:none;color:var(--coral-ink,#b5573b);font-size:14px">${first ? "Already have a password? Sign in" : "First time here? Set your password"}</button>`);
+    g.querySelector("#crSwap").onclick = () => loginForm("", !first);
     g.querySelector("#crLogin").onsubmit = async e => {
       e.preventDefault();
-      const email = g.querySelector("#crEmail").value.trim();
-      const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin + location.pathname, shouldCreateUser: true } });
-      gate(error ? `<div style="color:#b42318;font-size:14px">Couldn't send the link: ${error.message}. Try again in a minute.</div><button onclick="location.reload()" style="margin-top:12px;padding:10px 14px;border-radius:10px;border:1px solid #ccc;background:none">Back</button>`
-                 : `<div style="color:var(--ink2,#4a5263);font-size:14px">Check <b>${email}</b> and tap the link. You can close this tab.</div>`);
+      const email = g.querySelector("#crEmail").value.trim().toLowerCase(), password = g.querySelector("#crPass").value;
+      const btn = g.querySelector("#crLogin button"); btn.disabled = true; btn.textContent = "One moment…";
+      const { data, error } = first ? await sb.auth.signUp({ email, password }) : await sb.auth.signInWithPassword({ email, password });
+      if (error) {
+        const m = /team list|Database error/i.test(error.message) ? "This email isn't on the GoMax team list. Ask Sanidhi to add it."
+          : /already registered|already exists/i.test(error.message) ? "This email already has a password. Sign in instead."
+          : /Invalid login/i.test(error.message) ? "Wrong email or password. First time? Tap “Set your password” below."
+          : /confirm/i.test(error.message) ? "Your login needs one-time activation. Tell Sanidhi."
+          : error.message;
+        loginForm(`<span style="color:#b42318">${m}</span>`, first && !/already/i.test(error.message));
+      } else if (first && !data.session) {
+        loginForm(`<span style="color:#b42318">Login created but needs one-time activation. Tell Sanidhi.</span>`, false);
+      }
     };
   }
 
