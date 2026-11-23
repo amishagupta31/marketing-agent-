@@ -1,9 +1,9 @@
 {
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/_blob/:path*", "destination": "https://dmpyizhgwuogusqoftxr.supabase.co/storage/v1/object/public/attachments/:path*" }
-  ],
-  "headers": [
-    { "source": "/media/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] }
+    {
+      "source": "/_blob/:path*",
+      "destination": "https://dmpyizhgwuogusqoftxr.supabase.co/storage/v1/object/public/attachments/:path*"
+    }
   ]
 }
