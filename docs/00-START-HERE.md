@@ -2,6 +2,7 @@
 
 **Goal:** go viral, gain followers, reach masons, contractors and architects. 862 → 20,000 by 19 Dec.
 **Hub:** GoMax Marketing Control Room, https://claude.ai/artifact/1XmaqV3hckqL8dUvPMMkiM
+**Master copy (from 23 Nov):** GitHub repo https://github.com/Sanidhiaitest/gomax_marketing_agent. Docs, skills, rules and scripts live there; every Claude (VS Code, cloud agents, claude.ai) reads and commits there. The Control Room is moving off claude.ai to its own website + database (SETUP-VSCODE.md).
 
 ## How it works
 1. Claude makes the post. It shows up in **Today** as "Ready for review".
