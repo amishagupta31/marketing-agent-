@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "ask": [
+      "mcp__Windsor_ai_for_Social_Media__execute_action",
+      "mcp__Higgsfield__generate_video",
+      "mcp__Higgsfield__generate_video_batch",
+      "mcp__Higgsfield__generate_image",
+      "mcp__Higgsfield__generate_image_batch",
+      "mcp__Higgsfield__generate_audio",
+      "mcp__Higgsfield__generate_audio_batch",
+      "mcp__Higgsfield__execute_preset",
+      "mcp__runway__generate_video",
+      "mcp__runway__generate_image"
+    ],
+    "deny": [
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(rm -rf /:*)"
+    ]
+  }
+}

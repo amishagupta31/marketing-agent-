@@ -1,0 +1,92 @@
+# 13. Mistakes we made, and the rule that stops each one
+
+Every GoMax run reads this before making or changing anything. Each line is a real mistake from the first week (18–20 Nov 2026), followed by the rule. Add new ones at the top of the right section, same day.
+
+## THE ONE GOAL (Sharad, 21 Nov): virality, followers, reach
+GoMax is not making content to sell a product today. The only goal: **go viral, gain followers, and make as many masons, contractors, architects and homeowners as possible know GoMax.** Before making anything, run this gate in your head, every single time:
+1. **Would a mistri, contractor or architect send this to someone?** If not, it's "normal content". Don't make it; make it funnier, more surprising or more useful.
+2. **Does second 1 stop the scroll?** (face, shock, question, sound)
+3. **Does it feel like GoMax?** Real logo, navy and coral, the "GoMax — The Adhesive Makers" end card. A borrowed look (newspaper, meme, talking veggies) must still carry the GoMax name and colours in the masthead or title.
+4. **Is it a series, a game or a character people come back for?**
+5. **Can a voice, a character or a game make it better?** If yes, suggest it to Sharad (he can link other tools if Higgsfield is too costly).
+Don't restrict the formats: funny and non-funny, small clips, random stories that aren't tied to the day's post, talking-object (onion / tomato / tile / cement) dramas if people love them. Whatever gets reach.
+
+**Karnal (21 Nov, final):** don't put "Karnal" or "Karnal & Germany" on posts by default. Only when the content itself needs the place (e.g. "Karnal mein bana"), write it as "Karnal & Germany". (I first added it everywhere; Sharad said no, take care going forward.)
+
+**Instagram research (23 Nov):** Sharad will share many screenshots of how others market and go viral. What people claim on Instagram may or may not be true. Claude is the judge: keep what's backed by evidence or our own numbers, and say plainly when a claim is doubtful.
+
+**Tell before you make (23 Nov):** before generating anything (any tool, even free credits), tell Sharad in a few lines what it is, which tool, and the cost, then wait for his yes.
+
+## Before you send anything: the 9-point check
+1. **Did I change only what Sharad asked?** Compare the new version with the previous one side by side. Anything that changed and wasn't asked = undo it.
+2. **Is anything worse than the last version?** Lost sound, lost line, lost laugh, lost a design he liked. If yes, fix it before sending.
+3. **Every Hindi word right?** Read every on-screen word letter by letter. For voice, run speech-to-text phrase by phrase (method in doc 12).
+4. **Script words untouched?** No added words (we added "अब"), no dropped words (we dropped "तड़क").
+5. **Sync:** every line starts just after its own visual (about 0.2 s after the cut), never before.
+6. **No dead gaps:** no slide or shot holds longer than it needs.
+7. **Frames looked at:** check 3–4 full-size frames (start, busiest, end) before sending.
+8. **Files open and play:** the right size, the right length, under 20 MB for the Control Room.
+9. **GoMax is visible; no "Karnal" added unless the content needs it (then "Karnal & Germany").**
+
+## Changing things
+- **Studio tab (22 Nov):** Sharad shared a creator's reel to show how neatly her tool is organised (sidebar, Preview / Files / History, numbered slides). I built a brand-new "Studio" tab next to everything else. He wanted that organisation applied to the Control Room we already had, not one more tab.
+  **Rule: a reference Sharad shares is a pattern to apply to what exists, not a new feature to add. If it isn't clear what he likes about it, ask in one line first.**
+- **Dealer Sunday, 22 Nov (posted late, from the phone):** approved at 6:58 pm for 7:30 pm with no posting plan, and the Instagram connection in Windsor had silently dropped. Found out only at 8:15 pm.
+  **Rule: check the Windsor Instagram connection every morning (get_connectors). The moment a same-day approval lands, post or schedule it straight away and confirm in one line.**
+- **Bag Code carousel, 21 Nov (missed the 7:30 pm slot):** Sharad had approved v3 at 2:10 pm. At 2:49 pm he asked for "Karnal & Germany" everywhere. I made v4, which cancelled the approval, and I didn't tell him it needed one more tap before 7:30 or who would post it (it needed the phone for Instagram music). The post didn't go out.
+  **Rule: if a change reopens an approved post on posting day, tell Sharad straight away in one line: "v_N needs your Approve again before <time>, and <who> posts it." Every approved post needs a posting plan (Claude scheduled task, or phone person with a reminder) set the same day.**
+- **Stories v2 (20 Nov):** Sharad asked for two small changes: remove "आज 7:30 PM" and add "थोड़ी देर में सही जवाब". I redesigned all four frames, changed the fonts, and switched the Hinglish to all-Hindi script. He liked the original look.
+  **Rule: change only what is asked. If you think something else should change, write it as a suggestion and wait for his yes. Never redesign without being asked.**
+- **"Something feels off, I can't tell what"** is not a licence to rebuild. Make the asked changes. List your suspicions as suggestions, and change nothing until he picks one.
+- **Khokhli v6 (19 Nov):** to remove clutter I also removed the THUK burst and the bag thud, which he liked.
+  **Rule: when cleaning up, keep everything he praised. Ask if unsure.**
+- **When Sharad says stop ("don't generate, crop it"), stop that second.** One extra take was generated after he said so.
+
+## Design
+- **Control Room (23 Nov):** too text-heavy and too many tabs (10). Now 6 tabs, with long text folded behind taps. **Rule: when adding to the Control Room, add to an existing tab and keep text short; hide detail behind a tap.**
+- **Galti Pakdo "The Mistri Times" (21 Nov):** a good look, but GoMax was missing (plain newspaper masthead, red accent, no logo). Sharad: it didn't feel like GoMax. **Rule: every borrowed look carries GoMax in the title ("The GoMax Mistri Times"), the real logo and the navy/coral colours.**
+- GoMax's look that works: Hinglish mix (Hindi headline in Rozha One, Roman Hinglish lines, Dela Gothic for big words, Space Mono chips), navy and coral, real bag photos. Keep it.
+- Don't put fixed times ("आज 7:30 PM") on designs. Posting times slip, so put the time in the countdown sticker or the caption instead.
+- Premium means minimal: no boxes, markers, stamps or pop sounds on every line (Khokhli v6 was cluttered).
+- Overlay PNGs must be screenshotted with a transparent background (omit_background), or they come out white.
+
+## Reels and video
+- **Pankha v1 (23 Nov): the fan stood still.** Each photo had its own frozen fan and I only added a blade wipe at the cuts. In the original trend the fan spins the whole time and he changes exactly as a blade passes over him. **Rule: before building a trend, watch the original and list what moves and what triggers each change; copy that mechanic exactly. For the fan trend: remove the fan from the photos, draw one spinning fan on top, and swap the outfit along the blade's edge (render_v2.py in /cr/fan).**
+- **Fan trend in Google Flow (23 Nov):** one 8 s Veo 3.1 Lite clip asked for 4 looks with blade-wipe changes. Both versions mixed the props, morphed instead of wiping, and changed the man's face; one lost the fan at the end. **Rule: AI video can't do several clean outfit changes in one clip. Make each look as a separate still (free in Flow) or shoot it for real, then build the transitions in the edit.**
+- **Khokhli v1:** the concept was missed. Read the brief and script again before building.
+- **Scenes must flow:** scene 1 and scene 2 of Khokhli weren't connected and the cut was abrupt. One story with connected scenes, and a transition on every cut.
+- **Lines cut off:** the boy's "khokhli hai" was lost at the clip end and under a crossfade. Put dialogue on its own audio track (L-cut) and check the last word of every line.
+- **Reel 1:** the real voice came before its visual because lines were placed by guessed timing. Detect the scene cuts and start each line about 0.2 s after its cut.
+- **Reel 1:** the P10 slide held too long. Trim holds to what the line needs.
+- **File too big (477 MB):** grain plus CRF 14. Use CRF 18 -tune grain; the Control Room copy is CRF 21–22 with maxrate 4M.
+
+## Voices and Hindi
+- Wrong words we shipped or nearly shipped: "masala" said wrong (मसाला), "khokli khokli khokli" repeated, "6 महीने" garbled (fixed by saying "six months").
+  **Rule: speech-to-text every phrase before Sharad hears it.**
+- Robotic voices: no breaks, laughs or emotion. Voices must sound like people chatting, not a speech.
+- Pauses go between thoughts, never inside a sentence, and their lengths vary. v2 had a "(pause)" inside sentences and every pause the same 0.8 s.
+- Lines too slow (34–44 s). Use speech_rate +15 to +25 and "chatting, not a speech".
+- Compare each new voice take with the previous one, and keep the best parts of each. v1 had better emotion than v2.
+
+## Credits (Higgsfield / Runway / Google Flow)
+- **Google Flow, 23 Nov:** I started a 20-credit test (free daily credits) before telling Sharad what it was. **Rule: say what, which tool and how many credits first; generate only after his yes.**
+- About 400 Higgsfield credits went on takes with wrong words and broken continuity.
+  **Rules:**
+  - Nothing goes to Higgsfield until the script is approved in the Control Room (Content → AI reels).
+  - Make the voice elsewhere (real person, ElevenLabs or Sarvam) and use Higgsfield only for video.
+  - Quote the cost first.
+  - Get it right in one go.
+- Higgsfield is **paused** by Sharad until he says go. Google Flow (50 free credits a day, signed in on Sharad's Mac in the Claude desktop browser) is the free option.
+
+## Posting and tracking (from 20 Nov, first story and reel day)
+- Nothing is posted without Sharad's approval of that exact version, song included.
+- After anything goes live, track it. **Stories disappear from Instagram's numbers after 24 hours,** so story numbers must be pulled the same day.
+  - Stories: reach, views, taps forward, exits, replies, shares, quiz taps.
+  - Reels and posts: views, reach, skip rate, average watch time, saves, shares, comments, follows.
+  - Read the comments: do people like it or not?
+- Report to Sharad in plain words: what worked, what didn't, and what we change next time. Log it in 05-post-log.md.
+
+## Tech
+- The Control Room is published by several sessions. On a 409 conflict, retry with the live version and never republish an old index.html.
+- db_write needs ifVersion; on a mismatch, read again and retry.
+- Control Room collections: posts (now also hold `hooks`, `picked`, `messages`), aiReels, ideas, reports, tasks, growth (MASLA board), agents, approvals/aiApprovals/fixApprovals (owner only). The old `studio` collection is gone.
