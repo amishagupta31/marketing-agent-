@@ -22,7 +22,13 @@ claude setup-token
 echo
 echo "   Paste the token here (it stays hidden), press Enter, then press Enter once more on the empty line:"
 TOKEN=""; while IFS= read -r -s LINE; do [ -z "$LINE" ] && [ -n "$TOKEN" ] && break; TOKEN="$TOKEN$LINE"; done
-TOKEN=$(printf '%s' "$TOKEN" | tr -d '[:space:]')
+# remove hidden paste markers (ESC[200~ / ESC[201~) and anything that can't be part of a token
+TOKEN=$(printf '%s' "$TOKEN" | sed $'s/\x1b\\[20[01]~//g' | tr -cd 'A-Za-z0-9_-')
+CODE=$(curl -s -o /dev/null -w '%{http_code}' https://api.anthropic.com/v1/messages \
+  -H "Authorization: Bearer $TOKEN" -H "anthropic-version: 2023-06-01" -H "anthropic-beta: oauth-2025-04-20" \
+  -H "content-type: application/json" -d '{"model":"claude-haiku-4-5","max_tokens":5,"messages":[{"role":"user","content":"hi"}]}')
+if [ "$CODE" = "401" ]; then echo "   Claude says this token is invalid (${#TOKEN} chars). Copy it again carefully and re-run with --switch."; exit 1; fi
+echo "   Claude check: HTTP $CODE (anything but 401 means the login is accepted)."
 case "$TOKEN" in sk-ant-oat*) echo "   Token looks right (${#TOKEN} characters).";; *) echo "   That doesn't look like a token (should start sk-ant-oat). Run again."; exit 1;; esac
 printf '%s' "$TOKEN" | gh secret set CLAUDE_CODE_OAUTH_TOKEN --repo "$REPO"
 unset TOKEN
