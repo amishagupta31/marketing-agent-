@@ -20,7 +20,10 @@ echo "   A browser opens: log in to the Claude account you want, approve, then c
 read -r -p "   Press Enter to start..." _
 claude setup-token
 echo
-read -r -s -p "   Paste the token here and press Enter (it stays hidden): " TOKEN; echo
+echo "   Paste the token here (it stays hidden), press Enter, then press Enter once more on the empty line:"
+TOKEN=""; while IFS= read -r -s LINE; do [ -z "$LINE" ] && [ -n "$TOKEN" ] && break; TOKEN="$TOKEN$LINE"; done
+TOKEN=$(printf '%s' "$TOKEN" | tr -d '[:space:]')
+case "$TOKEN" in sk-ant-oat*) echo "   Token looks right (${#TOKEN} characters).";; *) echo "   That doesn't look like a token (should start sk-ant-oat). Run again."; exit 1;; esac
 printf '%s' "$TOKEN" | gh secret set CLAUDE_CODE_OAUTH_TOKEN --repo "$REPO"
 unset TOKEN
 echo
