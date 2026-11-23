@@ -1,0 +1,83 @@
+# The 6 GoMax agents, scheduled on GitHub (not tied to any Claude account).
+# Which Claude account does the work = the CLAUDE_CODE_OAUTH_TOKEN repo secret.
+# Switch accounts: run `claude setup-token` while logged in to the other account, then
+#   gh secret set CLAUDE_CODE_OAUTH_TOKEN --repo Sanidhiaitest/gomax_marketing_agent
+# Times are UTC (IST = UTC + 5:30). GitHub may start scheduled runs a few minutes late.
+name: GoMax agents
+
+on:
+  schedule:
+    - cron: "11 3 * * *"        # Main agent      8:41 am IST daily
+    - cron: "11 4 * * *"        # Reviewer        9:41 am IST daily
+    - cron: "0 3-17/2 * * *"    # Watcher         every 2 h, 8:30 am to 10:30 pm IST
+    - cron: "53 5 * * 6"        # Viral Scout     Saturday 11:23 am IST
+    - cron: "17 13 * * 0"       # Weekly planner  Sunday 6:47 pm IST
+    # Post tracker (1:13 pm + 10:13 pm IST = "43 7,16 * * *") is paused until Windsor is reconnected.
+  workflow_dispatch:
+    inputs:
+      agent:
+        description: "Which agent to run now"
+        required: true
+        type: choice
+        options: [main, reviewer, watcher, scout, planner, tracker]
+
+concurrency:
+  group: gomax-agents
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Pick agent
+        id: pick
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then A="${{ inputs.agent }}"; else
+            case "${{ github.event.schedule }}" in
+              "11 3 * * *") A=main ;;
+              "11 4 * * *") A=reviewer ;;
+              "0 3-17/2 * * *") A=watcher ;;
+              "53 5 * * 6") A=scout ;;
+              "17 13 * * 0") A=planner ;;
+            esac
+          fi
+          case "$A" in
+            main) F=main-agent.md; N="Main agent" ;;
+            reviewer) F=reviewer.md; N="Reviewer" ;;
+            watcher) F=watcher.md; N="Control Room watcher" ;;
+            scout) F=viral-scout.md; N="Viral Scout" ;;
+            planner) F=weekly-planner.md; N="Weekly planner" ;;
+            tracker) F=post-tracker.md; N="Post tracker" ;;
+            *) echo "unknown agent"; exit 1 ;;
+          esac
+          echo "id=$A" >> "$GITHUB_OUTPUT"; echo "file=$F" >> "$GITHUB_OUTPUT"; echo "name=$N" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Git identity
+        run: |
+          git config user.name "GoMax ${{ steps.pick.outputs.name }}"
+          git config user.email "Sanidhiaitest@users.noreply.github.com"
+
+      - name: Run ${{ steps.pick.outputs.name }}
+        uses: anthropics/claude-code-action@v1
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          claude_args: >-
+            --model claude-sonnet-5-5
+            --max-turns 60
+            --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+          prompt: |
+            You are the GoMax ${{ steps.pick.outputs.name }} (agent id: ${{ steps.pick.outputs.id }}), running on a schedule in GitHub Actions.
+            Read agents/_common.md first, then agents/${{ steps.pick.outputs.file }}, and do that job exactly.
+            Never post or publish anything, never spend generation credits, never write approvals.
+            Today (IST): run `TZ=Asia/Kolkata date`.
