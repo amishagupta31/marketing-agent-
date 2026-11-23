@@ -203,12 +203,27 @@
     };
   })() : null;
 
+  /* No built-in speech recognition (e.g. Chrome on iPhone, WhatsApp/Gmail in-app browser) or it failed:
+     fall back to the phone keyboard's own mic, which works everywhere and understands Hindi. */
+  const keyboardDictation = {
+    active: () => false, onPartial() {}, onFinal() {}, onState() {}, async stop() {},
+    start() { return Promise.reject(err("keyboard")); }
+  };
+  document.addEventListener("click", e => {
+    const m = e.target.closest && e.target.closest("[data-mic],#ideaMic"); if (!m) return;
+    if (dictation && !micBroken) return;
+    const ta = m.id === "ideaMic" ? document.getElementById("ideaTxt") : (m.closest(".fb") || document).querySelector("textarea");
+    if (ta) ta.focus(); // inside the tap, so the phone keyboard opens
+  }, true);
+  let micBroken = false;
+  if (dictation) { const st = dictation.start; dictation.start = o => st(o).catch(e => { if (["failed", "not_granted", "unavailable"].includes(e.code) && o && o.language === "en-IN") micBroken = true; throw e; }); }
+
   const user = { me: async () => ({ id: me.id, isOwner: me.isOwner }) };
 
   window.claude = {
     async use(name) {
       if (name === "downloads") return downloads;
-      if (name === "dictation") return dictation; // null when the browser has no speech recognition
+      if (name === "dictation") return dictation || keyboardDictation;
       await ready;
       if (name === "db") return db;
       if (name === "user") return user;

@@ -760,7 +760,8 @@ function rerenderFb(id){document.querySelectorAll(`[data-fb="${id}"]`).forEach(e
 function startDict(){return dict.start({language:dictLang}).catch(err=>{
   if(err&&err.code==="unavailable"&&dictLang!=="en-IN"){toast("Hindi dictation isn't available here, switching to English");dictLang="en-IN";document.querySelectorAll("[data-lang]").forEach(x=>x.textContent="English")}
   else if(err&&err.code==="not_granted")toast("Microphone not allowed. You can still type.");
-  else if(err&&err.code!=="stopped"&&err.code!=="dismissed")toast("Couldn't start the mic. Try again.");
+  else if(err&&err.code==="keyboard")toast("Tap the 🎤 on your phone keyboard and speak");
+  else if(err&&err.code!=="stopped"&&err.code!=="dismissed"){toast("Mic didn't start here. Tap the 🎤 on your keyboard instead");const ta=dictTarget||(activeFb&&activeFb.querySelector("textarea"));if(ta)ta.focus()}
 })}
 document.addEventListener("click",e=>{
   const lg=e.target.closest("[data-lang]");
