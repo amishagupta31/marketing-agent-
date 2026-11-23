@@ -31,7 +31,8 @@ Skills in `.claude/skills/`: `gomax-ig-create` (make any item), `gomax-ig-plan-r
 |---|---|
 | Docs, rules, plans | `docs/` |
 | Skills | `.claude/skills/` |
-| Control Room page (current code) | `control-room/index.html` (moving to its own website + database; see `SETUP-VSCODE.md`, Phase 2) |
+| Control Room website | https://gomax-control-room.vercel.app (code in `control-room/`; every push to `main` republishes it via Vercel) |
+| Control Room data | Supabase project `dmpyizhgwuogusqoftxr`, table `public.docs` (collection, id, data jsonb), team list in `public.members` (role owner = can Approve). Read/write with `scripts/sb_query.sh` (SQL). Schema + security rules: `supabase/schema.sql`. Never write to `approvals`, `aiApprovals`, `fixApprovals` or `meta/goal`: those are Sharad's decisions only. |
 | Control Room data export | `data/` (JSON exported from the old artifact) |
 | Render scripts (fan trend, overlays, frames) | `scripts/` |
 | Brand assets (logos, real bag photos) | `assets/` |
