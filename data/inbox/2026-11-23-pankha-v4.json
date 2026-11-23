@@ -1,0 +1,9 @@
+[
+  {"op":"merge","collection":"posts","id":"2026-11-24-reel-pankha","data":{
+    "version":4,"status":"ready",
+    "media":{"src":"media/pankha_v4.mp4","type":"video","poster":"media/pankha_v4_poster.jpg","download":["media/full/pankha_v4.mp4"]},
+    "audio":"Sound effects only in the file (fan hum, whoosh + bass hit on each change, riser into the end card, stamp hit, bag thud). Add a trending song in the Instagram app: music note > Trending; Mix audio: song ~100, original audio ~40. Turn ON Instagram's 'AI info' label (the photos are AI-made in Google Flow).",
+    "why":"MASLA #2 fan trend. v4 per Sharad: hook text ('Pankha ghooma… aur mistri badal gaya') and the role tags (01 MISTRI etc.) removed; quotes and end card kept. New effects: zoom punch + soft flash on each change, fan speeds up as the blade sweeps him, bouncier quotes, 'SAHI ADHESIVE' stamp, bags drop with bounce and camera shake, light grain + vignette. 14.2 s. Photos and fan: Google Flow (0 credits); effects and sound made in code (free)."
+  }},
+  {"op":"history","collection":"posts","id":"2026-11-24-reel-pankha","what":"v4: hook and role text removed; zoom punch, flash, speed ramp, stamp and bag-drop effects; sound effects only so a trending song can go on top in the app. Needs your Approve.","by":"Claude (claude.ai chat)"}
+]
