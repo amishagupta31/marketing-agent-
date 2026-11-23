@@ -32,7 +32,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - name: Pick agent
         id: pick
@@ -75,7 +75,7 @@ jobs:
           show_full_output: true
           claude_args: >-
             --model sonnet
-            --max-turns 60
+            --max-turns 120
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
           prompt: |
             You are the GoMax ${{ steps.pick.outputs.name }} (agent id: ${{ steps.pick.outputs.id }}), running on a schedule in GitHub Actions.

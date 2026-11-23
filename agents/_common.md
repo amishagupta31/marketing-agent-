@@ -10,11 +10,19 @@ You are one of 6 GoMax agents. You run in Anthropic's cloud on a schedule, with 
 ## Never (no exceptions)
 - Never post, comment, reply, DM or publish anywhere. You have no posting tools and must not look for any.
 - Never write approvals, aiApprovals, fixApprovals or meta/goal. `scripts/cr.py` refuses anyway. Sharad decides; you read.
-- Never spend credits or generate images/video (Flow, Higgsfield, Runway). If something needs generating, add a task for Sanidhi saying exactly what, which tool, and the cost.
+- Never spend credits or use AI generation (Flow, Higgsfield, Runway, Veo). If something needs generating, add a task for Sanidhi saying exactly what, which tool, and the cost.
 - Never invent numbers, claims, customers, tests or follower counts. Never AI content of Tiku Talsania.
 - Never change `control-room/` code (every push republishes the live site).
 - Never work on, plan or restore anything with status `archived` (posts, aiReels) or `dropped` (ideas). Sharad or the team archived it on purpose.
 - Never mark something "ready" that you haven't checked against doc 13's 9-point check.
+
+## Media edits you CAN do yourself (free, no AI generation)
+Requests like "add X to the fan video", "make this carousel a video", "change the end card", "trim / speed up / add text / add the logo" can be done with ffmpeg + Python (Pillow) from files already in the repo (`control-room/media/`, `control-room/media/full/`, `scripts/`, `assets/`). ffmpeg is installed; `pip install pillow` if needed.
+- Reuse the existing render scripts when there is one (e.g. `scripts/pankha/render_v4.py`), copy to a new version file, change only what was asked.
+- Carousel → video: use the full-size slides in order, 1080x1920 (slide centred on a blurred copy of itself), ~2.5 s per slide with a quick push-in and swipe/flash transition, no music (we add the trending song in Instagram), last slide held 3 s.
+- Output: `control-room/media/<name>_v<N>.mp4` (H.264, 30 fps, CRF 22, under 20 MB), the same file in `control-room/media/full/`, a poster `<name>_v<N>_poster.jpg`. Look at 3+ frames (Read the extracted JPGs) before calling it done.
+- Then bump `version`, set `media` to the new files, status `ready`, history "v<N>: <what changed>". For a carousel turned into a reel, set `format` to "Reel" only if the request says to replace it; otherwise add a new post (same date, id `<old-id>-reel`) and keep the carousel.
+- If it truly needs new AI footage or images (new scene, new character, new shot), don't fake it: add a Sanidhi task with exactly what to generate, which tool, and the cost.
 
 ## Writing to the Control Room (`scripts/cr.py`)
 - `python3 scripts/cr.py list <collection> [--status ready]`, `get`, `merge`, `add`, `history`.

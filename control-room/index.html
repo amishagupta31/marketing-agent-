@@ -430,6 +430,8 @@ details>summary::-webkit-details-marker{display:none}
   .ws-bar{flex-wrap:wrap}
   .wp{grid-template-columns:1fr}
 }
+.d-missed{background:var(--red)!important}
+.legend{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 </style>
 </head>
 <body>
@@ -836,21 +838,23 @@ function renderHome(){
 
 /* CALENDAR */
 function renderCal(){
-  const d=new Date(TODAY+"T00:00:00"); const dow=(d.getDay()+6)%7; const start=addDays(TODAY,-dow);
+  const d=new Date(TODAY+"T00:00:00"); const dow=(d.getDay()+6)%7; const off=state.calOff??-1; const start=addDays(TODAY,-dow+off*7);
   const used=new Set(state.posts.filter(p=>p.series).map(p=>p.series));
-  $("#legend").innerHTML=`<span class="chip"><i style="background:#e0a020"></i>Ready</span><span class="chip"><i style="background:var(--green)"></i>Approved</span><span class="chip"><i style="background:var(--navy)"></i>Posted</span>`;
+  $("#legend").innerHTML=`<span class="chip"><i style="background:#e0a020"></i>Ready</span><span class="chip"><i style="background:var(--green)"></i>Approved</span><span class="chip"><i style="background:var(--navy)"></i>Posted</span><span class="chip"><i style="background:var(--red)"></i>Date passed, not posted</span>
+    <span style="flex:1"></span><button class="btn ghost sm" data-calnav="-1">◀ Earlier</button><button class="btn ghost sm" data-calnav="0">This week</button><button class="btn ghost sm" data-calnav="1">Later ▶</button>`;
   let h=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(w=>`<div class="wd">${w}</div>`).join("");
-  const by={};state.posts.filter(p=>!state.serF||p.series===state.serF).forEach(p=>{(by[p.date]=by[p.date]||[]).push(p)});
-  for(let w=0;w<3;w++){
+  const by={};state.posts.filter(p=>p.status!=="archived"&&(!state.serF||p.series===state.serF)).forEach(p=>{(by[p.date]=by[p.date]||[]).push(p)});
+  const dotOf=p=>{const st=effStatus(p);return p.date<TODAY&&!["posted","paused"].includes(st)?"d-missed":(DOT[st]||"d-planned")};
+  for(let w=0;w<4;w++){
     const ws=addDays(start,w*7);const [a]=fmtDate(ws);const [b]=fmtDate(addDays(ws,6));
-    h+=`<div class="wkh">Week ${w+1}<small>${a} – ${b}</small></div>`;
+    const rel=off+w;h+=`<div class="wkh">${rel===0?"This week":rel===-1?"Last week":rel===1?"Next week":rel<0?(-rel)+" weeks ago":"In "+rel+" weeks"}<small>${a} – ${b}</small></div>`;
     for(let i=0;i<7;i++){
       const day=addDays(ws,i); const items=(by[day]||[]).sort((x,y)=>(x.format==="Story")-(y.format==="Story")||(x.time||"").localeCompare(y.time||""));
       const [dd,wd]=fmtDate(day);
       const main=items.filter(p=>p.format!=="Story"), stories=items.filter(p=>p.format==="Story");
       h+=`<div class="day ${day<TODAY?"past":""} ${day===TODAY?"today":""}"><div class="dn"><span><span class="wkl">${wd} </span>${dd}</span>${day===TODAY?`<span class="pill s-ready">Today</span>`:""}</div>
-        ${main.map(p=>{const s=serOf(p),th=thumbOf(p);return `<button class="ct" data-open="${p.id}"><div class="ci" style="--ser:${s.c}">${th?`<img src="${esc(th)}" alt="" loading="lazy">`:s.e}<span class="dot ${DOT[effStatus(p)]||"d-planned"}"></span></div><div class="cl">${esc(p.title)}</div></button>`}).join("")}
-        ${stories.map(p=>`<button class="cs" data-open="${p.id}"><i class="${DOT[effStatus(p)]||"d-planned"}"></i><span>📱 ${esc(p.title)}</span></button>`).join("")}
+        ${main.map(p=>{const s=serOf(p),th=thumbOf(p);return `<button class="ct" data-open="${p.id}"><div class="ci" style="--ser:${s.c}">${th?`<img src="${esc(th)}" alt="" loading="lazy">`:s.e}<span class="dot ${dotOf(p)}"></span></div><div class="cl">${esc(p.title)}</div></button>`}).join("")}
+        ${stories.map(p=>`<button class="cs" data-open="${p.id}"><i class="${dotOf(p)}"></i><span>📱 ${esc(p.title)}</span></button>`).join("")}
       </div>`;
     }
   }
@@ -1185,6 +1189,9 @@ document.addEventListener("click",async e=>{
     else{a.disabled=true;await state.db.doc(col+"/"+id).update({status:x.archivedFrom&&x.archivedFrom!=="archived"?x.archivedFrom:"planned",...hist("Restored from Archive")});toast("Restored")}
   }catch(err){toast(err&&err.code==="invalid_argument"?"You don't have permission to change this":"Couldn't save. Try again.");a.disabled=false}
 });
+
+/* calendar navigation */
+document.addEventListener("click",e=>{const b=e.target.closest("[data-calnav]");if(!b)return;const v=+b.dataset.calnav;state.calOff=v===0?-1:(state.calOff??-1)+v*2;renderCal()});
 /* boot */
 renderGoal();renderAgents();renderTasks();renderIdeas();
 (async()=>{
