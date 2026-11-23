@@ -1,0 +1,7 @@
+[
+  {"op":"merge","collection":"posts","id":"2026-11-24-reel-pankha","data":{
+    "version":5,"status":"ready",
+    "media":{"src":"media/pankha_v5.mp4","type":"video","poster":"media/pankha_v5_poster.jpg","download":["media/full/pankha_v5.mp4"]}
+  }},
+  {"op":"history","collection":"posts","id":"2026-11-24-reel-pankha","what":"v5: new fan like the trend reference: dark wood blades very close to the camera, soft focus, round cream light with a gold ring at the top; blades now frame the corners all the time and sweep wide over him on each change. Everything else as v4. Needs your Approve.","by":"Claude (claude.ai chat)"}
+]
