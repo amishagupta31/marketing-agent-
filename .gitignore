@@ -9,3 +9,4 @@ tmp/
 
 # Full-size local media archive (too big for git; web copies are in control-room/media)
 gomax/
+.vercel

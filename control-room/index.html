@@ -534,6 +534,8 @@ details>summary::-webkit-details-marker{display:none}
 <aside class="drawer" id="drawer" aria-hidden="true"><button class="btn sm close" id="dClose">Close ✕</button><div id="dBody"></div></aside>
 <div class="toast" id="toast" role="status"></div>
 <div class="zoom" id="zoom"><img alt=""></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="cr-shim.js"></script>
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -654,7 +656,7 @@ document.addEventListener("click",async e=>{
   const p=state.posts.find(x=>x.id===b.dataset.id); if(!p)return;
   const scope=b.closest(".detail")||document;
   const now=new Date().toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
-  if(!state.db){toast("Sign in to claude.ai to make changes");return}
+  if(!state.db){toast("Sign in to make changes");return}
   b.disabled=true;
   try{
     const histAdd=w=>({history:[...(p.history||[]),{when:now,what:w,by:state.me||null}].slice(-20)});
@@ -710,7 +712,7 @@ async function saveZip(name,urls){
 async function exportAll(){
   const dl=await (window.claude?claude.use("downloads"):null); if(!dl){toast("Downloads aren't available in this view");return}
   const cols=["posts","approvals","tasks","ideas","fixApprovals","reports","aiReels","aiApprovals","growth","agents","meta"];
-  const out={exportedAt:new Date().toISOString(),source:"GoMax Control Room artifact",collections:{}};
+  const out={exportedAt:new Date().toISOString(),source:"GoMax Control Room website",collections:{}};
   toast("Data jama ho raha hai…");
   for(const c of cols){
     try{const s=await state.db.collection(c).get();out.collections[c]=s.docs.map(d=>({id:d.id,...d.data()}));}
@@ -881,7 +883,7 @@ function renderIdeas(){
 }
 document.addEventListener("click",e=>{const f=e.target.closest("[data-if]");if(f){state.ifilter=f.dataset.if;renderIdeas()}});
 document.addEventListener("change",async e=>{const id=e.target.dataset&&e.target.dataset.istatus;if(!id||!state.db)return;try{await state.db.doc("ideas/"+id).update({status:e.target.value,moved:new Date().toISOString()});toast("Moved")}catch{toast("Couldn't save")}});
-$("#addIdea").addEventListener("submit",async e=>{e.preventDefault();const v=$("#ideaTxt").value.trim();if(!v)return;if(!state.db){toast("Sign in to claude.ai to add ideas");return}
+$("#addIdea").addEventListener("submit",async e=>{e.preventDefault();const v=$("#ideaTxt").value.trim();if(!v)return;if(!state.db){toast("Sign in to add ideas");return}
   try{if(dict&&dict.active())await dict.stop();await state.db.collection("ideas").add({title:v,type:$("#ideaType").value,emoji:"💡",status:"idea",source:state.isOwner?"Sharad":"Team",added:new Date().toLocaleDateString("en-IN",{day:"numeric",month:"short"}),created:new Date().toISOString(),order:-1,by:state.me||null});$("#ideaTxt").value="";toast("Idea saved. Claude will pick it up.")}catch{toast("Couldn't save")}});
 
 /* ARCHIVE */
@@ -926,7 +928,7 @@ function aiCardHTML(r){
 function renderAI(){renderContent();renderArchive();}
 document.addEventListener("click",async e=>{
   const b=e.target.closest("[data-aiact]");if(!b)return;
-  const r=state.ai.find(x=>x.id===b.dataset.id);if(!r||!state.db){toast("Sign in to claude.ai to make changes");return}
+  const r=state.ai.find(x=>x.id===b.dataset.id);if(!r||!state.db){toast("Sign in to make changes");return}
   const now=new Date().toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
   const hist=w=>({history:[...(r.history||[]),{when:now,what:w}].slice(-20)});
   b.disabled=true;
@@ -1109,13 +1111,13 @@ function renderTasks(){
 }
 document.addEventListener("change",async e=>{
   const id=e.target.dataset&&e.target.dataset.task; if(!id)return;
-  if(!state.db){toast("Sign in to claude.ai to make changes");return}
+  if(!state.db){toast("Sign in to make changes");return}
   try{await state.db.doc("tasks/"+id).update({done:e.target.checked,doneAt:e.target.checked?new Date().toISOString():null})}catch{toast("Couldn't save");e.target.checked=!e.target.checked}
 });
 document.addEventListener("submit",async e=>{
   const f=e.target.closest("[data-add]"); if(!f)return; e.preventDefault();
   const inp=f.querySelector("input"); const v=inp.value.trim(); if(!v)return;
-  if(!state.db){toast("Sign in to claude.ai to make changes");return}
+  if(!state.db){toast("Sign in to make changes");return}
   try{await state.db.collection("tasks").add({title:v,owner:f.dataset.add,done:false,order:50,createdAt:new Date().toISOString(),by:state.me||null});inp.value=""}catch{toast("Couldn't save")}
 });
 document.addEventListener("click",async e=>{
@@ -1174,7 +1176,7 @@ renderGoal();renderAgents();renderTasks();renderIdeas();
   if(user){try{const me=await user.me();state.me=me.id;state.isOwner=me.isOwner}catch{}}
   try{[dict,assetsNS]=await Promise.all([claude.use("dictation"),claude.use("assets")])}catch{}
   wireDictation(); renderAI(); renderReports(); renderIdeas();
-  if(!db){state.loaded.posts=true;banner("Open this page while signed in to claude.ai to see live posts and make changes.");renderPosts();return}
+  if(!db){state.loaded.posts=true;banner("Sign in to see live posts and make changes.");renderPosts();return}
   const timer=setTimeout(()=>{if(!state.loaded.posts)banner("Still connecting… the data can't be reached yet.")},10000);
   const onErr=e=>{clearTimeout(timer);if(e&&e.code==="revoked"){banner("This view no longer has access.");return}banner("Live updates stopped. Reload the page to reconnect.")};
   db.collection("posts").onSnapshot(s=>{state.posts=s.docs.map(d=>({id:d.id,...d.data()}));if(!s.metadata.fromCache){state.loaded.posts=true;clearTimeout(timer);banner("")}else if(s.size)state.loaded.posts=true;renderPosts()},onErr);
