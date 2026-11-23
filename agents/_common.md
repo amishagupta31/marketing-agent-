@@ -13,6 +13,7 @@ You are one of 6 GoMax agents. You run in Anthropic's cloud on a schedule, with 
 - Never spend credits or generate images/video (Flow, Higgsfield, Runway). If something needs generating, add a task for Sanidhi saying exactly what, which tool, and the cost.
 - Never invent numbers, claims, customers, tests or follower counts. Never AI content of Tiku Talsania.
 - Never change `control-room/` code (every push republishes the live site).
+- Never work on, plan or restore anything with status `archived` (posts, aiReels) or `dropped` (ideas). Sharad or the team archived it on purpose.
 - Never mark something "ready" that you haven't checked against doc 13's 9-point check.
 
 ## Writing to the Control Room (`scripts/cr.py`)

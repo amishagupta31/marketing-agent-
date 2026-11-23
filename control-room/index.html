@@ -498,7 +498,7 @@ details>summary::-webkit-details-marker{display:none}
     </form>
     <div class="ibar" id="ifilter"></div>
     <div class="board" id="board"></div>
-    <details class="fold arch"><summary>🗄 Archive: dropped reels, posts and ideas</summary><div class="fb2" style="white-space:normal" id="archive"></div></details>
+    <details class="fold arch"><summary>🗄 Archive: dropped reels, posts and ideas (tap ↩ Restore to bring one back)</summary><div class="fb2" style="white-space:normal" id="archive"></div></details>
   </section>
 
   <!-- NUMBERS -->
@@ -895,8 +895,8 @@ function renderArchive(){
   const posts=sortedPosts().filter(p=>p.status==="archived");
   const card=window._ideaCard||(()=>"");
   el.innerHTML=(ai.length+ideas.length+posts.length)?`
-    ${ai.length?`<div class="sh" style="margin-top:0"><h2>Reels we dropped</h2></div>${ai.map(r=>`<div class="card rep"><span class="pill s-planned">Archived</span><h3>${esc(r.title)}</h3><div class="hint">${esc(r.videoNote||r.logline||"")}</div></div>`).join("")}`:""}
-    ${posts.length?`<div class="sh"><h2>Posts we dropped</h2></div><div class="card tl">${posts.map(tlRow).join("")}</div>`:""}
+    ${ai.length?`<div class="sh" style="margin-top:0"><h2>Reels we dropped</h2></div>${ai.map(r=>`<div class="card rep"><span class="pill s-planned">Archived</span><h3>${esc(r.title)}</h3><div class="hint">${esc(r.videoNote||r.logline||"")}</div>${unarchBtn("aiReels",r)}</div>`).join("")}`:""}
+    ${posts.length?`<div class="sh"><h2>Posts we dropped</h2></div><div class="card tl">${posts.map(tlRow).join("")}</div><div class="actions" style="flex-wrap:wrap">${posts.map(p=>unarchBtn("posts",p,true)).join("")}</div>`:""}
     ${ideas.length?`<div class="sh"><h2>Ideas we dropped</h2></div><div class="board" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">${ideas.map(card).join("")}</div>`:""}`
     :`<div class="card empty-state">Nothing archived.</div>`;
 }
@@ -919,6 +919,7 @@ function aiCardHTML(r){
       ${fold("Model + credits",esc([r.model,r.credits].filter(Boolean).join("\n\n")))}
     </div>
     <div class="foot">
+      ${archBtn("aiReels",r)}
       ${r.questions?`<div class="ask"><b>Claude asks:</b> ${esc(r.questions)}</div>`:""}
       ${r.changeNote&&st==="changes"?`<div class="note"><b>Changes asked:</b> ${esc(r.changeNote)}${attView(r.changeAttachments)}</div>`:""}
       ${st==="ready"||st==="changes"||st==="draft"?`<div class="actions">${state.isOwner?`<button class="btn primary" data-aiact="approve" data-id="${r.id}">✓ Approve script</button>`:""}<button class="btn" data-aiact="changes" data-id="${r.id}">Request changes</button></div>${feedbackBox({id:"ai_"+r.id},key)}`:""}
@@ -1021,7 +1022,8 @@ function moveHTML(st,isAI,p){
   return `<div class="move">⏳<div>Claude is making it<small>Nothing for you yet.</small></div></div>`;
 }
 function filesOf(p){const m=p.media||{};return m.download||[m.src].filter(Boolean).concat(m.slides||[])}
-function actHTML(p,key){
+function actHTML(p,key){return actHTML0(p,key)+archBtn("posts",p)}
+function actHTML0(p,key){
   const st=effStatus(p);
   if(st==="ready"||st==="changes")return `<div class="actions">${state.isOwner?`<button class="btn primary" data-act="approve" data-id="${p.id}">✓ Approve</button>`:""}<button class="btn" data-act="changes" data-id="${p.id}">Request changes</button></div>${feedbackBox(p,key)}`;
   if(st==="approved")return `<div class="ok">Approved · goes live ${esc(p.time||"7:30 pm")}</div><input type="url" placeholder="Post link (optional)"><div class="actions"><button class="btn dark sm" data-act="posted" data-id="${p.id}">Mark posted</button>${state.isOwner?`<button class="btn ghost sm" data-act="unapprove" data-id="${p.id}">Undo</button>`:""}</div>`;
@@ -1168,6 +1170,21 @@ function renderBeat(a){
   $("#beat").title=busy?a.working.join(" · "):(a.lastNote||"");
 }
 
+
+/* archive / restore (posts + AI reels) */
+function archBtn(col,x){const st=col==="posts"?x.status:x.status;if(!state.db||["archived","dropped","posted"].includes(st))return"";return `<div class="actions" style="margin-top:8px"><button class="btn ghost sm" data-arch="${col}:${esc(x.id)}">🗄 Archive</button></div>`}
+function unarchBtn(col,x,named){return state.db?`<button class="btn ghost sm" data-unarch="${col}:${esc(x.id)}">↩ Restore${named?" · "+esc(x.title||""):""}</button>`:""}
+document.addEventListener("click",async e=>{
+  const a=e.target.closest("[data-arch],[data-unarch]");if(!a)return;e.stopPropagation();
+  const [col,id]=(a.dataset.arch||a.dataset.unarch).split(":");const list=col==="posts"?state.posts:state.ai;const x=list.find(y=>y.id===id);if(!x)return;
+  const when=new Date().toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
+  const hist=w=>({history:[...(x.history||[]),{when,what:w,by:state.me||null}].slice(-20)});
+  try{
+    if(a.dataset.arch){if(!confirm("Move \""+(x.title||"this")+"\" to the Archive? You can restore it later."))return;a.disabled=true;
+      await state.db.doc(col+"/"+id).update({status:"archived",archivedFrom:x.status||"planned",...hist("Archived")});toast("Moved to Archive")}
+    else{a.disabled=true;await state.db.doc(col+"/"+id).update({status:x.archivedFrom&&x.archivedFrom!=="archived"?x.archivedFrom:"planned",...hist("Restored from Archive")});toast("Restored")}
+  }catch(err){toast(err&&err.code==="invalid_argument"?"You don't have permission to change this":"Couldn't save. Try again.");a.disabled=false}
+});
 /* boot */
 renderGoal();renderAgents();renderTasks();renderIdeas();
 (async()=>{
