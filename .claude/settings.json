@@ -10,7 +10,16 @@
       "mcp__Higgsfield__generate_audio_batch",
       "mcp__Higgsfield__execute_preset",
       "mcp__runway__generate_video",
-      "mcp__runway__generate_image"
+      "mcp__runway__generate_image",
+      "mcp__flow__flow_generate",
+      "mcp__flow__flow_edit",
+      "mcp__flow__flow_continue",
+      "mcp__flow__flow_retry",
+      "mcp__flow__flow_character",
+      "mcp__flow__flow_character_edit",
+      "mcp__flow__flow_presenter",
+      "mcp__flow__flow_narrate",
+      "mcp__flow__flow_agent_images"
     ],
     "deny": [
       "Bash(git push --force:*)",

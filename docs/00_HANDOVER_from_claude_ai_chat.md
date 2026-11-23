@@ -1,0 +1,84 @@
+# GoMax Content & Marketing: handover from the claude.ai chat
+_Moved to Claude Code on 2026-11-23. Source: the shared claude.ai chat (pasted by Sanidhi)._
+
+## Where everything is now (23 Nov, from the 2 ZIPs)
+- `gomax/docs/`: all 19 project docs. **Read `00-START-HERE.md` and `13-mistakes-never-again.md` before making anything.**
+- `gomax/control-room/GoMax_Control_Room.html`: Control Room code. The live artifact (claude.ai/artifact/1XmaqV3hckqL8dUvPMMkiM) is under another claude.ai account, so Claude Code can't read or edit it.
+- `gomax/reels/` (galti-pakdo, khokhli, pankha-fan-trend, raat-ke-2-baje, reel1-ek-adhesive), `carousels/`, `stories/`, `images/`
+- Skills installed to `.claude/skills/` (gomax-ig-create, gomax-ig-engage, gomax-ig-plan-review)
+- Approver is **Sharad**. Nothing posts without his OK on that exact version.
+
+## Brand basics
+- Brand: **GoMax Industries**, tile adhesive. Products: **P40, P20, IS100** bags.
+- Instagram: **@_gomax_industries**, 866 followers at last check. Target: **cross 1,000** (unlocks Trial Reels for A/B testing hooks).
+- Google account for Flow: gomaxindustries2272@gmail.com
+- Language/voice: Hinglish/Hindi, aimed at mistri, thekedaar, architect and homeowners (ghar wale), plus dealers.
+- Audience CTA style: comment-keyword funnels ("Comment DEALER", "Comment TILE"). Auto-DM isn't set up yet; it needs an Instagram-approved DM tool such as ManyChat. Windsor can't send DMs.
+
+## Control Room (claude.ai artifact, "Only you")
+A dashboard artifact made inside the claude.ai chat. **It isn't in the artifact gallery this account sees from Claude Code**, so it has to be exported or rebuilt here.
+- Tabs after the restructure: **Today · Content · Plan · Ideas · Numbers · Team** (+ a Growth tab for MASLA).
+- Content: filter chips 🤖 AI Reel · 🎬 Reel · 🗂 Carousel · 📱 Story · 😂 Meme/Post. Each item shows its type colour and "👉 Your move: …". List → detail on mobile, with Preview / Files / History.
+- Look: warm paper background, serif headings, monospaced labels (styled after the creator @alucreative's tool).
+- "6 agents running" pill → Team tab: main agent, watcher, post tracker, Viral Scout, weekly planner, reviewer.
+- Today: pending approvals, next 3 days, latest numbers, a do/don't strip.
+- Less text: long notes sit behind a tap.
+
+## Rules I must follow (from "13 mistakes never again")
+- **Always tell Sanidhi exactly what I'm about to make before generating anything** (credits/time).
+- Never post anything unapproved.
+- Judge Instagram creators' claims critically ("Claude doubled my followers" is unproven).
+- Don't add new tabs or sections when asked to *reorganise*; improve the existing structure.
+- Keep the UI low on text and clear on mobile.
+- AI-made visuals: turn on Instagram's "AI info" label when posting.
+- No gamchha or check cloth stereotypes on characters; each persona gets a clearly different costume, same face.
+
+## MASLA method (doc 16)
+- **M Map profile:** weak spot is no person in the first second, so ~85% of viewers skip.
+- **A Analyse competitors:** gap is real failure sounds + mistri humour + the "why", in Hinglish.
+- **S Spot ideas:** top 3 are the coin test (Sikka Test), the fan trend and the trowel ASMR (planned Wed 26 Nov).
+- **L Launch scripts:** 3 hooks each (curiosity, bold, pain point) + a full script.
+- **A A/B test:** Trial Reels need ~1,000 followers.
+
+## Content status
+| Item | Type | Status |
+|---|---|---|
+| Pankha Ghooma (fan trend) v3, `gomax_pankha_v3.mp4`, 13.6 s | AI Reel | **Ready, waiting for approval**. Real fan photo spins; outfit changes per blade pass: Mistri → Thekedaar → Architect → Ghar wale → end card with P40/P20/IS100, "Tum kaunse ho? 1, 2, 3 ya 4". Sanidhi: "rest all is perfect". |
+| Dealer Sunday | Carousel + story poll + caption + WhatsApp msg | in packs |
+| Bag Code | Carousel (posted), story, team reel, WhatsApp msg for mistri groups | partly posted |
+| Sikka Test (coin tap) | Reel | waiting for the team's clip |
+| Trowel ASMR | Reel | planned Wed 26 Nov |
+| Khokhli (v5–v8), Raat (voices), Reel1 v4 realvoice, stories, carousels S1–S7 | various | made earlier in the chat |
+| 3 posts already put up | — | **Sanidhi still needs to say which 3** |
+
+Fan reel caption:
+```
+Pankha ghooma… aur mistri badal gaya 😄 Tum inme se kaun ho?
+
+1️⃣ Mistri: "Koi bhi chalega?"
+2️⃣ Thekedaar: "Jaldi khatam karo!"
+3️⃣ Architect: "Ekdum level chahiye."
+4️⃣ Ghar wale: "Tile kabhi na hile."
+
+Sab ki ek hi demand: sahi tile adhesive.
+
+Comment mein apna number likho, aur us dost ko bhejo jo 2 number wala hai 😅
+
+#tileadhesive #mistri #construction #fantrend #gomax
+```
+
+## Tools and logins (as of the chat)
+| Tool | Used for | Status |
+|---|---|---|
+| Windsor.ai | Instagram posting + numbers | **Disconnected**, needs reconnect via Windsor link |
+| Google Flow (labs.google/flow) | AI photos (0 credits) and video (Veo, 10 credits/clip; 50 free/day) | Signed in on the Claude desktop browser; project "Gomax Reels" |
+| flow-mcp (github.com/GTAI-1/flow-mcp) | Drive Flow from Claude Code | **Installed 2026-11-23** at `~/flow-mcp`, connected to Claude Code (user scope) as `flow`; FFmpeg installed. Sign in: `cd ~/flow-mcp && npm run login`. Outputs go to `~/flow-mcp-out`. Control panel: http://127.0.0.1:8787 |
+| instagram-agent-skill (github.com/Jakeschincariol/instagram-agent-skill) | IG skills | Folded into 3 GoMax skills: create, engage, plan-review |
+| Higgsfield, Runway | AI video | Connected in claude.ai |
+
+## Open to-dos
+1. Approve / change Pankha v3, then post with the trending song + AI label.
+2. Reconnect Instagram (Windsor).
+3. Tell Claude which 3 posts were already published.
+4. Decide on auto-DM (ManyChat) for comment-keyword funnels.
+5. Team to shoot the Sikka Test coin-tap clip.

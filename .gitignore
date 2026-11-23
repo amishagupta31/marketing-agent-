@@ -6,3 +6,6 @@ node_modules/
 renders/
 tmp/
 *.tmp.mp4
+
+# Full-size local media archive (too big for git; web copies are in control-room/media)
+gomax/

@@ -36,6 +36,9 @@ Skills in `.claude/skills/`: `gomax-ig-create` (make any item), `gomax-ig-plan-r
 | Render scripts (fan trend, overlays, frames) | `scripts/` |
 | Brand assets (logos, real bag photos) | `assets/` |
 | Big media (reels, slides) | Google Drive, linked from the posts. Don't commit files over 50 MB. |
+| Full-size originals on Sanidhi's Mac | `gomax/` (git-ignored, local only: reels, carousels, stories, images) |
+| Google Flow (AI images/video) | flow-mcp at `~/flow-mcp`, outputs in `~/flow-mcp-out`. Every Flow generate/edit call asks first. |
+| Claude.ai handover notes | `docs/00_HANDOVER_from_claude_ai_chat.md` |
 
 ## How a day works
 1. Read the current week plan and the posts that need you (status `changes` first, then the next `planned` item).
