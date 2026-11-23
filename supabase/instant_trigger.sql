@@ -10,6 +10,9 @@ begin
   if new.collection in ('posts','aiReels') and new.data->>'status' = 'changes'
      and (tg_op = 'INSERT' or coalesce(old.data->>'status','') <> 'changes' or old.data->>'changeNote' is distinct from new.data->>'changeNote') then
     why := 'change request';
+  elsif new.collection in ('posts','aiReels') and new.data->>'threadPending' = 'true'
+     and (tg_op = 'INSERT' or coalesce(jsonb_array_length(old.data->'thread'),0) <> coalesce(jsonb_array_length(new.data->'thread'),0)) then
+    why := 'message in Talk to Claude';
   elsif new.collection = 'ideas' and tg_op = 'INSERT' then
     why := 'new idea';
   elsif new.collection = 'tasks' and tg_op = 'INSERT' and new.data->>'owner' = 'Claude' then

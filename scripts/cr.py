@@ -9,6 +9,9 @@ Needs SUPABASE_SECRET_KEY in the environment (cloud agents) or in .env.local (Ma
   python3 scripts/cr.py add ideas '<json>'              # new doc with a generated id
   python3 scripts/cr.py set reports <id> '<json>'       # create or replace a doc
   python3 scripts/cr.py history posts <id> "what happened" [--by "Main agent"]   # append to a doc's history
+  python3 scripts/cr.py thread posts <id>                # show the 💬 Talk to Claude thread
+  python3 scripts/cr.py reply posts <id> "message"       # Claude's reply in the thread (clears "Claude is on it")
+  python3 scripts/cr.py pending                          # every post / AI reel waiting for a thread reply
   python3 scripts/cr.py agent <agent-id> "note"         # stamp an agent's lastRun/lastNote (shows in Team tab)
   python3 scripts/cr.py beat "note" [--working "x,y"]   # Control Room heartbeat ("Claude checked …")
 
@@ -93,6 +96,21 @@ def main():
         d = get(col, i) or sys.exit(f"No doc {col}/{i}")
         h = (d.get("history") or []) + [{"when": now_ist(), "what": what, "by": by}]
         merge(col, i, {"history": h[-20:]}); print("ok")
+    elif cmd == "thread":
+        d = get(a[0], a[1]) or sys.exit("No such doc")
+        for m in d.get("thread") or []:
+            print(f'[{m.get("when","")}] {"Claude" if m.get("who")=="claude" else m.get("name","You")}: {m.get("text","")}'
+                  + (f'  (attachments: {", ".join("https://gomax-control-room.vercel.app/_blob/"+x["id"] for x in m.get("attachments") or [])})' if m.get("attachments") else ""))
+        print("PENDING" if d.get("threadPending") else "answered")
+    elif cmd == "reply":
+        col, i, text = a[0], a[1], a[2]
+        d = get(col, i) or sys.exit("No such doc")
+        t = (d.get("thread") or []) + [{"who": "claude", "text": text, "when": now_ist()}]
+        merge(col, i, {"thread": t[-60:], "threadPending": False}); print("ok")
+    elif cmd == "pending":
+        for col in ("posts", "aiReels"):
+            for r in call("GET", f"/docs?collection=eq.{col}&select=id,data&data->>threadPending=eq.true"):
+                print(col, r["id"], (r["data"].get("thread") or [{}])[-1].get("text", "")[:80])
     elif cmd == "agent":
         merge("agents", a[0], {"lastRun": now_ist(), "lastNote": a[1]}); print("ok")
     elif cmd == "beat":

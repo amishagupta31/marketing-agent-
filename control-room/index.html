@@ -432,6 +432,12 @@ details>summary::-webkit-details-marker{display:none}
 }
 .d-missed{background:var(--red)!important}
 .legend{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.thread .tl2{display:flex;flex-direction:column;gap:8px;margin:8px 0}
+.tm{max-width:88%;display:flex;flex-direction:column}.tm.me{align-self:flex-end;align-items:flex-end}.tm.cl{align-self:flex-start}
+.tm .tb{padding:9px 12px;border-radius:14px;white-space:pre-wrap;font-size:14px;line-height:1.4}
+.tm.me .tb{background:var(--navy);color:#fff;border-bottom-right-radius:4px}.tm.cl .tb{background:var(--paper);border:1px solid var(--line);border-bottom-left-radius:4px}
+.tm .tw{font:11px var(--mono);color:var(--ink3);margin-top:3px}.tb.typing{color:var(--ink3);font-style:italic}
+:root[data-theme="dark"] .tm.me .tb{background:#2a4a74}
 </style>
 </head>
 <body>
@@ -923,6 +929,7 @@ function aiCardHTML(r){
       ${fold("Model + credits",esc([r.model,r.credits].filter(Boolean).join("\n\n")))}
     </div>
     <div class="foot">
+      ${threadHTML("aiReels",r,"ai:"+r.id)}
       ${archBtn("aiReels",r)}
       ${r.questions?`<div class="ask"><b>Claude asks:</b> ${esc(r.questions)}</div>`:""}
       ${r.changeNote&&st==="changes"?`<div class="note"><b>Changes asked:</b> ${esc(r.changeNote)}${attView(r.changeAttachments)}</div>`:""}
@@ -1046,6 +1053,7 @@ function postPreview(p){
       <div class="when">${wd} ${d} · ${esc(p.time||"7:30 pm")}${p.audience?` · 👥 ${esc(p.audience)}`:""}</div>
       ${(p.changeNote||(p.changeAttachments||[]).length)&&st==="changes"?`<div class="note"><b>Changes asked:</b> ${esc(p.changeNote||"")}${attView(p.changeAttachments)}</div>`:""}
       ${actHTML(p,key)}
+      ${threadHTML("posts",p,key)}
       ${p.caption?`<details class="fold"><summary>Caption <button class="btn sm" data-copy="${p.id}" style="margin-left:auto">Copy</button></summary><div class="fb2 cap">${esc(p.caption)}</div></details>`:""}
       ${(p.hooks||[]).length?`<div class="lbl">Hooks · pick one</div><div class="hooks">${p.hooks.map((h,i)=>`<div class="hook${p.picked===i?" on":""}"><span class="i">${String(i+1).padStart(2,"0")}</span><span class="q">${esc(h)}</span>${state.isOwner?`<button data-hook="${i}" data-pid="${esc(p.id)}">${p.picked===i?"✓":"Pick"}</button>`:p.picked===i?"✓":""}</div>`).join("")}</div>`:""}
       ${(p.messages||[]).map((x,i)=>`<details class="fold"><summary>💬 ${esc(x.label)} <button class="btn sm" data-msg="${esc(p.id)}:${i}" style="margin-left:auto">Copy</button></summary><div class="fb2">${esc(x.text)}</div></details>`).join("")}
@@ -1192,6 +1200,34 @@ document.addEventListener("click",async e=>{
 
 /* calendar navigation */
 document.addEventListener("click",e=>{const b=e.target.closest("[data-calnav]");if(!b)return;const v=+b.dataset.calnav;state.calOff=v===0?-1:(state.calOff??-1)+v*2;renderCal()});
+
+/* 💬 Talk to Claude: a chat thread on each post / AI reel. Claude (the watcher agent) replies within ~2 min. */
+function threadHTML(col,x,key){
+  if(!state.db)return"";
+  const t=x.thread||[], tid="t:"+x.id, wait=!!x.threadPending;
+  const msgs=t.slice(-30).map(m=>{const me=m.who!=="claude";return `<div class="tm ${me?"me":"cl"}"><div class="tb">${esc(m.text||"")}${attView(m.attachments)}</div><div class="tw">${me?esc(m.name||"You"):"Claude"} · ${esc(m.when||"")}</div></div>`}).join("");
+  const box=feedbackBox({id:tid},key+":t").replace("What should change? Type, or tap the mic and just say it.","Message Claude… type, or tap 🎙 and speak");
+  return `<details class="fold thread" ${t.length||wait?"open":""}><summary>💬 Talk to Claude${t.length?` · ${t.length}`:""}${wait?` <span class="pill s-making">Claude is on it…</span>`:""}</summary>
+    <div class="tl2">${msgs||`<div class="hint">Ask for any change, e.g. "logo thoda bada karo" or "isko video bana do". Claude replies here in 1–2 minutes.</div>`}
+    ${wait?`<div class="tm cl"><div class="tb typing">Claude is working on it…</div></div>`:""}</div>
+    ${box}<div class="actions"><button class="btn primary sm" data-tsend="${col}:${esc(x.id)}">Send to Claude</button></div></details>`;
+}
+document.addEventListener("click",async e=>{
+  const b=e.target.closest("[data-tsend]");if(!b)return;e.stopPropagation();
+  const [col,id]=b.dataset.tsend.split(":");const list=col==="posts"?state.posts:state.ai;const x=list.find(y=>y.id===id);if(!x)return;
+  const tid="t:"+id, fb=b.closest(".thread").querySelector(`[data-fb="${tid}"]`), ta=fb&&fb.querySelector("textarea");
+  const text=(ta&&ta.value.trim())||"", atts=pending[tid]||[];
+  if(atts.some(a=>a.uploading)){toast("Wait for the upload to finish");return}
+  if(!text&&!atts.length){ta&&ta.focus();toast("Type or say something first");return}
+  b.disabled=true;
+  try{
+    if(dict&&dict.active())await dict.stop();
+    const when=new Date().toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
+    const msg={who:"you",name:state.isOwner?"Sharad":(state.me||"Team"),text,when,attachments:atts.map(a=>({id:a.id,type:a.type,name:a.name}))};
+    await state.db.doc(col+"/"+id).update({thread:[...(x.thread||[]),msg].slice(-60),threadPending:true});
+    delete pending[tid];drafts[tid]="";toast("Sent. Claude replies here in 1–2 min");
+  }catch(err){toast(err&&err.code==="invalid_argument"?"You don't have permission to change this":"Couldn't send. Try again.");b.disabled=false}
+});
 /* boot */
 renderGoal();renderAgents();renderTasks();renderIdeas();
 (async()=>{

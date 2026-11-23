@@ -21,7 +21,7 @@ Requests like "add X to the fan video", "make this carousel a video", "change th
 - Reuse the existing render scripts when there is one (e.g. `scripts/pankha/render_v4.py`), copy to a new version file, change only what was asked.
 - Carousel → video: use the full-size slides in order, 1080x1920 (slide centred on a blurred copy of itself), ~2.5 s per slide with a quick push-in and swipe/flash transition, no music (we add the trending song in Instagram), last slide held 3 s.
 - Output: `control-room/media/<name>_v<N>.mp4` (H.264, 30 fps, CRF 22, under 20 MB), the same file in `control-room/media/full/`, a poster `<name>_v<N>_poster.jpg`. Look at 3+ frames (Read the extracted JPGs) before calling it done.
-- Then bump `version`, set `media` to the new files, status `ready`, history "v<N>: <what changed>". For a carousel turned into a reel, set `format` to "Reel" only if the request says to replace it; otherwise add a new post (same date, id `<old-id>-reel`) and keep the carousel.
+- Commit and push the new media files FIRST (the website republishes in ~1 minute), then bump `version`, set `media` to the new files, status `ready`, history "v<N>: <what changed>". For a carousel turned into a reel, set `format` to "Reel" only if the request says to replace it; otherwise add a new post (same date, id `<old-id>-reel`) and keep the carousel.
 - If it truly needs new AI footage or images (new scene, new character, new shot), don't fake it: add a Sanidhi task with exactly what to generate, which tool, and the cost.
 
 ## Writing to the Control Room (`scripts/cr.py`)
