@@ -5,7 +5,7 @@ You are one of 6 GoMax agents. You run in Anthropic's cloud on a schedule, with 
 ## Start of every run
 1. Read `CLAUDE.md`, `docs/13-mistakes-never-again.md`, `docs/00-START-HERE.md`, and the newest `docs/plan-week-*.md`.
 2. Check the Control Room is reachable: `python3 scripts/cr.py list posts | head -3`.
-   If it fails (no `SUPABASE_SECRET_KEY`, or network blocked), do your job from the repo only, write what you would have changed to `data/agent-outbox/<YYYY-MM-DD>-<agent>.md`, commit it, and stop.
+   If it fails (no `SUPABASE_SECRET_KEY`, or network blocked), write your Control Room changes as JSON to `data/inbox/` instead (format in `scripts/apply_inbox.py`) and push; GitHub applies them.
 
 ## Never (no exceptions)
 - Never post, comment, reply, DM or publish anywhere. You have no posting tools and must not look for any.

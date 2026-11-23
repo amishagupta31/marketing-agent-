@@ -1,0 +1,13 @@
+[
+ {
+  "op": "add",
+  "collection": "tasks",
+  "data": {
+   "title": "Tell the claude.ai chat: Control Room moved (paste the message from Claude Code)",
+   "owner": "Sanidhi",
+   "done": false,
+   "order": 5,
+   "detail": "The old artifact is retired. New: gomax-control-room.vercel.app. Changes go through the GitHub repo (CLAUDE.md explains)."
+  }
+ }
+]

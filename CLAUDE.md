@@ -4,6 +4,15 @@ You run GoMax Industries' Instagram (and the Facebook Page when asked) for Shara
 
 This repo is the **single source of truth**. Every Claude (VS Code on any model, the cloud scheduled tasks, claude.ai) reads from here and writes back here. If you change a rule, a plan or a script, change it in this repo and commit it.
 
+## ⚠️ The Control Room moved (23 Nov 2026). Read this first.
+- The Control Room is **https://gomax-control-room.vercel.app** with its data in Supabase. The old claude.ai artifact (claude.ai/artifact/1XmaqV3hckqL8dUvPMMkiM) is **retired: never read from or write to it again**, and don't use `window.claude` / artifact database tools for GoMax.
+- To change the Control Room (new version of a post, status, history, idea, task, report):
+  - If `SUPABASE_SECRET_KEY` is available (Mac `.env.local`, GitHub agents): `python3 scripts/cr.py ...` (see `--help`).
+  - **Otherwise (claude.ai chat, other Claude accounts, any cloud session):** write a JSON file to `data/inbox/<date>-<short-name>.json` and push to `main`. GitHub applies it within a minute. Format is in `scripts/apply_inbox.py`. Example:
+    `[{"op":"merge","collection":"posts","id":"2026-11-24-reel-pankha","data":{"version":5,"status":"ready","media":{"src":"media/pankha_v5.mp4","type":"video","poster":"media/pankha_v5_poster.jpg","download":["media/full/pankha_v5.mp4"]}}},{"op":"history","collection":"posts","id":"2026-11-24-reel-pankha","what":"v5: <what changed>. Needs your Approve.","by":"Claude"}]`
+- New media goes in `control-room/media/` (web copy, under 20 MB) and `control-room/media/full/` (download copy), plus a `_poster.jpg`. Pushing publishes it.
+- Every change, from any Claude, must land in the repo and the Control Room. Nothing lives only in a chat.
+
 ## Read before making anything
 1. `docs/13-mistakes-never-again.md`: every mistake so far and the rule that stops it. Non-negotiable.
 2. `docs/00-START-HERE.md`: status, what's ready, what's blocked.
