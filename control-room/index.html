@@ -647,7 +647,7 @@ function detailHTML(p,key){
       <div class="when">${wd} ${d} · ${esc(p.time||"7:30 pm")}${p.platforms?` · ${esc(p.platforms)}`:""}</div>
       ${(p.changeNote||(p.changeAttachments||[]).length)&&st==="changes"?`<div class="note"><b>Changes asked:</b> ${esc(p.changeNote||"")}${attView(p.changeAttachments)}</div>`:""}
       ${act}
-      ${files.length?`<div class="actions">${files.length>1?`<button class="btn sm" data-dlall="${p.id}">⬇ All ${files.length} (ZIP)</button>${files.map((f,i)=>`<button class="btn sm ghost" data-dl="${esc(f)}">${i+1}</button>`).join("")}`:`<button class="btn sm" data-dl="${esc(files[0])}">⬇ Download</button>`}${p.driveUrl?`<a class="btn sm ghost" href="${esc(p.driveUrl)}" target="_blank" rel="noopener">Drive ↗</a>`:""}</div>`:""}
+      ${files.length?`<div class="actions">${files.length>1?`<button class="btn sm" data-dlall="${p.id}">${isTouchDev()?`⬇ Save all ${files.length}`:`⬇ All ${files.length} (ZIP)`}</button>${files.map((f,i)=>`<button class="btn sm ghost" data-dl="${esc(f)}">${i+1}</button>`).join("")}`:`<button class="btn sm" data-dl="${esc(files[0])}">⬇ Download</button>`}${p.driveUrl?`<a class="btn sm ghost" href="${esc(p.driveUrl)}" target="_blank" rel="noopener">Drive ↗</a>`:""}</div>`:""}
       ${p.caption?`<details class="fold"><summary>Caption <button class="btn sm" data-copy="${p.id}" style="margin-left:auto">Copy</button></summary><div class="fb2 cap">${esc(p.caption)}</div></details>`:""}
       ${fold("Why this can go viral",esc(p.why||""))}
       ${fold("Sound",esc(p.audio||""))}
@@ -698,27 +698,26 @@ document.addEventListener("click",async e=>{
 /* ZIP (stored, no compression) so "save all" is one tap */
 const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
 function crc32(u){let c=0xFFFFFFFF;for(let i=0;i<u.length;i++)c=CRC[(c^u[i])&255]^(c>>>8);return (c^0xFFFFFFFF)>>>0}
+function saveBlob(name,blob){const u=URL.createObjectURL(blob);const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{a.remove();URL.revokeObjectURL(u)},60000)}
 async function saveZip(name,urls){
-  const dl=await (window.claude?claude.use("downloads"):null); if(!dl){toast("Downloads aren't available in this view");return}
   toast("ZIP ban rahi hai…");
   try{
     const enc=new TextEncoder(),parts=[],cen=[];let off=0;
     for(let i=0;i<urls.length;i++){
-      const u=new Uint8Array(await (await fetch(urls[i])).arrayBuffer());const fn=enc.encode(String(i+1).padStart(2,"0")+"_"+urls[i].split("/").pop());const crc=crc32(u);
+      const rr=await fetch(absUrl(urls[i]));if(!rr.ok)throw new Error("HTTP "+rr.status);const u=new Uint8Array(await rr.arrayBuffer());const fn=enc.encode(String(i+1).padStart(2,"0")+"_"+urls[i].split("/").pop());const crc=crc32(u);
       const h=new DataView(new ArrayBuffer(30));h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint32(14,crc,true);h.setUint32(18,u.length,true);h.setUint32(22,u.length,true);h.setUint16(26,fn.length,true);
       parts.push(new Uint8Array(h.buffer),fn,u);
       const c=new DataView(new ArrayBuffer(46));c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint32(16,crc,true);c.setUint32(20,u.length,true);c.setUint32(24,u.length,true);c.setUint16(28,fn.length,true);c.setUint32(42,off,true);
       cen.push(new Uint8Array(c.buffer),fn);off+=30+fn.length+u.length;
     }
     const cs=cen.reduce((a,b)=>a+b.length,0);const e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,urls.length,true);e.setUint16(10,urls.length,true);e.setUint32(12,cs,true);e.setUint32(16,off,true);
-    await dl.save({filename:name,data:new Blob([...parts,...cen,new Uint8Array(e.buffer)],{type:"application/zip"})});
+    saveBlob(name,new Blob([...parts,...cen,new Uint8Array(e.buffer)],{type:"application/zip"}));
   }catch(err){if(!(err&&err.code==="declined"))toast("Couldn't make the ZIP. Try one by one.")}
 }
 
 
 /* export everything (for GitHub / VS Code move) */
 async function exportAll(){
-  const dl=await (window.claude?claude.use("downloads"):null); if(!dl){toast("Downloads aren't available in this view");return}
   const cols=["posts","approvals","tasks","ideas","fixApprovals","reports","aiReels","aiApprovals","growth","agents","meta"];
   const out={exportedAt:new Date().toISOString(),source:"GoMax Control Room website",collections:{}};
   toast("Data jama ho raha hai…");
@@ -726,24 +725,53 @@ async function exportAll(){
     try{const s=await state.db.collection(c).get();out.collections[c]=s.docs.map(d=>({id:d.id,...d.data()}));}
     catch(e){const m={posts:state.posts,tasks:state.tasks,ideas:state.ideas,reports:state.reports,aiReels:state.ai,agents:state.agents,approvals:state.approvals,fixApprovals:state.fixAppr,aiApprovals:state.aiAppr,growth:state.masla?[{id:"masla",...state.masla}]:[],meta:state.goal?[{id:"goal",...state.goal}]:[]};out.collections[c]=m[c]!==undefined?m[c]:{error:String(e&&e.message||e)};}
   }
-  try{await dl.save({filename:"gomax_controlroom_data_"+new Date().toISOString().slice(0,10)+".json",data:new Blob([JSON.stringify(out,null,2)],{type:"application/json"})});}
+  try{saveBlob("gomax_controlroom_data_"+new Date().toISOString().slice(0,10)+".json",new Blob([JSON.stringify(out,null,2)],{type:"application/json"}));}
   catch(err){if(!(err&&err.code==="declined"))toast("Couldn't export. Try again.")}
 }
 document.addEventListener("click",e=>{if(e.target.closest("#exportAll"))exportAll()});
-/* downloads */
+/* downloads: direct links on computers; on phones, the share sheet so reels and slides go straight to Photos */
+function isTouchDev(){try{return matchMedia("(pointer:coarse)").matches}catch{return false}}
+const blobCache=new Map();
+function fname(u){return decodeURIComponent(String(u).split("/").pop().split("?")[0])||"gomax"}
+function absUrl(u){try{return new URL(u,location.href).href}catch{return u}}
+function directDownload(u){const a=document.createElement("a");a.href=absUrl(u);a.download=fname(u);a.rel="noopener";document.body.appendChild(a);a.click();setTimeout(()=>a.remove(),1000)}
+async function getFile(u){
+  if(blobCache.has(u))return blobCache.get(u);
+  const r=await fetch(absUrl(u),{cache:"no-store"}); if(!r.ok)throw new Error("HTTP "+r.status);
+  const b=await r.blob(); const ext=fname(u).split(".").pop().toLowerCase();
+  const type=b.type&&b.type!=="application/octet-stream"?b.type:({mp4:"video/mp4",jpg:"image/jpeg",jpeg:"image/jpeg",png:"image/png",zip:"application/zip"}[ext]||"application/octet-stream");
+  const f=new File([b],fname(u),{type}); blobCache.set(u,f); return f;
+}
+async function shareFiles(urls){
+  if(!(navigator.share&&navigator.canShare))return false;
+  const wasReady=urls.every(u=>blobCache.has(u));
+  if(!wasReady)toast(urls.length>1?"Files taiyaar ho rahi hain…":"File taiyaar ho rahi hai…");
+  let files; try{files=await Promise.all(urls.map(getFile))}catch(e){toast("Couldn't load the file. Check your internet and try again.");return true}
+  if(!navigator.canShare({files}))return false;
+  try{await navigator.share({files});return true}
+  catch(e){
+    if(e&&e.name==="AbortError")return true;
+    if(e&&e.name==="NotAllowedError"){toast("Ready. Tap Download again, then choose Save.");return true}
+    return false;
+  }
+}
 async function saveFile(url){
-  const dl=await (window.claude?claude.use("downloads"):null);
-  if(!dl){toast("Downloads aren't available in this view");return false}
-  try{const r=await fetch(url);const b=await r.blob();await dl.save({filename:url.split("/").pop(),data:b});return true}
-  catch(e){if(e&&e.code==="declined")return false;toast("Couldn't download. Try again.");return false}
+  if(isTouchDev()&&await shareFiles([url]))return true;
+  directDownload(url); return true;
+}
+async function saveMany(name,urls){
+  if(isTouchDev()&&await shareFiles(urls))return;
+  if(urls.length>1){saveZip(name,urls);return}
+  directDownload(urls[0]);
 }
 document.addEventListener("click",async e=>{
-  const one=e.target.closest("[data-dl]"); if(one){saveFile(one.dataset.dl);return}
+  const one=e.target.closest("[data-dl]"); if(one){e.preventDefault();saveFile(one.dataset.dl);return}
   const all=e.target.closest("[data-dlall]"); if(!all)return;
-  const p=state.posts.find(x=>x.id===all.dataset.dlall); const m=p.media||{};
+  e.preventDefault();
+  const p=state.posts.find(x=>x.id===all.dataset.dlall); if(!p)return; const m=p.media||{};
   const files=m.download||[m.src].filter(Boolean).concat(m.slides||[]);
-  if(files.length>1){saveZip((p.id||"gomax")+".zip",files);return}
-  for(const f of files){ if(!(await saveFile(f)))break; }
+  if(!files.length){toast("No file to download yet");return}
+  saveMany((p.id||"gomax")+".zip",files);
 });
 
 /* feedback: voice + attachments */
@@ -1084,7 +1112,7 @@ function renderContent(){
 }
 function filesHTML(list,p){
   if(!list.length)return `<div class="empty-state">No files yet.</div>`;
-  return `<div class="files">${list.map((u,i)=>`<button data-dl="${esc(u)}">${String(i+1).padStart(2,"0")} · ${esc(u.split("/").pop())}<span>save ↓</span></button>`).join("")}</div>${list.length>1&&p?`<button class="btn" data-dlall="${esc(p.id)}">⬇ All ${list.length} as ZIP</button>`:""}${p&&p.driveUrl?` <a class="btn ghost" href="${esc(p.driveUrl)}" target="_blank" rel="noopener">Drive ↗</a>`:""}`;
+  return `<div class="files">${list.map((u,i)=>`<button data-dl="${esc(u)}">${String(i+1).padStart(2,"0")} · ${esc(u.split("/").pop())}<span>save ↓</span></button>`).join("")}</div>${list.length>1&&p?`<button class="btn" data-dlall="${esc(p.id)}">${isTouchDev()?`⬇ Save all ${list.length}`:`⬇ All ${list.length} as ZIP`}</button>`:""}${p&&p.driveUrl?` <a class="btn ghost" href="${esc(p.driveUrl)}" target="_blank" rel="noopener">Drive ↗</a>`:""}`;
 }
 function histHTML(h){h=(h||[]).slice().reverse();return h.length?`<div class="hist">${h.map(x=>`<div>${esc(x.what||"")}<small>${esc(x.when||"")}</small></div>`).join("")}</div>`:`<div class="empty-state">No history yet.</div>`}
 document.addEventListener("click",async e=>{
