@@ -1,0 +1,3557 @@
+{
+  "exportedAt": "2026-11-23T12:13:42.875Z",
+  "source": "GoMax Control Room artifact",
+  "collections": {
+    "posts": [
+      {
+        "id": "2026-11-20-reel-kaunsa",
+        "audio": "v4: real recorded voice (team member, read from the script) + a soft background tune made by Claude (no credits), ducked under the voice. The AI voice is gone. You can still add an Instagram song at low volume, or post with this tune.",
+        "caption": "Floor, deewar aur badi tile, teeno ke liye ek hi tile adhesive? Yahin se tile girni shuru hoti hai.\n\nNormal floor tile ke liye Pure Tile P10 (C1T). Deewar ke liye Pure Tile P20 (C1TE), jo lagate waqt neeche nahi sarakti. Vitrified aur bade size ke liye Pure Set P40 (C2TE), zyada pakad ke saath.\n\nBag par likha code hi batata hai adhesive kahan lagega.\n\nIs reel ko save karo aur apne mistri ko bhejo.\n\n#tileadhesive #tilefixing #vitrifiedtiles #construction #gomax",
+        "date": "2026-11-20",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Made by Claude (v2, animated)",
+            "when": "19 Nov"
+          },
+          {
+            "what": "Re-rendered in HD",
+            "when": "19 Nov"
+          },
+          {
+            "what": "v3: 19.6 s cut, stronger first frame",
+            "when": "20 Nov, 2:08 am"
+          },
+          {
+            "what": "Orion Hindi voice added; no-voice version kept as file 2",
+            "when": "20 Nov, 2:12 am"
+          },
+          {
+            "by": "u_nFQEWDNETALKSL8SiQOUhQ",
+            "what": "Approved by Sharad",
+            "when": "20 Nov, 2:19 am"
+          },
+          {
+            "what": "v4: real recorded voice instead of AI + soft background tune (needs your approval again)",
+            "when": "20 Nov, 4:30 pm"
+          },
+          {
+            "by": "u_nFQEWDNETALKSL8SiQOUhQ",
+            "what": "Approved by Sharad",
+            "when": "20 Nov, 4:33 pm"
+          },
+          {
+            "what": "Posted on Instagram by Claude",
+            "when": "20 Nov, 7:30 pm"
+          }
+        ],
+        "language": "Hindi",
+        "media": {
+          "download": [
+            "media/reel1_v4_realvoice.mp4",
+            "media/reel1_v3.mp4"
+          ],
+          "poster": "media/reel1_v3_poster.jpg",
+          "src": "media/reel1_v4_realvoice.mp4",
+          "type": "video"
+        },
+        "platforms": "Instagram + Facebook",
+        "postedNote": "Posted on Instagram by Claude at 7:30 pm. Facebook: team posts the same video on the Page from Meta Business Suite (no Facebook video posting through Windsor).",
+        "postedUrl": "https://www.instagram.com/reel/Df90pTzkv3o/",
+        "series": "Kaunsa Adhesive",
+        "status": "posted",
+        "time": "7:30 pm",
+        "title": "Ek adhesive har kaam ke liye? Galat. (P10 / P20 / P40)",
+        "version": 4,
+        "why": "v4 per Sharad: the AI voice replaced with a real person's voice recorded from the script; each line cleaned (noise removed, levels evened), checked with speech-to-text and placed where its text appears on screen; soft background tune added under it. Video unchanged from the approved v3."
+      },
+      {
+        "id": "2026-11-20-stories",
+        "audience": "Masons + contractors",
+        "caption": "HOW TO POST (team, from the phone):\nFrame 1, morning: share as it is (no countdown sticker, no time).\nFrame 2, afternoon: add a QUIZ sticker in the middle: A) Pure Tile P10  B) Pure Tile P20 (correct)  C) Koi bhi chalega.\nFrame 3, after 1 hour: post the answer.\nFrame 4, 7:35 pm after the reel is live: share the reel into the empty box and add a LINK sticker to WhatsApp (wa.me/919215844410) below it.\nPost the same on the Facebook page stories.",
+        "date": "2026-11-20",
+        "format": "Story set (4 frames)",
+        "history": [
+          {
+            "what": "Made by Claude: photo-led + truck-art accents, 2160x3840",
+            "when": "20 Nov"
+          },
+          {
+            "what": "v2 redesign by Claude (not asked, rejected by Sharad)",
+            "when": "20 Nov"
+          },
+          {
+            "what": "v3: original design back; only 'Aaj 7:30 PM' removed and 'थोड़ी देर में सही जवाब' added on quiz",
+            "when": "20 Nov"
+          },
+          {
+            "by": "u_nFQEWDNETALKSL8SiQOUhQ",
+            "what": "Approved by Sharad",
+            "when": "20 Nov, 4:40 pm"
+          },
+          {
+            "what": "Frame 1 posted to Instagram by Claude with the Reel 1 tune",
+            "when": "20 Nov, 4:42 pm"
+          },
+          {
+            "what": "Frame 2 duplicate posted by Claude, deleted by Sharad",
+            "when": "20 Nov, 7:36 pm"
+          },
+          {
+            "what": "Frame 3 (answer) posted to Instagram by Claude, silent image",
+            "when": "20 Nov, 7:37 pm"
+          },
+          {
+            "what": "Frame 3 posted again by Claude with the Reel 1 tune",
+            "when": "20 Nov, 7:39 pm"
+          }
+        ],
+        "language": "Hindi",
+        "media": {
+          "download": [
+            "media/full/story1120v3_f1.jpg",
+            "media/full/story1120v3_f2.jpg",
+            "media/full/story1120v3_f3.jpg",
+            "media/full/story1120v3_f4.jpg"
+          ],
+          "slides": [
+            "media/story1120v3_f1.jpg",
+            "media/story1120v3_f2.jpg",
+            "media/story1120v3_f3.jpg",
+            "media/story1120v3_f4.jpg"
+          ],
+          "type": "carousel"
+        },
+        "platforms": "Instagram + Facebook stories",
+        "postedNote": "Frame 1 posted by Claude on Instagram at 4:42 pm as an 8-second video story with the Reel 1 tune (media id 18127313180300092). Frame 2: a plain duplicate posted by Claude at ~7:36 pm was deleted by Sharad. Frame 3: posted by Claude at ~7:37 pm as a silent image (media id 17881557516563534), then again at ~7:39 pm as an 8-second video story with the Reel 1 tune (media id 18121057097091402). Frame 4 and the Facebook stories: Sharad posts from the phone.",
+        "series": "Daily stories",
+        "status": "approved",
+        "time": "All day",
+        "title": "Reel day stories: teaser, quiz, answer, reel share",
+        "version": 3,
+        "why": "Frame 1 teases today's reel. Frames 2-3 quiz people (quizzes get taps, which tells Instagram people care). Frame 4 pushes the reel and saves."
+      },
+      {
+        "id": "2026-11-21-carousel-bagcode",
+        "altText": "Tile adhesive bag code explained: C1, C2, T, E, S1, S2 and Type 1 to Type 4 for floor tile, wall tile and vitrified tile. GoMax Pure Tile range.",
+        "audio": "Add Instagram music on the phone while posting (Instagram only allows music on carousels in the app). On the last screen tap 'Add music', pick a song from the Trending list, keep it soft. The slides are made to work on mute.",
+        "caption": "Bag par C2TE likha hai, par matlab pata hai? Galat tile adhesive matlab baad mein girti tile.\n\nTile adhesive ka code, ek line mein:\nC1 = normal pakad\nC2 = zyada strong pakad\nT = deewar par tile neeche nahi sarakti\nE = failane ke baad bhi tile set karne ka zyada time\nS1, S2 = flexible, S2 sabse zyada\n\nFloor tile, wall tile, vitrified aur badi tile, sab ka adhesive alag hota hai. Last slide par poora chart hai, Type 1 se Type 4 ke saath.\n\nSave kar lo, aur us mistri ya dukaan wale ko bhejo jo kehta hai \"koi bhi chalega\".\n\nAapke ghar mein kaunsa code laga tha? Comment mein likho.\n\n#tileadhesive #tilefixing #walltiles #constructiontips #gomax",
+        "changeAttachments": [],
+        "changeNote": "",
+        "date": "2026-11-21",
+        "format": "Carousel",
+        "history": [
+          {
+            "what": "Made by Claude (v2)",
+            "when": "19 Nov"
+          },
+          {
+            "what": "v3: caption rewritten with the reach formula + alt text",
+            "when": "20 Nov, 10:30 pm"
+          },
+          {
+            "by": "u_nFQEWDNETALKSL8SiQOUhQ",
+            "what": "Approved by Sharad (v3)",
+            "when": "21 Nov at 2:10 PM"
+          },
+          {
+            "what": "v4: 'Karnal & Germany' added next to the logo on every slide and on the last slide",
+            "when": "21 Nov, 3:40 pm"
+          },
+          {
+            "by": "u_nFQEWDNETALKSL8SiQOUhQ",
+            "what": "Approved by Sharad (v4)",
+            "when": "21 Nov at 8:04 PM"
+          },
+          {
+            "what": "Posted on Instagram by Claude (music to be added in the app)",
+            "when": "21 Nov, 8:08 pm"
+          }
+        ],
+        "hooks": [
+          "Bag par C2TES1 likha hai. Matlab pata hai?",
+          "Galat bag = girti tile.",
+          "C1 aur C2 mein farak? 10 second.",
+          "Deewar ki tile sarakti hai? Bag par T dhoondo.",
+          "Dukaan wala bhi ye code nahi samjhata.",
+          "Screenshot lo, agli baar dukaan par dikha dena."
+        ],
+        "language": "Hindi",
+        "media": {
+          "download": [
+            "media/full/bagcode_v3_s1.jpg",
+            "media/full/bagcode_v3_s2.jpg",
+            "media/full/bagcode_v3_s3.jpg",
+            "media/full/bagcode_v3_s4.jpg",
+            "media/full/bagcode_v3_s5.jpg",
+            "media/full/bagcode_v3_s6.jpg",
+            "media/full/bagcode_v3_s7.jpg"
+          ],
+          "slides": [
+            "media/bagcode_v3_s1.jpg",
+            "media/bagcode_v3_s2.jpg",
+            "media/bagcode_v3_s3.jpg",
+            "media/bagcode_v3_s4.jpg",
+            "media/bagcode_v3_s5.jpg",
+            "media/bagcode_v3_s6.jpg",
+            "media/bagcode_v3_s7.jpg"
+          ],
+          "type": "carousel"
+        },
+        "messages": [
+          {
+            "label": "WhatsApp: mistri groups",
+            "text": "Mistri bhai, bag par likha code samjho 👇\n\nC1 = normal · C2 = zyada strong\nT = deewar par tile nahi sarakti\nE = zyada open time\nS1 = flexible · S2 = highly flexible\n\nGoMax: P10 C1T · P20 C1TE · P40 C2TE · IS100 / Flex P100 C2TES1 · Flex Ultra C2TES2\n\nPhoto save karo, dukaan par dikhao.\nGoMax — The Adhesive Makers"
+          }
+        ],
+        "platforms": "Instagram + Facebook",
+        "postedAt": "2026-11-21T14:38:21Z",
+        "postedNote": "Posted on Instagram by Claude at 8:08 pm (v4, approved 8:04 pm). Music: Sharad adds it in the app (post > ⋯ > Edit > Add/Replace audio). Facebook: not posted.",
+        "postedUrl": "https://www.instagram.com/p/DgAdoZQjGiB/",
+        "series": "Bag Code",
+        "status": "posted",
+        "time": "7:30 pm",
+        "title": "Bag par likha code samjho (C1, C2, T, E, S1, S2)",
+        "version": 4,
+        "why": "Save-worthy explainer, 7 slides, recap slide made for screenshots. New caption follows the reach formula in 06-what-works: line 1 is a hook with the search words 'C2TE' and 'tile adhesive' and lands whole before 'more'; the code list is quick to scan and worth saving; the ask is a send to the mistri ('koi bhi chalega'), the strongest signal for new reach; the comment question is answerable in a few words. Caption check: READY."
+      },
+      {
+        "id": "2026-11-21-story-bagcode",
+        "audience": "Followers",
+        "audio": "New upbeat dhol-style tune made by Claude (no credits), inside the video.",
+        "date": "2026-11-21",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Made by Claude",
+            "when": "21 Nov, 8:15 pm"
+          },
+          {
+            "what": "v2: song changed to a new dhol-style tune (Sharad asked); posted on Instagram by Claude",
+            "when": "21 Nov, 8:16 pm"
+          }
+        ],
+        "language": "Hindi",
+        "media": {
+          "download": [
+            "media/story1121_bagcode.mp4"
+          ],
+          "poster": "media/story1121_bagcode.jpg",
+          "src": "media/story1121_bagcode.mp4",
+          "type": "video"
+        },
+        "platforms": "Instagram stories",
+        "postedNote": "Posted on Instagram by Claude at 8:15 pm with the new tune, at Sharad's request (media id 17949170016126751).",
+        "series": "Daily stories",
+        "status": "posted",
+        "time": "8:30 pm",
+        "title": "Story: 'Bag par likha code padha?' (pushes tonight's Bag Code post)",
+        "version": 2,
+        "why": "Sends followers to tonight's carousel: the 6 codes pop in one by one (people wait to see all six), then 'Poora chart naye post mein'. Same navy/coral look, GoMax + Karnal & Germany. 10 s."
+      },
+      {
+        "id": "2026-11-21-story-sikka",
+        "audience": "Homeowners + masons",
+        "caption": "HOW TO POST (phone, about 1 minute):\n1. Download the image, open Instagram > Story, pick it.\n2. Sticker > POLL. Question: Awaaz kaisi aayi?  Options: Thak thak (solid)  /  Dhab dhab (khokhli)\n3. Place it in the big empty middle, make it wide.\n4. Add a soft trending song from Instagram music (optional).\n5. Share, with Share to Facebook ON.",
+        "date": "2026-11-21",
+        "format": "Story (1 frame)",
+        "history": [
+          {
+            "what": "Made by Claude, same look as the 20 Nov quiz frame",
+            "when": "20 Nov, 10:40 pm"
+          },
+          {
+            "what": "v2: 'Karnal & Germany' added under the logo. Nothing else changed.",
+            "when": "21 Nov, 3:40 pm"
+          }
+        ],
+        "language": "Hindi",
+        "media": {
+          "download": [
+            "media/full/story1121_sikka_v2.jpg"
+          ],
+          "slides": [
+            "media/story1121_sikka_v2.jpg"
+          ],
+          "type": "carousel"
+        },
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "ready",
+        "time": "12:30 pm",
+        "title": "Sikka Test: apne ghar ki tile par sikka bajao, awaaz kaisi aayi?",
+        "version": 2,
+        "why": "A game people can play at home in 10 seconds: everyone has a coin and a tile, so they actually try it and vote, and poll taps tell Instagram people care. People who get 'dhab dhab' will DM or reply, which gives us leads. It also warms people up for the Khokhli Tile reel on 23 Nov. Same look as today's quiz frame (navy, Hinglish, coral chip), which Sharad liked. Facts only from approved copy (hollow sound = empty space behind the tile)."
+      },
+      {
+        "id": "2026-11-22-carousel-dealer",
+        "audience": "Dealers",
+        "caption": "Dukaandar bhai, aapki dukaan mein kitne brand ke bag pade hain? Floor ka alag, deewar ka alag, grout aur waterproofing ka alag.\n\nGoMax mein C1T se C2TES2 tak poori tile adhesive range hai, Purepoxy epoxy grout ke 22 sparkle shades, Purelastic PU, Pure Proof waterproofing aur Pure Clean. 2006 se, ISO 9001:2015, IS 15477 licence ke saath.\n\nComment mein DEALER likho, hamari team WhatsApp par range aur rate bhejegi.\n\n#tileadhesive #constructionchemicals #dealership #buildingmaterials #gomax",
+        "date": "2026-11-22",
+        "format": "Carousel",
+        "history": [
+          {
+            "what": "Made by Claude: look L11 'Bahi-khata ledger'",
+            "when": "20 Nov"
+          },
+          {
+            "by": "u_nFQEWDNETALKSL8SiQOUhQ",
+            "what": "Approved by Sharad (v1)",
+            "when": "20 Nov, 2:20 am"
+          },
+          {
+            "what": "v2: 'Karnal & Germany' added on every page (too much)",
+            "when": "21 Nov, 3:40 pm"
+          },
+          {
+            "what": "v3 per Sharad (8:20 pm): back to your approved v1; the only change is page 6, where 'Karnal mein bana' is now 'Karnal & Germany. 2006 se.' Needs your Approve.",
+            "when": "21 Nov, 8:25 pm"
+          },
+          {
+            "by": "u_nFQEWDNETALKSL8SiQOUhQ",
+            "what": "Approved by Sharad",
+            "when": "22 Nov at 6:58 PM"
+          }
+        ],
+        "hooks": [
+          "Ek customer, chaar company. Hisaab galat hai.",
+          "Dukaan mein 4 brand ke bag? Ek se kaam chalao.",
+          "Floor ka alag, deewar ka alag… kyun?",
+          "C1T se C2TES2 tak, ek hi company.",
+          "Dealer bhai, sabse confusing shelf kaunsa hai?",
+          "Rate list chahiye? Comment karo DEALER."
+        ],
+        "language": "Hindi",
+        "media": {
+          "download": [
+            "media/full/dealer_s1.jpg",
+            "media/full/dealer_s2.jpg",
+            "media/full/dealer_s3.jpg",
+            "media/full/dealer_s4.jpg",
+            "media/full/dealer_s5.jpg",
+            "media/full/dealer_v3_s6.jpg",
+            "media/full/dealer_s7.jpg"
+          ],
+          "slides": [
+            "media/dealer_s1.jpg",
+            "media/dealer_s2.jpg",
+            "media/dealer_s3.jpg",
+            "media/dealer_s4.jpg",
+            "media/dealer_s5.jpg",
+            "media/dealer_v3_s6.jpg",
+            "media/dealer_s7.jpg"
+          ],
+          "type": "carousel"
+        },
+        "messages": [
+          {
+            "label": "WhatsApp: dealer broadcast",
+            "text": "Namaste dealer bhai 🙏\n\nAapki dukaan mein floor, deewar, grout aur waterproofing ke alag-alag brand ke bag? GoMax mein poori range ek jagah: C1T se C2TES2 tak tile adhesive, Purepoxy epoxy grout ke 22 sparkle shades, Purelastic PU, Pure Proof aur Pure Clean.\n\n2006 se · ISO 9001:2015 · IS 15477 licence\n\nRange aur rate ke liye isi number par RATE likh kar bhejo.\nGoMax — The Adhesive Makers"
+          }
+        ],
+        "series": "Dealer Sunday",
+        "status": "approved",
+        "time": "7:30 pm",
+        "title": "Dukaan ka hisaab: ek brand, poori range (Dealer Sunday)",
+        "version": 3,
+        "why": "New look L11 'Bahi-khata ledger': dealers recognise their own khata book, so it feels native, not like an ad. Hook asks them a question about their own shop. Slide 3 is a save-worthy class chart. CTA 'comment DEALER' drives comments, which push reach."
+      },
+      {
+        "id": "2026-11-22-story",
+        "audience": "Followers",
+        "caption": "HOW TO POST (phone, about 1 minute):\n1. Download the image, open Instagram > Story, pick it.\n2. Sticker > POLL. Question: Kitne brand ke bag?  Options: 1–2 / 3–5 / 5+ (Instagram poll allows up to 4 options).\n3. Place it in the big empty middle, make it wide.\n4. Add a soft trending song from Instagram music (optional).\n5. Share, with Share to Facebook ON.",
+        "date": "2026-11-22",
+        "format": "Story (1 frame)",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          },
+          {
+            "what": "v2: made by Claude (1 frame, 2160x3840). Needs your Approve.",
+            "when": "22 Nov, 8:50 am"
+          }
+        ],
+        "language": "Hindi",
+        "media": {
+          "download": [
+            "/_blob/c6d559504aabe0e4f360fd3914119049"
+          ],
+          "slides": [
+            "/_blob/8c89fa2c22cd85e0a9a63ef1df2fa998"
+          ],
+          "type": "carousel"
+        },
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "ready",
+        "time": "1:00 pm",
+        "title": "Dealer Sunday poll: 'Dukaan mein kitne brand ke bag?'",
+        "version": 2,
+        "why": "Warms dealers up for tonight's Dealer Sunday carousel with the same question as its cover (Hindi line copied letter for letter from the approved carousel). Same story look as the Sikka Test frame Sharad liked (navy grid, dashed coral border, coral chip). A 1-tap poll gets dealers to answer about their own shop, and poll taps tell Instagram people care. No clock time on the design, no 'Karnal' (content doesn't need it). Only claim: 'ek brand, poori range', same as the approved carousel. Look: story frame (Sikka look) + Rozha One / Dela Gothic One / Space Mono."
+      },
+      {
+        "id": "2026-11-23-reel-khokhli",
+        "audience": "Homeowners",
+        "audio": "No music in the file. The characters' own voices and natural sounds only. Add an Instagram song in the app at low volume if you like (confirm the song with Claude before posting).",
+        "caption": "Sikke se apni tile baja ke dekho. Khokhli awaaz aayi? Matlab hollow tile, peeche khaali jagah hai.\n\nCement mortar ki moti, oonchi-neechi layer aur sookhne par sikudna tile ke peeche gap chhod deta hai. Wahi gap baad mein crack aur ukhadti tile banta hai. Tile adhesive ko notch trowel se kanghi karke lagao, tile poori pakdi jaati hai.\n\nApne ghar ki tile check karo aur comment mein likho: khokhli ya solid?\n\n#tileadhesive #hollowtiles #tilefixing #homeconstruction #gomax",
+        "date": "2026-11-23",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "AI reel made from approved script v1 (140 credits), withdrawn",
+            "when": "20 Nov, 2:05 am"
+          },
+          {
+            "what": "v5: 4 speaking shots (147 credits) + Claude edit",
+            "when": "20 Nov, 3:15 am"
+          },
+          {
+            "what": "v6: animation, captions, sound design",
+            "when": "20 Nov, 3:25 am"
+          },
+          {
+            "what": "v7: smooth transitions, khokhli / six months / masala fixed",
+            "when": "20 Nov, 3:45 am"
+          },
+          {
+            "what": "Paused by Sharad: AI video not right",
+            "when": "21 Nov, 2:56 pm"
+          }
+        ],
+        "language": "Hindi",
+        "media": {
+          "download": [
+            "media/khokhli_v8.mp4"
+          ],
+          "poster": "media/khokhli_v8.jpg",
+          "src": "media/khokhli_v8.mp4",
+          "type": "video"
+        },
+        "postedNote": "PAUSED by Sharad (21 Nov): the AI video didn't come out right. Not posting for now.",
+        "series": "Khokhli Tile",
+        "status": "paused",
+        "time": "7:30 pm",
+        "title": "Khokhli Tile: 'Mummy, yeh tile toh khokhli hai!' (AI reel v8)",
+        "version": 6,
+        "why": "v8, premium pass: clutter removed (no boxes, no red markers, no stamp, no pop sounds); clean white captions with soft gold key words; THUK! burst and the bag landing thud kept (Sharad liked them); boy's full line now plays to the end over the move to the mother: 'Mummy, yeh tile toh khokhli hai!' ('bolti' cut out of his own take, nothing generated); 'six months' line; faster मसाला; smooth motivated transitions; one warm grade, light film grain and soft room tone across all shots so they feel like one scene; calm end card. 31 s, no music."
+      },
+      {
+        "id": "2026-11-23-reel-sikka",
+        "audience": "Homeowners",
+        "caption": "Sikke se tile bajao. Dhab dhab awaaz aayi? Matlab khokhli tile, peeche khaali jagah.\n\nCement ka masala sookh ke sikudta hai aur tile ke peeche gap chhod deta hai.\nWahi gap baad mein crack aur ukhadti tile banta hai.\nTile adhesive notch trowel se kanghi karke lagao, tile poori pakdi jaati hai.\n\nDhab dhab = dhokha.\n\nUs mistri ko bhejo jo kehta hai koi bhi chalega.\nApni tile bajao aur comment karo: khokhli ya solid?\n\n#tileadhesive #khokhlitile #hollowtiles #tilefixing #gomax",
+        "date": "2026-11-23",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned (week plan 23 Nov)",
+            "when": "22 Nov, weekly planner"
+          }
+        ],
+        "hooks": [
+          "Ek sikka, 2 knock. Tile ka sach 3 second mein.",
+          "Dhab dhab aaya? Masala galat laga hai.",
+          "Apne ghar ki tile bajao. Darr lagega.",
+          "Ye awaaz suni toh tile ukhadne wali hai.",
+          "Thapki maaro, sach jaano.",
+          "Mistri bolta hai koi bhi chalega. Sikka bolta hai: nahi chalega."
+        ],
+        "language": "Hindi (Haryanvi + Punjabi hook versions)",
+        "platforms": "Instagram + Facebook",
+        "series": "Khokhli Tile",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "Dhab Dhab = Dhokha: sikka test (real coin-tap footage, 13 s)",
+        "version": 1,
+        "why": "#1 idea this week. Real original footage, sound in second 1 (fixes the 85% skip), owns the 'sound' lane MYK pays for in stores, send ask to mistri, warms up #ThapkiChallenge. Hook (56.8): 'Ek sikka, 2 knock: dhab dhab aaya toh tile khokhli, masala wrong laga'. Needs the team's 2-min coin-tap clip by Mon 2 pm (task m1); if none by 4 pm, shift to Wed morning. Look L8."
+      },
+      {
+        "id": "2026-11-23-story",
+        "audience": "Followers",
+        "date": "2026-11-23",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "'Dhab dhab mila?' yes / no poll + Sikka reel reshare",
+        "version": 1
+      },
+      {
+        "id": "2026-11-24-reel-galtipakdo",
+        "audience": "Homeowners",
+        "audio": "Knocks (tak-tak), countdown ticks, whoosh + ding on each reveal and a soft beat are in the file. Voice slot ready: if a team member records the Haryanvi 'news anchor' lines, Claude adds them. You can also add a soft Instagram song in the app.",
+        "caption": "Is bathroom mein 3 galtiyan hain. Asli mistri teeno pakad lega. Tumne kitni pakdi?\n\nGalti 1: floor ka dhalaan nali ki taraf nahi, paani kone mein ruk gaya.\nGalti 2: tile ke neeche khaali jagah reh gayi, tile toot gayi.\nGalti 3: comment mein batao. Kal answer pin karenge.\n\nSahi tarika: nali ki taraf dhalaan, pehle waterproofing, phir tile adhesive.\n\nYe reel apne mistri ko bhejo, dekhte hain woh teeno pakadta hai ya nahi.\n\n#bathroomdesign #waterproofing #tileadhesive #tilefixing #gomax",
+        "date": "2026-11-23",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "v2 made by Claude: 21.5 s reel, look L6 'The Mistri Times'",
+            "when": "20 Nov, 3:25 am"
+          },
+          {
+            "what": "Moved to Mon 23 Nov (Galti Pakdo is the Monday series; Khokhli reel paused)",
+            "when": "21 Nov"
+          },
+          {
+            "what": "v3: GoMax Mistri Times masthead ('Mistri Edition', no Karnal), 2 mistakes revealed + 3rd in comments, new end card",
+            "when": "21 Nov, 9:05 pm"
+          }
+        ],
+        "language": "Hindi",
+        "media": {
+          "download": [
+            "media/full/galtipakdo_v3c.mp4"
+          ],
+          "poster": "media/galtipakdo_v3c_poster.jpg",
+          "src": "media/galtipakdo_v3c.mp4",
+          "type": "video"
+        },
+        "platforms": "Instagram + Facebook",
+        "series": "Galti Pakdo",
+        "status": "ready",
+        "time": "7:30 pm",
+        "title": "Galti Pakdo Ep 1: Is bathroom mein 3 galtiyan hain (GoMax Mistri Times)",
+        "version": 3,
+        "why": "Feels like GoMax: 'GoMax Mistri Times' masthead with the real logo, navy and coral, 'Mistri Edition'. End card: 'Koi bhi chalega? Nahi chalega.' + 'GoMax — The Adhesive Makers'. Only 2 mistakes revealed; the 3rd is a comment question ('Kal answer pin karenge'), which drives comments and rewatches. 3-2-1 countdown with knocks. Answer to pin tomorrow: plain cement in joints goes black in a wet bathroom; use epoxy grout. 25 s."
+      },
+      {
+        "id": "2026-11-24-reel-pankha",
+        "audience": "Masons + contractors",
+        "audio": "Whoosh on every fan-blade pass + soft fan hum are in the file. Add the trending fan-transition song in the Instagram app at low volume. Turn ON Instagram's 'AI info' label when posting (the 4 photos are AI-made in Google Flow).",
+        "caption": "Pankha ghooma… aur mistri badal gaya 😄 Tum inme se kaun ho?\n\n1️⃣ Mistri: \"Koi bhi chalega?\"\n2️⃣ Thekedaar: \"Jaldi khatam karo!\"\n3️⃣ Architect: \"Ekdum level chahiye.\"\n4️⃣ Ghar wale: \"Tile kabhi na hile.\"\n\nSab ki ek hi demand: sahi tile adhesive.\n\nComment mein apna number likho, aur us dost ko bhejo jo 2 number wala hai 😅\n\n#tileadhesive #mistri #construction #fantrend #gomax",
+        "date": "2026-11-24",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned from the MASLA run (Launch script #2)",
+            "when": "23 Nov"
+          },
+          {
+            "what": "Flow video test (20 free credits): not usable",
+            "when": "23 Nov, 1:15 pm"
+          },
+          {
+            "what": "v1: 4 Flow photos + blade wipes, but the fan stood still",
+            "when": "23 Nov, 1:45 pm"
+          },
+          {
+            "what": "v2: fan spins, outfit changes where the blade sweeps. Your note: fan doesn't look real, rest all perfect",
+            "when": "23 Nov, 2:00 pm"
+          },
+          {
+            "what": "v3: only the fan changed. Real white ceiling fan photo from Flow (0 credits), cut out and spun, with soft blur and floor shadow. Needs your Approve.",
+            "when": "23 Nov, 3:50 pm"
+          }
+        ],
+        "hooks": [
+          "Pankha ghooma… aur mistri badal gaya.",
+          "Har role ki ek hi demand: tile na hile.",
+          "Thekedaar bole jaldi, architect bole perfect, ghar wale bole tikau."
+        ],
+        "language": "Hindi",
+        "media": {
+          "download": [
+            "media/full/pankha_v3.mp4"
+          ],
+          "poster": "media/pankha_v3_poster.jpg",
+          "src": "media/pankha_v3.mp4",
+          "type": "video"
+        },
+        "series": "Trend",
+        "status": "ready",
+        "time": "9:30 am",
+        "title": "Pankha Ghooma: tum kaunse ho? (fan trend)",
+        "version": 3,
+        "why": "MASLA #2. Trend jump: ceiling-fan outfit change. Same man, 4 roles (Mistri → Thekedaar → Architect → Ghar wale). The fan spins non-stop and each blade pass over him swaps the outfit, like the original trend. Hook in second 1, end card with real P40 / P20 / IS100 bags. CTA 'Tum kaunse ho? 1, 2, 3 ya 4'. 13.6 s. Photos and edits: Google Flow Nano Banana (0 credits)."
+      },
+      {
+        "id": "2026-11-24-static-gurunanak",
+        "audience": "Masons (Punjabi + Haryanvi)",
+        "caption": "ਕਿਰਤ ਕਰੋ. Imaandaari ki mehnat, har tile aur har eent mein.\n\nGuru Nanak Jayanti par har us mistri, karigar aur mazdoor ko salaam jo apne haathon se ghar banata hai.\n\nਗੁਰਪੁਰਬ ਦੀਆਂ ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ\n\n#gurpurab #gurunanakjayanti #kiratkaro #mistri #gomax",
+        "date": "2026-11-24",
+        "format": "Static + story",
+        "history": [
+          {
+            "what": "Made by Claude: photo-led, Gurmukhi gold type, 2160x2700",
+            "when": "20 Nov"
+          },
+          {
+            "what": "Back to the original (no 'Karnal' on it, so no 'Karnal & Germany' needed)",
+            "when": "21 Nov, 8:25 pm"
+          }
+        ],
+        "language": "Hindi + Punjabi",
+        "media": {
+          "download": [
+            "media/full/gurpurab.jpg"
+          ],
+          "slides": [
+            "media/gurpurab.jpg"
+          ],
+          "type": "image"
+        },
+        "series": "Festival",
+        "status": "ready",
+        "time": "9:00 am",
+        "title": "Gurpurab: Kirat Karo, har mehnati haath ko salaam",
+        "version": 3,
+        "why": "Kirat Karo (honest work) is one of Guru Nanak Dev Ji's three teachings, and it fits masons perfectly. Respectful, no depiction of the Guru, no product push, so it gets shared in Punjabi WhatsApp groups. Also post as a story."
+      },
+      {
+        "id": "2026-11-24-story",
+        "audience": "Followers",
+        "date": "2026-11-24",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Gurpurab story",
+        "version": 1
+      },
+      {
+        "id": "2026-11-25-meme-expectation",
+        "audience": "Contractors",
+        "caption": "Client ki expectation: Italian marble jaisa floor. Reality: sikka bajao aur tile bole \"dhab dhab\".\n\nYe tab hota hai jab tile cement ke mote, oonche-neeche masale par lagti hai. Masala sookh ke sikudta hai aur tile ke peeche khaali jagah reh jaati hai. Wahi baad mein crack aur ukhadti tile banti hai. Tile adhesive ko notch trowel se kanghi karke lagao, tile poori pakdi jaati hai.\n\nHar contractor ne ye dekha hai. Ye post apne mistri ko bhejo.\n\n#tileadhesive #hollowtiles #tilefixing #contractor #gomax",
+        "date": "2026-11-25",
+        "driveUrl": "https://drive.google.com/file/d/1vIMbwiRydM2tDrtvPciPueLNblJ_8atE/view?usp=drivesdk",
+        "format": "Meme (static)",
+        "history": [
+          {
+            "what": "v1 made by Claude: look L4 Brutalist bold",
+            "when": "20 Nov, 8:55 am"
+          },
+          {
+            "what": "Back to the original (no 'Karnal' on it, so no 'Karnal & Germany' needed)",
+            "when": "21 Nov, 8:25 pm"
+          }
+        ],
+        "language": "Hindi",
+        "media": {
+          "download": [
+            "media/full/2026-11-25-meme-expectation_s1.jpg"
+          ],
+          "slides": [
+            "media/2026-11-25-meme-expectation_s1.jpg"
+          ],
+          "type": "image"
+        },
+        "platforms": "Instagram + Facebook",
+        "series": "Khokhli Tile",
+        "status": "ready",
+        "time": "7:30 pm",
+        "title": "Expectation vs Reality: Italian marble vs khokhli tile",
+        "version": 3,
+        "why": "Swiggy-style Expectation vs Reality meme for contractors: every contractor has had this client, so they forward it to their mistri (sends decide reach). Look L4 Brutalist bold (Dela Gothic One + Archivo Black + Archivo, coral field, black blocks, one accent: acid yellow #E9F23A), new for this week and not next to another L4 post. 2160x2700, JPEG q95 4:4:4. Two AI scene photos made in Runway (no people, no logos, no text); real GoMax logo. Claims only from approved copy (mortar shrinks, gap behind tile, adhesive with notch trowel). Caption check PASS (1 warn: checker can't read the Hinglish ask). Reviewer agent: PASS."
+      },
+      {
+        "id": "2026-11-25-story",
+        "audience": "Followers",
+        "date": "2026-11-25",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Tau casting call: 'Haryana ka sabse sakht Tau kaun?' question box (Tau Ki Thapki Ep 0)",
+        "version": 1,
+        "why": "Finds our Tau for free and gets replies. Frame 3 ('jo chunenge woh star banenge') only if Sharad confirms we will really cast from entries."
+      },
+      {
+        "id": "2026-11-26-reel-epoxy",
+        "audience": "Homeowners",
+        "audio": "Soft pops, ticks, whooshes and a sparkle chime are in the file (no voice). Add a trending sound at low volume in the app.",
+        "caption": "Tile saaf hai, par joint kaale? Wajah aksar saada cement grout hota hai.\n\nBathroom aur kitchen jaisi geeli jagah mein saade grout ke joint dheere dheere gandagi pakad lete hain aur kaale padne lagte hain. Iska fix hai epoxy grout. GoMax Purepoxy HG 1200 water resistant, chemical resistant aur non-shrink epoxy grout hai, 22 shades mein, sab sparkle finish ke saath.\n\nLagana kaise: Part A aur Part B poora milao, joints mein achhe se bharo, aur 24 ghante baad chalna-phirna. Baaki vidhi bucket par likhi hai.\n\nAgli baar tile lagwao toh joint ke liye epoxy grout yaad rakhna. Save karo aur apne mistri ko bhejo.\n\n#epoxygrout #bathroomdesign #kitchendesign #tilegrout #gomax",
+        "date": "2026-11-26",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "v2 made by Claude: 30 s explainer reel, look L2 Editorial magazine, real Purepoxy bucket photo, 1080x1920",
+            "when": "20 Nov, 4:20 am"
+          }
+        ],
+        "language": "Hindi",
+        "media": {
+          "poster": "media/epoxy_v2_poster.jpg",
+          "src": "media/epoxy_v2.mp4",
+          "type": "video"
+        },
+        "platforms": "Instagram + Facebook",
+        "series": "Explainer",
+        "status": "ready",
+        "time": "7:30 pm",
+        "title": "Bathroom ke joint kaale kyun padte hain? (epoxy grout)",
+        "version": 2,
+        "why": "Explainer in Why / What / How. Why: the hook question is on screen from the first frame ('Tile saaf hai, joint kaale kyun?'), then a tile grid whose cement joints go dark month by month (works on mute). What: Purepoxy HG 1200 from the real bucket photo (pan/zoom only) with the three claims printed on the bucket: water resistant, chemical resistant, non-shrink; then 22 shades, all sparkle. How: 3 steps from the bucket (mix Part A + Part B, fill joints, traffic after 24 hours). Ends 'Tile saaf. Joint bhi saaf.' so it loops back to the hook. Hook formula scored 62 (English version). New for this reel: look L2 Editorial magazine (Fraunces + Familjen Grotesk + Space Mono, cream paper, navy block, gold sparkle accent). 30 s, 1080x1920, 2x frames, CRF 10. Note: the 22 swatches are illustrative tones, not the real shade card; swap in the real card if you want exact colours."
+      },
+      {
+        "id": "2026-11-26-reel-sahitarika",
+        "audience": "Masons",
+        "date": "2026-11-26",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned from the MASLA run (Launch script #3)",
+            "when": "23 Nov"
+          }
+        ],
+        "hooks": [
+          "Tile aise lagti hai. Awaaz suno.",
+          "Tile lagane ka sahi tarika. Baaki sab jugaad.",
+          "Tile ke kone uthe hue? Ye 4 step chhoot gaye."
+        ],
+        "language": "Hindi",
+        "series": "GoMax Lab Test",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "Sahi Tarika: tile aise lagti hai (trowel ASMR)",
+        "version": 1,
+        "why": "MASLA #3. Satisfying install close-ups get millions of views. Real site, close-up sound: saaf → kanghi → dabao + ghumao → lift check. Needs a 1-minute site clip from the team."
+      },
+      {
+        "id": "2026-11-26-story",
+        "audience": "Followers",
+        "date": "2026-11-26",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Quiz: 'Kaunsa grout kaala nahi padta?'",
+        "version": 1
+      },
+      {
+        "id": "2026-11-27-reel-testmatch",
+        "audience": "Masons + contractors",
+        "caption": "Test match 5 din chalta hai. Tile adhesive ka test roz hota hai. Aapka bag kaunsa hai?\n\nCement-ret se badi vitrified tile? Nahi.\nKoi bhi chalega? Nahi chalega.\nBag par likha code padha? Haan.\n\nBadi vitrified tile ke liye C2TE.\nC2 = zyaada pakad. T = deewar pe tile neeche nahi khiskti. E = lagane ke liye zyaada time.\nBag par code nahi, toh bharosa bhi nahi.\n\nApne cricket wale mistri dost ko bhejo.\nAapke ghar mein kaunsa code laga? Comment karo.\n\n#tileadhesive #vitrifiedtile #c2te #tilekaiselagaye #gomax",
+        "date": "2026-11-27",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned (week plan 23 Nov)",
+            "when": "22 Nov, weekly planner"
+          }
+        ],
+        "language": "Hindi (Haryanvi + Punjabi hook versions)",
+        "platforms": "Instagram + Facebook",
+        "series": "Kaunsa Adhesive",
+        "status": "planned",
+        "time": "9:30 am",
+        "title": "Kaunsa Adhesive Ep 2: Test Match Wali Tile (No, No, No… Yes!)",
+        "version": 1,
+        "why": "#2 idea. India vs NZ 2nd Test starts 27 Nov (play overnight IST), so post in the morning. 'No, No, No… Yes!' format, C2TE code chart = save reason, real P40 bag photo. No players, no team logos, no lifespan claim. Hook (60.0): 'Test match 5 din ka, tile ka test roz ka. Wrong bag mat lo'. Claude makes it Wed–Thu, new look L12 Scoreboard. Confirm the fixture Thu."
+      },
+      {
+        "id": "2026-11-27-reel-tiku1",
+        "audience": "Everyone",
+        "date": "2026-11-27",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          },
+          {
+            "what": "Kept in week plan 23 Nov; skip if no videos by Thu",
+            "when": "22 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "Tiku ji Ka Gyaan",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "Tiku ji Ka Gyaan Ep 1 (from his real videos)",
+        "version": 1,
+        "why": "Real clips from his existing ads only: no new words, no AI, no voice or lip changes. Caption written once Claude sees the clip. Skip the slot if no videos by Thu 26."
+      },
+      {
+        "id": "2026-11-27-story",
+        "audience": "Followers",
+        "date": "2026-11-27",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Morning: 'Test match ya T20: aapki tile kaunsi?' this-or-that · Evening: Tiku reshare + emoji slider (if Tiku posts)",
+        "version": 1
+      },
+      {
+        "id": "2026-11-28-carousel-p20lines",
+        "audience": "Masons + everyone",
+        "caption": "Main P20 tile adhesive hoon. Chipakta hoon, par chipku nahi. Baaki lines swipe karke padho.\n\nDeewar wali tile ka saathi, C1TE.\nT matlab deewar pe tile neeche nahi khiskti.\nE matlab lagane ke liye thoda zyaada time.\n\nKaunsi line sabse sahi lagi? Number comment karo.\nUs dost ko bhejo jo har baat pe kehta hai koi bhi chalega.\n\n#tileadhesive #walltile #c1te #mistri #gomax",
+        "date": "2026-11-28",
+        "format": "Carousel (animated)",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          },
+          {
+            "what": "Caption + animated slide plan added (week plan 23 Nov)",
+            "when": "22 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "Meme Saturday",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "P20 bag one-liners (animated carousel, 6 slides): 'Main chipakta hoon, par chipku nahi'",
+        "version": 1,
+        "why": "Orry-style deadpan persona; memes get forwarded. Slides 1–5 are 4 s MP4 loops (bubble types in, real bag photo pan/zoom only), slide 6 asks for a number 1–5 in comments. Look L9. Claude makes it Fri."
+      },
+      {
+        "id": "2026-11-28-reel-aslihero",
+        "audience": "Masons",
+        "caption": "Ghar ki photo sab khinchte hain. Jisne tile adhesive se tile lagayi, uska naam koi nahi leta.\n\nYeh hain {{mistri ka naam}}, {{saal}} saal se tile laga rahe hain.\nHar tile ke peeche inke haath hain.\nTak-tak. Solid.\n\nAsli hero mistri hai.\nApne mistri ko comment mein tag karo aur bolo shukriya.\n\n#mistri #tileadhesive #tilework #aslihero #gomax",
+        "date": "2026-11-28",
+        "format": "Collab reel",
+        "history": [
+          {
+            "what": "Planned (week plan 23 Nov)",
+            "when": "22 Nov, weekly planner"
+          }
+        ],
+        "language": "Hindi (Haryanvi + Punjabi hook versions)",
+        "platforms": "Instagram (collab: mason posts, invites GoMax)",
+        "series": "Mistri Ki Diary",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Asli Hero: Mistri (collab with a real GoMax mason, 20 s)",
+        "version": 1,
+        "why": "#3 idea. No tile adhesive brand owns 'tradesman as hero'; masons tag and send each other; collab shows on 2 accounts. Real footage of a real mason who agrees on camera; his name and years from him only ({{naam}}, {{saal}}). Hook (62.6): 'Ghar ki 1000 photo, par mistri ka naam? Never. Aaj tag karo'. Needs one mason by Thu (task m2)."
+      },
+      {
+        "id": "2026-11-28-story",
+        "audience": "Followers",
+        "date": "2026-11-28",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Asli Hero collab reshare + 'Apne mistri ka naam likho' question box",
+        "version": 1
+      },
+      {
+        "id": "2026-11-29-carousel-dealer2",
+        "audience": "Dealers",
+        "caption": "Customer ne poocha: sabse sasta tile adhesive kaunsa hai? Dealer bhai, aap kya jawab dete ho?\n\nSasta bag le gaya, tile ukhad gayi, toh gussa dukaan pe aata hai.\nIsliye kaam ke hisaab se bag do:\nFloor ki normal tile: P10 (C1T)\nDeewar ki tile: P20 (C1TE)\nBadi vitrified tile: P40 (C2TE)\nLarge format: IS100 (C2TES1)\nJoint ke liye: Purepoxy HG 1200, 22 sparkle shades\n\nEk brand, poori range. Customer khush, dukaan ka naam pakka.\n\nDealer ho? DEALER comment karo, team WhatsApp pe baat karegi.\n\n#tileadhesive #dealer #tileshop #epoxygrout #gomax",
+        "date": "2026-11-29",
+        "format": "Carousel",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          },
+          {
+            "what": "Slides + caption written (week plan 23 Nov)",
+            "when": "22 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "Dealer Sunday",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "Dealer Sunday: 'Customer ne poocha sasta kya hai?' (6 slides, range card)",
+        "version": 1,
+        "why": "Dealer's daily question; slide 3 range card (P10 C1T, P20 C1TE, P40 C2TE, IS100 C2TES1) + Purepoxy 22 sparkle shades is the save slide. No scheme, no offer, no price; comment DEALER, WhatsApp ask. Look L7. Claude makes it Sat."
+      },
+      {
+        "id": "2026-11-29-story",
+        "audience": "Followers",
+        "date": "2026-11-29",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Dealer poll: 'Customer sabse pehle kya poochta hai? Rate / Brand / Kaam'",
+        "version": 1
+      },
+      {
+        "id": "2026-11-30-reel-galti2",
+        "audience": "Homeowners",
+        "date": "2026-11-30",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "Galti Pakdo",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "Galti Pakdo Ep 2: kitchen (wall tiles + grout)",
+        "version": 1,
+        "why": "Spot-the-mistake game, 2 revealed, 3rd in comments."
+      },
+      {
+        "id": "2026-11-30-story",
+        "audience": "Followers",
+        "date": "2026-11-30",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Quiz on one Galti Pakdo mistake",
+        "version": 1
+      },
+      {
+        "id": "2026-12-01-reel-gharbanao1",
+        "audience": "Homeowners",
+        "date": "2026-12-01",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "Ghar Banao Diaries",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "Ghar Banao Diaries Ep 1: 'Sharma ji ka sapna'",
+        "version": 1,
+        "why": "Human micro-drama with cliffhanger; story poll same night."
+      },
+      {
+        "id": "2026-12-01-story",
+        "audience": "Followers",
+        "date": "2026-12-01",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Poll: 'Sharma ji kya karein?' Cement / Adhesive",
+        "version": 1
+      },
+      {
+        "id": "2026-12-02-reel-tau1",
+        "audience": "Masons + homeowners",
+        "date": "2026-12-02",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "Tau Ki Thapki",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "Tau Ki Thapki Ep 1: 'Naya ghar, purani galti' + #ThapkiChallenge launch",
+        "version": 1,
+        "why": "Funny Haryanvi Tau, catchphrase, challenge launch."
+      },
+      {
+        "id": "2026-12-02-story",
+        "audience": "Followers",
+        "date": "2026-12-02",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "#ThapkiChallenge sticker: 'Apni thapki dikhao'",
+        "version": 1
+      },
+      {
+        "id": "2026-12-03-reel-labtest1",
+        "audience": "Masons + contractors",
+        "date": "2026-12-03",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "GoMax Lab Test",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "Lab Test Ep 1: 'Deewar pe tile sarki ya nahi?'",
+        "version": 1,
+        "why": "Real one-take proof video. Team shoots at the factory."
+      },
+      {
+        "id": "2026-12-03-story",
+        "audience": "Followers",
+        "date": "2026-12-03",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Poll before reveal: 'Kaunsi tile tiki rahegi?'",
+        "version": 1
+      },
+      {
+        "id": "2026-12-04-reel-tiku2",
+        "audience": "Everyone",
+        "date": "2026-12-04",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "Tiku ji Ka Gyaan",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "Tiku ji Ka Gyaan Ep 2 + collab #1 (Manoj)",
+        "version": 1,
+        "why": "Trust + first creator collab."
+      },
+      {
+        "id": "2026-12-04-story",
+        "audience": "Followers",
+        "date": "2026-12-04",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Reshare the collab",
+        "version": 1
+      },
+      {
+        "id": "2026-12-05-carousel-bathroom",
+        "audience": "Homeowners + masons",
+        "date": "2026-12-05",
+        "format": "Carousel",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "Bag Code",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "'Bathroom ke liye kaunsa adhesive + grout?'",
+        "version": 1,
+        "why": "Save-worthy chart."
+      },
+      {
+        "id": "2026-12-05-story",
+        "audience": "Followers",
+        "date": "2026-12-05",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Quiz: bathroom adhesive",
+        "version": 1
+      },
+      {
+        "id": "2026-12-06-carousel-dealer3",
+        "audience": "Dealers",
+        "date": "2026-12-06",
+        "format": "Carousel",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "Dealer Sunday",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "'Shaadi season mein renovation rush'",
+        "version": 1,
+        "why": "Topical for dealers."
+      },
+      {
+        "id": "2026-12-06-story",
+        "audience": "Followers",
+        "date": "2026-12-06",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Question box for dealers",
+        "version": 1
+      },
+      {
+        "id": "2026-12-07-reel-galti3",
+        "audience": "Homeowners",
+        "date": "2026-12-07",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "Galti Pakdo",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "Galti Pakdo Ep 3: balcony / terrace (waterproofing)",
+        "version": 1,
+        "why": "Game, comments."
+      },
+      {
+        "id": "2026-12-07-story",
+        "audience": "Followers",
+        "date": "2026-12-07",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Comment game",
+        "version": 1
+      },
+      {
+        "id": "2026-12-08-reel-gharbanao2",
+        "audience": "Homeowners",
+        "date": "2026-12-08",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "Ghar Banao Diaries",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "Ghar Banao Diaries Ep 2: 'Bathroom ka paani'",
+        "version": 1,
+        "why": "Cliffhanger arc continues."
+      },
+      {
+        "id": "2026-12-08-story",
+        "audience": "Followers",
+        "date": "2026-12-08",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Poll: Sharma ji Ep 2 cliffhanger",
+        "version": 1
+      },
+      {
+        "id": "2026-12-09-reel-tau2",
+        "audience": "Masons + homeowners",
+        "date": "2026-12-09",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "Tau Ki Thapki",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "Tau Ki Thapki Ep 2: 'Shaadi se pehle ghar ki thapki'",
+        "version": 1,
+        "why": "Shaadi season + best challenge entries."
+      },
+      {
+        "id": "2026-12-09-story",
+        "audience": "Followers",
+        "date": "2026-12-09",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Reshare best #ThapkiChallenge entries",
+        "version": 1
+      },
+      {
+        "id": "2026-12-10-reel-labtest2",
+        "audience": "Homeowners + architects",
+        "date": "2026-12-10",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "GoMax Lab Test",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "Lab Test Ep 2: kaala joint vs sparkle joint",
+        "version": 1,
+        "why": "Stain test epoxy vs cement grout."
+      },
+      {
+        "id": "2026-12-10-story",
+        "audience": "Followers",
+        "date": "2026-12-10",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Poll before reveal: stain test",
+        "version": 1
+      },
+      {
+        "id": "2026-12-11-reel-tiku3",
+        "audience": "Everyone",
+        "date": "2026-12-11",
+        "format": "Reel",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook",
+        "series": "Tiku ji Ka Gyaan",
+        "status": "planned",
+        "time": "7:30 pm",
+        "title": "Tiku ji Ka Gyaan Ep 3 + collab #2 + challenge winners",
+        "version": 1,
+        "why": "Trust + collab + UGC winners."
+      },
+      {
+        "id": "2026-12-11-story",
+        "audience": "Followers",
+        "date": "2026-12-11",
+        "format": "Story",
+        "history": [
+          {
+            "what": "Planned (3-week viral plan)",
+            "when": "21 Nov"
+          }
+        ],
+        "language": "Hindi",
+        "platforms": "Instagram + Facebook stories",
+        "series": "Daily stories",
+        "status": "planned",
+        "time": "1:00 pm",
+        "title": "Emoji slider",
+        "version": 1
+      }
+    ],
+    "approvals": [
+      {
+        "id": "2026-11-20-reel-kaunsa",
+        "at": "2026-11-20T11:03:19.430Z",
+        "by": "u_nFQEWDNETALKSL8SiQOUhQ",
+        "decision": "yes",
+        "version": 4
+      },
+      {
+        "id": "2026-11-20-stories",
+        "at": "2026-11-20T11:10:03.759Z",
+        "by": "u_nFQEWDNETALKSL8SiQOUhQ",
+        "decision": "yes",
+        "version": 3
+      },
+      {
+        "id": "2026-11-21-carousel-bagcode",
+        "at": "2026-11-21T14:34:48.155Z",
+        "by": "u_nFQEWDNETALKSL8SiQOUhQ",
+        "decision": "yes",
+        "version": 4
+      },
+      {
+        "id": "2026-11-22-carousel-dealer",
+        "at": "2026-11-22T13:28:55.137Z",
+        "by": "u_nFQEWDNETALKSL8SiQOUhQ",
+        "decision": "yes",
+        "version": 3
+      }
+    ],
+    "tasks": [
+      {
+        "id": "c1",
+        "detail": "Made: L11 'Bahi-khata ledger' carousel, waiting for approval in Today (Sun 22 Nov).",
+        "done": true,
+        "doneAt": "2026-11-19T20:38:34Z",
+        "due": "Sat 21 Nov",
+        "order": 1,
+        "owner": "claude",
+        "title": "Make Sunday dealer carousel"
+      },
+      {
+        "id": "c2",
+        "detail": "Made: 'Kirat Karo' static (also post as a story), waiting for approval in Today (Tue 24 Nov).",
+        "done": true,
+        "doneAt": "2026-11-19T20:38:34Z",
+        "due": "Mon 23 Nov",
+        "order": 2,
+        "owner": "claude",
+        "title": "Guru Nanak Jayanti static + story"
+      },
+      {
+        "id": "c3",
+        "detail": "Made: 21.5 s reel in look L6 'The Mistri Times', waiting for approval in Calendar (Tue 24 Nov).",
+        "done": true,
+        "doneAt": "2026-11-19T21:55:00Z",
+        "due": "Mon 23 Nov",
+        "order": 3,
+        "owner": "claude",
+        "title": "Galti Pakdo bathroom reel"
+      },
+      {
+        "id": "c4",
+        "detail": "Made: 30 s explainer reel in look L2 'Editorial magazine' with the real Purepoxy bucket, waiting for approval in Calendar (Thu 26 Nov).",
+        "done": true,
+        "doneAt": "2026-11-19T22:52:00Z",
+        "due": "Wed 25 Nov",
+        "order": 4,
+        "owner": "claude",
+        "title": "Epoxy grout explainer reel"
+      },
+      {
+        "id": "c5",
+        "detail": "Look L8, 13 s, sound first. Put in Today as ready.",
+        "done": false,
+        "due": "Mon 23 Nov",
+        "order": 5,
+        "owner": "claude",
+        "title": "Edit 'Dhab Dhab = Dhokha' reel from the team's clip"
+      },
+      {
+        "id": "c6",
+        "detail": "Motion graphics + real P40 bag photo, no credits. Ready for Approve by Thu night.",
+        "done": false,
+        "due": "Thu 26 Nov",
+        "order": 6,
+        "owner": "claude",
+        "title": "Make 'Test Match Wali Tile' reel (new look L12 Scoreboard)"
+      },
+      {
+        "id": "c7",
+        "detail": "6 slides, 4 s MP4 loops, look L9.",
+        "done": false,
+        "due": "Fri 27 Nov",
+        "order": 7,
+        "owner": "claude",
+        "title": "Make P20 one-liners animated carousel"
+      },
+      {
+        "id": "c8",
+        "detail": "6 slides, look L7, range card save slide.",
+        "done": false,
+        "due": "Sat 28 Nov",
+        "order": 8,
+        "owner": "claude",
+        "title": "Make Dealer Sunday carousel 'Sasta kya hai?'"
+      },
+      {
+        "id": "m1",
+        "detail": "For Mon's #1 reel 'Dhab Dhab = Dhokha'. Phone vertical 15–20 cm away, 1-rupee coin, 2 knocks per tile, 3 takes each, no music. Optional 5 s of notch-trowel combing. Upload to Drive Site and Application Photos-Videos or chat by 2 pm.",
+        "done": false,
+        "due": "Mon 23 Nov, 2 pm",
+        "order": 1,
+        "owner": "team",
+        "title": "Shoot coin-tap clip: hollow vs solid tile (2 min, sound ON)"
+      },
+      {
+        "id": "m2",
+        "detail": "He films 20 s of his hands at work + face + two knuckle knocks, agrees on camera, posts from his account and invites @_gomax_industries as collaborator. His real name and years only.",
+        "done": false,
+        "due": "Thu 26 Nov",
+        "order": 2,
+        "owner": "team",
+        "title": "Find 1 real GoMax mason for the 'Asli Hero' collab (+ dealer WhatsApp list)"
+      },
+      {
+        "id": "m3",
+        "detail": "Shot list in plan-week-2026-11-21 (tripod, one take, 60 s, stopwatch in frame). Needed this week for Thu 3 Dec.",
+        "done": false,
+        "due": "Sat 28 Nov",
+        "order": 3,
+        "owner": "team",
+        "title": "Factory Lab Test Ep 1 shoot: 'Deewar pe tile sarki ya nahi?'"
+      },
+      {
+        "id": "m4",
+        "detail": "Reply to comments, story poll. Claude drafts replies.",
+        "done": false,
+        "order": 4,
+        "owner": "team",
+        "title": "Daily 20-min engagement round"
+      },
+      {
+        "id": "phone-bagcode-1121",
+        "detail": "Open the post on Instagram (https://www.instagram.com/p/DgAdoZQjGiB/) > ⋯ > Edit > Add / Replace audio > pick a soft Trending song > Done.",
+        "done": false,
+        "due": "21 Nov, tonight",
+        "order": 1,
+        "owner": "team",
+        "title": "Add music to tonight's Bag Code carousel (already posted)"
+      },
+      {
+        "id": "phone-posting-1120",
+        "detail": "Claude posts everything the Instagram API allows (frame 1 is done; Reel 1 goes out on Instagram automatically at 7:30 pm). From the phone: (1) Now: story frame 2 + Poll sticker 'Kaunsa adhesive?' P10 / P20 / Koi bhi chalega, Share to Facebook ON. (2) About 1 hour later: frame 3 (answer), Share to Facebook ON. (3) 7:35 pm: frame 4 + share Reel 1 into the box + WhatsApp link sticker (wa.me/919215844410), Share to Facebook ON. (4) Post Reel 1's video on the Facebook Page from Meta Business Suite (download it from the Reel 1 post). (5) Reshare frame 1 to the Facebook story.",
+        "done": false,
+        "due": "20 Nov",
+        "order": 1,
+        "owner": "team",
+        "title": "Today's phone posting (stickers + Facebook)"
+      },
+      {
+        "id": "s1",
+        "detail": "Approve on the Today tab",
+        "done": false,
+        "doneAt": null,
+        "doneBy": "u_nFQEWDNETALKSL8SiQOUhQ",
+        "order": 1,
+        "owner": "sharad",
+        "title": "Approve plan v3 and the first 2 posts"
+      },
+      {
+        "id": "s10",
+        "detail": "Wed 25 story asks 'Haryana ka sabse sakht Tau kaun?'. Frame 3 (winner stars in Tau Ki Thapki) runs only if you say yes.",
+        "done": false,
+        "due": "Tue 24 Nov",
+        "order": 8,
+        "owner": "sharad",
+        "title": "Tau casting story: OK to promise entrants a role?"
+      },
+      {
+        "id": "s2",
+        "detail": "Collabs ₹1.5–3L · boosted reels ₹1–2.5L · contest ₹25–60K. Without budget, realistic is 2K–6K.",
+        "done": false,
+        "order": 2,
+        "owner": "sharad",
+        "title": "Decide the budget for 20K"
+      },
+      {
+        "id": "s3",
+        "detail": "Unlocks the AI version of the Khokhli Tile reel",
+        "done": true,
+        "doneAt": "2026-11-19T19:25:55.484Z",
+        "doneBy": "u_nFQEWDNETALKSL8SiQOUhQ",
+        "order": 3,
+        "owner": "sharad",
+        "title": "Connect Higgsfield"
+      },
+      {
+        "id": "s4",
+        "detail": "Settings → Capabilities: images.unsplash.com, api.unsplash.com, images.pexels.com, dnznrvs05pmza.cloudfront.net",
+        "done": true,
+        "doneAt": "2026-11-19T19:38:33.015Z",
+        "doneBy": "u_nFQEWDNETALKSL8SiQOUhQ",
+        "order": 4,
+        "owner": "sharad",
+        "title": "Allow photo domains in claude.ai"
+      },
+      {
+        "id": "s5",
+        "detail": "Team member, local elder or a paid Haryanvi creator. Plus one Haryanvi voice.",
+        "done": false,
+        "order": 5,
+        "owner": "sharad",
+        "title": "Choose who plays Tau"
+      },
+      {
+        "id": "s6",
+        "detail": "Text is in doc 07 (profile audit)",
+        "done": false,
+        "order": 6,
+        "owner": "sharad",
+        "title": "Update Instagram name, bio and link"
+      },
+      {
+        "id": "s7",
+        "detail": "Disconnected since 22 Nov: no reel/story numbers, no follower count, story numbers lost after 24 h.",
+        "done": false,
+        "due": "Mon 23 Nov",
+        "order": 0,
+        "owner": "sharad",
+        "title": "Reconnect Instagram in Windsor (Instagram Login)"
+      },
+      {
+        "id": "s8",
+        "detail": "Galti Pakdo Ep 1 + Gurpurab static (Tue 24), Expectation vs Reality meme (Wed 25), Epoxy reel (Thu 26). Plus today's Dealer carousel v3.",
+        "done": false,
+        "due": "Mon 23 Nov",
+        "order": 1,
+        "owner": "sharad",
+        "title": "Approve this week's ready posts"
+      },
+      {
+        "id": "s9",
+        "detail": "For Tiku ji Ka Gyaan Ep 1. Real clips only, no AI.",
+        "done": false,
+        "due": "Thu 26 Nov",
+        "order": 7,
+        "owner": "sharad",
+        "title": "Send Tiku ji's real ad videos (or say skip Fri 27)"
+      },
+      {
+        "id": "t5",
+        "detail": "Research found no verifiable Haryanvi/Punjabi trending audio this week. Check the Reels editor Monday and tell Claude.",
+        "done": false,
+        "due": "Mon 23 Nov",
+        "order": 5,
+        "owner": "team",
+        "title": "Pick this week's song from Instagram's in-app Trending list"
+      }
+    ],
+    "ideas": [
+      {
+        "id": "advocate-army",
+        "added": "21 Nov",
+        "emoji": "📣",
+        "line": "Ask dealers, masons and staff to post and tag us. Many small real accounts beat one ad.",
+        "note": "Pairs with #ThapkiChallenge.",
+        "order": 11,
+        "source": "Claude",
+        "status": "idea",
+        "title": "Dealer & mason advocate army (Cipla-style)",
+        "type": "collab"
+      },
+      {
+        "id": "birthmonth-adhesive",
+        "added": "21 Nov",
+        "emoji": "🎂",
+        "line": "12 months mapped to GoMax products (real bag photos with a coral glow). Each gets a personality line plus its real code, so people learn the range while playing.",
+        "note": "Same identity hook. Bags must be real photos, never AI-made.",
+        "order": -3,
+        "source": "Sharad",
+        "status": "idea",
+        "title": "Aapka birth month, aapki GoMax adhesive",
+        "type": "game"
+      },
+      {
+        "id": "birthmonth-tool",
+        "added": "21 Nov",
+        "emoji": "🔨",
+        "line": "Neon-glow carousel on black: 12 months, 12 mistri tools, each with a personality line. 'Comment your month, tag your mistri dost.'",
+        "note": "Inspired by the 'Your birth month, your animal' carousel Sharad shared on 21 Nov. Top pick.",
+        "order": -3,
+        "source": "Sharad",
+        "status": "idea",
+        "title": "Aapka birth month, aapka tool",
+        "type": "game"
+      },
+      {
+        "id": "catchphrases",
+        "added": "21 Nov",
+        "emoji": "💬",
+        "line": "'Koi bhi chalega? Nahi chalega.' · 'Thapki maaro, sach jaano.' · 'Dhab dhab = dhokha.'",
+        "note": "Use in every episode.",
+        "order": 18,
+        "source": "Claude",
+        "status": "made",
+        "title": "Catchphrases",
+        "type": "meme"
+      },
+      {
+        "id": "collab-manoj",
+        "added": "21 Nov",
+        "emoji": "🤝",
+        "line": "Creator posts, invites GoMax as co-author. Shows on both accounts.",
+        "note": "Need Manoj's handle.",
+        "order": 10,
+        "source": "Sharad",
+        "status": "waiting",
+        "title": "Collab posts: Manoj + mistri creators",
+        "type": "collab"
+      },
+      {
+        "id": "expectation-reality",
+        "added": "21 Nov",
+        "emoji": "🤦",
+        "line": "Italian marble vs dhab-dhab tile. Contractors relate and forward.",
+        "note": "25 Nov meme ready.",
+        "order": 22,
+        "source": "Claude",
+        "status": "made",
+        "title": "Expectation vs Reality memes",
+        "type": "meme"
+      },
+      {
+        "id": "founder-story-human",
+        "added": "21 Nov",
+        "emoji": "🎬",
+        "line": "Start from an empty factory, the name gets laughed at, and today GoMax is ahead in everything. The team is the hero. Tagline: हौसला ईंधन बदला.",
+        "note": "After the virality phase. Not a 'founder reel'. No Higgsfield; we make it ourselves. Script A (v2) in AI Reels.",
+        "order": 0,
+        "source": "Sharad",
+        "status": "future",
+        "title": "GoMax Brand Story (people): 'Shuruaat' + 'Aaj ka GoMax'",
+        "type": "human"
+      },
+      {
+        "id": "founder-story-objects",
+        "added": "21 Nov",
+        "emoji": "🧱",
+        "line": "Same rise told by a trowel, a GoMax bag and a strong team of tools; Seth Cement laughs, then nods. Tagline: हौसला ईंधन बदला.",
+        "note": "After the virality phase. No Higgsfield. Script B (v2) in AI Reels.",
+        "order": 1,
+        "source": "Sharad",
+        "status": "future",
+        "title": "GoMax Brand Story (talking tools): Karni Baba, Chhotu & the team",
+        "type": "ai"
+      },
+      {
+        "id": "galti-v3",
+        "added": "21 Nov",
+        "emoji": "🔍",
+        "line": "GoMax masthead, Karnal & Germany Edition, Haryanvi anchor voice, reveal 2 mistakes, 3rd in comments.",
+        "note": "Voice: team recording or ElevenLabs.",
+        "order": 12,
+        "source": "Sharad",
+        "status": "planned",
+        "title": "Galti Pakdo v3: GoMax Mistri Times + news anchor",
+        "type": "game"
+      },
+      {
+        "id": "ghar-banao-diaries",
+        "added": "21 Nov",
+        "emoji": "🏠",
+        "line": "The Sharma family builds their first home. Every episode one decision + cliffhanger.",
+        "note": "Tuesdays. Real people on phone or AI.",
+        "order": 3,
+        "source": "Claude",
+        "status": "planned",
+        "title": "Ghar Banao Diaries (micro-drama)",
+        "type": "human"
+      },
+      {
+        "id": "haryanvi-anchor",
+        "added": "21 Nov",
+        "emoji": "🎙️",
+        "line": "A team member or dealer records 4 lines per episode. Free, 100% human.",
+        "note": "Recommended over AI voices.",
+        "order": 21,
+        "source": "Claude",
+        "status": "idea",
+        "title": "Our own Haryanvi anchor voice",
+        "type": "human"
+      },
+      {
+        "id": "ig-series",
+        "added": "21 Nov",
+        "emoji": "📺",
+        "line": "Group episodes so people binge Galti Pakdo, Tau, Ghar Banao.",
+        "note": "Check the option when posting.",
+        "order": 20,
+        "source": "Claude",
+        "status": "idea",
+        "title": "Use Instagram's Series feature",
+        "type": "knowledge"
+      },
+      {
+        "id": "internal-bagcode-training",
+        "added": "21 Nov",
+        "emoji": "🎓",
+        "line": "The 21 Nov Bag Code carousel turned into a video with Sharad explaining every code and which GoMax bag has it, for the team. NEVER post on Instagram.",
+        "note": "Internal only. Waiting for Sharad's answers (script, recording).",
+        "order": -2,
+        "source": "Sharad",
+        "status": "waiting",
+        "title": "INTERNAL: Bag Code training reel with Sharad's voice",
+        "type": "knowledge"
+      },
+      {
+        "id": "karnal-germany",
+        "added": "21 Nov",
+        "emoji": "🌍",
+        "line": "Wherever we write 'Karnal', write 'Karnal & Germany' (e.g. 'Karnal & Germany Edition'). Not on every post.",
+        "note": "Rule from Sharad, corrected 21 Nov 8:20 pm.",
+        "order": 19,
+        "source": "Sharad",
+        "status": "made",
+        "title": "Karnal → Karnal & Germany",
+        "type": "knowledge"
+      },
+      {
+        "id": "kaunsi-deewar",
+        "added": "21 Nov",
+        "emoji": "🧱",
+        "line": "Name's first letter (or birth date) tells you which wall you are: seelan wali, crack wali, khokhli tile wali, ya GoMax wali mazboot deewar.",
+        "note": "Identity hook plus a soft problem→solution lesson.",
+        "order": -3,
+        "source": "Sharad",
+        "status": "idea",
+        "title": "Aap kaunsi deewar ho?",
+        "type": "game"
+      },
+      {
+        "id": "lab-test-slip",
+        "added": "21 Nov",
+        "emoji": "🧪",
+        "line": "Two tiles on a wall, cement vs P20, 60-second timer, one take. Real proof.",
+        "note": "Team shoots at the factory. Shot list in the plan.",
+        "order": 4,
+        "source": "Claude",
+        "status": "planned",
+        "title": "Lab Test: 'Deewar pe tile sarki ya nahi?'",
+        "type": "real"
+      },
+      {
+        "id": "lab-test-stain",
+        "added": "21 Nov",
+        "emoji": "🧪",
+        "line": "Ketchup / tea on cement grout vs Purepoxy. Wipe. Visible in 1 second.",
+        "note": "Thursday, Week 3.",
+        "order": 5,
+        "source": "Claude",
+        "status": "planned",
+        "title": "Lab Test: kaala joint vs sparkle joint",
+        "type": "real"
+      },
+      {
+        "id": "mistri-rashifal",
+        "added": "21 Nov",
+        "emoji": "🔮",
+        "line": "Funny weekly horoscope for site life, 12 rashis. 'Mesh: aaj cement time pe aayega. Vrishabh: thekedaar payment dega... shayad.' Recurring series.",
+        "note": "Identity hook as a weekly series.",
+        "order": -3,
+        "source": "Sharad",
+        "status": "idea",
+        "title": "Mistri Rashifal (weekly)",
+        "type": "funny"
+      },
+      {
+        "id": "mistri-vs-engineer",
+        "added": "21 Nov",
+        "emoji": "😂",
+        "line": "Engineer: 'cement se lagao'. Mistri taps a coin: DHAB. Engineer: '...adhesive mangwa lo.'",
+        "note": "Two team members, phone, 15 s.",
+        "order": 6,
+        "source": "Claude",
+        "status": "idea",
+        "title": "Mistri vs Engineer POV",
+        "type": "funny"
+      },
+      {
+        "id": "moment-marketing",
+        "added": "21 Nov",
+        "emoji": "⚡",
+        "line": "When something trends, Tau or the P20 bag gives GoMax's take the same day (like Fevicol with Orry).",
+        "note": "Ongoing.",
+        "order": 9,
+        "source": "Claude",
+        "status": "idea",
+        "title": "Moment marketing in 24 hours",
+        "type": "meme"
+      },
+      {
+        "id": "p20-one-liners",
+        "added": "21 Nov",
+        "emoji": "🗯️",
+        "line": "'Main chipakta hoon, par chipku nahi.' Deadpan bag memes.",
+        "note": "Meme Saturday, 28 Nov.",
+        "order": 8,
+        "source": "Claude",
+        "status": "planned",
+        "title": "P20 bag one-liners (Orry-style persona)",
+        "type": "meme"
+      },
+      {
+        "id": "raat-2-baje",
+        "added": "21 Nov",
+        "emoji": "🌙",
+        "line": "Archived: Sharad dropped it (nobody liked it).",
+        "note": "Do not make.",
+        "order": 24,
+        "source": "Sharad",
+        "status": "dropped",
+        "title": "Dadi reel: Raat ke 2 baje TADAK",
+        "type": "ai"
+      },
+      {
+        "id": "random-stories",
+        "added": "21 Nov",
+        "emoji": "📱",
+        "line": "Polls, this-or-that, emoji slider, question box ('Tau jawab dega'), small clips. Not tied to the day's post.",
+        "note": "Every day.",
+        "order": 16,
+        "source": "Sharad",
+        "status": "planned",
+        "title": "Random daily stories",
+        "type": "story"
+      },
+      {
+        "id": "reel-reshare",
+        "added": "21 Nov",
+        "emoji": "🔁",
+        "line": "Push the reel back into followers' stories the next day.",
+        "note": "After each reel.",
+        "order": 17,
+        "source": "Claude",
+        "status": "idea",
+        "title": "Reshare yesterday's reel: 'Kal ka reel dekha?'",
+        "type": "story"
+      },
+      {
+        "id": "shaadi-season",
+        "added": "21 Nov",
+        "emoji": "💍",
+        "line": "Renovation rush before weddings. Tau episode + dealer post.",
+        "note": "Week 3.",
+        "order": 15,
+        "source": "Claude",
+        "status": "planned",
+        "title": "Shaadi season: 'Shaadi se pehle ghar ki thapki'",
+        "type": "funny"
+      },
+      {
+        "id": "sikka-test",
+        "added": "21 Nov",
+        "emoji": "🪙",
+        "line": "'Apne ghar ki tile par sikka bajao. Awaaz kaisi aayi?' Poll: thak thak / dhab dhab.",
+        "note": "Story ready for 21 Nov.",
+        "order": 23,
+        "source": "Claude",
+        "status": "made",
+        "title": "Sikka Test story + challenge",
+        "type": "game"
+      },
+      {
+        "id": "site-role",
+        "added": "21 Nov",
+        "emoji": "👷",
+        "line": "Thekedaar, mistri, architect, beldar, chai wala, 'kal aaunga' wala... 12 funny site characters. Tag the friend who fits.",
+        "note": "Pure reach and tag play; GoMax only in the frame and end card.",
+        "order": -3,
+        "source": "Sharad",
+        "status": "idea",
+        "title": "Birth month = site par aapka role",
+        "type": "funny"
+      },
+      {
+        "id": "talking-veggies",
+        "added": "21 Nov",
+        "emoji": "🍅",
+        "line": "The viral talking fruit/veg format, told with construction materials.",
+        "note": "Don't restrict formats; do it if people love it.",
+        "order": 13,
+        "source": "Sharad",
+        "status": "idea",
+        "title": "Talking-object dramas (tile, cement, onion, tomato)",
+        "type": "ai"
+      },
+      {
+        "id": "tau-ki-thapki",
+        "added": "21 Nov",
+        "emoji": "👴",
+        "line": "Haryanvi Tau knocks tiles and roasts the mistri. Ends: 'Thapki maaro, sach jaano.'",
+        "note": "Wednesdays. Needs a real Tau actor (best) or AI.",
+        "order": 2,
+        "source": "Claude",
+        "status": "planned",
+        "title": "Tau Ki Thapki (weekly series)",
+        "type": "funny"
+      },
+      {
+        "id": "thapki-challenge",
+        "added": "21 Nov",
+        "emoji": "✊",
+        "line": "Two knocks on any tile + 'Khokhli ya solid?' + tag 3 friends. Weekly winners.",
+        "note": "Launch Wed 2 Dec. Needs a prize.",
+        "order": 7,
+        "source": "Claude",
+        "status": "planned",
+        "title": "#ThapkiChallenge",
+        "type": "game"
+      },
+      {
+        "id": "tiku-gyaan",
+        "added": "21 Nov",
+        "emoji": "⭐",
+        "line": "10–15 s cuts from Tiku ji's real videos + text cards. Never AI.",
+        "note": "Waiting for the videos.",
+        "order": 14,
+        "source": "Sharad",
+        "status": "waiting",
+        "title": "Tiku ji Ka Gyaan (Fridays)",
+        "type": "tiku"
+      },
+      {
+        "id": "walk-and-screen-reel",
+        "added": "22 Nov",
+        "emoji": "🚶",
+        "line": "aluncreative format: real B-roll of Sharad walking the factory or site, a screen or chart inset on top (bag code chart, test result), a 2-line serif hook, and a 'Comment TILE' pill. Every commenter gets the chart in DM automatically.",
+        "note": "From the aluncreative reel Sharad shared on 22 Nov. The auto-DM needs a Meta-approved DM tool (for example ManyChat); Windsor can't send DMs.",
+        "order": -4,
+        "source": "Sharad",
+        "status": "idea",
+        "title": "Walk + screen reel, with an auto-DM keyword",
+        "type": "human"
+      }
+    ],
+    "fixApprovals": [
+      {
+        "id": "2026-11-20-virality-reel1__reel1-v3",
+        "at": "2026-11-19T20:08:44.597Z",
+        "by": "u_nFQEWDNETALKSL8SiQOUhQ",
+        "decision": "go",
+        "note": ""
+      }
+    ],
+    "reports": [
+      {
+        "id": "2026-11-20-actions",
+        "date": "20 Nov",
+        "highlights": [
+          "Bag-code carousel v2 ready (your voice note applied)",
+          "Khokhli AI reel made on Higgsfield (140 credits), ready for 23 Nov",
+          "Reel 1 v3 ready: 19.6 s, no AI voice"
+        ],
+        "images": [
+          {
+            "caption": "Khokhli AI reel: frames from all 5 shots + end card",
+            "src": "media/reports/khokhli_ai_frames.jpg"
+          },
+          {
+            "caption": "Bag-code carousel v2",
+            "src": "media/reports/c2v2_sheet.jpg"
+          },
+          {
+            "caption": "Reel 1 v3",
+            "src": "media/reports/reel1_v3_frames.jpg"
+          }
+        ],
+        "order": 3,
+        "sections": [
+          {
+            "h": "1. Bag-code carousel: your voice note",
+            "items": [
+              "'isi' replaced, it looked like the ISI mark",
+              "E explained simply: more time to set the tile after spreading; doesn't dry fast in heat; a big room can be spread at once",
+              "S2 in plain words: building ka bahar wala hissa, paani wali jagah, bhaari pathar ('Pool' and 'facade' removed)",
+              "Type 1-4 added: P10 Type 1, P20 Type 2, P40 Type 2, IS100 Type 2, P100 Type 3, Ultra Type 4"
+            ]
+          },
+          {
+            "h": "2. Khokhli Tile AI reel: you approved the script",
+            "items": [
+              "5 shots on Higgsfield, Seedance 2.5, 720p, upscaled to 1080x1920; 140 credits; balance 859",
+              "Same mother in shots 2 and 5 (reference image)",
+              "No AI voice: natural coin knocks and room sound + big on-screen text",
+              "One honest note: in shot 2 she smiles more than she worries. I can re-make just that shot (about 28 credits) if you want"
+            ]
+          },
+          {
+            "h": "3. Reel 1 v3: your go-ahead",
+            "items": [
+              "19.6 s (was 27 s), the full question visible from frame 1",
+              "No Hindi AI voice: you said the Marcus voice sounded AI. For a real voice, a team member or mistri records the lines on a phone and attaches it with Request changes",
+              "AI opening shot not made (that one needs your separate go-ahead)"
+            ]
+          },
+          {
+            "h": "New rule saved",
+            "text": "Voices must sound natural, never AI-like. Use real people's recordings first."
+          }
+        ],
+        "summary": "All 3 things you did in the Control Room are done and waiting for your approval in Today.",
+        "title": "Your Control Room changes: done (2:10 am)",
+        "type": "daily"
+      },
+      {
+        "id": "2026-11-20-daily",
+        "date": "20 Nov",
+        "highlights": [
+          "Raat ke 2 baje (AI reel): your approval is in, but I need 3 answers first (210 credits OK? voices OK? which bag: P100 or IS100?). See AI Reels.",
+          "Approve today's stories before the morning (countdown for the 7:30 pm reel)",
+          "Khokhli Tile v5 is finished and in the Calendar (23 Nov) for your review",
+          "New: Epoxy grout explainer reel (Thu 26 Nov) is ready for your review",
+          "New: Galti Pakdo bathroom reel (Tue 24 Nov) is ready for your review",
+          "Reel 1 virality: my review says add a real-footage hook + voice (see Analysis)"
+        ],
+        "images": [
+          {
+            "caption": "Epoxy grout explainer reel v2 (30 s, look L2 Editorial magazine)",
+            "src": "media/reports/1120_epoxy_frames.jpg"
+          },
+          {
+            "caption": "Galti Pakdo bathroom reel v2 (21.5 s, look L6 'The Mistri Times')",
+            "src": "media/reports/1120_galtipakdo.jpg"
+          },
+          {
+            "caption": "Today's 4 story frames",
+            "src": "media/reports/1120_stories.jpg"
+          },
+          {
+            "caption": "Dealer Sunday carousel (L11 Bahi-khata)",
+            "src": "media/reports/1120_dealer.jpg"
+          },
+          {
+            "caption": "Gurpurab: Kirat Karo",
+            "src": "media/reports/1120_gurpurab.jpg"
+          },
+          {
+            "caption": "AI backgrounds made in Runway (no logos, real bags added on top)",
+            "src": "media/reports/1120_ai_backgrounds.jpg"
+          },
+          {
+            "caption": "Reel 1: old (left) vs HD (right)",
+            "src": "media/reports/1119_reel_hd_compare.jpg"
+          }
+        ],
+        "order": 2,
+        "sections": [
+          {
+            "h": "Made and ready for your review",
+            "items": [
+              "Today (20 Nov): story set, 4 frames: teaser, mason quiz, answer (P20 = C1TE), reel share",
+              "Fri 20 Nov 7:30 pm: Reel 1 'Ek adhesive har kaam ke liye?' re-rendered in HD (about 5 Mbps, was 1.5)",
+              "Sat 21 Nov: carousel 'Bag par likha code samjho', now 2160x2700",
+              "Sun 22 Nov: Dealer Sunday carousel in a new look, L11 'Bahi-khata ledger'",
+              "Mon 24 Nov: Gurpurab post 'Kirat Karo', a salute to masons",
+              "Tue 24 Nov: Galti Pakdo reel 'Is bathroom mein 3 galtiyan hain' (made 3:25 am by the hourly watcher, no Higgsfield credits used)",
+              "AI Reels: 'Khokhli Tile: Sikka Test' full story, script and 5-shot director plan (nothing generated)",
+              "Thu 26 Nov: Epoxy grout explainer 'Tile saaf hai, joint kaale kyun?' (made 4:20 am by the hourly watcher, no Higgsfield credits used)"
+            ]
+          },
+          {
+            "h": "Control Room upgrades",
+            "items": [
+              "AI Reels tab: full story, script and shots; only Sharad can approve; nothing goes to Higgsfield before that",
+              "Voice (Hindi/English) and video/photo attachments on Request changes",
+              "Analysis tab (this page) and Today's briefing",
+              "Audience shown on every post"
+            ]
+          },
+          {
+            "h": "Rules saved (skills + playbook doc 12)",
+            "items": [
+              "All formats: daily stories, Threads, broadcast channel, Notes, Instants, Live, collabs, FB groups",
+              "Five audiences: masons, contractors, architects, dealers, homeowners",
+              "Tiku ji: real ad clips can be cut and framed; never AI",
+              "Higgsfield: think first, script approved in AI Reels, NATURAL, situation-led, model named, 720p, regenerate only the changed shot"
+            ]
+          },
+          {
+            "h": "Blocked / needs you",
+            "items": [
+              "Allow d8j0ntlcm91z4.cloudfront.net so Claude can read Higgsfield's virality report (or add a screenshot of it to the virality report below)",
+              "Tiku ji videos in Drive (for Tiku clips)",
+              "Team: hollow-tile phone clip still useful as real footage",
+              "Galti Pakdo uses an AI bathroom photo; a real site photo with these 3 mistakes would be even better if the team has one"
+            ]
+          }
+        ],
+        "summary": "5 new posts made, an AI reel script written for your approval, Reel 1 re-made in HD, and a first virality check run on Higgsfield.",
+        "title": "What Claude did (19-20 Nov) and what needs you",
+        "type": "daily"
+      },
+      {
+        "id": "2026-11-20-daily-am",
+        "date": "20 Nov",
+        "highlights": [
+          "Tonight 7:30 pm: Reel 1 is approved, team posts it from the phone with a trending sound",
+          "Approve today's 4 story frames (the countdown frame goes up this morning)",
+          "New: 25 Nov Expectation vs Reality meme is ready for your review",
+          "Waiting for you too: Khokhli reel (23), Gurpurab + Galti Pakdo (24), epoxy reel (26)",
+          "Followers 860. No post went out on 19 Nov (reach 14)"
+        ],
+        "images": [
+          {
+            "caption": "25 Nov meme: Expectation vs Reality (look L4 Brutalist bold)",
+            "src": "media/reports/1120_meme.jpg"
+          }
+        ],
+        "order": 4,
+        "sections": [
+          {
+            "h": "Done this run",
+            "items": [
+              "Checked changes: none requested. The Reel 1 v3 go-ahead was already done",
+              "Approvals: Reel 1 (v3) and the bag-code carousel (v2) are approved for the versions shown",
+              "Made 25 Nov meme: 2 Runway AI scene photos (about 12 Runway credits, 148 left on the free plan), look L4, caption check passed, reviewer agent PASS"
+            ]
+          },
+          {
+            "h": "Yesterday's numbers (Windsor)",
+            "items": [
+              "19 Nov: no post. Account reach 14, new followers 0",
+              "Last post (18 Nov carousel 'Myth vs Reality'): 118 views, 36 reach, 0 saves, 0 shares",
+              "Followers: 860 (862 on 18 Nov)"
+            ]
+          },
+          {
+            "h": "Waiting for Sharad",
+            "items": [
+              "Stories 20 Nov (v1), Khokhli reel (v6), Gurpurab static (v1), Galti Pakdo reel (v2), epoxy reel (v2), meme (v1)",
+              "Budget for 20K, who plays Tau, new Instagram name/bio, approve plan v3 (To-do tab)"
+            ]
+          },
+          {
+            "h": "Waiting for the team",
+            "items": [
+              "Post Reel 1 at 7:30 pm with a trending sound, then tap Mark as posted with the link",
+              "Hollow tile tap clip, dealer WhatsApp list + mason names, daily 20-min engagement round"
+            ]
+          }
+        ],
+        "summary": "No change requests to fix. Today's reel and tomorrow's carousel are approved. Made the 25 Nov meme. 5 posts are waiting for your review.",
+        "title": "Morning run (8:41 am): meme made, today's reel is approved",
+        "type": "daily"
+      },
+      {
+        "id": "2026-11-20-plan-3weeks",
+        "date": "20 Nov",
+        "highlights": [
+          "Catchphrases: 'Koi bhi chalega? Nahi chalega.' · 'Thapki maaro, sach jaano.' · 'Dhab dhab = dhokha.'",
+          "Mon Galti Pakdo · Tue Ghar Banao Diaries · Wed Tau Ki Thapki · Thu Lab Test · Fri Tiku ji Ka Gyaan · Sat Bag Code/Meme · Sun Dealer",
+          "#ThapkiChallenge launches Wed 2 Dec; collabs from Week 2 (Manoj first)",
+          "Raat ke 2 baje dropped"
+        ],
+        "order": 100,
+        "sections": [
+          {
+            "h": "Needed from Sharad",
+            "items": [
+              "Approve the plan",
+              "Tiku videos",
+              "Manoj's handle + more creators",
+              "Who plays Tau and the Sharma family (real people best) or AI credits",
+              "Lab Test Ep 1 filmed this week",
+              "Challenge prize",
+              "Khokhli reel edit notes"
+            ]
+          }
+        ],
+        "summary": "Built from research on Orry, Cipla, Instagram series and humour in our category. Fixed series every day, recurring characters and catchphrases, #ThapkiChallenge, collabs. Full plan and scripts in project doc claude/plan-week-2026-11-21.md.",
+        "title": "3-week viral plan: series, catchphrases, challenge, collabs",
+        "type": "weekly"
+      },
+      {
+        "id": "2026-11-20-tracker-pm",
+        "date": "20 Nov",
+        "highlights": [
+          "Reel 1: 118 views, 84 reach (1.6x our feed average of 53), 4 likes, 0 saves, 0 shares, 0 comments",
+          "Reel 1 skip rate 84% (our 18 Nov baseline reel: 75%). Avg watch 5.5 s of 17.3 s",
+          "Stories: 4 frames, reach 38 → 31 → 15 → 15; frame 1 had 16 exits (25% of views). 0 replies, 0 shares",
+          "3 pm carousel ('Strong Foundation', team post): 84 views, 30 reach, 3 likes, the weakest post this week",
+          "No comment needs a reply. Followers 862 (860 this morning)"
+        ],
+        "order": 5,
+        "sections": [
+          {
+            "h": "Reel 1 'Ek adhesive har kaam ke liye?' (posted 7:32 pm)",
+            "items": [
+              "Views 118, reach 84, likes 4, saves 0, shares 0, comments 0",
+              "Skip in first 3 s: 84.1%. Avg watch 5.5 s out of 17.3 s (about a third)",
+              "Reach is above our feed average (53), so Instagram is showing it. People are not stopping in second 1",
+              "Verdict: too early to judge fully, but the hook is not holding. Check again at the 1:13 pm run"
+            ]
+          },
+          {
+            "h": "Stories 20 Nov (4 frames, in order)",
+            "items": [
+              "Frame 1 (4:42 pm): reach 38, views 63, taps forward 36, exits 16, swipe away 4",
+              "Frame 2 (5:01 pm): reach 31, views 51, taps forward 31, exits 10, taps back 4",
+              "Frame 3 (7:36 pm): reach 15, views 23, taps forward 16, exits 2",
+              "Frame 4 (7:51 pm): reach 15, views 20, taps forward 13, exits 1",
+              "Drop-off: frame 1 lost the most (16 exits). The fall from 31 to 15 is mostly because frames 3-4 went up 2.5 h later and fewer people came back, not exits",
+              "Replies 0, shares 0. Quiz sticker taps are not available through Windsor; check them in the app before 24 h ends"
+            ]
+          },
+          {
+            "h": "Other posts (last 7 days, Instagram)",
+            "items": [
+              "20 Nov 3 pm carousel 'Strong Foundation': 84 views, 30 reach, 3 likes, 0 saves",
+              "18 Nov 'Myth vs Reality' carousel: 121 views, 37 reach, 6 likes",
+              "15 Nov 'Bag par likhi har detail': 187 views, 64 reach, 14 likes, 1 share",
+              "14 Nov Chhath post: 151 views, 85 reach, 13 likes, 13 shares (still our best for shares)",
+              "14 Nov Children's Day: 86 views, 51 reach, 11 likes"
+            ]
+          },
+          {
+            "h": "Facebook Page",
+            "items": [
+              "20 Nov 'Strong Foundation': 16 impressions, 3 people, 1 like",
+              "Reel 1 not on the Facebook Page yet (Windsor shows no video post today)"
+            ]
+          },
+          {
+            "h": "Comments",
+            "items": [
+              "Only 1 comment this week: '👏👏' on the Chhath post (liked it). No reply needed; a ❤️ is enough"
+            ]
+          },
+          {
+            "h": "Data warning",
+            "items": [
+              "Windsor shows 26,206 non-follower views for 20 Nov. That does not match the post numbers (about 400 views in total), so it looks like a data glitch. Please check Insights in the app before trusting it",
+              "Windsor serves cached data on our plan (no on-demand refresh)"
+            ]
+          },
+          {
+            "h": "One change for next time",
+            "items": [
+              "Reels: put a moving person or real site footage in second 1 (tile popping, a mason's hand). Text on bags in the first frame is being skipped by 84%",
+              "Stories: start with the quiz/poll frame, not the teaser, because frame 1 loses the most people"
+            ]
+          }
+        ],
+        "summary": "Reel 1 is live 2.5 h: 118 views, 84 reach, but 84% skip in the first 3 s and 0 saves/shares so far. Stories reached 38 people; frame 1 lost a quarter of viewers. Followers 862.",
+        "title": "Post tracker (10:14 pm)",
+        "type": "daily"
+      },
+      {
+        "id": "2026-11-20-virality-reel1",
+        "actions": [
+          {
+            "detail": "Shorter cut + stronger first frame.",
+            "done": true,
+            "id": "reel1-v3",
+            "inProgress": false,
+            "label": "Make Reel 1 v3 with these fixes (no AI)",
+            "result": "Done 20 Nov 2:08 am: 19.6 s, first frame shows the full question, ends 'Sahi bag, sahi jagah'. No AI voice (per your feedback). It's waiting in Today."
+          },
+          {
+            "detail": "Claude writes the shot and script in AI Reels first. Nothing goes to Higgsfield until you approve that script.",
+            "id": "reel1-v3-ai-hook",
+            "label": "Also write an AI opening shot for Reel 1 (tile popping off a wall)"
+          }
+        ],
+        "date": "20 Nov",
+        "images": [
+          {
+            "caption": "v1 frames (27 s)",
+            "src": "media/reports/reel1_frames.jpg"
+          },
+          {
+            "caption": "v3 frames (19.6 s)",
+            "src": "media/reports/reel1_v3_frames.jpg"
+          }
+        ],
+        "order": 1,
+        "sections": [
+          {
+            "h": "Higgsfield result",
+            "text": "Job 94edb52f-7b49-45c3-ba50-be740ebd20d1 completed. It's a 'brain activity' dashboard: peak hook moment, sustain % and Editor's Notes (2 notes). Add a screenshot of it here with 'Add screenshot', or allow d8j0ntlcm91z4.cloudfront.net and Claude will read and summarise it."
+          },
+          {
+            "h": "Claude's virality review (honest)",
+            "items": [
+              "Strong: clear question hook in 2 s, one idea per beat, real bags, save-worthy (people save 'which adhesive where' charts)",
+              "Weak: no human, no real footage, no voice. Pure text-and-bag motion graphics usually get saves but little reach on Instagram",
+              "Weak: 27 s is long for a text reel; a 15-18 s cut would hold more viewers to the end",
+              "Weak: frame 2 is nearly empty for a moment (text animating in), a scroll-away risk"
+            ]
+          },
+          {
+            "h": "Recommended fixes (v3)",
+            "items": [
+              "Open with 2 s of real footage: a tile popping off a wall or a mason's hand (team phone clip, or an AI shot after your script approval)",
+              "Add a Hindi voiceover (a mason's voice) + a trending sound in the app",
+              "Cut to about 18 s: hook, P10, P20, P40, the 'sahi bag sahi jagah' end",
+              "Post as a Trial Reel first once the account passes 1,000 followers"
+            ]
+          }
+        ],
+        "summary": "Ran Higgsfield's Virality Predictor on the first 15.5 s (it only takes videos up to 16 s). It used no credits: balance still 1,000. Its dashboard opened in your chat; Claude can't read it yet (blocked domain). Claude's own review is below.",
+        "title": "Virality check: Reel 1 'Ek adhesive har kaam ke liye?'",
+        "type": "virality"
+      },
+      {
+        "id": "2026-11-21-daily",
+        "date": "21 Nov",
+        "highlights": [
+          "Approve today: Bag Code carousel v3 + Sikka story",
+          "Reel 1: 158 views, 116 reach, 85% skipped in 3 s, 0 saves/shares",
+          "Stories: frame 1 lost 16 of 47 viewers; frames 3-4 held",
+          "Followers 862 (no change)"
+        ],
+        "order": 20261121,
+        "sections": [
+          {
+            "h": "Reel 1 (20 Nov)",
+            "items": [
+              "158 views, 116 reach, 6 likes, 0 comments, saves or shares",
+              "Skip rate 85% (8 Nov reel: 75%); average watch 5.4 s of 17.3 s",
+              "Reach is 1.4x our usual feed post (~80), but far below the 8 Nov reel (715 views)",
+              "Not on the Facebook Page yet"
+            ]
+          },
+          {
+            "h": "Stories (20 Nov, final numbers)",
+            "items": [
+              "Reach 47 / 37 / 28 / 26 across the 4 frames",
+              "Exits 16 / 12 / 2 / 1: the first two frames lose about a third",
+              "0 replies, 0 shares"
+            ]
+          },
+          {
+            "h": "What we change",
+            "items": [
+              "Reels: the first second must show the surprise (sound or visual), not a question card. Applies to the Khokhli and Galti Pakdo reels when you send notes.",
+              "Stories: open with the game/sticker frame, not a teaser."
+            ]
+          }
+        ],
+        "summary": "Nothing in Changes. Today's Bag Code carousel (v3, new caption) and the Sikka Test story need your Approve before 7:30 pm. Reel 1 reached 116 people but 85 of 100 swiped away in the first 3 seconds.",
+        "title": "Daily run, 21 Nov: Reel 1 day-1 numbers",
+        "type": "daily"
+      },
+      {
+        "id": "2026-11-21-redesign",
+        "date": "21 Nov",
+        "highlights": [
+          "Approve: Bag Code v4 (post tonight from the phone with music), Dealer v2 (tomorrow), Galti Pakdo v3 (Mon)",
+          "Ideas tab: every idea from chat, plus a Future ideas lane (GoMax Brand Story)",
+          "Archive tab: Dadi reel. Khokhli AI reel: paused",
+          "Epoxy reel still needs Karnal & Germany (Claude rebuilds before Thu)"
+        ],
+        "order": 60,
+        "sections": [
+          {
+            "h": "Made today",
+            "items": [
+              "Bag Code carousel v4",
+              "Dealer Sunday carousel v2",
+              "Gurpurab v2",
+              "Meme v2",
+              "Sikka story v2",
+              "Galti Pakdo v3 (GoMax Mistri Times, 2 reveals + 3rd in comments)",
+              "Brand Story scripts A and B v2 (Future, no Higgsfield)"
+            ]
+          },
+          {
+            "h": "Missed",
+            "items": [
+              "Bag Code didn't go out at 7:30 pm: v4 needed re-approval and the phone for music, and Claude didn't flag it in time. Rule added to the mistakes doc."
+            ]
+          }
+        ],
+        "summary": "New visual Control Room (Home, Calendar, Series, Ideas, Archive). 3-week plan and every idea from chat are on the board. Karnal & Germany added to all made posts. Galti Pakdo rebuilt as GoMax Mistri Times v3. Dadi reel archived, Khokhli AI reel paused, Brand Story moved to Future.",
+        "title": "Control Room redesign + Karnal & Germany on everything",
+        "type": "daily"
+      },
+      {
+        "id": "2026-11-21-tracker-am",
+        "date": "21 Nov",
+        "highlights": [
+          "Reel 1: 177 views, 132 reach (2.9x our carousel average of 45), 6 likes, 0 saves/shares/comments",
+          "Reel 1 skip 87.1% (morning 85.2%), avg watch 5.0 s of 17.3 s. It is getting worse, not better",
+          "Stories 20 Nov final: reach 51 → 39 → 32 → 30; exits 16 / 12 / 2 / 1; 0 replies, 0 shares",
+          "No comments to reply to. Followers 862, 0 new followers every day 14-20 Nov",
+          "Data warning: Windsor shows 72,284 non-follower views on 20 Nov (glitch, posts total ~600)"
+        ],
+        "order": 20261121.13,
+        "sections": [
+          {
+            "h": "Reel 1 'Ek adhesive har kaam ke liye? Galat' (20 Nov, 7:32 pm)",
+            "items": [
+              "Views 177, reach 132, likes 6, saves 0, shares 0, comments 0",
+              "Skip in first 3 s: 87.1% (10:14 pm 84.1%, morning 85.2%). Avg watch 5.0 s of 17.3 s",
+              "vs morning run: +19 views, +16 reach in ~10 h. Growth has nearly stopped",
+              "vs GoMax: 2.9x our carousel reach this week (45), but far under the 8 Nov reel (715 views, 483 reach, 75% skip)",
+              "Verdict: Instagram showed it to people, but most did not stop. Nobody saved or sent it"
+            ]
+          },
+          {
+            "h": "Stories 20 Nov (4 frames, last pull before they expire)",
+            "items": [
+              "Frame 1 (4:42 pm): reach 51, views 75, taps forward 42, exits 16, swipe away 8",
+              "Frame 2 (5:01 pm): reach 39, views 64, taps forward 38, taps back 5, exits 12, swipe away 4",
+              "Frame 3 (7:36 pm): reach 32, views 43, taps forward 30, taps back 3, exits 2",
+              "Frame 4 (7:51 pm): reach 30, views 38, taps forward 29, taps back 3, exits 1",
+              "Drop-off: frames 1-2 lose 28 people to exits (about 1 in 5 views). Frames 3-4 keep almost everyone",
+              "Replies 0, shares 0, interactions 0"
+            ]
+          },
+          {
+            "h": "Carousels (last 7 days, Instagram)",
+            "items": [
+              "20 Nov 'Strong Foundation': 106 views, 34 reach, 5 likes, 0 saves (weakest)",
+              "18 Nov 'Myth vs Reality': 122 views, 37 reach, 6 likes, 0 saves",
+              "15 Nov 'Bag par likhi detail': 187 views, 64 reach, 14 likes, 1 share (best carousel)"
+            ]
+          },
+          {
+            "h": "Facebook Page",
+            "items": [
+              "20 Nov 'Strong Foundation': 4 people, 1 like",
+              "18 Nov 'Myth vs Reality': 10 people, 1 like",
+              "15 Nov 'Bag par likhi detail': 16 people, 2 likes",
+              "Reel 1 still not on the Facebook Page"
+            ]
+          },
+          {
+            "h": "Comments",
+            "items": [
+              "No comments on any post in the last 7 days. Nothing needs a reply"
+            ]
+          },
+          {
+            "h": "Followers and audience",
+            "items": [
+              "Followers 862 (same as last run). New followers 0 on every day 14-20 Nov",
+              "Views from non-followers: 78-129 a day on 14-19 Nov (about half of all views)",
+              "Data warning: 20 Nov shows 72,944 views, 72,284 from non-followers. Post totals are ~600, so this is a Windsor/Meta glitch. Please check Insights in the app"
+            ]
+          },
+          {
+            "h": "One change for next time",
+            "items": [
+              "Today's Bag Code carousel: put the code chart on slide 1 so people save it (we have 0 saves on everything)",
+              "Reels: second 1 must show the problem (tile popping, hollow knock sound), no text card first",
+              "Stories: open with the quiz/game frame; frames 1-2 are where people leave"
+            ]
+          }
+        ],
+        "summary": "Reel 1 is slowing down: 177 views, 132 reach after ~18 h (+19 views since morning). 87 of 100 people skip it in the first 3 s, 0 saves/shares/comments. Stories got their last numbers before expiry: frames 1-2 lose most people, frames 3-4 hold. No comments, followers 862 (0 new all week).",
+        "title": "Post tracker (1:13 pm)",
+        "type": "daily"
+      },
+      {
+        "id": "2026-11-21-tracker-pm",
+        "date": "21 Nov",
+        "highlights": [
+          "Bag Code carousel (~2.5 h): 72 views, 22 reach, 2 likes, 1 share, 0 saves",
+          "Bag Code story (~2 h): reach 8, views 14, exits 5, taps forward 3, 1 share (our first story share)",
+          "Reel 1: 191 views, 140 reach, 7 likes, skip 85.7%, avg watch 5.2 s of 17.3 s",
+          "Followers 866 (+4 since 1:13 pm). Facebook Page 547, no change",
+          "No comments anywhere. Nothing needs a reply"
+        ],
+        "order": 20261121.22,
+        "sections": [
+          {
+            "h": "Bag Code carousel (21 Nov, 8:08 pm)",
+            "items": [
+              "Views 72, reach 22, likes 2, shares 1, saves 0, comments 0 (about 2.5 h live)",
+              "vs GoMax: our carousels average ~45 reach after a few days; Bag par likhi detail is at 65. Too early to call, but 1 share already (Strong Foundation and Myth have 0 ever)",
+              "Saves still 0, the chart was meant to get saves. Check again tomorrow",
+              "Not on the Facebook Page yet"
+            ]
+          },
+          {
+            "h": "Bag Code story (21 Nov, 8:14 pm)",
+            "items": [
+              "Reach 8, views 14, taps forward 3, taps back 0, exits 5, swipe away 1",
+              "Shares 1, replies 0, interactions 2",
+              "Drop-off: 5 of 14 views ended in an exit (36%). 20 Nov frame 1 was 21%, so this frame loses more people",
+              "Reach is low: 20 Nov frame 1 had 38 at the same point. Only one frame, posted late at night",
+              "Expires ~8:14 pm 22 Nov: the 1:13 pm run must pull the final numbers"
+            ]
+          },
+          {
+            "h": "Reel 1 (20 Nov, 7:32 pm)",
+            "items": [
+              "Views 191, reach 140, likes 7, saves 0, shares 0, comments 0",
+              "Skip 85.7% (1:13 pm 87.1%), avg watch 5.2 s of 17.3 s",
+              "+14 views, +8 reach since 1:13 pm: it has nearly stopped",
+              "Still about 3x our carousel reach"
+            ]
+          },
+          {
+            "h": "Older carousels (Instagram / Facebook)",
+            "items": [
+              "Bag par likhi detail (15 Nov): 191 views, 65 reach, 14 likes, 1 share. FB 16 people, 2 likes",
+              "Myth vs Reality (18 Nov): 129 views, 39 reach, 6 likes. FB 10 people, 1 like",
+              "Strong Foundation (20 Nov): 115 views, 37 reach, 6 likes. FB 4 people, 1 like"
+            ]
+          },
+          {
+            "h": "Comments",
+            "items": [
+              "No comments on any post in the last 7 days. Nothing to reply to"
+            ]
+          },
+          {
+            "h": "Followers and audience",
+            "items": [
+              "Instagram followers 866 (862 at 1:13 pm): +4, first gain this week",
+              "Facebook Page follows 547 (no change)",
+              "Data warning: Windsor again shows huge non-follower views (17,306 on 21 Nov, 73,194 on 20 Nov). Post totals don't match; treat as glitch",
+              "Reposts are not available on our Instagram connection (Instagram Login)"
+            ]
+          },
+          {
+            "h": "One change for next time",
+            "items": [
+              "Stories: post 3-4 frames in the evening, not one frame at 8 pm. Open with a question sticker or quiz so people tap instead of exit",
+              "Ask the team to put Bag Code carousel on the Facebook Page too"
+            ]
+          }
+        ],
+        "summary": "Bag Code carousel is 2.5 h old: 72 views, 22 reach, 2 likes, 1 share. Bag Code story got our first ever story share, but only 8 people saw it and 5 exits on 14 views. Reel 1 has nearly stopped (191 views, +14 since 1:13 pm). Followers 866, up 4 (first gain this week). No comments.",
+        "title": "Post tracker (10:13 pm)",
+        "type": "daily"
+      },
+      {
+        "id": "2026-11-22-daily",
+        "date": "22 Nov",
+        "highlights": [
+          "Approve Dealer carousel v3 (your earlier approval was for v1)",
+          "Approve the new Dealer Sunday poll story (1 frame)",
+          "Reconnect Instagram in Windsor before ~8 pm or the Bag Code story numbers are lost",
+          "Mon 23 has no main post: Khokhli reel is paused"
+        ],
+        "images": [
+          {
+            "caption": "Today's dealer poll story",
+            "src": "/_blob/8c89fa2c22cd85e0a9a63ef1df2fa998"
+          }
+        ],
+        "order": 20261122,
+        "sections": [
+          {
+            "h": "Waiting for you",
+            "items": [
+              "Dealer Sunday carousel v3: only change from your approved v1 is page 6 ('Karnal & Germany. 2006 se.'). Needs Approve again.",
+              "Dealer poll story: same look as the Sikka Test frame; poll sticker 1–2 / 3–5 / 5+ added on the phone."
+            ]
+          },
+          {
+            "h": "Numbers",
+            "items": [
+              "Instagram: unavailable. Windsor says no Instagram account is configured; only the Facebook Page is connected.",
+              "Facebook Page: 547 follows, flat for 3 days. Myth post 11 people, Strong Foundation 6. Reel 1 and Bag Code are still not on the Page.",
+              "Last known Instagram: Bag Code carousel 72 views / 22 reach / 1 share at 2.5 h; Reel 1 191 views, 86% skip; followers 866."
+            ]
+          },
+          {
+            "h": "Suggestions (nothing changed, waiting for your yes)",
+            "items": [
+              "Monday slot: post the Expectation vs Reality meme (already made, ready) on Mon instead of Wed, or keep Monday empty.",
+              "Post Reel 1 and the Bag Code carousel on the Facebook Page too (FB has had nothing new since 20 Nov)."
+            ]
+          }
+        ],
+        "summary": "No change requests to fix. Dealer carousel v3 and the new dealer poll story both need your Approve. Instagram is no longer selected in Windsor, so no Instagram numbers today.",
+        "title": "Sunday 22 Nov: 2 Approves needed, Instagram numbers offline",
+        "type": "daily"
+      },
+      {
+        "id": "2026-11-22-tracker-pm",
+        "date": "22 Nov",
+        "highlights": [
+          "Instagram still disconnected in Windsor (10:14 pm): no reel, carousel, story, comment or follower numbers",
+          "Bag Code story final numbers lost (expired ~8:14 pm). Last seen: reach 8, views 14, 1 share",
+          "Facebook: Myth vs Reality 84 impressions / 11 people / 1 like / 2 clicks; Strong Foundation 58 / 9 people / 2 likes / 1 click",
+          "Facebook Page follows 547 (flat 20-22 Nov). Instagram followers unknown (last 866)"
+        ],
+        "order": 20261122.22,
+        "sections": [
+          {
+            "h": "Instagram",
+            "items": [
+              "Windsor lists only the Facebook Page; no Instagram account is selected, so nothing could be pulled",
+              "Bag Code story expired ~8:14 pm 22 Nov; final numbers lost. Last pull (21 Nov, ~2 h): reach 8, views 14, exits 5, 1 share",
+              "Fix: Sharad reconnects Instagram in Windsor with Instagram Login and selects @_gomax_industries (link in the tracker message)"
+            ]
+          },
+          {
+            "h": "Facebook Page",
+            "items": [
+              "Myth vs Reality (18 Nov): 84 impressions (+5 since morning), 11 people, 1 like, 2 clicks",
+              "Strong Foundation (20 Nov): 58 impressions (+5), 9 people (+2), 2 likes, 1 click",
+              "No new Page posts since 20 Nov. Reel 1 and Bag Code still not on the Page",
+              "Page follows 547 (flat 20-22 Nov)"
+            ]
+          },
+          {
+            "h": "Comments",
+            "items": [
+              "Instagram comments could not be read. No Facebook comments seen. No replies to draft"
+            ]
+          },
+          {
+            "h": "One change for next time",
+            "items": [
+              "Reconnect Instagram in Windsor before posting any new story, or its numbers will be lost",
+              "Put Reel 1 and the Bag Code carousel on the Facebook Page too"
+            ]
+          }
+        ],
+        "summary": "Instagram is still not connected in Windsor (checked 10:14 pm), so there are no numbers for Reel 1, the Bag Code carousel, any story or comments. Any story posted today will lose its numbers after 24 h unless Instagram is reconnected. Facebook Page: small rise on the two old posts, no new posts, 547 follows.",
+        "title": "Post tracker (10:13 pm)",
+        "type": "daily"
+      },
+      {
+        "id": "2026-11-22-weekly",
+        "date": "22 Nov",
+        "highlights": [
+          "Top 3 new: 'Dhab Dhab = Dhokha' coin-tap reel (Mon), 'Test Match Wali Tile' reel (Fri 9:30 am), 'Asli Hero: Mistri' collab (Sat)",
+          "Approve 4 ready posts: Galti Pakdo Ep 1, Gurpurab, Expectation vs Reality, Epoxy reel",
+          "Team: coin-tap clip by Mon 2 pm, one real mason by Thu, Lab Test shoot this week",
+          "Reconnect Instagram in Windsor: no follower count since 21 Nov"
+        ],
+        "order": 20261122.3,
+        "sections": [
+          {
+            "h": "Ranked last week (outlier x reach, sends / reach)",
+            "items": [
+              "1. Chhath image: reach 85 (1.4x), 13 sends (15.3%)",
+              "2. Bag Code carousel: 22 reach in 2.5 h, 1 send (final numbers missing)",
+              "3. Reel 1 Kaunsa Adhesive: reach 140 (2.3x, best this week), 0 sends, 85.7% skip, 5.2 s avg watch",
+              "4. Bag par likhi detail: 65 (1.1x), 1 send",
+              "5–6. Myth vs Reality 39 and Strong Foundation 37 (English team posts): 0 sends"
+            ]
+          },
+          {
+            "h": "What we change",
+            "items": [
+              "Every reel opens on a sound or a shock in second 1 (coin knock, DHAB)",
+              "Short Hindi lines only; no English corporate carousels",
+              "Give a reason to save: code chart and dealer range card"
+            ]
+          },
+          {
+            "h": "Research this week",
+            "items": [
+              "Wedding muhurats 24–26 Nov: homes get tiled before a shaadi",
+              "India vs NZ 2nd Test from 27 Nov (play overnight IST): post in the morning, never name players",
+              "Gurpurab Tue 24: respectful greeting only (made)",
+              "Competitors spend on TV (Roff prison ad) and stores (MYK tile-cracking sound). GoMax can own sound and proof on Reels",
+              "No verifiable Haryanvi/Punjabi trending audio found: team picks from the in-app Trending list"
+            ]
+          },
+          {
+            "h": "Reviewer check",
+            "items": [
+              "All product codes, brand line, Tiku rules, no-scheme rule passed",
+              "Fixed: hook no longer blames the mistri; removed lifespan hint ('test saalon ka'); T = 'neeche nahi khiskti' (reduced slip); arithmetic 709/day"
+            ]
+          }
+        ],
+        "summary": "Best sends: the short Hindi Chhath image (13 shares, 15% of reach). Best reach: Reel 1 (140, 2.3x our feed average) but 86% skip in 3 s. English team carousels were weakest (37–39 reach, 0 shares). 0 saves anywhere. Followers 866 (last known, Instagram disconnected) vs 20K by 19 Dec: about 709 a day needed. Next week: 3 new ideas plus the ready posts. Full plan in project doc claude/plan-week-2026-11-23.md.",
+        "title": "Weekly review + plan for 23–29 Nov",
+        "type": "weekly"
+      },
+      {
+        "id": "2026-11-23-daily",
+        "date": "23 Nov",
+        "highlights": [
+          "Coin-tap clip not in Drive yet (due 2 pm). If none by 4 pm, the reel moves to Wed morning.",
+          "Approve tomorrow: Gurpurab static v3 (9 am) and Galti Pakdo Ep 1 v3 (7:30 pm).",
+          "Instagram still not connected in Windsor: no reel, carousel or follower numbers since 21 Nov."
+        ],
+        "order": 20261123,
+        "sections": [
+          {
+            "h": "Waiting on Sharad",
+            "items": [
+              "Reconnect Instagram in Windsor (Instagram Login)",
+              "Approve Gurpurab static v3 and Galti Pakdo v3 for Tue 24",
+              "Approve the week plan (23–29 Nov) and the other ready posts (Expectation vs Reality v3, Epoxy reel v2)",
+              "Tau casting story: OK to promise a role? (needed by Tue for Wed's story)",
+              "Tiku videos for Fri 27, or skip"
+            ]
+          },
+          {
+            "h": "Waiting on the team",
+            "items": [
+              "Coin-tap clip, hollow vs solid tile, sound ON, by 2 pm today (m1)",
+              "Pick this week's trending song in the Instagram app",
+              "Mark Sun's dealer carousel as Posted with its link (if it went out)",
+              "One real mason for Asli Hero by Thu (m2)"
+            ]
+          },
+          {
+            "h": "Numbers (Facebook only)",
+            "items": [
+              "Page follows 547, flat for 6 days",
+              "Myth vs Reality: 79 impressions / 11 people / 1 like",
+              "Strong Foundation: 61 impressions / 9 people / 2 likes",
+              "No new Facebook posts since 20 Nov; no comments"
+            ]
+          }
+        ],
+        "summary": "Nothing to fix. Today's reel needs the team's coin-tap clip by 2 pm. Tomorrow's two posts are ready and need Sharad's Approve. Instagram numbers still missing (Windsor).",
+        "title": "Mon 23 Nov: waiting on the coin clip and approvals",
+        "type": "daily"
+      },
+      {
+        "id": "2026-11-23-tracker-am",
+        "date": "23 Nov",
+        "highlights": [
+          "Instagram still disconnected in Windsor: no reel, carousel, story, comment or follower numbers",
+          "Facebook: Myth vs Reality 87 impressions / 12 people / 1 like / 2 clicks / 1 share; Strong Foundation 62 / 10 / 2 likes / 1 click / 1 share",
+          "Page follows 547 (flat 18-23 Nov, 0 new)",
+          "No A/B result: no hook-tested reel has gone live yet"
+        ],
+        "highlights_note": "Facebook numbers are from Windsor's cache (plan has no on-request refresh).",
+        "order": 20261123.13,
+        "sections": [
+          {
+            "h": "Instagram",
+            "items": [
+              "Windsor lists only the Facebook Page, so nothing could be pulled for @_gomax_industries",
+              "Today's 1 pm story poll and 7:30 pm Sikka reel (if they go out) will need Instagram reconnected to be tracked",
+              "Fix: Sharad reconnects Instagram in Windsor with Instagram Login and selects @_gomax_industries"
+            ]
+          },
+          {
+            "h": "Facebook Page",
+            "items": [
+              "Myth vs Reality (18 Nov): 87 impressions (+8 since morning), 12 people (+1), 1 like, 2 clicks, 1 share (new)",
+              "Strong Foundation (20 Nov): 62 impressions (+1), 10 people (+1), 2 likes, 1 click, 1 share (new)",
+              "Both are tiny vs the Chhath image (2 shares on FB, 13 on IG). No comments",
+              "Page follows 547, 0 new follows this week"
+            ]
+          },
+          {
+            "h": "A/B (MASLA)",
+            "items": [
+              "No hook test live yet. First one: Sikka reel (6 hooks ready in the Control Room) + hook B in a story poll",
+              "Trial Reels: followers unknown (last 866), still under the ~1,000 minimum"
+            ]
+          },
+          {
+            "h": "One change for next time",
+            "items": [
+              "Reconnect Instagram before tonight's posts, or the story and first-day reel numbers are lost",
+              "Post the Sikka reel on the Facebook Page too: the Page has had nothing new since 20 Nov"
+            ]
+          }
+        ],
+        "summary": "Instagram is still not connected in Windsor (checked 1:13 pm, third day). No numbers for Reel 1, the Bag Code carousel, any story, comments or followers. Any story posted today (1 pm poll) will lose its numbers after 24 h unless Instagram is reconnected. Facebook: both old team posts got their first share; no new Page posts since 20 Nov.",
+        "title": "Post tracker (1:13 pm)",
+        "type": "daily"
+      }
+    ],
+    "aiReels": [
+      {
+        "id": "gomax-story-abstract",
+        "audience": "Everyone (brand story) + masons",
+        "characters": "KARNI BABA: old steel trowel, scratched, round specs, calm and wise (the father's spirit). CHHOTU: small brand-new GoMax bag with big eyes, eager (the younger son). SETH CEMENT: big fat cement sack on a forklift throne in a shiny godown, gold chain (the elder brother, funny, not evil). CHAMCHE: two bricks who laugh at everything. TILES: shopkeepers and townsfolk.",
+        "credits": "Not quoted yet (nothing generated). I'll quote exactly before any generation, and use stills plus motion wherever possible to save credits.",
+        "date": "Later: after the virality phase (Sharad, 21 Nov)",
+        "duration": "2 reels, about 35 s each · 9:16 · cute 3D construction-world style (like the viral talking fruit/vegetable dramas)",
+        "emotion": "Cute grit → comedy (Seth Cement) → suspense (wall test) → cheer → respect",
+        "history": [
+          {
+            "what": "Script v1 written by Claude from Sharad's Scene 1 + Scene 2",
+            "when": "21 Nov, 2:45 pm"
+          },
+          {
+            "what": "v2: renamed GoMax Brand Story; Part 2 = Chhotu leads a strong team of tools, ahead in everything; tagline हौसला ईंधन बदला; FUTURE; no Higgsfield",
+            "when": "21 Nov, 3:30 pm"
+          }
+        ],
+        "logline": "In a world where building materials talk: Karni Baba (an old trowel) and Chhotu (a new GoMax bag) start in an empty godown, Seth Cement laughs at the name, and today Chhotu leads a whole strong team of tools that is ahead in everything.",
+        "model": "To decide after approval (stylised 3D / Pixar-like characters; real GoMax logo and bags added by Claude, never AI packaging).",
+        "motive": "Sharad, 21 Nov 2:53 pm: the main motive is to show that GoMax is now ahead in everything: knowledge, technical knowledge, awareness, branding, design, team, hausla (courage), team spirit. Tagline / category: \"हौसला ईंधन बदला\" (Sharad's words, kept exactly). Script to be reworked around this when Sharad comes back.",
+        "questions": "For later: 1) Narrator voice: a warm male voice, or Tau's? 2) Keep Seth Cement as a cement sack (it also tells the cement-vs-adhesive truth)? 3) Confirm the tagline wording \"हौसला ईंधन बदला\".",
+        "script": "PART 1: 'Shuruaat' (about 30 s)\nShot 1: a dusty empty godown at dawn. KARNI BABA hops in on his handle, CHHOTU bounces beside him.\nNARRATOR (Sharad's line): \"कुछ लोग जब जिंदगी में सब कुछ खो देते हैं, तो हार मान लेते हैं।\"\nShot 2: Karni Baba taps an old mixer; it coughs, then roars.\nNARRATOR: \"लेकिन कुछ लोग उसी जगह से अपनी सबसे बड़ी कहानी लिखना शुरू करते हैं।\"\nShot 3: a GoMax label flies and slaps onto Chhotu (real logo).\nNARRATOR: \"इस बार उनके पास न पुराना नाम था, न पुरानी पहचान, न कोई तैयार बाजार। उनके पास था तो सिर्फ अनुभव, मेहनत और एक नाम — GoMax.\"\nShot 4, FUNNY: SETH CEMENT on a forklift throne with two brick chamche (Sharad's dialogue, word for word):\n\"क्या नाम रखा है? GoMax? पहले Go तो कर लें, Max बाद में देखेंगे!\" / BRICK: \"सर, ये लोग फिर से बिजनेस करेंगे?\" / SETH CEMENT: \"अरे, बिजनेस करना इतना आसान होता तो हर कोई फैक्टरी खोल लेता!\"\nShot 5: Chhotu looks at Karni Baba, rolls up his corners. Text: 'Part 2: Aaj ka GoMax'.\n\nPART 2: 'Aaj ka GoMax' (about 30 s)\nChhotu is now the captain of a big, strong TEAM of tools marching into town: a spirit level, notch trowels, a tile spacer gang, a mixing paddle, a bucket.\nEach one does its thing with a big word card:\n• ज्ञान: the spirit level checks a wall, perfect.\n• तकनीक: Chhotu shows his bag code (C1TE) like a badge.\n• जागरूकता: the trowels teach young tiles how to comb adhesive.\n• ब्रांडिंग और डिज़ाइन: the GoMax bag family lines up in a sharp row.\n• टीम: they lift a giant tile onto a wall together. It holds. Tak-tak: solid.\n• हौसला: Karni Baba watches proudly from the gate.\nSeth Cement, from his throne, sees the wall, nods: \"Hmm… chipakta toh hai.\" (respect, funny)\nEnd card, big: \"हौसला ईंधन बदला\" (Sharad's tagline, exactly) · GoMax — The Adhesive Makers · Karnal & Germany.\n\nMade by us (Sharad, 21 Nov): not on Higgsfield. Claude can storyboard the characters when it's time.",
+        "status": "future",
+        "title": "GoMax Brand Story (B, talking tools) · 2 parts · FUTURE",
+        "tone": "Fun, cute, STRONG, team first. Never pity. Tells our rise without a brand narrating its own story.",
+        "version": 2,
+        "virality": "Talking-object micro-dramas are among the most shared AI formats. The team of tools becomes a cast we can reuse (a series). Masons laugh at Seth Cement and learn adhesive vs cement without a lecture."
+      },
+      {
+        "id": "gomax-story-human",
+        "audience": "Everyone (brand story)",
+        "credits": "Not quoted yet (nothing generated). Rough size: 2 reels × about 35 s; Higgsfield only for acted shots once you say go. I'll give an exact quote before any generation.",
+        "date": "Later: after the virality phase (Sharad, 21 Nov)",
+        "duration": "2 reels, about 35 s each · 9:16",
+        "emotion": "Grit (not pity) → fun (brother's joke) → quiet confidence → hustle → pride and respect",
+        "history": [
+          {
+            "what": "Script v1 written by Claude from Sharad's Scene 1 + Scene 2",
+            "when": "21 Nov, 2:45 pm"
+          },
+          {
+            "what": "v2: renamed GoMax Brand Story (not 'founder reel'); Part 2 rebuilt around 'GoMax is ahead in everything, the team is strong'; tagline हौसला ईंधन बदला; FUTURE, not now; no Higgsfield",
+            "when": "21 Nov, 3:30 pm"
+          }
+        ],
+        "logline": "Not a 'founder reel' and never a sad story: GoMax started from an empty factory, people laughed at the name, and today GoMax is ahead in everything: knowledge, technical know-how, awareness, branding, design, team, hausla and team spirit. The team is the hero.",
+        "model": "To decide after approval (realistic AI humans; voices from real people, not AI).",
+        "motive": "Sharad, 21 Nov 2:53 pm: the main motive is to show that GoMax is now ahead in everything: knowledge, technical knowledge, awareness, branding, design, team, hausla (courage), team spirit. Tagline / category: \"हौसला ईंधन बदला\" (Sharad's words, kept exactly). Script to be reworked around this when Sharad comes back.",
+        "questions": "For later, when we pick this up: 1) Part 2 uses your real team: who should be in it, and can we shoot one day at the factory? 2) Is your elder brother OK appearing (even as an actor)? If not, use version B. 3) Confirm the tagline wording \"हौसला ईंधन बदला\" is final.",
+        "script": "PART 1: 'Shuruaat' (about 30 s) · AI or a small real shoot\n\nShot 1 (0-5 s), empty factory, dawn: shutter rolls up, sunbeams, 2 old machines. FATHER and YOUNGER SON walk in, sleeves rolled up, measuring the place with their eyes.\nVO (Sharad's line): \"कुछ लोग जब जिंदगी में सब कुछ खो देते हैं, तो हार मान लेते हैं।\"\nShot 2 (5-10 s): the father presses the switch; the machine coughs, then roars.\nVO: \"लेकिन कुछ लोग उसी जगह से अपनी सबसे बड़ी कहानी लिखना शुरू करते हैं।\"\nShot 3 (10-16 s): the son fixes the GoMax board on the gate (real logo).\nVO: \"इस बार उनके पास न पुराना नाम था, न पुरानी पहचान, न कोई तैयार बाजार। उनके पास था तो सिर्फ अनुभव, मेहनत और एक नाम — GoMax.\"\nShot 4 (16-27 s), FUNNY, glass office: ELDER BROTHER laughs with two colleagues (Sharad's dialogue, word for word):\n\"क्या नाम रखा है? GoMax? पहले Go तो कर लें, Max बाद में देखेंगे!\" / COLLEAGUE: \"सर, ये लोग फिर से बिजनेस करेंगे?\" / BROTHER: \"अरे, बिजनेस करना इतना आसान होता तो हर कोई फैक्टरी खोल लेता!\"\nShot 5 (27-30 s): back at the factory, the first GoMax bag is stamped. Text: 'Part 2: Aaj ka GoMax'.\n\nPART 2: 'Aaj ka GoMax' (about 30 s) · REAL TEAM FOOTAGE (strongest, and the team is the hero)\nFast, confident montage on a strong beat. Each shot gets one big word card:\n• ज्ञान (Knowledge): the lab, a tile pressed on a wall that stays.\n• तकनीक (Technical know-how): testing machines, a hand checking a bag code (IS 15477, ISO 9001:2015).\n• जागरूकता (Awareness): masons gathered, someone showing the notch trowel; a phone playing a GoMax reel.\n• ब्रांडिंग और डिज़ाइन (Branding and design): the bag range lined up, Tiku ji's real pack photo, the Control Room on a laptop.\n• टीम (Team): the whole team walking out of the factory gate together, in slow motion.\n• हौसला (Courage): the father, the son and the team in one frame at the gate where it started.\nShot (callback, 3 s): the elder brother passes a site full of GoMax bags, a small smile and a nod (respect, never revenge).\nEnd card, big: \"हौसला ईंधन बदला\" (Sharad's tagline, exactly) · GoMax — The Adhesive Makers · Karnal & Germany.\n\nVOICES: real people (team / voice artist). Nothing on Higgsfield (Sharad, 21 Nov: 'we'll make it ourselves').",
+        "status": "future",
+        "title": "GoMax Brand Story (A, people) · 2 parts · FUTURE",
+        "tone": "STRONG, RISING, TEAM FIRST. No pity, no tears, no 'bechaare'. Part 1 = the start (your words). Part 2 = how far the team has risen. Ends on the tagline.",
+        "version": 2,
+        "virality": "Underdog + a joke everyone remembers + a proud team montage that staff, dealers and masons will share as 'this is us'. The team being the hero makes every employee an advocate."
+      },
+      {
+        "id": "khokhli-sikka-test",
+        "audience": "Homeowners",
+        "changeAttachments": [],
+        "changeNote": "",
+        "clips": [
+          {
+            "label": "FINAL v5 cut (34 s). Review it in Calendar → 23 Nov.",
+            "poster": "media/khokhli_v5_final.jpg",
+            "src": "media/khokhli_v5_final.mp4"
+          }
+        ],
+        "credits": "Higgsfield: shot 1 (5 s) 35 + shot 2 (5 s) 35 + shot 3 (6 s) about 42 + shot 5a (5 s) 35 = about 147 credits. Optional soft tune inside the video about 3 credits. Total about 150 (exact quote before generating). Reused v1 clips, text, real GoMax bag, end card and edit cost nothing.",
+        "date": "2026-11-23",
+        "duration": "about 30 sec · 9:16",
+        "emotion": "Curiosity (kid) → worry (mother) → trust (mistri) → 'aha' (cutaway) → confidence (right method) → relief and joy (family)",
+        "history": [
+          {
+            "what": "Script v1 approved; video made (140 credits) but missed the concept. Claude's mistake.",
+            "when": "20 Nov, 2:05 am"
+          },
+          {
+            "what": "v3 full rewrite: story told by the characters",
+            "when": "20 Nov, 2:25 am"
+          },
+          {
+            "what": "Sharad: the mistri should say 'GoMax Tile Adhesive'; show him bringing a GoMax bag, or bags behind him",
+            "when": "20 Nov, 2:26 am"
+          },
+          {
+            "what": "v4: GoMax line + real GoMax bag in shots 5 and 6",
+            "when": "20 Nov, 2:40 am"
+          },
+          {
+            "what": "Script approved by Sharad (v4)",
+            "when": "20 Nov, 2:33 am"
+          },
+          {
+            "what": "v5 per Sharad: Tau mistri, 'Behenji' OK, plain Hindi; Higgsfield only for 4 speaking shots (about 147 credits, down from 190); Claude reuses 3 v1 clips and does text, real bag, end card, edit; soft tune about 3 credits only if needed; no Instagram music in the file. Needs your Approve script again.",
+            "when": "20 Nov"
+          },
+          {
+            "what": "Script approved by Sharad (v5)",
+            "when": "20 Nov, 2:37 am"
+          }
+        ],
+        "logline": "A little boy plays with a coin and discovers his family's new floor sounds hollow. His mother's worry, an experienced mistri's simple explanation, and the right way to fix it, all told by the characters themselves.",
+        "model": "Seedance 2.5 (omni_reference, a reference image for each person), native audio so characters speak their own lines. Straight at 720p, no draft step. Higgsfield is used ONLY for the 4 speaking shots; everything else is done by Claude.",
+        "questions": "None open. Your answers are in: Tau-type mistri, 'Behenji' OK, plain Hindi (not more Haryanvi).",
+        "script": "SPOKEN LINES (characters speak inside the shot, plain everyday Hindi, no narrator):\n\nShot 1  BOY (6, excited, half laughing):  \"Mummy, yeh tile toh khokhli bolti hai!\"\nShot 2  MOTHER (worried, soft):  \"Abhi chhe mahine pehle hi toh lagwayi thi...\"\nShot 3  TAU MISTRI (about 60, calm, kind):  \"Behenji, neeche masala poora nahi laga. Khaali jagah reh gayi... yahin se tile tootegi.\"\nShot 4  (no words) X-ray cutaway: REUSED from v1\nShot 5a TAU with the GoMax bag beside him:  \"GoMax Tile Adhesive. Kanghi karke lagao... poori pakad, koi khaali jagah nahi.\"\nShot 5b (no words) trowel combing close-up: REUSED from v1\nShot 6  (no words) mother taps, smiles: REUSED from v1, with on-screen 'Ab solid! ✅'\n\nWHO DOES WHAT\n  Higgsfield: only shots 1, 2, 3, 5a (the 4 speaking shots).\n  Claude: reuses the 3 v1 clips, cuts and colour-matches everything, places the REAL GoMax bag photo in shot 5a and the end card (no AI-made packaging), adds all on-screen text and the end card.\n\nON-SCREEN TEXT (added by Claude, big and readable, an extra layer on top of voice + reaction):\n  0-2s  'Mummy, yeh tile KHOKHLI bolti hai! 😮'  (HOOK = voice + reaction + text together)\n  5s    'Sirf 6 mahine purani tile...'\n  10s   'Neeche khaali jagah = tootegi tile'\n  20s   'GoMax Tile Adhesive + notch trowel = poori pakad'\n  25s   'Ab solid! ✅'\n  End   real GoMax bags · 'Aapki tile khokhli ya solid? 👇 Comment karo' · GoMax — The Adhesive Makers\n\nSOUND: the characters' own voices and natural sounds (coin knock, trowel scrape). A very soft background tune inside the video only if the cut needs it (about 3 credits). No Instagram song is put in the file; you add music in the app if you want.",
+        "shots": [
+          {
+            "angle": "Floor level, at his eye level",
+            "composition": "Face on the right third, coin in the foreground",
+            "effects": "None",
+            "emotion": "Curiosity, a little alarm",
+            "idea": "HOOK. The boy on his stomach drops a coin: hollow thuk. He taps again, looks up and shouts his line.",
+            "lens": "35mm, shallow focus",
+            "light": "Warm evening lamp light",
+            "model": "Seedance 2.5 · omni_reference (boy reference) · 720p · 5 s · native audio + speech",
+            "movement": "Static, then a tiny push as he looks up",
+            "prompt": "A 6-year-old North Indian boy in a t-shirt lies on his stomach on a shiny new beige vitrified floor at home in the evening, warm lamp light, playing with a five-rupee coin. The coin drops on the tile with a dull hollow knock. He taps it again, surprised, then looks up toward someone off-screen and shouts excitedly, half laughing, in Hindi: \"Mummy, yeh tile toh khokhli bolti hai!\" Natural child voice and lip sync, real expressions. Camera at floor level, 35mm, shallow depth of field, documentary realism, no text, no logos.",
+            "time": "0-5s",
+            "why": "A child's voice and face in the first second stops the scroll."
+          },
+          {
+            "angle": "Slightly high angle",
+            "composition": "Face on the right third",
+            "effects": "None",
+            "emotion": "Worry",
+            "idea": "The mother kneels, taps three tiles: tak, tak... thuk. Her face falls; she says her line quietly.",
+            "lens": "85mm",
+            "light": "Warm evening lamp light",
+            "model": "Seedance 2.5 · omni_reference (mother reference) · 720p · 5 s · native audio + speech",
+            "movement": "Slow push-in",
+            "prompt": "The woman from the reference image (mid-40s, maroon salwar suit, cream dupatta, glass bangles) kneels on a shiny new tiled floor at home in the evening and taps three tiles with a coin: two sound solid, the third sounds hollow. Her face falls into quiet worry and she says softly in plain Hindi: \"Abhi chhe mahine pehle hi toh lagwayi thi...\" Natural lip sync, soft real voice, no over-acting. Warm lamp light, slow push-in, 85mm, shallow depth of field, realistic, no text, no logos.",
+            "time": "5-10s",
+            "why": "Real worry about family savings."
+          },
+          {
+            "angle": "Eye level, both crouched",
+            "composition": "Tau foreground left, mother right",
+            "effects": "None",
+            "emotion": "Trust",
+            "idea": "Tau crouches beside her, taps with his knuckle, listens, explains and points down.",
+            "lens": "50mm",
+            "light": "Warm evening lamp light",
+            "model": "Seedance 2.5 · omni_reference (Tau + mother references) · 720p · 6 s · native audio + speech",
+            "movement": "Gentle handheld",
+            "prompt": "An experienced North Indian village elder mistri, about 60 ('Tau' type: white kurta, towel on his shoulder, grey moustache, kind weathered face), crouches next to the woman from the reference image on a new tiled floor at home in the evening. He taps the tile with his knuckle, listens, nods, points down and explains calmly in plain Hindi: \"Behenji, neeche masala poora nahi laga. Khaali jagah reh gayi... yahin se tile tootegi.\" She listens, worried. Natural lip sync, calm warm older voice. Warm lamp light, gentle handheld, 50mm, realistic, no text, no logos.",
+            "time": "10-16s",
+            "why": "A trusted elder explains the problem simply."
+          },
+          {
+            "emotion": "Understanding",
+            "idea": "X-ray cutaway under the tile.",
+            "model": "REUSED from v1 (no credits)",
+            "time": "16-20s"
+          },
+          {
+            "angle": "Low three-quarter, empty space on the left for the real bag",
+            "composition": "Clear floor space left third for the bag, Tau right",
+            "effects": "None",
+            "emotion": "Confidence (the solution)",
+            "idea": "Tau kneels by the floor, a GoMax bag beside him (Claude places the REAL bag photo in the edit), picks up the notched trowel and says his GoMax line to the mother.",
+            "lens": "50mm",
+            "light": "Warm evening lamp light",
+            "model": "Seedance 2.5 · omni_reference (Tau reference) · 720p · 5 s · native audio + speech",
+            "movement": "Static (so the real bag photo sits cleanly)",
+            "prompt": "The same Tau mistri from the reference image kneels on a floor being re-tiled at home in the evening, a bucket of grey tile adhesive in front of him and an empty clear patch of floor to his right side of frame. He holds up a notched trowel, looks at the woman off-screen and says calmly in plain Hindi: \"GoMax Tile Adhesive. Kanghi karke lagao... poori pakad, koi khaali jagah nahi.\" Natural lip sync, calm warm older voice. Warm lamp light, static camera, 50mm, realistic, no text, no logos, no bags or packaging in the frame.",
+            "time": "20-25s",
+            "why": "GoMax is named by the person we trust; the real bag (not an AI one) makes the brand stick."
+          },
+          {
+            "emotion": "Satisfaction",
+            "idea": "Trowel combing close-up.",
+            "model": "REUSED from v1 (no credits)",
+            "time": "25-28s"
+          },
+          {
+            "emotion": "Relief and joy",
+            "idea": "Mother taps the new floor and smiles; text 'Ab solid! ✅'.",
+            "model": "REUSED from v1 (no credits)",
+            "time": "28-31s"
+          }
+        ],
+        "situation": "A new house in Karnal, 6 months old. A festive evening (warm lamp light, so it matches the 3 clips we reuse from v1). The boy is playing on the floor, his mother nearby. The family spent their savings on this house.",
+        "status": "paused",
+        "story": "An evening in a new house. A 6-year-old boy is playing with a ₹5 coin on the shiny floor. The coin drops and makes a strange hollow 'thuk'. He taps again and shouts, half laughing: \"Mummy, yeh tile toh khokhli bolti hai!\"\n\nHis mother kneels and taps three tiles: tak, tak... thuk. Her face falls. \"Abhi chhe mahine pehle hi toh lagwayi thi...\"\n\nTau, the family's trusted old mistri, crouches down, taps with his knuckle, listens and explains calmly: \"Behenji, neeche masala poora nahi laga. Khaali jagah reh gayi... yahin se tile tootegi.\"\n\nThe X-ray cutaway shows the lumps of mortar and empty gaps under the tile.\n\nTau kneels with a GoMax bag beside him and the notched trowel in hand: \"GoMax Tile Adhesive. Kanghi karke lagao... poori pakad, koi khaali jagah nahi.\" The trowel combs the adhesive.\n\nLast shot: the mother taps the new floor and smiles. 'Ab solid! ✅'\n\nEnd card: real GoMax bag photos, 'Aapki tile khokhli ya solid? Comment karo', 'GoMax — The Adhesive Makers'.",
+        "title": "Khokhli Tile: 'Mummy, yeh tile khokhli bolti hai!' · v5 (Claude does more, Higgsfield less)",
+        "version": 5,
+        "videoNote": "PAUSED by Sharad (21 Nov): the Higgsfield video didn't come out properly. On hold.",
+        "virality": "The hook is a child's line, cute and alarming at once, so people stop scrolling. Every homeowner will tap their own floor after watching, comment 'khokhli' or 'solid', and send it to family. It works on mute because faces and actions tell the story, and with sound because the characters talk like real people."
+      },
+      {
+        "id": "raat-2-baje-tadak",
+        "audience": "Homeowners",
+        "changeAttachments": [],
+        "changeNote": "",
+        "clips": [
+          {
+            "label": "FINAL VOICES: best of v1 + v2 + v3, every line checked with speech-to-text. Listen with sound.",
+            "poster": "media/raat_final_voices.jpg",
+            "src": "media/raat_final_voices.mp4"
+          }
+        ],
+        "credits": "Higgsfield 720p with audio, about 7 credits a second: Take 1 bedroom 9 s ≈ 63 · Take 2 hallway 8 s ≈ 56 · Take 3 morning 7 s ≈ 49 · Take 4 bedroom 7 s ≈ 49 (1 s longer so Bunty's deadpan pause fits after the snore) = about 217 credits. Voice tests so far about 7 credits. I stop and ask before any retake.",
+        "date": "2026-11-26",
+        "duration": "about 35 sec · 9:16 · 4 scenes, joined smoothly",
+        "emotion": "Silence and suspense → jump-scare (TADAK) → nervous comedy (Dadi with a belan) → shock (lifted tiles) → relief and 'aha' (Tau) → confidence (the fix) → big laugh (Dadi's snore)",
+        "history": [
+          {
+            "what": "v1 written by Claude after Sharad picked the 'Raat ke 2 baje' idea",
+            "when": "20 Nov, 4:05 am"
+          },
+          {
+            "what": "v2 word-safe plan; about 210 credits",
+            "when": "20 Nov, 4:20 am"
+          },
+          {
+            "what": "Script approved by Sharad (v2)",
+            "when": "20 Nov, 4:24 am"
+          },
+          {
+            "what": "Take 3 beats set per Sharad",
+            "when": "20 Nov, 10:55 am"
+          },
+          {
+            "what": "Voice test v2 (too many pauses; audit showed v1 better)",
+            "when": "20 Nov, 11:00 am"
+          },
+          {
+            "what": "Tau's voice-over rewritten; final voice track compiled from v1 + v2 + v3",
+            "when": "20 Nov, 1:05 pm"
+          },
+          {
+            "what": "On hold per Sharad: voices to come from another source, Higgsfield only for video",
+            "when": "20 Nov, 4:05 pm"
+          }
+        ],
+        "logline": "At 2 am a loud TADAK wakes a family. Dadi is sure it's a bhoot. By torchlight they find the hallway tiles lifted into a ridge. Next morning Tau explains: no bhoot, the tiles had no room to breathe. The fix: flexible adhesive and a gap between tiles. Next night at 2 am... the only scary sound left is Dadi's snore.",
+        "model": "Seedance 2.5 (omni_reference: a set image for each room + a reference image for each person; start_image chaining where the room is the same), native audio so characters speak their own lines. Straight at 720p. Higgsfield only for the 4 acted takes; the explainer graphic, real GoMax bag, text, transitions and end card are done by Claude for free.",
+        "questions": "Before I spend credits, please answer and re-approve: (A) Exact Higgsfield quote is 210 credits for the 4 takes (63+56+49+42), over the 200-credit limit. OK to spend 210? (B) Did the voice test sound right to you (every line)? I make Take 4 first only after you OK the voices. (C) The 3 earlier questions: 1) new family + the same Tau OK? 2) Which bag for Tau's fix: Pure Flex P100 or Pure Set IS100? 3) Post on 26 Nov OK?",
+        "script": "WORD-SAFE PLAN (v2, after Sharad's concern about words like 'lachila' and 'tadak')\n1. VOICE FIRST: every line is generated as audio first (about 0.5 credit each), checked syllable by syllable, and sent to Sharad to hear. No video until he approves the voices.\n2. Risky words never need lip-sync:\n   • TADAK the sound = Claude's sound effect, not a spoken word.\n   • Tau's explanation and the fix are a VOICE-OVER in Tau's own voice (cloned from the Khokhli clip) over the tile close-up and the graphic, so no mouth is on screen and every word is ours.\n   • 'Lachila' is replaced by the everyday word 'flexible'.\n3. Lines that ARE lip-synced are short and simple (bhoot, Dadi, He Ram, kaun hai, amma ji). Bunty's one-word 'tadak!' is kept only if the voice test is clean; otherwise he just copies the sound with his hands and giggles.\n4. If any word still comes out wrong in a take, it's replaced in the edit with the approved audio (as done for masala and bolti), never a new video.\n\nSPOKEN LINES\nTake 1 · Bedroom, 2 am (9 s, lip-sync)\n  DADI: \"हे राम... कौन है?\"  (He Ram... kaun hai?)\n  BUNTY (whisper): \"दादी... भूत!\"  (Dadi... bhoot!)\nTake 2 · Hallway, torchlight (8 s, lip-sync)\n  DADI: \"भूत ने टाइल उठा दी!\"  (Bhoot ne tile utha di!)\nTake 3 · Same hallway, morning (7 s, lip-sync)\n  TAU (laughing softly): \"भूत-वूत कुछ नहीं, अम्मा जी।\"  (Bhoot-woot kuch nahi, amma ji.)\n  BUNTY (copying, giggling): \"तड़क!\"  (only if the voice test is clean)\nVoice-over (Tau's own voice, over the tile close-up + Claude's graphic, no lip-sync):\n  (v3, rewritten per Sharad to be more explanatory) \"देखो अम्मा जी, दिन की धूप में टाइल थोड़ी फैलती है, रात की ठंड में सिकुड़ती है। टाइलें सख़्त सीमेंट पर, बिना जगह छोड़े, एकदम सटा के लगा दीं, तो फैलने की जगह ही नहीं मिली। एक-दूसरे को धक्का दिया, और रात को... तड़क! इलाज सीधा है। Flexible adhesive लगाओ, जो टाइल के साथ थोड़ा हिल-डुल जाता है, और हर टाइल के बीच थोड़ी जगह छोड़ो। फिर ना टाइल उठेगी, ना कोई भूत आएगा।\"\nTake 4 · Bedroom, next night (6 s, lip-sync)\n  (silence, clock, Dadi's huge snore)\n  BUNTY (deadpan): \"अब भूत नहीं... दादी है।\"  (Ab bhoot nahi... Dadi hai.)\n\nCONTINUITY PLAN\n  • One house: bedroom and hallway set images made first (same tiles, doors, walls); every take uses its room's set image + each person's reference (Bunty, Dadi, Papa, the same Tau as Khokhli).\n  • Same night wardrobe throughout; Take 4 starts from a frame of Take 1.\n  • Storyboard stills of every take and transition shown here before any video.\nTRANSITIONS\n  1→2 follow Papa's torch beam into the hallway · 2→3 torchlight on the lifted tiles melts into morning sun, rooster crow first · 3→voice-over: push into the lifted tile, graphic opens from it, out to Tau with the real bag · → 4: morning fades to night-blue, 'Agli raat, 2 baje' · 4→end card: gentle slide.\n\nON-SCREEN TEXT (clean, premium)\n  0-2s black, '2:00 AM', TADAK! → 'Raat ke 2 baje... TADAK! 😱' · captions for every line · graphic labels · end: 'Raat ko aapke ghar mein bhi TADAK hua hai? 👇' · GoMax — The Adhesive Makers\nSOUND: TADAK cracks, clock, fan, crickets, rooster, snore by Claude. No music.\nPRODUCT: real GoMax flexible adhesive bag (Pure Flex P100 or Pure Set IS100, C2TES1), composited by Claude; claim = flexible / deformable as on the bag.",
+        "shots": [
+          {
+            "angle": "Low angle from the foot of Bunty's bed, both beds in frame",
+            "composition": "Bunty centre, Dadi right, Papa left in shadow; the door at the back where the beam goes",
+            "effects": "Camera shake on TADAK (one frame), torch flare",
+            "emotion": "Silence → jump-scare → fear",
+            "idea": "Take 1 (one continuous take). Dark bedroom, blue moonlight, fan turning, clock showing 2:00. Silence, then a loud crack. Bunty jolts up; Dadi sits up clutching her mala and says her line; Bunty whispers 'bhoot'; Papa in the next bed fumbles and switches on a torch, the beam swings toward the door.",
+            "lens": "28mm, deep focus so all three are readable",
+            "light": "Low-key blue moonlight from the window, then a hard white torch beam",
+            "model": "Seedance 2.5 · omni_reference (bedroom storyboard frame + Bunty + Dadi + Papa) + approved audio as audio reference · 720p · 9 s",
+            "movement": "Static, then a tiny jolt (camera shake) on TADAK, slow push toward Bunty's face",
+            "prompt": "Night, 2 am, inside a simple North Indian bedroom (exactly the room in the set reference image), lit only by cold blue moonlight from a barred window. A ceiling fan turns slowly; a wall clock shows 2:00. An 8-year-old boy (reference: Bunty, striped pyjama) sleeps in one bed, his grandmother (reference: Dadi, about 70, white suit, shawl, tulsi mala) in the bed beside him, the father (reference: Papa, about 40, white kurta-pyjama) in a bed on the left. Total silence, then a sudden very loud sharp cracking sound from outside the door. The boy jolts up, eyes wide. The grandmother sits up clutching her mala and says, frightened, in Hindi: \"हे राम... कौन है?\" The boy whispers, scared: \"दादी... भूत!\" The father fumbles and switches on a torch; the beam swings toward the door. Lip sync to the reference audio, real fear, a little comic. Low angle from the foot of the bed, static then slow push-in, 28mm, low-key moonlight, realistic, no text, no logos, no music.",
+            "time": "0-9s",
+            "why": "Dead silence then a sudden bang is the strongest scroll-stopper; the three faces sell the scare."
+          },
+          {
+            "angle": "Low, at floor level, looking up the hallway toward them",
+            "composition": "The lifted tile ridge in the foreground, the family in the beam behind it",
+            "effects": "Torch flare, dust in the beam",
+            "emotion": "Nervous comedy → shock",
+            "idea": "Take 2. The dark hallway. Papa leads with the torch, Bunty clutching his kurta, Dadi behind with a belan raised. Another TADAK: the beam drops to the floor, a row of tiles lifted into a ridge with a crack. All three jump back. Dadi says her line.",
+            "lens": "24mm",
+            "light": "Only the torch: hard beam, deep shadows, faces lit from below",
+            "model": "Seedance 2.5 · omni_reference (hallway storyboard frame + Bunty + Dadi + Papa) + approved audio as audio reference · 720p · 8 s",
+            "movement": "Slow backward dolly as they creep forward; the beam whips down to the tiles on the second TADAK",
+            "prompt": "Night, a dark hallway of a new North Indian house (exactly the hallway in the set reference image, beige vitrified floor tiles), lit only by a hand torch. The father (reference: Papa) creeps forward holding the torch, the boy (reference: Bunty) clutching his kurta, the grandmother (reference: Dadi) behind them holding a wooden rolling pin raised like a weapon. Another loud sharp crack. The torch beam drops to the floor: a row of floor tiles has lifted up into a tent-shaped ridge with a crack along it. All three jump back. The grandmother says, shocked, in Hindi: \"भूत ने टाइल उठा दी!\" Lip sync to the reference audio, real fear with a comic edge, no over-acting. Floor-level camera in front of the ridge, slow backward dolly, 24mm, hard torchlight, dust in the beam, realistic, no text, no logos, no music.",
+            "time": "9-17s",
+            "why": "Belan-wielding Dadi is the laugh; the ridge of tiles in the beam is the 'what is that?!' reveal."
+          },
+          {
+            "angle": "Eye level with Tau, family in a half circle",
+            "composition": "Tau left with the ridge in front, Dadi and Bunty right, clear floor space right of Tau for the real bag",
+            "effects": "Claude adds the tak-tak knock and a small TADAK echo in the edit",
+            "emotion": "Relief → 'aha' → laugh",
+            "idea": "Take 3 (7 s), beat by beat (Sharad, 20 Nov): 0-2.3 s Tau laughs softly and says 'Bhoot-woot kuch nahi, amma ji' → a short pause → 2.5-3.3 s he raps the lifted tile twice with his knuckle (tak-tak) → 3.3-3.8 s a small TADAK echo (Claude's sound) → 3.8-4.6 s Bunty copies it, giggling, 'TADAK!' with a popping gesture of his hands → 4.6-7 s Dadi and Tau laugh, Tau looks down at the tile and the camera pushes in toward it (into the graphic and Tau's voice-over).",
+            "lens": "35mm",
+            "light": "Warm morning sun through the door, soft and hopeful",
+            "model": "Seedance 2.5 · omni_reference (morning storyboard frame + Tau + Dadi + Bunty) + approved audio (Tau line, Bunty's tadak) as audio reference · 720p · 7 s",
+            "movement": "Gentle handheld, slow push-in toward the lifted tile at the end",
+            "prompt": "Morning, the same hallway as the set reference image, in warm sunlight through the door. A row of floor tiles is still lifted into a ridge with a crack. The old mistri (reference: Tau, about 60, white kurta, red checked towel on shoulder, grey moustache) crouches beside it; the grandmother (reference: Dadi) and the boy (reference: Bunty) stand close. Beat by beat: Tau laughs softly and says calmly in Hindi: \"भूत-वूत कुछ नहीं, अम्मा जी।\" He pauses, then raps the lifted tile twice with his knuckle. A moment later the boy copies the cracking sound with a giggle, saying \"तड़क!\" and making a popping gesture with both hands. The grandmother and Tau laugh; Tau looks down at the lifted tile as the camera slowly pushes in toward it. Lip sync to the reference audio, warm and natural, no over-acting. Eye level, gentle handheld, 35mm, soft morning light, realistic, no text, no logos, no bags or packaging, no music.",
+            "time": "17-24s",
+            "why": "Fear turns into a laugh in one beat: Tau's calm line, the knock, the echo, and Bunty's cheeky copy."
+          },
+          {
+            "angle": "Close on Bunty in bed, Dadi soft in the background",
+            "composition": "Bunty's face right third, Dadi asleep left background",
+            "effects": "None",
+            "emotion": "Suspense → big laugh",
+            "idea": "Take 4. Next night, same bedroom (start_image = the bedroom storyboard frame). Bunty lies awake, listening; silence, clock ticks; then a huge snore from Dadi. Bunty turns to camera, deadpan, and says his line.",
+            "lens": "50mm",
+            "light": "The same blue moonlight as Take 1",
+            "model": "Seedance 2.5 · omni_reference + start_image (Take 4 storyboard frame + Bunty + Dadi) + approved audio as audio reference · 720p · 6 s",
+            "movement": "Static, a slow push-in during the silence",
+            "prompt": "Night, the same bedroom and the same blue moonlight as the start image. The boy (reference: Bunty) lies awake in bed, eyes open, listening nervously. Silence, only the clock ticking. Then the grandmother (reference: Dadi) in the bed beside him lets out a huge loud snore. The boy turns his head to the camera with a deadpan face and says in Hindi: \"अब भूत नहीं... दादी है।\" Lip sync to the reference audio, comic timing. Static then slow push-in, 50mm, moonlight, realistic, no text, no logos, no music.",
+            "time": "24-30s",
+            "why": "Callback to the opening scare, flipped into the laugh people rewatch and send."
+          }
+        ],
+        "situation": "A new pakka house in Karnal, winter. Hot sunny days, cold nights. The hallway tiles were laid tight, without gaps, on a rigid cement bed. It's 2 am, the family is asleep: Bunty (8) shares the room with Dadi (about 70, sharp Haryanvi lady with a mala); Papa (about 40) sleeps nearby.",
+        "status": "archived",
+        "story": "2:00 AM. A dark bedroom in blue moonlight. The ceiling fan turns, the wall clock ticks. Silence. Then a loud TADAK! like a gunshot. Bunty shoots up in bed, eyes wide. Dadi sits up, clutching her mala: \"हे राम... कौन है?\" Bunty whispers: \"दादी... भूत!\" Papa wakes and switches on a torch.\n\nThe torch beam swings to the door, and we follow it into the dark hallway. Papa leads, Bunty clutches his kurta, Dadi follows with a belan raised like a weapon. TADAK! again. The beam drops to the floor: a row of tiles has lifted into a ridge, cracked down the middle. All three jump. Dadi: \"भूत ने टाइल उठा दी!\"\n\nOn the lifted tiles, torchlight melts into morning sunlight, a rooster crows. Next morning, same spot: Tau crouches by the ridge, the family around him. He laughs softly: \"भूत-वूत कुछ नहीं, अम्मा जी।\" He taps the tile: \"दिन में गर्मी, रात में ठंड। टाइल फैलती है, सिकुड़ती है। जकड़ के लगाई, बीच में जगह नहीं छोड़ी... तो रात को तड़क!\" Bunty copies him, giggling: \"तड़क!\"\n\nA short clean graphic (Claude): tiles packed tight on rigid cement swell and pop up; then tiles on a flexible adhesive layer with a small gap move and stay flat.\n\nTau, with the real GoMax flexible adhesive bag beside him: \"लचीला एडहेसिव लगाओ, और हर टाइल के बीच थोड़ी जगह। फिर कोई भूत नहीं आएगा।\"\n\nNext night, 2:00 AM, same bedroom. Bunty lies awake, listening... silence... the clock ticks... then a huge KHARRR: Dadi snoring. Bunty, deadpan to camera: \"अब भूत नहीं... दादी है।\"\n\nEnd card: real GoMax flexible adhesive bag · 'Raat ko aapke ghar mein bhi TADAK hua hai? 👇' · GoMax — The Adhesive Makers.",
+        "title": "Raat ke 2 baje... TADAK! (horror-comedy) · v2 (word-safe)",
+        "version": 2,
+        "videoNote": "ARCHIVED (Dadi reel). Dropped by Sharad on 20 Nov: nobody liked it. Never make it.",
+        "virality": "The first second is a black screen, a 2:00 clock and a loud TADAK: a sound that stops every scroll. Horror-comedy with a Haryanvi Dadi is a format people share with family. Many North Indian homes have heard tiles crack or seen them pop up, so they tag family ('hamare ghar mein bhi hua tha!'). The snore ending is the laugh people rewatch and send. Tau is the same trusted mistri as in the Khokhli reel, so he becomes a recurring character (series value). Different topic from Khokhli: this is about tile movement and gaps, not empty masala."
+      }
+    ],
+    "aiApprovals": [
+      {
+        "id": "khokhli-sikka-test",
+        "at": "2026-11-19T21:07:18.225Z",
+        "by": "u_nFQEWDNETALKSL8SiQOUhQ",
+        "decision": "yes",
+        "version": 5
+      },
+      {
+        "id": "raat-2-baje-tadak",
+        "at": "2026-11-19T22:54:49.918Z",
+        "by": "u_nFQEWDNETALKSL8SiQOUhQ",
+        "decision": "yes",
+        "version": 2
+      }
+    ],
+    "growth": [
+      {
+        "id": "masla",
+        "ideas": [
+          {
+            "angle": "Real coin knock, khokhli vs solid",
+            "diff": "Easy",
+            "idea": "Dhab Dhab sikka test",
+            "n": 1,
+            "proof": "MYK pays for sound in stores; short Hindi wins for us"
+          },
+          {
+            "angle": "Mistri → Thekedaar → Architect → Ghar wale, 'tum kaunse ho?'",
+            "diff": "Easy",
+            "idea": "Pankha Ghooma (fan trend)",
+            "n": 2,
+            "proof": "Fan transition is trending"
+          },
+          {
+            "angle": "Comb, press, twist, lift check",
+            "diff": "Easy",
+            "idea": "Sahi tarika: trowel ASMR",
+            "n": 3,
+            "proof": "Satisfying installs get millions"
+          },
+          {
+            "angle": "3 knocks, guess khokhli or solid",
+            "diff": "Easy",
+            "idea": "Tile ki awaaz pehchano",
+            "n": 4,
+            "proof": "Games get comments"
+          },
+          {
+            "angle": "2 revealed, 3rd in comments",
+            "diff": "Done",
+            "idea": "Galti Pakdo Ep 1",
+            "n": 5,
+            "proof": "Ready"
+          },
+          {
+            "angle": "Debate, both sides funny",
+            "diff": "Medium",
+            "idea": "Mistri vs Engineer",
+            "n": 6,
+            "proof": "Blue-collar creator boom"
+          },
+          {
+            "angle": "Real numbers only",
+            "diff": "Medium",
+            "idea": "Lab Test: weight on a wall tile",
+            "n": 7,
+            "proof": "Proof of work"
+          },
+          {
+            "angle": "Code flash, answer in comments",
+            "diff": "Easy",
+            "idea": "Bag Code 10-second quiz",
+            "n": 8,
+            "proof": "Save-worthy"
+          },
+          {
+            "angle": "A real mason's day",
+            "diff": "Medium",
+            "idea": "Asli Hero mistri collab",
+            "n": 9,
+            "proof": "Collabs reach both audiences"
+          },
+          {
+            "angle": "Khokhli joke",
+            "diff": "Done",
+            "idea": "Expectation vs Reality meme",
+            "n": 10,
+            "proof": "Ready"
+          }
+        ],
+        "scripts": [
+          {
+            "cta": "Comment khokhli or solid, send it to your mistri",
+            "hooks": [
+              "Is tile mein kuch chhupa hai. Suno.",
+              "Ek sikka bata dega tile andar se khokhli hai ya nahi.",
+              "Nayi tile, phir bhi ukhad gayi? Ye awaaz suno."
+            ],
+            "lines": [
+              [
+                "0–2 s",
+                "(dhab dhab) Ye awaaz suni?",
+                "DHAB DHAB"
+              ],
+              [
+                "2–5 s",
+                "Matlab tile ke peeche khaali jagah. Khokhli.",
+                "= KHOKHLI"
+              ],
+              [
+                "5–9 s",
+                "(tak tak) Aur ye? Poori pakdi hui.",
+                "TAK TAK = SOLID"
+              ],
+              [
+                "9–14 s",
+                "Cement ka masala sookh ke sikudta hai, peeche gap chhodta hai.",
+                "WAJAH: SIKUDTA MASALA"
+              ],
+              [
+                "14–18 s",
+                "Tile adhesive, notch trowel se kanghi karke.",
+                "SAHI: ADHESIVE + KANGHI"
+              ],
+              [
+                "18–21 s",
+                "Dhab dhab = dhokha. Apni tile bajao.",
+                "KHOKHLI YA SOLID?"
+              ]
+            ],
+            "title": "Dhab Dhab = Dhokha"
+          },
+          {
+            "cta": "Tum kaunse ho? Comment 1, 2, 3 ya 4",
+            "hooks": [
+              "Pankha ghooma… aur mistri badal gaya.",
+              "Har role ki ek hi demand: tile na hile.",
+              "Thekedaar bole jaldi, architect bole perfect, ghar wale bole tikau."
+            ],
+            "lines": [
+              [
+                "Look 1",
+                "Mistri (banyan, trowel)",
+                "Koi bhi chalega?"
+              ],
+              [
+                "Look 2",
+                "Thekedaar (kurta, tape)",
+                "Jaldi khatam karo"
+              ],
+              [
+                "Look 3",
+                "Architect (shirt, plan)",
+                "Ekdum level chahiye"
+              ],
+              [
+                "Look 4",
+                "Ghar wale, glossy floor",
+                "Tile kabhi na hile"
+              ],
+              [
+                "End",
+                "Real GoMax bag photo",
+                "Sab ki ek hi demand: sahi adhesive"
+              ]
+            ],
+            "title": "Pankha Ghooma"
+          },
+          {
+            "cta": "Save it, send it to your mistri",
+            "hooks": [
+              "Tile aise lagti hai. Awaaz suno.",
+              "Tile lagane ka sahi tarika. Baaki sab jugaad.",
+              "Tile ke kone uthe hue? Ye 4 step chhoot gaye."
+            ],
+            "lines": [
+              [
+                "1",
+                "Pehle deewar saaf.",
+                "1 SAAF"
+              ],
+              [
+                "2",
+                "Adhesive, notch trowel se, ek direction mein kanghi.",
+                "2 KANGHI"
+              ],
+              [
+                "3",
+                "Tile dabao, halka sa ghumao.",
+                "3 DABAO + GHUMAO"
+              ],
+              [
+                "4",
+                "Uthao aur dekho: poori pakad.",
+                "4 CHECK"
+              ],
+              [
+                "End",
+                "Save karo, mistri ko bhejo.",
+                "GoMax — The Adhesive Makers"
+              ]
+            ],
+            "title": "Sahi Tarika (trowel ASMR)"
+          }
+        ],
+        "steps": [
+          {
+            "agent": "Viral Scout",
+            "id": "M",
+            "items": [
+              "Niche: tile adhesive and grout know-how for mistris, contractors and dealers, in Hinglish, from the people who make it",
+              "Pillars: proof you can hear (khokhli, Galti Pakdo, Lab Test) · bag code charts · mistri pride + humour · dealer business",
+              "What wins for us: short emotional Hindi (Chhath: 13 shares, ~15% of reach) · reels reach 2–3x carousels · real people (8 Nov team reel, 715 views)",
+              "Weak spot: no human in second 1, so 85% skip · 0 saves ever · English corporate posts get 0 sends"
+            ],
+            "k": "M",
+            "name": "Map profile",
+            "summary": "Who we are, 4 pillars, our weak spot"
+          },
+          {
+            "agent": "Viral Scout",
+            "id": "A1",
+            "items": [
+              "Gap nobody fills: real failure sounds + mistri humour + the 'why', in Hinglish. Brands make ads; creators make satisfying videos without the why."
+            ],
+            "k": "A",
+            "name": "Analyse competitors",
+            "summary": "What wins for others, and the gap",
+            "table": [
+              [
+                "Who",
+                "What wins",
+                "Format",
+                "Hook"
+              ],
+              [
+                "Roff (Pidilite)",
+                "Funny brand films",
+                "TV ad",
+                "Absurd situation"
+              ],
+              [
+                "MYK Laticrete",
+                "Tile-cracking sound",
+                "In-store",
+                "Sound"
+              ],
+              [
+                "Indian blue-collar creators",
+                "Real work, 100K+ views a reel",
+                "POV",
+                "Watch this"
+              ],
+              [
+                "Global tile creators",
+                "Satisfying installs, millions of views",
+                "Close-up ASMR",
+                "Visual"
+              ],
+              [
+                "Fan-transition trend",
+                "Look changes on each fan pass",
+                "Overhead",
+                "Surprise"
+              ]
+            ]
+          },
+          {
+            "agent": "Weekly planner",
+            "id": "S",
+            "k": "S",
+            "name": "Spot winning ideas",
+            "summary": "10 ideas, ranked demand × ease"
+          },
+          {
+            "agent": "Main agent + Reviewer",
+            "id": "L",
+            "k": "L",
+            "name": "Launch scripts",
+            "summary": "Top 3 ideas, 3 hooks each, full scripts"
+          },
+          {
+            "agent": "Post tracker",
+            "id": "A2",
+            "items": [
+              "Trial Reels show a reel to non-followers first. Needs a minimum follower count (about 1,000 in our check). We're at 866: target 1,000 this week.",
+              "Until then: post the strongest hook, test hook B in a story poll, compare 3-second hold, sends and follows across reels.",
+              "After unlock: 3 hook versions as Trial Reels, winner after 24–72 h by 3 s hold → sends → follows, then shared to followers.",
+              "Double followers (866 → 1,732): a real-people reel every day, trends within 48 h, comment-keyword DM, one mason collab a week, Trial Reels at 1K. No guarantees."
+            ],
+            "k": "A",
+            "name": "A/B test",
+            "summary": "3 hooks per reel; Trial Reels from ~1,000 followers"
+          }
+        ],
+        "updated": "23 Nov"
+      }
+    ],
+    "agents": [
+      {
+        "id": "main",
+        "icon": "🎨",
+        "job": "Makes the day's posts, fixes your change requests, runs the checks, puts them in Today.",
+        "lastNote": "No changes to fix. Today's reel (Dhab Dhab = Dhokha) waits for the team's coin-tap clip (due 2 pm); nothing in Drive yet. Tomorrow: Gurpurab static v3 (9 am) and Galti Pakdo v3 (7:30 pm) are ready but not approved. Was Sun's dealer carousel posted? No link yet. Instagram still not connected in Windsor, so no Instagram numbers. FB Page 547, flat.",
+        "lastRun": "23 Nov, 8:45 am",
+        "masla": "L",
+        "name": "Main agent",
+        "order": 1,
+        "schedule": "Daily · 8:41 am"
+      },
+      {
+        "id": "planner",
+        "icon": "🗓",
+        "job": "Ranks ideas by demand × ease and plans next week with only the best.",
+        "lastNote": "Week 23–29 Nov planned (doc claude/plan-week-2026-11-23.md, reviewer-checked). Top 3 new: Dhab Dhab sikka reel (Mon, needs team clip), Test Match Wali Tile reel (Fri 9:30 am), Asli Hero mistri collab (Sat, needs a mason). Instagram still disconnected in Windsor: followers last known 866 vs 20K by 19 Dec. Chhath image had the best sends (15% of reach); Reel 1 best reach but 86% skip.",
+        "lastRun": "22 Nov, evening",
+        "masla": "S",
+        "name": "Weekly planner",
+        "order": 5,
+        "schedule": "Sundays · 6:47 pm"
+      },
+      {
+        "id": "reviewer",
+        "icon": "🛡",
+        "job": "Checks every claim, product code and number against the brand guide.",
+        "masla": "L",
+        "name": "Reviewer",
+        "order": 6,
+        "schedule": "Before anything reaches you"
+      },
+      {
+        "id": "scout",
+        "icon": "🔭",
+        "job": "Maps our profile and competitors, finds what went viral this week and why.",
+        "lastRun": "21 Nov, 11:23 am",
+        "masla": "M + A",
+        "name": "Viral Scout",
+        "order": 4,
+        "schedule": "Saturdays · 11:23 am"
+      },
+      {
+        "id": "tracker",
+        "icon": "📈",
+        "job": "Pulls views, skips, saves, shares and comments; compares hooks; tells you what worked.",
+        "lastNote": "Instagram still not connected in Windsor; Facebook only. Old team posts got 1 share each. No A/B result yet.",
+        "lastRun": "23 Nov, 1:13 pm",
+        "masla": "A/B",
+        "name": "Post tracker",
+        "order": 3,
+        "schedule": "Daily · 1:13 pm + 10:13 pm"
+      },
+      {
+        "id": "watcher",
+        "icon": "👀",
+        "job": "Acts on anything you change here: approvals, change requests, new ideas, to-dos.",
+        "lastRun": "23 Nov, 12:07 pm",
+        "masla": "L",
+        "name": "Control Room watcher",
+        "order": 2,
+        "schedule": "Every hour"
+      }
+    ],
+    "meta": [
+      {
+        "id": "agent",
+        "lastCheck": "23 Nov, 5:08 pm IST",
+        "lastNote": "No change requests, approvals or new ideas. c5 still waits for the team's coin-tap clip (m1, was due 2 pm).",
+        "since": "2026-11-21T15:37:34Z",
+        "working": []
+      },
+      {
+        "id": "goal",
+        "deadlineLabel": "19 Dec",
+        "followers": 866,
+        "target": 20000,
+        "updated": "23 Nov, 1:13 pm (Instagram not connected; last known 866)"
+      }
+    ]
+  }
+}
