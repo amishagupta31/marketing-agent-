@@ -72,3 +72,6 @@ grant select, insert, update, delete on public.docs to authenticated;
 grant select on public.members to authenticated;
 grant execute on function public.is_member(), public.is_owner(), public.can_write(text,text), public.doc_merge(text,text,jsonb) to authenticated;
 revoke execute on function public.doc_merge(text,text,jsonb) from anon;
+
+grant all on public.docs, public.members to service_role;
+grant execute on function public.doc_merge(text,text,jsonb) to service_role;
