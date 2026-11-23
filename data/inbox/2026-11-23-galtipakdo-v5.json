@@ -1,0 +1,7 @@
+[
+  {"op":"merge","collection":"posts","id":"2026-11-24-reel-galtipakdo","data":{
+    "version":5,"status":"ready",
+    "media":{"src":"media/galtipakdo_v5.mp4","type":"video","poster":"media/galtipakdo_v5_poster.jpg","download":["media/full/galtipakdo_v5.mp4"]}
+  }},
+  {"op":"history","collection":"posts","id":"2026-11-24-reel-galtipakdo","what":"v5: 'Galti Pakdo · har Monday' removed from the end card. Nothing else changed. Needs your Approve.","by":"Claude (claude.ai chat)"}
+]
