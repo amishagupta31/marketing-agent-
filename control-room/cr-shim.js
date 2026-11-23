@@ -95,7 +95,7 @@
     channel = sb.channel("docs-live").on("postgres_changes", { event: "*", schema: "public", table: "docs" }, p => {
       const r = p.eventType === "DELETE" ? p.old : p.new; if (!r || !r.collection) return;
       const m = cache[r.collection]; if (!m) return;
-      if (p.eventType === "DELETE") m.delete(r.id); else m.set(r.id, r.data || {});
+      if (p.eventType === "DELETE") m.delete(r.id); else m.set(r.id, fresh(r.data || {}));
       notify(r.collection);
     }).subscribe();
   }
@@ -103,9 +103,11 @@
     if (cache[c]) return;
     const { data, error } = await sb.from("docs").select("id,data").eq("collection", c).limit(5000);
     if (error) throw error;
-    cache[c] = new Map(data.map(r => [r.id, r.data || {}]));
+    cache[c] = new Map(data.map(r => [r.id, fresh(r.data || {})]));
   }
   const clean = o => JSON.parse(JSON.stringify(o)); // Dates -> ISO strings
+  // Serve media via /m/ (same files as /media/) so browsers that remembered old "missing" answers fetch fresh.
+  const fresh = v => typeof v === "string" ? v.replace(/^media\//, "m/") : Array.isArray(v) ? v.map(fresh) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, fresh(x)])) : v;
   function docRef(path) {
     const [c, ...rest] = path.split("/"); const id = rest.join("/");
     return {
@@ -114,13 +116,13 @@
       async set(obj) {
         const { error } = await sb.from("docs").upsert({ collection: c, id, data: clean(obj), updated_at: new Date().toISOString() });
         if (error) throw denied(error);
-        if (cache[c]) { cache[c].set(id, clean(obj)); notify(c); }
+        if (cache[c]) { cache[c].set(id, fresh(clean(obj))); notify(c); }
       },
       async update(patch) {
         const { data, error } = await sb.rpc("doc_merge", { c, i: id, patch: clean(patch) });
         if (error) throw denied(error);
         if (!data) throw err("invalid_argument", "not allowed or not found");
-        if (cache[c] && cache[c].has(id)) { cache[c].set(id, { ...cache[c].get(id), ...clean(patch) }); notify(c); }
+        if (cache[c] && cache[c].has(id)) { cache[c].set(id, { ...cache[c].get(id), ...fresh(clean(patch)) }); notify(c); }
       },
       async delete() {
         const { error } = await sb.from("docs").delete().eq("collection", c).eq("id", id);

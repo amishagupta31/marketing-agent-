@@ -2,6 +2,10 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "source": "/m/:path*",
+      "destination": "/media/:path*"
+    },
+    {
       "source": "/_blob/:path*",
       "destination": "https://dmpyizhgwuogusqoftxr.supabase.co/storage/v1/object/public/attachments/:path*"
     }
