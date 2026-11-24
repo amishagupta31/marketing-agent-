@@ -91,6 +91,9 @@ Don't restrict the formats: funny and non-funny, small clips, random stories tha
   - Get it right in one go.
 - Higgsfield is **paused** by Sharad until he says go. Google Flow (50 free credits a day, signed in on Sharad's Mac in the Claude desktop browser) is the free option.
 
+## Replies from the Control Room
+- **Slow chat replies (24 Nov):** Sharad's messages sat on "Claude is on it…" for over an hour: ⚡ Instant was never switched on (no GitHub dispatch token) and GitHub ran the 2-hourly watcher late. **Rule: whenever a Claude session is open on the Mac, check `cr.py pending` at the start and after every task and answer it directly; keep reminding until ⚡ Instant is set up (`bash scripts/setup-instant.sh`).**
+
 ## Posting and tracking (from 20 Nov, first story and reel day)
 - Nothing is posted without Sharad's approval of that exact version, song included.
 - After anything goes live, track it. **Stories disappear from Instagram's numbers after 24 hours,** so story numbers must be pulled the same day.
