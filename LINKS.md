@@ -3,8 +3,8 @@
 ## GoMax
 | What | Link |
 |---|---|
-| Control Room (new design) | https://gomax-control-room.vercel.app/new |
-| Control Room (old design, backup) | https://gomax-control-room.vercel.app |
+| Control Room | https://gomax-control-room.vercel.app (also /new) |
+| Control Room (old design, backup) | https://gomax-control-room.vercel.app/old |
 | Instagram | https://www.instagram.com/_gomax_industries/ |
 | Repo (rules, plans, agents, code) | https://github.com/Sanidhiaitest/gomax_marketing_agent |
 | Agent runs (GitHub Actions) | https://github.com/Sanidhiaitest/gomax_marketing_agent/actions |

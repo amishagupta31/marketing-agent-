@@ -10,7 +10,7 @@ This repo is the **single source of truth**. Every Claude (VS Code on any model,
   - If `SUPABASE_SECRET_KEY` is available (Mac `.env.local`, GitHub agents): `python3 scripts/cr.py ...` (see `--help`).
   - **Otherwise (claude.ai chat, other Claude accounts, any cloud session):** write a JSON file to `data/inbox/<date>-<short-name>.json` and push to `main`. GitHub applies it within a minute. Format is in `scripts/apply_inbox.py`. Example:
     `[{"op":"merge","collection":"posts","id":"2026-11-24-reel-pankha","data":{"version":5,"status":"ready","media":{"src":"media/pankha_v5.mp4","type":"video","poster":"media/pankha_v5_poster.jpg","download":["media/full/pankha_v5.mp4"]}}},{"op":"history","collection":"posts","id":"2026-11-24-reel-pankha","what":"v5: <what changed>. Needs your Approve.","by":"Claude"}]`
-- **New design (24 Nov):** https://gomax-control-room.vercel.app/new (`control-room/new.html`): Inbox · Calendar · Content · Ideas · Insights + Settings. Same data. It replaces `index.html` once Sharad/Sanidhi OK it; the old page stays at `/` until then. Field shapes the page reads are in `agents/_common.md`.
+- **New design (24 Nov):** https://gomax-control-room.vercel.app/new (`control-room/new.html`): Inbox · Calendar · Content · Ideas · Insights + Settings. Same data. Since 24 Nov it IS `index.html` (main page); `new.html` is kept in sync; the old design is `old.html` at /old. Edit index.html and copy it to new.html. Field shapes the page reads are in `agents/_common.md`.
 - New media goes in `control-room/media/` (web copy, under 20 MB) and `control-room/media/full/` (download copy), plus a `_poster.jpg`. Pushing publishes it.
 - Every change, from any Claude, must land in the repo and the Control Room. Nothing lives only in a chat.
 
