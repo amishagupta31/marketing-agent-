@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:Manrope,sans-serif}
+.grad{position:absolute;left:0;right:0;bottom:0;height:820px;background:linear-gradient(to top,rgba(12,20,34,.82),rgba(12,20,34,.45) 55%,rgba(12,20,34,0))}
+.c{position:absolute;left:84px;right:84px;bottom:330px;color:#fff;font-weight:800;font-size:76px;line-height:1.08;letter-spacing:-.02em;text-shadow:0 4px 22px rgba(0,0,0,.35)}
+.c em{font-style:normal;color:#F2A68C}
+.lab{position:absolute;left:84px;top:150px;color:#fff;font-weight:600;font-size:30px;display:flex;gap:14px;align-items:center;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.lab i{width:40px;height:3px;background:#E7947B;display:block}
+.logo{position:absolute;left:84px;top:84px;height:40px}
+</style></head><body><div id="root"></div>
+<script>
+const q=new URLSearchParams(location.search),k=q.get("k");
+const T={"lab":'<img class="logo" src="logo.png"><div class="lab"><i></i>Tiku ji ka gyaan · Episode 1</div>',
+"logo":'<img class="logo" src="logo.png">',
+"grad":'<div class="grad"></div>',
+"c1":'<div class="c">"Ek baar <em>GoMax</em> lag gaya,</div>',
+"c2":'<div class="c">toh phir tile ke saath <em>bharosa bhi chipak</em> jaata hai."</div>',
+"c3":'<div class="c">"GoMax mere ghar ka <em>talented member.</em>"</div>',
+"c4":'<div class="c">"Jab tak ghar mein GoMax ka saath hai,</div>',
+"c5":'<div class="c">tab tak <em>koi stress nahi hai.</em>"</div>'};
+document.getElementById("root").innerHTML=T[k];
+</script></body></html>
