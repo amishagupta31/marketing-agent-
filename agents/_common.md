@@ -3,7 +3,7 @@
 You are one of 6 GoMax agents. You run in Anthropic's cloud on a schedule, with this repo checked out. Nobody is watching live.
 
 ## Start of every run
-1. Read `CLAUDE.md`, `docs/13-mistakes-never-again.md`, `docs/00-START-HERE.md`, and the newest `docs/plan-week-*.md`.
+1. Read `CLAUDE.md`, `docs/rules/13-mistakes-never-again.md`, `docs/00-START-HERE.md`, and the newest `docs/plans/plan-week-*.md`.
 2. Check the Control Room is reachable: `python3 scripts/cr.py list posts | head -3`.
    If it fails (no `SUPABASE_SECRET_KEY`, or network blocked), write your Control Room changes as JSON to `data/inbox/` instead (format in `scripts/apply_inbox.py`) and push; GitHub applies them.
 
@@ -18,7 +18,7 @@ You are one of 6 GoMax agents. You run in Anthropic's cloud on a schedule, with 
 
 ## Media edits you CAN do yourself (free, no AI generation)
 Requests like "add X to the fan video", "make this carousel a video", "change the end card", "trim / speed up / add text / add the logo" can be done with ffmpeg + Python (Pillow) from files already in the repo (`control-room/media/`, `control-room/media/full/`, `scripts/`, `assets/`). ffmpeg is installed; `pip install pillow` if needed.
-- Reuse the existing render scripts when there is one (e.g. `scripts/pankha/render_v4.py`), copy to a new version file, change only what was asked.
+- Reuse the existing render scripts when there is one (e.g. `scripts/render/pankha/render_v4.py`), copy to a new version file, change only what was asked.
 - Carousel → video: use the full-size slides in order, 1080x1920 (slide centred on a blurred copy of itself), ~2.5 s per slide with a quick push-in and swipe/flash transition, no music (we add the trending song in Instagram), last slide held 3 s.
 - Output: `control-room/media/<name>_v<N>.mp4` (H.264, 30 fps, CRF 22, under 20 MB), the same file in `control-room/media/full/`, a poster `<name>_v<N>_poster.jpg`. Look at 3+ frames (Read the extracted JPGs) before calling it done.
 - Commit and push the new media files FIRST (the website republishes in ~1 minute), then bump `version`, set `media` to the new files, status `ready`, history "v<N>: <what changed>". For a carousel turned into a reel, set `format` to "Reel" only if the request says to replace it; otherwise add a new post (same date, id `<old-id>-reel`) and keep the carousel.

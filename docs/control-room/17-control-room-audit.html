@@ -1,0 +1,252 @@
+<title>Control Room Audit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* Layout: one reading column; findings as severity-striped rows; sketches drawn in live HTML at real proportions. */
+:root{
+  --bg:#f4f6f9; --surface:#ffffff; --sunk:#eaeef3; --line:#dde3ea;
+  --ink:#121a26; --ink2:#46526a; --ink3:#7a8599;
+  --navy:#1B3352; --coral:#E7947B; --coral-ink:#b5573b; --on-navy:#ffffff;
+  --crit:#b42318; --crit-bg:#fdecea; --warn:#9a5b06; --warn-bg:#fdf1d9; --good:#14804a; --good-bg:#e6f5ec;
+  --display:"Space Grotesk",ui-sans-serif,system-ui,sans-serif; --body:"Inter",-apple-system,"Segoe UI",Roboto,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e131b; --surface:#151c27; --sunk:#1b2431; --line:#273243;
+  --ink:#edf1f7; --ink2:#b3bdcd; --ink3:#7f8a9d; --navy:#9db7dd; --coral-ink:#f0a98f; --on-navy:#0e131b;
+  --crit:#f87171; --crit-bg:#3a1717; --warn:#f6c453; --warn-bg:#33290d; --good:#4ade80; --good-bg:#11301e; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e131b; --surface:#151c27; --sunk:#1b2431; --line:#273243;
+  --ink:#edf1f7; --ink2:#b3bdcd; --ink3:#7f8a9d; --navy:#9db7dd; --coral-ink:#f0a98f; --on-navy:#0e131b;
+  --crit:#f87171; --crit-bg:#3a1717; --warn:#f6c453; --warn-bg:#33290d; --good:#4ade80; --good-bg:#11301e; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding-block:40px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:44px}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.015em;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.08}
+h2{font-size:24px;line-height:1.2}
+h3{font-size:17px}
+p{margin:0}
+.eyebrow{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--coral-ink)}
+.lede{font-size:17px;color:var(--ink2);max-width:62ch}
+section{display:flex;flex-direction:column;gap:16px}
+.sub{color:var(--ink2);max-width:65ch}
+.verdict{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.verdict div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.verdict b{font:600 28px var(--display);font-variant-numeric:tabular-nums}
+.verdict span{font-size:13px;color:var(--ink2)}
+@media (max-width:600px){.verdict{grid-template-columns:1fr}}
+/* findings */
+.findings{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.f{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;padding:14px 16px;border-top:1px solid var(--line)}
+.f:first-child{border-top:0}
+.sev{font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.06em;border-radius:6px;padding:3px 8px;align-self:start;text-align:center}
+.sev.c{background:var(--crit-bg);color:var(--crit)}.sev.w{background:var(--warn-bg);color:var(--warn)}.sev.m{background:var(--sunk);color:var(--ink2)}
+.f b{display:block;font-weight:600}
+.f p{color:var(--ink2);font-size:14px}
+.f .fix{color:var(--ink);font-size:14px;margin-top:4px}
+.f .fix::before{content:"Fix  ";font:500 11px var(--mono);color:var(--good);letter-spacing:.06em}
+@media (max-width:520px){.f{grid-template-columns:1fr;gap:6px}.sev{justify-self:start}}
+/* tables */
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
+th{font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink3);text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink2)}
+tr:first-child td{border-top:0}
+td:first-child{color:var(--ink);font-weight:600;white-space:nowrap}
+/* sketches */
+.sketches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:700px){.sketches{grid-template-columns:1fr}}
+figure{margin:0;display:flex;flex-direction:column;gap:8px}
+figcaption{font-size:13px;color:var(--ink3)}
+.phone{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:14px;display:flex;flex-direction:column;gap:10px;min-height:100%}
+.ph-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--ink3)}
+.media{aspect-ratio:9/12;border-radius:12px;background:linear-gradient(160deg,#1B3352,#2c4b73);position:relative;max-width:100%}
+.media .tag{position:absolute;top:10px;left:10px;font:500 10px var(--mono);color:#fff;background:rgba(0,0,0,.35);padding:2px 7px;border-radius:5px}
+.media .cv{position:absolute;bottom:10px;left:10px;right:10px;color:#fff;font:700 20px/1.1 var(--display)}
+.segs{display:flex;background:var(--sunk);border-radius:9px;padding:3px;gap:2px}
+.segs span{flex:1;text-align:center;font-size:12px;padding:5px 0;border-radius:7px;color:var(--ink2)}
+.segs span.on{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.abar{display:grid;grid-template-columns:1fr 1fr 40px;gap:8px;padding-top:10px;border-top:1px solid var(--line);margin-top:auto}
+.b{border-radius:10px;padding:10px 0;text-align:center;font-weight:600;font-size:14px;border:1px solid var(--line);color:var(--ink)}
+.b.pri{background:var(--good);border-color:var(--good);color:#fff}
+.b.more{font-size:18px;line-height:1;padding:8px 0}
+.idea{border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.idea .t{font-weight:600}
+.idea .m{font-size:13px;color:var(--ink2)}
+.idea .row{display:grid;grid-template-columns:1fr 1fr 1fr 40px;gap:6px}
+.idea .row .b{font-size:13px;padding:8px 0}
+.chip{display:inline-block;font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.05em;padding:2px 7px;border-radius:5px;background:var(--sunk);color:var(--ink2)}
+.menu{border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+.menu div{padding:9px 12px;border-top:1px solid var(--line)}.menu div:first-child{border-top:0}
+.menu .d{color:var(--crit)}
+/* IA map */
+.ia{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+@media (max-width:760px){.ia{grid-template-columns:1fr 1fr}}
+.ia div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:4px}
+.ia b{font-family:var(--display);font-size:16px}
+.ia span{font-size:13px;color:var(--ink2)}
+.ia .set{grid-column:1/-1;background:var(--sunk)}
+/* locks */
+.locks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:700px){.locks{grid-template-columns:1fr}}
+.lock{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.lock p{font-size:14px;color:var(--ink2)}
+.phase{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.phase:first-of-type{border-top:0}
+.phase .k{font:500 12px var(--mono);color:var(--coral-ink);text-transform:uppercase;letter-spacing:.06em;padding-top:3px}
+.phase ul{margin:4px 0 0;padding-left:18px;color:var(--ink2);font-size:14px}
+@media (max-width:520px){.phase{grid-template-columns:1fr;gap:4px}}
+.callout{background:var(--warn-bg);color:var(--warn);border-radius:12px;padding:12px 14px;font-size:14px}
+.q{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--coral);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.q p{color:var(--ink2);font-size:14px}
+.q .rec{color:var(--ink);font-size:14px}
+.q .rec::before{content:"My pick  ";font:500 11px var(--mono);color:var(--good);letter-spacing:.06em}
+</style>
+
+<main class="page">
+  <header style="display:flex;flex-direction:column;gap:12px">
+    <span class="eyebrow">GoMax Control Room · audit · 24 Nov 2026</span>
+    <h1>The portal works, but it is organised the way it was built, not the way it is used.</h1>
+    <p class="lede">It grew one request at a time, so the same post shows up on three screens, decisions are scattered over five places, and buttons have no fixed home. Below are the problems, the new structure, the plan to sell it, and three decisions I need from you.</p>
+  </header>
+
+  <div class="verdict">
+    <div><b>21</b><span>problems found (8 serious)</span></div>
+    <div><b>6 → 5</b><span>tabs, plus a Settings page</span></div>
+    <div><b>5 → 1</b><span>places where you make decisions</span></div>
+  </div>
+
+  <section>
+    <span class="eyebrow">Part 1</span>
+    <h2>Structure (UX architecture)</h2>
+    <div class="findings">
+      <div class="f"><span class="sev c">Serious</span><div><b>Decisions are spread over 5 places</b><p>Post approvals sit on Today and Content. AI script approvals are inside a long card. Hook picks are inside a post. "Go ahead / Skip" on report fixes is inside Growth. Ideas "waiting for Sharad" sit on the Ideas board with no button. The Today count misses the last two.</p><p class="fix">One Inbox. Every item that needs a yes from you lands there, in the same card with the same buttons.</p></div></div>
+      <div class="f"><span class="sev c">Serious</span><div><b>One post, three different screens</b><p>A post opens as a tile on Today, a workspace page in Content, and a calendar tile in Plan. Each shows different details. Old drawer code is still in the page.</p><p class="fix">One post page, opened from anywhere. The calendar and lists are only ways to find it.</p></div></div>
+      <div class="f"><span class="sev c">Serious</span><div><b>Ideas can't be acted on</b><p>The only control is a small dropdown that moves the card between columns. You can't say "make it", give it a date, or drop it, and Claude only picks ideas up when an agent happens to read the board.</p><p class="fix">Each idea gets four buttons: <i>Make it</i> (Claude starts now), <i>Schedule</i> (pick a date, it becomes a planned post), <i>Later</i>, and <i>⋯</i> (Edit, Discard). Making an idea turns it into a post, so the idea and its result stay linked.</p></div></div>
+      <div class="f"><span class="sev c">Serious</span><div><b>No place for covers</b><p>Posts have no cover field. Reels only have a video poster, and the reel cover system you asked for is filed as an idea.</p><p class="fix">The post page gets a Cover tab: the cover, a grid preview (3:4 crop) next to your last 9 posts, and its own Approve. The Inbox shows covers waiting.</p></div></div>
+      <div class="f"><span class="sev c">Serious</span><div><b>Two status systems</b><p>Posts use planned / making / ready / changes / approved / posted. AI reels use draft / ready / review / generating / approved / done / dropped / future / paused / archived. The same colours mean different things.</p><p class="fix">One pipeline for everything: Idea → Making → Review → Approved → Scheduled → Posted, plus Archived.</p></div></div>
+      <div class="f"><span class="sev w">Medium</span><div><b>Tab names don't say what's inside</b><p>"Growth" holds the MASLA method and reports. "Team" holds agents, to-dos, a JSON export and the rules. "Plan" holds series plus the calendar.</p><p class="fix">Inbox · Calendar · Content · Ideas · Insights, and a Settings page for team, agents, brand, rules and plan.</p></div></div>
+      <div class="f"><span class="sev w">Medium</span><div><b>Two ways to ask for a change</b><p>"Request changes" and "Talk to Claude" do nearly the same job, in two separate boxes on the same page.</p><p class="fix">One chat on each post. "Request changes" opens that chat with the mic ready.</p></div></div>
+      <div class="f"><span class="sev w">Medium</span><div><b>Reports are walls of text</b><p>Highlights are bullet lists and the full report is hidden behind a fold. There are no charts, and there's no comparison with last week or the goal.</p><p class="fix">Insights opens with 4 numbers against the goal (followers, reach, saves, shares), a follower trend line, and a ranked chart of posts. Each report becomes a short card with a chart and one suggested action.</p></div></div>
+      <div class="f"><span class="sev w">Medium</span><div><b>The header misleads</b><p>"6 agents running" is always green and pulsing, even when no agent has run. The follower count shows a hardcoded 862 until the data loads.</p><p class="fix">Show each agent's real last run and next run. Show a placeholder until the real number loads.</p></div></div>
+      <div class="f"><span class="sev m">Minor</span><div><b>Archive is hidden under Ideas</b><p>Archived posts and reels are in a fold at the bottom of the Ideas tab.</p><p class="fix">An Archived filter in Content.</p></div></div>
+      <div class="f"><span class="sev m">Minor</span><div><b>Instruction banners take the best space</b><p>The "You do / Don't" strip sits above the work on the home screen.</p><p class="fix">Move it into the empty states and Settings → Rules.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <span class="eyebrow">Part 2</span>
+    <h2>Visual design (UI)</h2>
+    <div class="findings">
+      <div class="f"><span class="sev c">Serious</span><div><b>Actions have no fixed place (your screenshot)</b><p>Approve and Request changes sit in one row. Archive sits alone in a second row with its own margin and a different style. Download is a row of buttons numbered "1 2 3 4". Copy caption is inside a fold.</p><p class="fix">One action bar, always at the bottom of the post (fixed on phones): <i>Approve</i> (main), <i>Request changes</i>, and <i>⋯</i> (Download, Copy caption, Archive). The same bar on every item type.</p></div></div>
+      <div class="f"><span class="sev c">Serious</span><div><b>Too many button and badge styles</b><p>The page has 9 button styles (btn, sm, ghost, tchip, fchip, sc, mstep, lang, mic) and 4 badge styles (status pill, type badge, chip, source tag).</p><p class="fix">3 button styles (main, normal, quiet) and 2 badge styles (status and type).</p></div></div>
+      <div class="f"><span class="sev c">Serious</span><div><b>Colours have no meaning</b><p>Series, idea types, content types and statuses each have their own palette: more than 30 colours, with orange meaning three different things.</p><p class="fix">Colour is for status only (amber = needs you, green = done, red = problem). Type gets an icon, and the brand navy and coral are used for everything else.</p></div></div>
+      <div class="f"><span class="sev w">Medium</span><div><b>Four fonts, emoji as icons</b><p>The page loads Bricolage, Figtree, Instrument Serif and JetBrains Mono, and mono is used for labels, which makes it look like a developer tool. Emoji (🗄 🎙 📎 ⬇) look different on every phone.</p><p class="fix">2 fonts and one consistent icon set.</p></div></div>
+      <div class="f"><span class="sev w">Medium</span><div><b>Phone problems</b><p>The delete ✕ on tasks only appears on mouse hover, so it can't be tapped on a phone. The 5-column Ideas board scrolls sideways. The calendar becomes one very long list.</p><p class="fix">Ideas as one list with filters. The calendar shows a week on phones with swipe. Every control is visible and at least 44 px.</p></div></div>
+      <div class="f"><span class="sev w">Medium</span><div><b>Dark mode breaks in places</b><p>"Your move" and the picked hook use fixed light colours, so they show as bright boxes in dark mode.</p><p class="fix">All colours come from theme tokens.</p></div></div>
+      <div class="f"><span class="sev m">Minor</span><div><b>Developer words in the UI</b><p>"gomax / reel / 2026-11-24-reel-pankha" paths, "Files" and "History" tabs, and "Export all data (JSON)" are visible to clients.</p><p class="fix">Plain titles. History moves into the chat timeline. Export moves to Settings.</p></div></div>
+      <div class="f"><span class="sev m">Minor</span><div><b>Accessibility gaps</b><p>Tiles are divs posing as buttons, tabs aren't linked to their panels, and the calendar shows status by dot colour only.</p><p class="fix">Real buttons, labelled tabs, and a status word next to every dot.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <span class="eyebrow">Part 3</span>
+    <h2>New structure</h2>
+    <p class="sub">Five tabs, each with one job. Anything that needs you appears in Inbox, and everything else is reached from the four tabs after it.</p>
+    <div class="ia">
+      <div><b>Inbox</b><span>Everything waiting for your yes: posts, covers, scripts, ideas, report suggestions. Then today's schedule.</span></div>
+      <div><b>Calendar</b><span>Week and month view. Drag to move a date. Series filter.</span></div>
+      <div><b>Content</b><span>Every post, reel, AI reel, story and carousel. Filter by type, status or series. Archive is a filter.</span></div>
+      <div><b>Ideas</b><span>One list with Make it / Schedule / Later. Voice input. Claude's ideas and yours, marked.</span></div>
+      <div><b>Insights</b><span>Goal, charts, best posts, weekly report cards, MASLA steps.</span></div>
+      <div class="set"><b>Settings</b><span>Team and roles · Agents (on/off, last run, next run) · Brand kit (logo, colours, fonts, series) · Rules · Connections (Instagram, Drive, Flow) · Plan and billing · Export</span></div>
+    </div>
+    <div class="tw"><table>
+      <tr><th>Today it's in</th><th>It moves to</th></tr>
+      <tr><td>Today: waiting strip</td><td>Inbox</td></tr>
+      <tr><td>Today: next 3 days</td><td>Inbox, below the decisions</td></tr>
+      <tr><td>Plan: series chips</td><td>Calendar filter, and Settings → Brand kit</td></tr>
+      <tr><td>Growth: MASLA + reports</td><td>Insights</td></tr>
+      <tr><td>Report "Go ahead / Skip"</td><td>Inbox</td></tr>
+      <tr><td>Team: agents</td><td>Settings → Agents, plus a small status dot in the header</td></tr>
+      <tr><td>Team: to-dos</td><td>Inbox → "Team tasks" (yours on top)</td></tr>
+      <tr><td>Team: rules, export</td><td>Settings</td></tr>
+      <tr><td>Ideas: archive fold</td><td>Content → Archived filter</td></tr>
+    </table></div>
+  </section>
+
+  <section>
+    <span class="eyebrow">Part 4</span>
+    <h2>Key screens, sketched</h2>
+    <div class="sketches">
+      <figure>
+        <div class="phone">
+          <div class="ph-top"><span>‹ Content</span><span class="chip">Review</span></div>
+          <div class="media"><span class="tag">REEL · 0:15</span><span class="cv">Pankha ghooma: tum kaunse ho?</span></div>
+          <div class="segs"><span class="on">Preview</span><span>Cover</span><span>Caption</span><span>Chat</span></div>
+          <div style="font-size:13px;color:var(--ink2)">Tue 24 Nov · 7:30 pm · Trend · v5</div>
+          <div class="abar"><span class="b pri">Approve</span><span class="b">Request changes</span><span class="b more">⋯</span></div>
+        </div>
+        <figcaption>Post page. Every action is in one bar at the bottom. The cover has its own tab.</figcaption>
+      </figure>
+      <figure>
+        <div class="phone">
+          <div class="ph-top"><span>Ideas</span><span>All · Mine · Claude's</span></div>
+          <div class="idea"><span class="chip">Reel · Claude</span><div class="t">One cover system for every reel</div><div class="m">Series tag + episode number, 3–4 hook words, logo in the same spot.</div>
+            <div class="row"><span class="b pri">Make it</span><span class="b">Schedule</span><span class="b">Later</span><span class="b more">⋯</span></div></div>
+          <div class="menu"><div>Edit</div><div>Add a note for Claude</div><div class="d">Discard</div></div>
+        </div>
+        <figcaption>Idea card. <i>Make it</i> tells Claude to start now. Claude replies on the card with what it will make, which tool, and the cost, then waits for your yes.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <span class="eyebrow">Part 5</span>
+    <h2>Selling it to other companies</h2>
+    <p class="sub">Today everything is wired to GoMax: the series, rules, logo, follower goal, "Sharad", and the database keys are written into the code. To sell it, it becomes one product. Every buyer gets <b>their own separate dashboard</b> (own link, own database, own logins, own brand), and GoMax is simply the first one. The licence key stays with you forever.</p>
+    <h3>How you switch a client off at any time</h3>
+    <p class="sub">You run one small <b>licence server</b> that only you own. Each client dashboard has a key that it checks with your server. You deploy each dashboard from your accounts (it can run on the client's own domain), so the client never gets the code. The key is checked in three places:</p>
+    <div class="locks">
+      <div class="lock"><h3>1 · Dashboard</h3><p>Each time the dashboard opens it asks your licence server for a signed pass that lasts 24 hours. If you've switched the client off, it shows "Subscription paused" and its database refuses reads and writes.</p></div>
+      <div class="lock"><h3>2 · Agents</h3><p>Every agent run checks the licence first. If it's off, no posts, research or replies happen.</p></div>
+      <div class="lock"><h3>3 · Your licence console</h3><p>One page only you can open. It lists every client dashboard with its key, plan, expiry, usage and an on/off switch. Turning a client back on takes one tap, and their data is kept.</p></div>
+    </div>
+    <div class="callout">If a company insists on running the dashboard on its own servers, the agents still run on your side and need your key, so switching off still stops the work. Only the screens could be copied.</div>
+
+    <h3>What has to change before it can be sold</h3>
+    <div class="tw"><table>
+      <tr><th>Area</th><th>Now</th><th>For sale</th></tr>
+      <tr><td>App</td><td>One 108 KB HTML file</td><td>A proper app (Next.js on Vercel, Supabase), built from components so the new design is used everywhere</td></tr>
+      <tr><td>Clients</td><td>GoMax only</td><td>One separate dashboard per client (own database and link), all from the same code, all tied to your licence server</td></tr>
+      <tr><td>Brand</td><td>Hardcoded</td><td>Settings → Brand kit: logo, colours, fonts, series, rules, tone of voice</td></tr>
+      <tr><td>Agents</td><td>GitHub Actions on your personal Claude login</td><td>Run by the app on the Claude API, with each client's own key or usage billed by you. A personal Claude subscription shouldn't power a product you sell.</td></tr>
+      <tr><td>Posting</td><td>Team posts by hand</td><td>Instagram's official publishing API (Business accounts, needs Meta app review). It posts only after approval and pulls real reach, saves and shares into Insights.</td></tr>
+      <tr><td>Research</td><td>Viral Scout writes text reports</td><td>Research cards per client: trend, proof link, angle for this brand, and a <i>Make it</i> button</td></tr>
+      <tr><td>Sign-in</td><td>Email + password, GoMax list</td><td>Invite by email, roles (Owner approves, Editor, Viewer)</td></tr>
+      <tr><td>Billing</td><td>None</td><td>Monthly plan per workspace, linked to the licence switch</td></tr>
+      <tr><td>Paperwork</td><td>None</td><td>Terms, a privacy policy, a data agreement, and a clause saying client data is theirs and exported on exit</td></tr>
+    </table></div>
+    <p class="sub">To pitch it you need a demo workspace filled with sample data (never GoMax's real numbers without their OK), a one-page site, and a GoMax case study once there are real results to show.</p>
+  </section>
+
+  <section>
+    <span class="eyebrow">Part 6</span>
+    <h2>Build order</h2>
+    <div>
+      <div class="phase"><span class="k">Step 1</span><div><b>New design for GoMax</b><ul><li>Build the new app with the 5 tabs, the post page, action bar, Ideas buttons, Cover tab and Insights charts.</li><li>It reads the same Supabase data, so nothing is lost. The old portal stays up until you're happy with the new one.</li></ul></div></div>
+      <div class="phase"><span class="k">Step 2</span><div><b>Workspaces and Settings</b><ul><li>Move everything GoMax-specific into Brand kit and Rules.</li><li>Team invites and roles.</li></ul></div></div>
+      <div class="phase"><span class="k">Step 3</span><div><b>Licence switch and your admin page</b><ul><li>The 3 locks, plan and expiry, a "Subscription paused" screen, billing.</li><li>Agents move from GitHub Actions into the app, on the Claude API.</li></ul></div></div>
+      <div class="phase"><span class="k">Step 4</span><div><b>Instagram connection and the sales kit</b><ul><li>Meta app review for posting and insights.</li><li>Demo workspace, one-page site, terms and privacy.</li></ul></div></div>
+    </div>
+  </section>
+
+  <section>
+    <span class="eyebrow">Your call</span>
+    <h2>Three decisions before I start</h2>
+    <div class="q"><b>1. Rebuild now as the product, or fix the current page first?</b><p>Fixing the current page is quicker, but the work would be done twice once you sell it.</p><p class="rec">Rebuild now as the product, with GoMax as the first workspace.</p></div>
+    <div class="q"><b>2. Hosted only, or also install at clients?</b><p>Only hosting gives you a switch that can't be removed.</p><p class="rec">Hosted only.</p></div>
+    <div class="q"><b>3. Who pays for the AI?</b><p>The client brings their own Claude API key, or you include usage in their plan.</p><p class="rec">Included in the plan, with a monthly usage cap per client, so it's simple to sell and you see each client's cost.</p></div>
+  </section>
+</main>

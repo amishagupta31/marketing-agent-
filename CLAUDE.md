@@ -14,12 +14,12 @@ This repo is the **single source of truth**. Every Claude (VS Code on any model,
 - Every change, from any Claude, must land in the repo and the Control Room. Nothing lives only in a chat.
 
 ## Read before making anything
-1. `docs/13-mistakes-never-again.md`: every mistake so far and the rule that stops it. Non-negotiable.
+1. `docs/rules/13-mistakes-never-again.md`: every mistake so far and the rule that stops it. Non-negotiable.
 2. `docs/00-START-HERE.md`: status, what's ready, what's blocked.
-3. `docs/02-brand-guide.md` (allowed claims, product codes), `docs/03-voice-profile.md` (how we sound).
-4. `docs/06-what-works.md` (caption formula, viral notes) and the current week plan (`docs/plan-week-*.md`, newest date).
-5. `docs/12-playbook-formats-audiences-ai-video.md` for formats, audiences, Tiku rules, AI reels.
-6. `docs/16-masla-method-gomax.md` for the weekly MASLA cycle (Map, Analyse, Spot, Launch, A/B).
+3. `docs/rules/02-brand-guide.md` (allowed claims, product codes), `docs/rules/03-voice-profile.md` (how we sound).
+4. `docs/playbooks/06-what-works.md` (caption formula, viral notes) and the current week plan (`docs/plans/plan-week-*.md`, newest date).
+5. `docs/playbooks/12-playbook-formats-audiences-ai-video.md` for formats, audiences, Tiku rules, AI reels.
+6. `docs/playbooks/16-masla-method-gomax.md` for the weekly MASLA cycle (Map, Analyse, Spot, Launch, A/B).
 
 Skills in `.claude/skills/`: `gomax-ig-create` (make any item), `gomax-ig-plan-review` (weekly plan + audit), `gomax-ig-engage` (replies, DMs, comments as drafts), `gomax-higgsfield-video` (AI reels, only when Sharad asks for Higgsfield).
 
@@ -55,7 +55,7 @@ Skills in `.claude/skills/`: `gomax-ig-create` (make any item), `gomax-ig-plan-r
 2. Tell Sharad what you'll make and the cost; wait for his yes.
 3. Make it, run the 9-point check in doc 13, look at full-size frames.
 4. Put it in the Control Room as `ready` with version, caption, why, history.
-5. After his Approve: post at the planned time (or hand the phone items to the team), log it in `docs/05-post-log.md`.
+5. After his Approve: post at the planned time (or hand the phone items to the team), log it in `docs/log/05-post-log.md`.
 6. Commit what changed with a clear message.
 
 ## Output specs
