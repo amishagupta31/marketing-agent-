@@ -2,6 +2,8 @@
 
 Every GoMax run reads this before making or changing anything. Each line is a real mistake from the first week (18–20 Nov 2026), followed by the rule. Add new ones at the top of the right section, same day.
 
+**Update the rules every time (Sharad, 24 Nov):** every piece of feedback, approval or complaint from Sharad becomes a line here (or in doc 18 for looks) the same day, before the work continues. No feedback lives only in a chat.
+
 ## THE ONE GOAL (Sharad, 21 Nov): virality, followers, reach
 GoMax is not making content to sell a product today. The only goal: **go viral, gain followers, and make as many masons, contractors, architects and homeowners as possible know GoMax.** Before making anything, run this gate in your head, every single time:
 1. **Would a mistri, contractor or architect send this to someone?** If not, it's "normal content". Don't make it; make it funnier, more surprising or more useful.
@@ -16,6 +18,10 @@ Don't restrict the formats: funny and non-funny, small clips, random stories tha
 **Instagram research (23 Nov):** Sharad will share many screenshots of how others market and go viral. What people claim on Instagram may or may not be true. Claude is the judge: keep what's backed by evidence or our own numbers, and say plainly when a claim is doubtful.
 
 **Tell before you make (23 Nov):** before generating anything (any tool, even free credits), tell Sharad in a few lines what it is, which tool, and the cost, then wait for his yes.
+
+**Virality first (24 Nov):** every post starts from a live trend/format with a proof link, copying its exact mechanic (model: the Pankha fan reel). The Viral Scout runs daily; every post carries a virality score; under 6/10 doesn't reach Sharad.
+
+**Make everything that's free, straight away (24 Nov):** when Sharad says "make all the posts possible", make every item that is free (code, ffmpeg, Flow images at 0 credits) without asking again; only paid generation (video credits) waits for a quote and a yes.
 
 ## Before you send anything: the 9-point check
 1. **Did I change only what Sharad asked?** Compare the new version with the previous one side by side. Anything that changed and wasn't asked = undo it.
@@ -43,6 +49,9 @@ Don't restrict the formats: funny and non-funny, small clips, random stories tha
 - **When Sharad says stop ("don't generate, crop it"), stop that second.** One extra take was generated after he said so.
 
 ## Design
+- **Not professional (24 Nov):** the first batch (covers in heavy all-caps Dela Gothic, P20 carousel with a mustard sunburst and halftone, stories with grids, dashed borders and chips, Test Match with a fake "THIRD UMPIRE" TV screen, "SWIPE →" and "LINE 1/5" labels) was rejected: "make better, cleaner, professional content, covers also professional". **Rule: every visual follows the GoMax Pro style (doc 18): calm, premium, one idea per frame, one clean font, real photos large, coral on one word only. When changing a look, show a small sample first, then roll out.**
+- **Covers (24 Nov):** every reel gets a cover in the doc 18 template (series label + episode, 2-line title, logo same spot, inside the 3:4 grid crop). Sharad approves covers in the Cover tab.
+- **Control Room redesign (24 Nov):** shipped a layout that broke at laptop width (squeezed post page, sideways scroll, tabs hidden) because it was never looked at on screen. **Rule: check every Control Room change at ~1280 px and phone width before calling it done; size panels by their own width (container queries).** Sharad liked the old warm look but wanted it cleaner: keep the brand feel, remove clutter.
 - **Control Room (23 Nov):** too text-heavy and too many tabs (10). Now 6 tabs, with long text folded behind taps. **Rule: when adding to the Control Room, add to an existing tab and keep text short; hide detail behind a tap.**
 - **Galti Pakdo "The Mistri Times" (21 Nov):** a good look, but GoMax was missing (plain newspaper masthead, red accent, no logo). Sharad: it didn't feel like GoMax. **Rule: every borrowed look carries GoMax in the title ("The GoMax Mistri Times"), the real logo and the navy/coral colours.**
 - GoMax's look that works: Hinglish mix (Hindi headline in Rozha One, Roman Hinglish lines, Dela Gothic for big words, Space Mono chips), navy and coral, real bag photos. Keep it.
@@ -51,6 +60,8 @@ Don't restrict the formats: funny and non-funny, small clips, random stories tha
 - Overlay PNGs must be screenshotted with a transparent background (omit_background), or they come out white.
 
 ## Reels and video
+- **Pankha role names (24 Nov):** v4 removed the role tags; Sharad wants them: "add the name, like mistri, then thekedaar". v6 shows "1 Mistri, 2 Thekedaar, 3 Architect, 4 Ghar wale", numbered to match the end card's "comment 1, 2, 3 ya 4". **Rule: in role/character trend reels, name each role on screen, numbered when there's a comment game.** Audio is added later by Sharad.
+- **Tiku Ep 1 v1 "feels half way" (24 Nov):** a 12.5 s cut from the middle of his ad started and ended mid-thought. **Rule: a clip from real footage must start at the start of a thought and end on a payoff (laugh, punchline, product moment). Find sentence boundaries first (silences, captions, transcript).**
 - **Pankha v1 (23 Nov): the fan stood still.** Each photo had its own frozen fan and I only added a blade wipe at the cuts. In the original trend the fan spins the whole time and he changes exactly as a blade passes over him. **Rule: before building a trend, watch the original and list what moves and what triggers each change; copy that mechanic exactly. For the fan trend: remove the fan from the photos, draw one spinning fan on top, and swap the outfit along the blade's edge (render_v2.py in /cr/fan).**
 - **Fan trend in Google Flow (23 Nov):** one 8 s Veo 3.1 Lite clip asked for 4 looks with blade-wipe changes. Both versions mixed the props, morphed instead of wiping, and changed the man's face; one lost the fan at the end. **Rule: AI video can't do several clean outfit changes in one clip. Make each look as a separate still (free in Flow) or shoot it for real, then build the transitions in the edit.**
 - **Khokhli v1:** the concept was missed. Read the brief and script again before building.
