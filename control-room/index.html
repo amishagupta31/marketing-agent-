@@ -512,7 +512,7 @@ function goTab(t,keep){
   state.tab=t; $$("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==t);
   if(t==="content"&&!keep)state.mobileDetail=false;
   try{history.replaceState(null,"","#"+t)}catch{}
-  renderAll(); window.scrollTo({top:0});
+  renderAll.jump=true;renderAll(); window.scrollTo({top:0});
 }
 
 /* ---------- INBOX ---------- */
@@ -856,17 +856,26 @@ function renderSettings(){
 
 /* ---------- render all ---------- */
 function renderAll(){
+  const ls=$(".lscroll"),lsTop=ls?ls.scrollTop:0,wy=window.scrollY;
   renderShell();
   const t=state.tab;
   if(t==="inbox")renderInbox();else if(t==="calendar")renderCalendar();else if(t==="content")renderContent();
   else if(t==="ideas"){if(!document.activeElement||!document.activeElement.closest||!document.activeElement.closest("#addIdea"))renderIdeas()}
   else if(t==="insights")renderInsights();else if(t==="settings")renderSettings();
+  const ls2=$(".lscroll");if(ls2&&lsTop)ls2.scrollTop=lsTop;
+  if(Math.abs(window.scrollY-wy)>2&&!renderAll.jump)window.scrollTo({top:wy});renderAll.jump=false;
 }
-let rT=null;const rerender=()=>{clearTimeout(rT);rT=setTimeout(()=>{if(document.activeElement&&document.activeElement.matches("textarea,input[type=text],input[type=url],input[type=search]")&&document.activeElement.closest(".fb,#addTask,#addIdea,[data-editidea],.lfilters")){renderShell();return}renderAll()},60)};
+let rT=null,ptrDown=false,pendingR=false;
+document.addEventListener("pointerdown",()=>{ptrDown=true},true);
+const ptrUp=()=>{ptrDown=false;if(pendingR){pendingR=false;setTimeout(rerender,120)}};
+document.addEventListener("pointerup",ptrUp,true);document.addEventListener("pointercancel",ptrUp,true);
+const playing=()=>[...document.querySelectorAll("video")].some(v=>!v.paused&&!v.ended);
+document.addEventListener("pause",()=>{if(pendingR){pendingR=false;setTimeout(rerender,200)}},true);
+const rerender=()=>{if(ptrDown||menuEl||$(".modal")||playing()){pendingR=true;return}clearTimeout(rT);rT=setTimeout(()=>{if(ptrDown){pendingR=true;return}if(document.activeElement&&document.activeElement.matches("textarea,input[type=text],input[type=url],input[type=search]")&&document.activeElement.closest(".fb,#addTask,#addIdea,[data-editidea],.lfilters")){renderShell();return}renderAll()},60)};
 
 /* ---------- menus & dialogs ---------- */
 let menuEl=null;
-function closeMenu(){if(menuEl){menuEl.remove();menuEl=null}}
+function closeMenu(){if(menuEl){menuEl.remove();menuEl=null;if(pendingR){pendingR=false;setTimeout(rerender,100)}}}
 function openMenu(anchor,items){
   closeMenu();menuEl=document.createElement("div");menuEl.className="menu";menuEl.setAttribute("role","menu");
   menuEl.innerHTML=items.map((it,i)=>it==="-"?"<hr>":`<button role="menuitem" data-mi="${i}" class="${it.danger?"danger":""}">${ic(it.icon,16)}${esc(it.label)}</button>`).join("");
@@ -886,7 +895,7 @@ function dialog({title,text,fields=[],ok="OK",danger=false}){
       ${fields.map(f=>`<label style="display:flex;flex-direction:column;gap:6px"><span class="small muted">${esc(f.label)}</span><input type="${f.type||"text"}" name="${f.name}" value="${esc(f.value||"")}" ${f.min?`min="${f.min}"`:""} ${f.required?"required":""} placeholder="${esc(f.placeholder||"")}"></label>`).join("")}
       <div class="acts"><button type="button" class="btn" data-x>Cancel</button><button type="submit" class="btn ${danger?"danger":"pri"}">${esc(ok)}</button></div></form>`;
     document.body.appendChild(m);
-    const done=v=>{m.remove();res(v)};
+    const done=v=>{m.remove();res(v);if(pendingR){pendingR=false;setTimeout(rerender,100)}};
     m.querySelector("[data-x]").onclick=()=>done(null);m.onclick=e=>{if(e.target===m)done(null)};
     m.querySelector("form").onsubmit=e=>{e.preventDefault();const o={};fields.forEach(f=>o[f.name]=m.querySelector(`[name="${f.name}"]`).value.trim());done(o)};
     const first=m.querySelector("input")||m.querySelector('[type=submit]');first&&first.focus();
@@ -1034,7 +1043,9 @@ document.addEventListener("click",e=>{
   const o=e.target.closest("[data-open]");
   if(o){const key=o.dataset.open;const changed=state.sel!==key;state.sel=key;if(changed||o.dataset.dt)state.dtab=o.dataset.dt||"details";state.mobileDetail=true;
     if(key.startsWith("p:")){const p=findP(key.slice(2));if(p&&p.status==="archived")state.cf.view="archived";else state.cf.view="active"}
-    state.cf.type="all";if(state.tab!=="content")goTab("content",true);else{renderAll();window.scrollTo({top:0})}}
+    const it=key.startsWith("p:")?typeOfPost(findP(key.slice(2))||{}):"ai";if(state.cf.type!=="all"&&state.cf.type!==it)state.cf.type="all";
+    const small=matchMedia("(max-width:980px)").matches;
+    if(state.tab!=="content")goTab("content",true);else{renderAll();if(small)window.scrollTo({top:0})}}
 });
 document.addEventListener("input",e=>{const d=e.target.dataset&&e.target.dataset.draft;if(d)drafts[d]=e.target.value;if(e.target.id==="cq"){state.cf.q=e.target.value;clearTimeout(window._cq);window._cq=setTimeout(()=>{const pos=e.target.selectionStart;renderContent();const q=$("#cq");if(q){q.focus();q.setSelectionRange(pos,pos)}},200)}});
 document.addEventListener("change",async e=>{
@@ -1077,12 +1088,13 @@ renderAll();
   if(!db){banner("Sign in to see live posts and make changes.");renderAll();return}
   const timer=setTimeout(()=>{if(!state.loaded)banner("Still connecting… the data can't be reached yet.")},10000);
   const onErr=e=>{clearTimeout(timer);banner(e&&e.code==="revoked"?"This view no longer has access.":"Live updates stopped. Reload the page to reconnect.")};
-  const list=(c,k)=>db.collection(c).onSnapshot(s=>{state[k]=s.docs.map(d=>({id:d.id,...d.data()}));if(c==="posts"){state.loaded=true;clearTimeout(timer);banner("")}rerender()},c==="posts"?onErr:()=>{});
-  const map=(c,k)=>db.collection(c).onSnapshot(s=>{const a={};s.docs.forEach(d=>a[d.id]=d.data());state[k]=a;rerender()},()=>{});
+  const sig={},same=(k,v)=>{const j=JSON.stringify(v);if(sig[k]===j)return true;sig[k]=j;return false};
+  const list=(c,k)=>db.collection(c).onSnapshot(s=>{const v=s.docs.map(d=>({id:d.id,...d.data()}));if(same(k,v)&&state.loaded)return;state[k]=v;if(c==="posts"){state.loaded=true;clearTimeout(timer);banner("")}rerender()},c==="posts"?onErr:()=>{});
+  const map=(c,k)=>db.collection(c).onSnapshot(s=>{const a={};s.docs.forEach(d=>a[d.id]=d.data());if(same(k,a))return;state[k]=a;rerender()},()=>{});
   list("posts","posts");list("tasks","tasks");list("ideas","ideas");list("reports","reports");list("aiReels","ai");list("agents","agents");
   map("approvals","approvals");map("aiApprovals","aiAppr");map("fixApprovals","fixAppr");
   db.collection("growth").onSnapshot(s=>{const m=s.docs.find(x=>x.id==="masla"),st=s.docs.find(x=>x.id==="stats");state.masla=m?m.data():null;state.stats=st?st.data():null;rerender()},()=>{});
-  db.doc("meta/agent").onSnapshot(d=>{state.beat=d.exists?d.data():null;rerender()},()=>{});
+  db.doc("meta/agent").onSnapshot(d=>{const v=d.exists?d.data():null;if(same("beat",v))return;state.beat=v;renderShell()},()=>{});
   db.doc("meta/goal").onSnapshot(d=>{state.goal=d.exists?d.data():null;rerender()},()=>{});
 })();
 </script>
