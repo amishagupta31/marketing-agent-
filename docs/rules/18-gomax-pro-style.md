@@ -1,0 +1,13 @@
+# GoMax Pro (visual system, v1, 24 Nov 2026)
+- One idea per frame. Max 2 text levels (small label + headline), headline max ~10 words, sentence case. Lots of empty space.
+- Colours: navy #1B3352 (main), paper #F5F3EF, coral #E7947B only for ONE word/phrase or the 44x3px rule, grey #8A93A0 / #5E6B7B for secondary text. Photo shade: rgba(12,24,40,.6-.94).
+- Fonts (Google): Manrope 800 headlines, letter-spacing -0.035em, line-height 1.02; Manrope 600 labels. Hindi: Noto Sans Devanagari 700, letter-spacing 0, line-height 1.3.
+- Never: Dela Gothic, Rozha One, Space Mono, all caps, boxes, chips, dashed borders, grids, halftone, sunbursts, stickers, emoji, "SWIPE", "LINE 1/5", fixed times, "Karnal".
+- Logo: real GoMax logo (assets/logo_navy.png on light; white version of the same file on dark), 40px tall, always top-left. Handle @_gomax_industries Manrope 600 24px, top-right on the same line.
+- Margins: 96px left/right everywhere (never under 80).
+- Reel cover 1080x1920: everything inside the centre 1080x1440 (y 240-1680). Logo top y=328. Text block bottom-left, ends at y=1592: coral rule + label (30px, e.g. "Galti Pakdo · Episode 1"), 28px gap, title 96px, max 2 lines.
+- Cover kinds: (a) photo = real reel frame full-bleed, soft top shade for the logo, dark gradient from ~y 900 only where text sits; (b) product = real bag/bucket centred on paper (light) or navy with a soft radial glow and natural drop shadow. Never alter bag artwork.
+- Carousel 1080x1350: logo/handle at y=96; label at y=236, headline 80-84px at y~236-300; product bottom-right or bottom row, 96px from edges; optional one grey line bottom-left (e.g. "Pure Tile P20 · C1TE").
+- Story 1080x1920: logo y=290 (clear of IG top bar); label y=470; headline 92px; keep y 930-1450 empty for IG stickers; one grey line at bottom 300px max.
+- Claims only from the bag (class + standard). Check every Hindi word letter by letter.
+- Renderer: build.py in this folder (HTML -> headless Chrome -> JPEG q92).
