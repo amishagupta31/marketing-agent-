@@ -1,0 +1,14 @@
+[
+  {"op":"set","collection":"ideas","id":"tag-salesmen-story","data":{
+    "added":"24 Nov","emoji":"🏷️","order":-6,"source":"Sharad","status":"waiting","type":"human",
+    "title":"Tag all GoMax salesmen in our stories",
+    "line":"Every story (and big reels) tags every GoMax salesman. Each salesman reshares it to his own story, so it reaches his dealers, masons and contractors: free reach through our own team (the Cipla 'army of small accounts' idea).",
+    "note":"Needs: every salesman on Instagram with his own account (public, his real name + 'GoMax' in the bio). Sharad/team to share the list of handles. Instagram allows up to 20 mentions per story, so split into groups if there are more. Reshare is their choice; never post from their accounts."
+  }},
+  {"op":"set","collection":"ideas","id":"reel-covers-system","data":{
+    "added":"23 Nov","emoji":"🖼️","order":-5,"source":"Sharad","status":"waiting","type":"claude",
+    "title":"One cover system for every reel (series + episode number)",
+    "line":"Every reel gets a GoMax cover so the profile grid looks like one brand: strong frame from the reel toned navy, series tag + episode number on top (GALTI PAKDO · EP 01, KAUNSA ADHESIVE · EP 01, TREND · PANKHA…), 3–4 big Hinglish hook words, small real logo in the same spot, safe inside the 3:4 grid crop.",
+    "note":"Better than the old GoMax look (English corporate, long text, random colours, no series). First batch: Reel 1, Galti Pakdo Ep 1, Pankha, Epoxy, Khokhli. Made in code, free. Waiting for Sharad's go."
+  }}
+]
