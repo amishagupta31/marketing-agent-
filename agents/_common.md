@@ -31,6 +31,11 @@ Requests like "add X to the fan video", "make this carousel a video", "change th
 - New to-do: `python3 scripts/cr.py add tasks '{"title":"…","owner":"Sanidhi|Sharad|Team|Claude","done":false,"order":50,"detail":"…"}'`
 - Keep text short, Hinglish where the content is for Instagram, plain English for notes.
 
+## Control Room fields the website reads (keep these shapes)
+- Post cover: `cover: {src, version, status: "ready"|"changes"|"approved", note}`. Approved = `approvals/<post-id>__cover` (Sharad only).
+- Idea status: `idea` (new) · `waiting` (needs Sharad) · `making` (Make it pressed) · `planned` · `made` · `future` (later) · `dropped`. Requests from buttons: `request: {action: "make"|"schedule", date?}`; replies go in `thread` via `cr.py reply ideas <id> "..."`.
+- Numbers for Insights: `growth/stats` = `{followers: [{date:"YYYY-MM-DD", n}], posts: [{title, date, reach, sends, saves, views}], followersSource, postsSource}`. Only real numbers from a tool; never estimates.
+
 ## End of every run
 1. `python3 scripts/cr.py agent <your-agent-id> "<one line: what you did>"`.
 2. If you changed files in the repo: commit with a clear message and push to `main`. If pushing to main is refused, push a branch `agents/<agent-id>-<date>` instead.

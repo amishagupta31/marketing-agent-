@@ -11,7 +11,7 @@ Needs SUPABASE_SECRET_KEY in the environment (cloud agents) or in .env.local (Ma
   python3 scripts/cr.py history posts <id> "what happened" [--by "Main agent"]   # append to a doc's history
   python3 scripts/cr.py thread posts <id>                # show the 💬 Talk to Claude thread
   python3 scripts/cr.py reply posts <id> "message"       # Claude's reply in the thread (clears "Claude is on it")
-  python3 scripts/cr.py pending                          # every post / AI reel waiting for a thread reply
+  python3 scripts/cr.py pending                          # every post / AI reel / idea waiting for a thread reply
   python3 scripts/cr.py agent <agent-id> "note"         # stamp an agent's lastRun/lastNote (shows in Team tab)
   python3 scripts/cr.py beat "note" [--working "x,y"]   # Control Room heartbeat ("Claude checked …")
 
@@ -108,7 +108,7 @@ def main():
         t = (d.get("thread") or []) + [{"who": "claude", "text": text, "when": now_ist()}]
         merge(col, i, {"thread": t[-60:], "threadPending": False}); print("ok")
     elif cmd == "pending":
-        for col in ("posts", "aiReels"):
+        for col in ("posts", "aiReels", "ideas"):
             for r in call("GET", f"/docs?collection=eq.{col}&select=id,data&data->>threadPending=eq.true"):
                 print(col, r["id"], (r["data"].get("thread") or [{}])[-1].get("text", "")[:80])
     elif cmd == "agent":

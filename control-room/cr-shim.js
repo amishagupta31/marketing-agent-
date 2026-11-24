@@ -74,6 +74,8 @@
   })();
 
   function addSignOut() {
+    const slot = document.getElementById("signOutBtn");
+    if (slot) { slot.hidden = false; slot.onclick = async () => { await sb.auth.signOut(); location.reload(); }; return; }
     const b = document.createElement("button");
     b.textContent = "Sign out"; b.title = me.email;
     b.style.cssText = "position:fixed;right:10px;bottom:10px;z-index:50;font:12px var(--mono,monospace);padding:6px 10px;border-radius:999px;border:1px solid var(--line,#e6dfd3);background:var(--card,#fff);color:var(--ink3,#8b93a3);opacity:.8";
@@ -220,7 +222,7 @@
   let micBroken = false;
   if (dictation) { const st = dictation.start; dictation.start = o => st(o).catch(e => { if (["failed", "not_granted", "unavailable"].includes(e.code) && o && o.language === "en-IN") micBroken = true; throw e; }); }
 
-  const user = { me: async () => ({ id: me.id, isOwner: me.isOwner }) };
+  const user = { me: async () => ({ id: me.id, email: me.email, isOwner: me.isOwner }) };
 
   window.claude = {
     async use(name) {

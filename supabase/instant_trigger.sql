@@ -1,4 +1,4 @@
--- ⚡ Instant: when someone requests changes, adds an idea, or gives Claude a task in the Control Room,
+-- ⚡ Instant: when someone requests changes, messages Claude (posts, AI reels, ideas: Make it / Schedule / cover requests), adds an idea, or gives Claude a task in the Control Room,
 -- start the GoMax watcher agent on GitHub right away (instead of waiting for its 2-hourly run).
 -- Needs the Vault secret 'github_dispatch_token' (fine-grained GitHub token: this repo only, Actions read/write).
 create extension if not exists pg_net;
@@ -10,7 +10,7 @@ begin
   if new.collection in ('posts','aiReels') and new.data->>'status' = 'changes'
      and (tg_op = 'INSERT' or coalesce(old.data->>'status','') <> 'changes' or old.data->>'changeNote' is distinct from new.data->>'changeNote') then
     why := 'change request';
-  elsif new.collection in ('posts','aiReels') and new.data->>'threadPending' = 'true'
+  elsif new.collection in ('posts','aiReels','ideas') and new.data->>'threadPending' = 'true'
      and (tg_op = 'INSERT' or coalesce(jsonb_array_length(old.data->'thread'),0) <> coalesce(jsonb_array_length(new.data->'thread'),0)) then
     why := 'message in Talk to Claude';
   elsif new.collection = 'ideas' and tg_op = 'INSERT' then
