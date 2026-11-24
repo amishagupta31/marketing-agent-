@@ -19,6 +19,7 @@ This repo is the **single source of truth**. Every Claude (VS Code on any model,
 2. `docs/00-START-HERE.md`: status, what's ready, what's blocked.
 3. `docs/rules/02-brand-guide.md` (allowed claims, product codes), `docs/rules/03-voice-profile.md` (how we sound).
 4. `docs/playbooks/06-what-works.md` (caption formula, viral notes) and the current week plan (`docs/plans/plan-week-*.md`, newest date).
+4b. `docs/rules/18-gomax-pro-style.md`: the visual style for every post and cover (clean, premium; Sharad asked 24 Nov).
 5. `docs/playbooks/12-playbook-formats-audiences-ai-video.md` for formats, audiences, Tiku rules, AI reels.
 6. `docs/playbooks/16-masla-method-gomax.md` for the weekly MASLA cycle (Map, Analyse, Spot, Launch, A/B).
 
