@@ -1,0 +1,7 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}html,body{background:transparent;width:1080px;height:1920px;overflow:hidden}
+.chip{position:absolute;left:56px;top:1306px;display:inline-flex;align-items:center;gap:16px;font:700 38px 'Space Mono',monospace;color:#fff;background:#E7947B;border-radius:14px;padding:12px 24px 12px 14px;letter-spacing:.06em;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.chip b{display:inline-grid;place-items:center;width:50px;height:50px;border-radius:10px;background:#1B3352;color:#fff;font-size:32px;letter-spacing:0}
+</style></head><body><div class="chip" id="c"><b>N</b><span>NAME</span></div>
+<script>const q=new URLSearchParams(location.search);document.querySelector("#c b").textContent=q.get("n");document.querySelector("#c span").textContent=q.get("t");</script></body></html>
