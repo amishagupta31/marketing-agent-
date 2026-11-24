@@ -37,6 +37,7 @@ Skills in `.claude/skills/`: `gomax-ig-create` (make any item), `gomax-ig-plan-r
 - What people claim on Instagram is research, not truth: judge it before using it.
 
 ## Where things live
+All links (dashboards, repo, Supabase, Vercel, product site, Mac folders) are in `LINKS.md`. Add any new link there.
 | What | Where |
 |---|---|
 | Docs, rules, plans | `docs/` |

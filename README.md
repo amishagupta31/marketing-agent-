@@ -1,6 +1,6 @@
 # GoMax Marketing Agent
 
-Everything that runs GoMax Industries' Instagram. Claude reads `CLAUDE.md` first.
+Everything that runs GoMax Industries' Instagram. Claude reads `CLAUDE.md` first. **All links: [LINKS.md](LINKS.md).**
 
 ## Folders in git
 | Folder | What |
