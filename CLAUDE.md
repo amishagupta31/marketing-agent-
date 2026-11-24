@@ -51,6 +51,10 @@ Skills in `.claude/skills/`: `gomax-ig-create` (make any item), `gomax-ig-plan-r
 | Google Flow (AI images/video) | flow-mcp at `~/flow-mcp`, outputs in `~/flow-mcp-out`. Every Flow generate/edit call asks first. |
 | Claude.ai handover notes | `docs/00_HANDOVER_from_claude_ai_chat.md` |
 
+## Virality first (Sharad, 24 Nov)
+Every post starts from what is going viral right now, the way the Pankha fan reel did: a live trend, audio or meme format with a proof link, its exact mechanic copied with GoMax people, bags and colours. The Viral Scout runs daily and puts the best trends in the Inbox as ideas (status `waiting`, with how it's made and the cost). Every post doc carries `virality: {score, gate}` from the doc 13 gate; below 6/10 it isn't sent to Sharad.
+Images: use the connected tools (Google Flow images cost 0 credits) when a post needs them, after saying what you'll make. Video generation always needs a cost quote and Sharad's yes first.
+
 ## How a day works
 1. Read the current week plan and the posts that need you (status `changes` first, then the next `planned` item).
 2. Tell Sharad what you'll make and the cost; wait for his yes.

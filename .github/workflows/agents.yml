@@ -10,7 +10,7 @@ on:
     - cron: "11 3 * * *"        # Main agent      8:41 am IST daily
     - cron: "11 4 * * *"        # Reviewer        9:41 am IST daily
     - cron: "0 3-17/2 * * *"    # Watcher         every 2 h, 8:30 am to 10:30 pm IST
-    - cron: "53 5 * * 6"        # Viral Scout     Saturday 11:23 am IST
+    - cron: "53 5 * * *"        # Viral Scout     daily 11:23 am IST (virality first, 24 Nov)
     - cron: "17 13 * * 0"       # Weekly planner  Sunday 6:47 pm IST
     # Post tracker (1:13 pm + 10:13 pm IST = "43 7,16 * * *") is paused until Windsor is reconnected.
   workflow_dispatch:
