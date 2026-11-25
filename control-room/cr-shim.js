@@ -114,7 +114,11 @@
   /* ---------- wake Claude right away when something needs it (see api/nudge.js) ---------- */
   let nudgeT = null;
   const needsClaude = o => o && (o.threadPending === true || o.status === "changes" || o.status === "making" || (o.cover && o.cover.status === "changes") || o.request);
-  function nudge() {
+  function nudge(c, id, obj) {
+    if (obj && obj.threadPending === true && c && id) {
+      (async () => { try { const { data } = await sb.auth.getSession(); const t = data && data.session && data.session.access_token;
+        if (t) fetch("/api/reply", { method: "POST", headers: { Authorization: "Bearer " + t, "Content-Type": "application/json" }, body: JSON.stringify({ col: c, id }) }).catch(() => {}); } catch (e) {} })();
+    }
     clearTimeout(nudgeT);
     nudgeT = setTimeout(async () => {
       try { const { data } = await sb.auth.getSession(); const t = data && data.session && data.session.access_token;
@@ -130,14 +134,14 @@
         const { error } = await sb.from("docs").upsert({ collection: c, id, data: clean(obj), updated_at: new Date().toISOString() });
         if (error) throw denied(error);
         if (cache[c]) { cache[c].set(id, fresh(clean(obj))); notify(c); }
-        if (needsClaude(obj)) nudge();
+        if (needsClaude(obj)) nudge(c, id, obj);
       },
       async update(patch) {
         const { data, error } = await sb.rpc("doc_merge", { c, i: id, patch: clean(patch) });
         if (error) throw denied(error);
         if (!data) throw err("invalid_argument", "not allowed or not found");
         if (cache[c] && cache[c].has(id)) { cache[c].set(id, { ...cache[c].get(id), ...fresh(clean(patch)) }); notify(c); }
-        if (needsClaude(patch)) nudge();
+        if (needsClaude(patch)) nudge(c, id, patch);
       },
       async delete() {
         const { error } = await sb.from("docs").delete().eq("collection", c).eq("id", id);
