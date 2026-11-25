@@ -9,7 +9,8 @@ on:
   schedule:
     - cron: "11 3 * * *"        # Main agent      8:41 am IST daily
     - cron: "11 4 * * *"        # Reviewer        9:41 am IST daily
-    - cron: "0 3-17/2 * * *"    # Watcher         every 2 h, 8:30 am to 10:30 pm IST
+    - cron: "7,22,37,52 3-17 * * *"  # Quick watcher every 15 min, 8:37 am to 11:22 pm IST: runs Claude only if a chat/change/cover is waiting
+    - cron: "41 6,10,14 * * *"  # Full watcher    12:11, 4:11, 8:11 pm IST (new ideas, tasks)
     - cron: "53 5 * * *"        # Viral Scout     daily 11:23 am IST (virality first, 24 Nov)
     - cron: "17 13 * * 0"       # Weekly planner  Sunday 6:47 pm IST
     # Post tracker (1:13 pm + 10:13 pm IST = "43 7,16 * * *") is paused until Windsor is reconnected.
@@ -41,7 +42,8 @@ jobs:
             case "${{ github.event.schedule }}" in
               "11 3 * * *") A=main ;;
               "11 4 * * *") A=reviewer ;;
-              "0 3-17/2 * * *") A=watcher ;;
+              "7,22,37,52 3-17 * * *") A=watcher; echo "quick=1" >> "$GITHUB_OUTPUT" ;;
+              "41 6,10,14 * * *") A=watcher ;;
               "53 5 * * *") A=scout ;;
               "17 13 * * 0") A=planner ;;
             esac
@@ -66,7 +68,18 @@ jobs:
           git config user.name "GoMax ${{ steps.pick.outputs.name }}"
           git config user.email "Sanidhiaitest@users.noreply.github.com"
 
+      - name: Anything waiting? (quick watcher only)
+        id: wait
+        if: steps.pick.outputs.quick == '1'
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: |
+          N=$(python3 scripts/cr.py waiting 2>/dev/null | tail -1 || echo 0)
+          echo "Waiting items: $N"
+          if [ "${N:-0}" = "0" ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; fi
+
       - name: Run ${{ steps.pick.outputs.name }}
+        if: steps.wait.outputs.skip != '1'
         uses: anthropics/claude-code-action@v1
         env:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}

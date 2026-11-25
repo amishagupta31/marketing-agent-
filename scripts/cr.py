@@ -11,6 +11,7 @@ Needs SUPABASE_SECRET_KEY in the environment (cloud agents) or in .env.local (Ma
   python3 scripts/cr.py history posts <id> "what happened" [--by "Main agent"]   # append to a doc's history
   python3 scripts/cr.py thread posts <id>                # show the 💬 Talk to Claude thread
   python3 scripts/cr.py reply posts <id> "message"       # Claude's reply in the thread (clears "Claude is on it")
+  python3 scripts/cr.py waiting                          # one number: how many things wait for Claude (quick watcher)
   python3 scripts/cr.py pending                          # every post / AI reel / idea waiting for a thread reply
   python3 scripts/cr.py agent <agent-id> "note"         # stamp an agent's lastRun/lastNote (shows in Team tab)
   python3 scripts/cr.py beat "note" [--working "x,y"]   # Control Room heartbeat ("Claude checked …")
@@ -111,6 +112,16 @@ def main():
         for col in ("posts", "aiReels", "ideas"):
             for r in call("GET", f"/docs?collection=eq.{col}&select=id,data&data->>threadPending=eq.true"):
                 print(col, r["id"], (r["data"].get("thread") or [{}])[-1].get("text", "")[:80])
+    elif cmd == "waiting":
+        # Cheap check for the quick watcher: chats waiting, change requests, cover requests, Make-it presses.
+        n = 0
+        for col in ("posts", "aiReels", "ideas"):
+            n += len(call("GET", f"/docs?collection=eq.{col}&select=id&data->>threadPending=eq.true"))
+        for col in ("posts", "aiReels"):
+            n += len(call("GET", f"/docs?collection=eq.{col}&select=id&data->>status=eq.changes"))
+        n += len(call("GET", "/docs?collection=eq.posts&select=id&data->cover->>status=eq.changes"))
+        n += len(call("GET", "/docs?collection=eq.ideas&select=id&data->>status=eq.making"))
+        print(n)
     elif cmd == "agent":
         merge("agents", a[0], {"lastRun": now_ist(), "lastNote": a[1]}); print("ok")
     elif cmd == "beat":

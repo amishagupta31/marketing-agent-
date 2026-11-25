@@ -1,4 +1,4 @@
-# Control Room watcher (every 2 hours, 8:30 am to 10:30 pm IST) · agent id: `watcher`
+# Control Room watcher (quick check every 15 min 8:37 am–11:22 pm IST, Claude runs only when something waits; full run 12:11, 4:11, 8:11 pm) · agent id: `watcher`
 Job: act fast on anything Sharad or the team changed in the Control Room. Keep runs short.
 
 1. `python3 scripts/cr.py beat "checking" --working "Watcher"`.

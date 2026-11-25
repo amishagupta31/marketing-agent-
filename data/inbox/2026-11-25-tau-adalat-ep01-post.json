@@ -1,0 +1,16 @@
+[
+ {"op":"set","collection":"posts","id":"2026-11-30-reel-tau-adalat-ep01","data":{
+  "title":"Tau Ki Adalat · Mukadma 01: Tile Rani vs Kaala Joint",
+  "date":"2026-11-30","format":"Reel","series":"Tau Ki Adalat","status":"making","version":0,"ideaId":"tau-ki-adalat",
+  "media":{"src":"media/tau_adalat_ep01_look.jpg","type":"image","poster":"media/tau_adalat_ep01_look_poster.jpg","download":["media/full/tau_adalat_ep01_look.jpg"]},
+  "why":"Funny courtroom parody series (like a TV adalat, our own name and look). Only Tau is human, as the judge; the two sides are talking 3D objects inside the kathgharas. Every case ends with one real lesson. Ep 1 lesson: in bathrooms and kitchens use epoxy grout, plain cement joints soak up water and dirt and turn black. The image shown is the look you finalised (25 Nov); the reel is next.",
+  "audio":"Silent clips + text cards + gavel and laugh SFX slots. Your team records the voices (Tau, Tile Rani, Kaala Joint). Add an Instagram song at low volume if you like.",
+  "hooks":["Tau Ki Adalat: Mukadma No. 01","Tile Rani ne case thok diya!","Kaala Joint, tu mulzim hai!"],
+  "script":"1 Opener: Tau bangs his lathi. \"Adalat ki kaarvayi shuru!\" Text: TAU KI ADALAT · MUKADMA NO. 01.\n2 Charge: Tile Rani (crying, in her kathghara): \"Tau, iss Kaale Joint ne meri izzat mitti mein mila di! Log kehte hain bathroom ganda hai!\"\n3 Excuse: Kaala Joint (shrugs): \"Main toh saada cement hoon Tau… paani aata hai, main pee leta hoon.\"\n4 Evidence: close-up of a black grout joint, Tau's lathi taps it. Text: SABOOT.\n5 Verdict: Tau: \"Faisla! Geeli jagah mein saada cement ka joint nahi chalega. Bathroom aur kitchen mein epoxy grout.\" Text: AAJ KI SEEKH: geeli jagah = epoxy grout.\n6 Catchphrase: lathi bang. \"Koi bhi chalega? Nahi chalega!\" Courtroom laughs.\n7 End card: real Purepoxy HG 1200 bucket photo, \"GoMax — The Adhesive Makers\".",
+  "caption":"Tau Ki Adalat, Mukadma No. 1: Tile Rani vs Kaala Joint 😄\n\nBathroom aur kitchen mein saada cement ka joint paani aur gandagi sokh leta hai, isliye kaala padta hai. Geeli jagah ke liye epoxy grout.\n\nIs reel ko apne mistri ko bhejo.\n\n#tilegrout #epoxygrout #bathroomtiles #tilefixing #gomax",
+  "next":"1) Shot frames as free images (Google Flow, Nano Banana, 0 credits). 2) Video: 3–4 clips on Google Flow Veo 3.1 Lite, about 10 free credits each (30–40 of the 50 free daily credits), only after your yes. 3) Edit + team voices. AI label ON when posting.",
+  "aiMade":true,
+  "history":[{"what":"Planned from idea Tau Ki Adalat. Look finalised by Sharad (Google Flow image, 0 credits). Date 30 Nov is a suggestion: change it if you like.","by":"Claude (claude.ai chat)","when":"25 Nov"}]
+ }},
+ {"op":"merge","collection":"ideas","id":"tau-ki-adalat","data":{"postId":"2026-11-30-reel-tau-adalat-ep01"}}
+]

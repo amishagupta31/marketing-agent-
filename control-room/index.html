@@ -714,7 +714,7 @@ function attView(list){if(!list||!list.length)return"";return `<div class="natts
 function chatHTML(col,x){
   const key=col+":"+x.id,mode=state.mode[key],t=x.thread||[];
   const msgs=t.slice(-40).map(m=>{const me=m.who!=="claude";return `<div class="msg ${me?"me":"cl"} ${m.kind==="change"?"sys":""}"><div class="bb">${m.kind==="change"?"Change request: ":""}${esc(m.text||"")}${attView(m.attachments)}</div><div class="w">${me?esc(m.name||"You"):"Claude"} · ${esc(m.when||"")}</div></div>`}).join("");
-  return `<div class="chat">${msgs||`<div class="muted small">Ask for anything, e.g. "logo thoda bada karo" or "isko video bana do". Claude replies here in 1–2 minutes.</div>`}
+  return `<div class="chat">${msgs||`<div class="muted small">Ask for anything, e.g. "logo thoda bada karo" or "isko video bana do". Claude replies here, usually within 15–20 minutes (8:30 am to 11:30 pm).</div>`}
     ${x.threadPending?`<div class="msg cl"><div class="bb typing">Claude is on it…</div></div>`:""}</div>${composer(key,mode)}`;
 }
 function composer(key,mode){
@@ -1023,7 +1023,7 @@ async function sendComposer(b){
       await state.db.doc(col+"/"+x.id).update({status:"changes",changeNote:text,changeAttachments:clean,thread:[...(x.thread||[]),msgOf(text,{kind:"change",attachments:clean})].slice(-60),...H(x,"Changes requested: "+(text||"(see attached)")+(clean.length?` [+${clean.length} file]`:""))});
       toast("Change request sent to Claude");
     } else {
-      await threadSend(col,x,text,{attachments:clean});toast("Sent. Claude replies here in 1–2 min");
+      await threadSend(col,x,text,{attachments:clean});toast("Sent. Claude replies here within ~15–20 min");
     }
     delete state.mode[key];delete pending[key];drafts[key]="";ta.value="";
   }catch(err){toast(errMsg(err))}finally{b.disabled=false;renderAll()}
