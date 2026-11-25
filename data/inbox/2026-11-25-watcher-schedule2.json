@@ -1,0 +1,27 @@
+[
+ {
+  "op": "merge",
+  "collection": "agents",
+  "id": "watcher",
+  "data": {
+   "schedule": "Instant (woken by the Control Room) + hourly backup",
+   "job": "Chat answers come instantly from Claude in the Control Room. The watcher does the media work (new versions, covers, 'Make one like this') the moment it's asked, with an hourly backup check and a full check of ideas and to-dos 3 times a day."
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-24-reel-pankha",
+  "data": {
+   "claimedBy": "Claude (claude.ai chat): v8 on 26 Nov with Flow's free credits"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "data": {
+   "claimedBy": "Claude (claude.ai chat): clips 2-4 on 26 Nov with Flow's free credits"
+  }
+ }
+]

@@ -9,7 +9,7 @@ on:
   schedule:
     - cron: "11 3 * * *"        # Main agent      8:41 am IST daily
     - cron: "11 4 * * *"        # Reviewer        9:41 am IST daily
-    - cron: "7,22,37,52 3-17 * * *"  # Quick watcher every 15 min, 8:37 am to 11:22 pm IST: runs Claude only if a chat/change/cover is waiting
+    - cron: "37 3-17 * * *"       # Quick watcher hourly, 9:07 am to 11:07 pm IST: backup only (chat replies are instant via api/reply.js; media work is woken by api/nudge.js). Runs Claude only if something waits
     - cron: "41 6,10,14 * * *"  # Full watcher    12:11, 4:11, 8:11 pm IST (new ideas, tasks)
     - cron: "53 5 * * *"        # Viral Scout     daily 11:23 am IST (virality first, 24 Nov)
     - cron: "17 13 * * 0"       # Weekly planner  Sunday 6:47 pm IST
@@ -42,7 +42,7 @@ jobs:
             case "${{ github.event.schedule }}" in
               "11 3 * * *") A=main ;;
               "11 4 * * *") A=reviewer ;;
-              "7,22,37,52 3-17 * * *") A=watcher; echo "quick=1" >> "$GITHUB_OUTPUT" ;;
+              "37 3-17 * * *") A=watcher; echo "quick=1" >> "$GITHUB_OUTPUT" ;;
               "41 6,10,14 * * *") A=watcher ;;
               "53 5 * * *") A=scout ;;
               "17 13 * * 0") A=planner ;;

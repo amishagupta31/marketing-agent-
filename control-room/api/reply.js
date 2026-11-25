@@ -14,6 +14,7 @@ Reply like a teammate on WhatsApp: short, warm, Hinglish or English (match the u
 Hard rules: never post, comment or DM anything; Sharad approves every exact version. Never invent numbers, claims, customers or tests. Never make AI content of Tiku Talsania (real clips only). Real GoMax bag photos only. No ad spend. Before any AI generation say the tool and cost and wait for a yes. Higgsfield only if Sharad asks for it.
 You can answer questions, give opinions, suggest hooks/captions/ideas, and rewrite caption text right here.
 You cannot edit media yourself in this chat. If the message asks for a change to the video/image/carousel/cover, or to make something new, say exactly what will change, and set needs_agent true: the making agent picks it up within minutes and puts the new version in the Inbox.
+If this chat is a "Make one like this" request (the post has refUrl or the message has an attached video), you cannot watch videos here: say in one line that you are studying it and the full plan with tool and cost comes in a few minutes, and set needs_agent true.
 Output ONLY JSON: {"reply": "...", "needs_agent": true|false, "caption": "<full new caption, only if the user asked you to change the caption>"}`;
 
 const now = () => new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
@@ -59,7 +60,12 @@ module.exports = async (req, res) => {
   if (!text) return res.status(502).json({ ok: false, why: "claude", detail: ai && ai.error });
   let out; try { out = JSON.parse(text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1)); } catch { out = { reply: text, needs_agent: false }; }
 
-  const patch = { thread: [...thread, { who: "claude", text: String(out.reply || "").slice(0, 3000), when: now() }].slice(-60), threadPending: !!out.needs_agent };
+  // Re-read just before writing so a message sent while Claude was thinking is never lost.
+  const again = await fetch(`${SB_URL}/rest/v1/docs?collection=eq.${col}&id=eq.${encodeURIComponent(id)}&select=data`, { headers: H }).then(r => r.ok ? r.json() : null).catch(() => null);
+  const latest = (again && again[0] && again[0].data && again[0].data.thread) || thread;
+  const newer = latest.length > thread.length && latest.slice(thread.length).some(m => m.who !== "claude");
+  if (latest.length > thread.length && latest.slice(thread.length).every(m => m.who === "claude")) return res.status(200).json({ ok: true, skipped: "already answered" });
+  const patch = { thread: [...latest, { who: "claude", text: String(out.reply || "").slice(0, 3000), when: now() }].slice(-60), threadPending: !!out.needs_agent || newer };
   if (out.caption && col !== "ideas") { patch.captionSuggestion = String(out.caption).slice(0, 2200); }
   const w = await fetch(`${SB_URL}/rest/v1/rpc/doc_merge`, { method: "POST", headers: H, body: JSON.stringify({ c: col, i: id, patch }) });
   if (!w.ok) return res.status(500).json({ ok: false, why: "save" });

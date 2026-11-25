@@ -618,6 +618,7 @@ function findSel(){if(!state.sel)return null;const [k,id]=[state.sel.slice(0,1),
 function mediaHTML(p,key){
   const m=p.media||{};
   if(m.type==="video"&&m.src)return `<div class="media reel"><video src="${esc(m.src)}" ${m.poster?`poster="${esc(m.poster)}"`:""} controls playsinline preload="metadata"></video></div>`;
+  if(m.src&&!(m.slides&&m.slides.length)&&(m.type==="image"||/\.(jpe?g|png|webp|gif)$/i.test(m.src)))return `<div class="media ${typeOfPost(p)==="story"||typeOfPost(p)==="reel"?"reel":""}"><img src="${esc(m.src)}" alt="${esc(p.title||"Preview")}"></div>`;
   if(m.slides&&m.slides.length){const i=state.carousel[key]||0,n=m.slides.length;
     return `<div class="media ${typeOfPost(p)==="story"?"reel":""}"><img src="${esc(m.slides[i])}" alt="Slide ${i+1} of ${n}">${n>1?`<button class="arr l" data-a="car" data-k="${esc(key)}" data-d="-1" aria-label="Previous slide">${ic("left")}</button><button class="arr r" data-a="car" data-k="${esc(key)}" data-d="1" aria-label="Next slide">${ic("right")}</button>`:""}</div>
     ${n>1?`<div class="strip">${m.slides.map((u,j)=>`<button data-a="slide" data-k="${esc(key)}" data-i="${j}" aria-current="${j===i}" aria-label="Slide ${j+1}" style="background-image:url('${esc(u)}')"></button>`).join("")}</div>`:""}`}
