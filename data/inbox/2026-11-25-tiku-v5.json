@@ -1,0 +1,4 @@
+[
+ {"op":"merge","collection":"posts","id":"2026-11-27-reel-tiku1","data":{"version":5,"status":"ready","media":{"src":"media/tiku1_v5.mp4","type":"video","poster":"media/tiku1_v5_poster.jpg","download":["media/full/tiku1_v5.mp4"]},"cover":{"src":"media/2026-11-27-reel-tiku1_cover_v3.jpg","version":3,"status":"ready"}}},
+ {"op":"history","collection":"posts","id":"2026-11-27-reel-tiku1","what":"v5 per Sharad: series header on top for the whole reel: round photo of Tiku ji (from his real clip, not AI), 'Tiku ji Ka Gyaan' and 'Episode 1', GoMax logo + handle. End card unchanged. Cover v3 uses the same header (inside the grid crop) + 'Ghar ka talented member'. Made in code, free. Needs your Approve.","by":"Claude (claude.ai chat)"}
+]
