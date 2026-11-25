@@ -1,0 +1,5 @@
+[
+  {"op":"merge","collection":"ideas","id":"tau-ki-adalat","data":{"status":"planned","title":"Tau Ki Adalat (series): every case teaches one thing",
+   "note":"Sharad said go on 25 Nov. Full plan + Ep 1 script in docs/plans/tau-ki-adalat-series.md. Episodes: 1 Kaala Joint vs Bahu (epoxy grout), 2 Sarakti Tile vs Mistri (T code, P20), 3 Seelan vs Deewar (waterproofing), 4 Badi Tile vs Sasta Bag (C2TE/C2TES1), 5 Purani Tile vs Tod-Phod (tile on tile, Flex P100), 6 Customer vs Dukaandar (range). Made in Google Flow (no Higgsfield); voices by the team."}},
+  {"op":"merge","collection":"ideas","id":"tau-rishta-bathroom","data":{"status":"idea","note":"Parked: Sharad picked Tau Ki Adalat as the Tau format (25 Nov). Can become an Adalat episode later."}}
+]
