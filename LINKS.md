@@ -10,6 +10,7 @@
 | Agent runs (GitHub Actions) | https://github.com/Sanidhiaitest/gomax_marketing_agent/actions |
 | Database (Supabase) | https://supabase.com/dashboard/project/dmpyizhgwuogusqoftxr |
 | Hosting (Vercel) | https://vercel.com/sanidhiaitests-projects/gomax-control-room |
+| Vercel keys for instant replies (ANTHROPIC_API_KEY, GITHUB_DISPATCH_TOKEN) | https://vercel.com/sanidhiaitests-projects/gomax-control-room/settings/environment-variables |
 
 ## Control Room product (to sell)
 | What | Link |
@@ -19,6 +20,8 @@
 | HQ console (switch clients ON/OFF, only sanidhiaitest@gmail.com) | https://control-room-hq.vercel.app/console |
 | Hosting (Vercel) | https://vercel.com/sanidhiaitests-projects/control-room-hq |
 | Licence database (Supabase `control-room-hq`) | not created yet |
+| Client pitch deck (9 slides, diagram + GoMax numbers) | https://claude.ai/artifact/EWUB9s2wFwJTvz1FBSXqJA |
+| Platform plan | docs/platform/control-room-platform-plan.md |
 
 ## On this Mac
 | What | Where |
