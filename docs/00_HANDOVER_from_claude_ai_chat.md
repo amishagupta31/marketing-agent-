@@ -82,3 +82,13 @@ Comment mein apna number likho, aur us dost ko bhejo jo 2 number wala hai 😅
 3. Tell Claude which 3 posts were already published.
 4. Decide on auto-DM (ManyChat) for comment-keyword funnels.
 5. Team to shoot the Sikka Test coin-tap clip.
+
+## Handover 25 Nov 2026, 9:20 pm (claude.ai chat → next Claude)
+**Do next (26 Nov morning, after Google Flow's free daily credits reset):**
+1. Tau Ki Adalat Ep 1 (`posts/2026-11-30-reel-tau-adalat-ep01`): clip 1 is already in Flow project "Gomax Reels" ("Judge bangs lathi…"). Make clips 2–4 with Veo 3.1 Lite x1 (10 credits each, Sharad approved by "make the video"): evidence close-up (lathi taps black grout joint), verdict, laugh ending. Ingredient: `assets/tau-ki-adalat/FINAL_ep01_look.jpg`. Script in the post doc. Edit + text cards + end card with the real Purepoxy HG 1200 photo → v1 ready.
+2. Pankha fan v8 (`posts/2026-11-24-reel-pankha`, status changes): each look (mistri, thekedaar, architect, ghar wale) as a short moving clip, not a still. ≈4 × 10 Flow credits: tell Sharad the count first. Keep remote opening, role names, sound. Remove `claimedBy` from both posts when done.
+- Flow tips: use the bottom prompt bar only (never the agent side panel); images = Nano Banana 0 credits; download a video by reading its signed URL from network requests, fetching it in the page and PUTting it to a Higgsfield `media_upload` presigned URL (free), then curl it.
+
+**Built today:** phone layout fix; cover download; "Make one like this" (Ideas); instant chat replies `control-room/api/reply.js` (needs `ANTHROPIC_API_KEY` in Vercel); instant agent wake `api/nudge.js` (needs `GITHUB_DISPATCH_TOKEN`); hourly backup watcher; follow-up rule (agents/_common.md); Tiku Ep 1 v5 + cover v3; client pitch deck https://claude.ai/artifact/EWUB9s2wFwJTvz1FBSXqJA; plan `docs/platform/control-room-platform-plan.md`; test report `docs/platform/test-report-2026-11-25.md`.
+**Waiting on Sharad:** Vercel keys, Windsor, 2 pilot clients, HQ repo, Tiku live link, approvals (Tiku v5, Galti v5, Pankha v8 later).
+**Next build:** fix plan in `docs/platform/fix-plan.md`.

@@ -1,0 +1,11 @@
+# Fix plan for the known risks (25 Nov 2026)
+Order = what to do first. "Claude" = any Claude session can build it; "Sharad" = needs his account or decision; "Dev" = best done by a developer.
+
+| # | Risk | Fix | Who | Cost |
+|---|---|---|---|---|
+| 1 | Videos in the git repo (570 MB, +100 MB/week) | New media goes to Supabase Storage (bucket `media`, public). Pages read `media.src` as a full URL. Move old files with a script and drop `media/full/` from git (history cleanup by a dev later). | Claude builds, Sharad OKs | Supabase free tier = 1 GB; Pro $25/month = 100 GB. Or Cloudflare R2 ≈ $0.015/GB/month, no download fees |
+| 2 | Team logins can edit or delete posts | Tighten the database rules: team can add chat messages, ideas and to-dos; only the owner changes status, captions or deletes. One SQL change. | Claude writes the SQL, Sharad runs it in Supabase (needs his login) | Free |
+| 3 | One brand per Control Room | Add a `clients` table (name, logo, colours, rules, goal, which agents are on) and a `client` field on every doc. The page reads brand/goal from it; Sharad sees a switcher; each client login sees only theirs. Agent rules move to `clients/<slug>/` folders. | Claude builds (2–3 days), tested on GoMax + 1 pilot | Free |
+| 4 | Google Flow on Sanidhi's Mac | Make video through APIs, not a browser: Runway API or Higgsfield API on each client's own account (keys in the client's settings), or Google's Veo API. Flow stays as a free extra when the Mac is on. | Claude builds, each client adds their key | Pay per clip on the client's account |
+| 5 | One Claude subscription runs everything | Short term: instant chat already uses the API key; agents use the client's own Claude token (one GitHub secret per client). Real fix: a job service (Trigger.dev or Inngest) with a queue, retries, "waiting for credits", per-client keys. | Dev (1–2 weeks) when 3–5 clients pay | Trigger.dev/Inngest free tiers to start |
+| 6 | No numbers, posting by hand | Now: connect Windsor (Instagram numbers into Insights, agents learn). Later: a Meta developer app with Instagram content publishing, so an approved post is scheduled and posted from the Control Room. Needs Meta app review (business verification, privacy policy, demo video). | Sharad: Windsor now, Meta business verification. Claude: build posting + review demo | Windsor plan; Meta free |
