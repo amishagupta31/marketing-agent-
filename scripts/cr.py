@@ -120,7 +120,7 @@ def main():
         for col in ("posts", "aiReels"):
             n += len(call("GET", f"/docs?collection=eq.{col}&select=id&data->>status=eq.changes"))
         n += len(call("GET", "/docs?collection=eq.posts&select=id&data->cover->>status=eq.changes"))
-        n += len(call("GET", "/docs?collection=eq.ideas&select=id&data->>status=eq.making"))
+        n += len(call("GET", "/docs?collection=eq.ideas&select=id&data->>status=eq.making&data->>threadPending=eq.true"))
         print(n)
     elif cmd == "agent":
         merge("agents", a[0], {"lastRun": now_ist(), "lastNote": a[1]}); print("ok")

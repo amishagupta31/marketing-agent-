@@ -460,7 +460,7 @@ const TYPES={reel:["Reel","film"],ai:["AI reel","sparkles"],carousel:["Carousel"
 const typeTag=t=>`<span class="type">${ic(TYPES[t][1],14)}${TYPES[t][0]}</span>`;
 const SERIES={"Galti Pakdo":"3 galtiyan. Kitni pakdi? 2 revealed, the 3rd in comments.","Ghar Banao Diaries":"The Sharma family builds their first home. One decision + a cliffhanger each week.","Tau Ki Thapki":"Tau knocks, roasts, teaches. 'Thapki maaro, sach jaano.'","GoMax Lab Test":"'Kya hoga agar…?' Real one-take proof, timer on screen.","Tiku ji Ka Gyaan":"Short cuts from Tiku ji's real videos + text cards. Never AI.","Bag Code":"Save-worthy charts: what the code on the bag means.","Kaunsa Adhesive":"Which adhesive for which job.","Meme Saturday":"P20 bag one-liners, Expectation vs Reality, topical memes.","Khokhli Tile":"The hollow-tile 'dhab dhab' and how to avoid it.","Dealer Sunday":"A dealer's problem → GoMax range → 'comment DEALER'.","Daily stories":"One game a day: poll, quiz, this-or-that, question box.","Festival":"Major days only.","Explainer":"Why / What / How product explainers."};
 const RULES=["Goal: viral, followers, masons + contractors + architects.","Nothing goes live without Sharad's OK on that exact version, song included.","No AI of Tiku ji. Real bag photos only.","No invented numbers, claims, customers or tests.","No place name by default. If needed: \"Karnal & Germany\".","Change only what Sharad asks. Anything else is a suggestion first.","Claude says what it will make, with which tool and what it costs, before generating anything.","Turn on Instagram's AI label for AI-made visuals."];
-const ITYPES=[["funny","Funny"],["knowledge","Knowledge"],["real","Real"],["tiku","Tiku"],["human","Human"],["game","Game"],["meme","Meme"],["story","Story"],["ai","AI"],["collab","Collab"]];
+const ITYPES=[["funny","Funny"],["knowledge","Knowledge"],["real","Real"],["tiku","Tiku"],["human","Human"],["game","Game"],["meme","Meme"],["story","Story"],["ai","AI"],["collab","Collab"],["trend","Trend copy"]];
 const ISTAT={waiting:["Needs your word","t-warn"],idea:["New","t-neutral"],making:["Claude is on it","t-info"],planned:["Planned","t-good"],made:["Made","t-done"],future:["Later","t-neutral"],dropped:["Discarded","t-neutral"]};
 
 /* ---------- state ---------- */
@@ -755,6 +755,9 @@ function renderIdeas(){
       <select id="ideaType" aria-label="Idea type">${ITYPES.map(([k,t])=>`<option value="${k}">${t}</option>`).join("")}</select>
       <button type="button" class="btn icon mic" id="ideaMic" aria-label="Say the idea" ${dict?"":"hidden"}>${ic("mic")}</button>
       <button class="btn pri" type="submit">${ic("plus",16)}Add idea</button></form>
+    <form class="card composer copyv" id="copyVid" style="margin-top:12px;grid-template-columns:minmax(0,1fr) auto auto"><input type="url" id="copyUrl" placeholder="Paste a reel link to copy" aria-label="Link of a video to copy">
+      ${assetsNS?`<label class="btn icon" style="cursor:pointer" aria-label="Upload the video" title="Or upload the video">${ic("clip",18)}<input type="file" id="copyFile" accept="video/mp4,video/webm,video/quicktime,image/*" hidden></label>`:""}
+      <button class="btn pri" type="submit">${ic("zap",16)}Make one like this</button></form>
     <div class="chips" style="margin:14px 0">${F.map(([k,t])=>`<button class="chip" data-a="ifl" data-v="${k}" aria-pressed="${state.ifl===k}">${t} <small>${cnt(k)}</small></button>`).join("")}</div>
     ${list.length?`<div class="igrid">${list.map(ideaCard).join("")}</div>`:`<div class="card empty">No ideas here.</div>`}`;
 }
@@ -861,7 +864,7 @@ function renderAll(){
   renderShell();
   const t=state.tab;
   if(t==="inbox")renderInbox();else if(t==="calendar")renderCalendar();else if(t==="content")renderContent();
-  else if(t==="ideas"){if(!document.activeElement||!document.activeElement.closest||!document.activeElement.closest("#addIdea"))renderIdeas()}
+  else if(t==="ideas"){if(!document.activeElement||!document.activeElement.closest||!document.activeElement.closest("#addIdea,#copyVid"))renderIdeas()}
   else if(t==="insights")renderInsights();else if(t==="settings")renderSettings();
   const ls2=$(".lscroll");if(ls2&&lsTop)ls2.scrollTop=lsTop;
   if(Math.abs(window.scrollY-wy)>2&&!renderAll.jump)window.scrollTo({top:wy});renderAll.jump=false;
@@ -872,7 +875,7 @@ const ptrUp=()=>{ptrDown=false;if(pendingR){pendingR=false;setTimeout(rerender,1
 document.addEventListener("pointerup",ptrUp,true);document.addEventListener("pointercancel",ptrUp,true);
 const playing=()=>[...document.querySelectorAll("video")].some(v=>!v.paused&&!v.ended);
 document.addEventListener("pause",()=>{if(pendingR){pendingR=false;setTimeout(rerender,200)}},true);
-const rerender=()=>{if(ptrDown||menuEl||$(".modal")||playing()){pendingR=true;return}clearTimeout(rT);rT=setTimeout(()=>{if(ptrDown){pendingR=true;return}if(document.activeElement&&document.activeElement.matches("textarea,input[type=text],input[type=url],input[type=search]")&&document.activeElement.closest(".fb,#addTask,#addIdea,[data-editidea],.lfilters")){renderShell();return}renderAll()},60)};
+const rerender=()=>{if(ptrDown||menuEl||$(".modal")||playing()){pendingR=true;return}clearTimeout(rT);rT=setTimeout(()=>{if(ptrDown){pendingR=true;return}if(document.activeElement&&document.activeElement.matches("textarea,input[type=text],input[type=url],input[type=search]")&&document.activeElement.closest(".fb,#addTask,#addIdea,#copyVid,[data-editidea],.lfilters")){renderShell();return}renderAll()},60)};
 
 /* ---------- menus & dialogs ---------- */
 let menuEl=null;
@@ -1066,6 +1069,14 @@ document.addEventListener("change",async e=>{
 });
 document.addEventListener("submit",async e=>{
   const f=e.target;
+  if(f.id==="copyVid"){e.preventDefault();if(!need())return;const url=($("#copyUrl").value||"").trim();const fi=$("#copyFile"),file=fi&&fi.files&&fi.files[0];
+    if(!url&&!file){toast("Paste a link or upload the video");return}
+    const btn=f.querySelector("button[type=submit]");btn.disabled=true;
+    try{let att=[];if(file){if(!assetsNS)throw new Error("Uploads are not available here");toast("Uploading the video…");const r=await assetsNS.upload(file,{type:file.type||undefined});att=[{id:r.id,url:r.url,name:file.name,type:file.type}]}
+      const now=new Date();const msg="Make one like this"+(url?": "+url:" (video attached)")+". Study the hook, the edit and why it works, then tell me how you'd make it for us, with which tool and the cost.";
+      await state.db.collection("ideas").add({title:"Make one like this"+(url?" · "+url.replace(/^https?:\/\/(www\.)?/,"").slice(0,40):" · uploaded video"),type:"trend",emoji:"🎬",status:"making",source:state.isOwner?"Sharad":"Team",refUrl:url||null,refFiles:att,added:now.toLocaleDateString("en-IN",{day:"numeric",month:"short"}),created:now.toISOString(),order:-1,by:state.me||null,
+        request:{action:"recreate",url:url||null,at:now.toISOString(),by:state.me||null},threadPending:true,thread:[{who:"me",name:state.me||"You",text:msg,when:now.toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}),attachments:att}]});
+      $("#copyUrl").value="";if(fi)fi.value="";toast("Sent. Claude studies it and replies on the card in a few minutes");state.ifl="open";renderIdeas()}catch(err){toast(errMsg(err))}finally{btn.disabled=false}return}
   if(f.id==="addIdea"){e.preventDefault();const v=$("#ideaTxt").value.trim();if(!v||!need())return;
     try{if(dict&&dict.active())await dict.stop();await state.db.collection("ideas").add({title:v,type:$("#ideaType").value,emoji:"💡",status:"idea",source:state.isOwner?"Sharad":"Team",added:new Date().toLocaleDateString("en-IN",{day:"numeric",month:"short"}),created:new Date().toISOString(),order:-1,by:state.me||null});$("#ideaTxt").value="";toast("Idea saved. Claude adds a note soon.");renderIdeas()}catch(err){toast(errMsg(err))}return}
   if(f.id==="addTask"){e.preventDefault();const v=$("#taskTxt").value.trim();if(!v||!need())return;
