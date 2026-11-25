@@ -110,6 +110,17 @@
   const clean = o => JSON.parse(JSON.stringify(o)); // Dates -> ISO strings
   // Serve media via /m/ (same files as /media/) so browsers that remembered old "missing" answers fetch fresh.
   const fresh = v => typeof v === "string" ? v.replace(/^media\//, "m/") : Array.isArray(v) ? v.map(fresh) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, fresh(x)])) : v;
+
+  /* ---------- wake Claude right away when something needs it (see api/nudge.js) ---------- */
+  let nudgeT = null;
+  const needsClaude = o => o && (o.threadPending === true || o.status === "changes" || o.status === "making" || (o.cover && o.cover.status === "changes") || o.request);
+  function nudge() {
+    clearTimeout(nudgeT);
+    nudgeT = setTimeout(async () => {
+      try { const { data } = await sb.auth.getSession(); const t = data && data.session && data.session.access_token;
+        if (t) fetch("/api/nudge", { method: "POST", headers: { Authorization: "Bearer " + t } }).catch(() => {}); } catch (e) {}
+    }, 1500);
+  }
   function docRef(path) {
     const [c, ...rest] = path.split("/"); const id = rest.join("/");
     return {
@@ -119,12 +130,14 @@
         const { error } = await sb.from("docs").upsert({ collection: c, id, data: clean(obj), updated_at: new Date().toISOString() });
         if (error) throw denied(error);
         if (cache[c]) { cache[c].set(id, fresh(clean(obj))); notify(c); }
+        if (needsClaude(obj)) nudge();
       },
       async update(patch) {
         const { data, error } = await sb.rpc("doc_merge", { c, i: id, patch: clean(patch) });
         if (error) throw denied(error);
         if (!data) throw err("invalid_argument", "not allowed or not found");
         if (cache[c] && cache[c].has(id)) { cache[c].set(id, { ...cache[c].get(id), ...fresh(clean(patch)) }); notify(c); }
+        if (needsClaude(patch)) nudge();
       },
       async delete() {
         const { error } = await sb.from("docs").delete().eq("collection", c).eq("id", id);
