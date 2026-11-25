@@ -26,3 +26,17 @@ Sharad sells the **system**, not GoMax. GoMax is client #1 (test). Sharad's own 
 3. **Onboarding flow** (in the HQ site): Day 0 uploads (logo, real product photos, provable claims, 10 best posts, 3 competitors, connect Instagram, add their Claude token / Runway / Higgsfield keys); Days 1–2 the system writes the brand guide, voice, rules and a two-week plan; Day 3 it runs daily.
 4. **HQ console:** list of clients, on/off per client and per agent, last run, credits left, errors.
 5. **Proof numbers:** a GoMax 30-day results page from real Instagram data (needs Windsor) for the sales deck.
+
+## All links
+| What | Link |
+|---|---|
+| GoMax Control Room | https://gomax-control-room.vercel.app |
+| Client pitch deck | https://claude.ai/artifact/EWUB9s2wFwJTvz1FBSXqJA |
+| Sales page | https://control-room-hq.vercel.app |
+| Client onboarding guide | https://control-room-hq.vercel.app/onboarding |
+| HQ console | https://control-room-hq.vercel.app/console |
+| Vercel keys (ANTHROPIC_API_KEY, GITHUB_DISPATCH_TOKEN) | https://vercel.com/sanidhiaitests-projects/gomax-control-room/settings/environment-variables |
+| Repo | https://github.com/Sanidhiaitest/gomax_marketing_agent |
+| Agent runs | https://github.com/Sanidhiaitest/gomax_marketing_agent/actions |
+| Database | https://supabase.com/dashboard/project/dmpyizhgwuogusqoftxr |
+Full list: LINKS.md in the repo, and Control Room → Settings → Links.
