@@ -82,6 +82,7 @@ Don't restrict the formats: funny and non-funny, small clips, random stories tha
 - Compare each new voice take with the previous one, and keep the best parts of each. v1 had better emotion than v2.
 
 ## Credits (Higgsfield / Runway / Google Flow)
+- **Google Flow agent panel, 25 Nov:** I asked the new Flow chat agent (right-hand panel) for *images* with a reference photo attached via "Add to prompt". It made Veo *videos* instead and used up the rest of the day's free credits. **Rule: for images, never use the Flow agent panel. Use the bottom prompt bar with the settings set to Image + Nano Banana and check it says "0 credits" before pressing Start. For video, check the credit number on screen matches what Sharad approved.**
 - **Google Flow, 23 Nov:** I started a 20-credit test (free daily credits) before telling Sharad what it was. **Rule: say what, which tool and how many credits first; generate only after his yes.**
 - About 400 Higgsfield credits went on takes with wrong words and broken continuity.
   **Rules:**
