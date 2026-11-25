@@ -16,6 +16,11 @@ You are one of 6 GoMax agents. You run in Anthropic's cloud on a schedule, with 
 - Never work on, plan or restore anything with status `archived` (posts, aiReels) or `dropped` (ideas). Sharad or the team archived it on purpose.
 - Never mark something "ready" that you haven't checked against doc 13's 9-point check.
 
+## Follow-ups: nothing promised in a post is ever forgotten
+Any post that promises something later ("answer kal pin karenge", "part 2 kal", "comment X and we'll DM", a poll result, a giveaway winner) MUST carry `followUps: [{what, when, text, done:false}]` in its post doc AND get a task in `tasks` (owner `sharad` for anything posted on Instagram, with the exact ready-to-paste text in `detail`, `due` = the promised day). Make both at the moment the post is made, not after it's posted.
+- Main agent, every run: for every post with status `posted` (or approved and past its date), check `followUps`; any not `done` whose `when` has come → make sure its task exists and is in the Inbox, and add history "Follow-up due: <what>".
+- Never post the follow-up yourself: Sharad approves and posts it (same rule as every comment).
+
 ## Media edits you CAN do yourself (free, no AI generation)
 Requests like "add X to the fan video", "make this carousel a video", "change the end card", "trim / speed up / add text / add the logo" can be done with ffmpeg + Python (Pillow) from files already in the repo (`control-room/media/`, `control-room/media/full/`, `scripts/`, `assets/`). ffmpeg is installed; `pip install pillow` if needed.
 - Reuse the existing render scripts when there is one (e.g. `scripts/render/pankha/render_v4.py`), copy to a new version file, change only what was asked.

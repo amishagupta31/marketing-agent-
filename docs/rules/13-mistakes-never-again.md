@@ -103,6 +103,9 @@ Don't restrict the formats: funny and non-funny, small clips, random stories tha
   - Read the comments: do people like it or not?
 - Report to Sharad in plain words: what worked, what didn't, and what we change next time. Log it in 05-post-log.md.
 
+## Follow-ups (25 Nov)
+- Galti Pakdo Ep 1 promised "Kal answer pin karenge" but no task was made to pin the 3rd answer. Rule: any promise in a post (pin answer, part 2, DM, poll result) becomes a `followUps` entry on the post + a dated task for Sharad with the exact text, made when the post is made. Main agent checks follow-ups every run (agents/_common.md).
+
 ## Tech
 - The Control Room is published by several sessions. On a 409 conflict, retry with the live version and never republish an old index.html.
 - db_write needs ifVersion; on a mismatch, read again and retry.
