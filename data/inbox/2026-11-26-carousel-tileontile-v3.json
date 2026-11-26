@@ -1,0 +1,43 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-26-carousel-tileontile",
+  "data": {
+   "version": 3,
+   "status": "ready",
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/tileontile_v3_s1.jpg",
+     "media/tileontile_v3_s2.jpg",
+     "media/tileontile_v3_s3.jpg",
+     "media/tileontile_v3_s4.jpg",
+     "media/tileontile_v3_s5.jpg",
+     "media/tileontile_v3_s6.jpg",
+     "media/tileontile_v3_s7.jpg",
+     "media/tileontile_v3_s8.jpg",
+     "media/tileontile_v3_s9.jpg"
+    ],
+    "download": [
+     "media/full/tileontile_v3_s1.jpg",
+     "media/full/tileontile_v3_s2.jpg",
+     "media/full/tileontile_v3_s3.jpg",
+     "media/full/tileontile_v3_s4.jpg",
+     "media/full/tileontile_v3_s5.jpg",
+     "media/full/tileontile_v3_s6.jpg",
+     "media/full/tileontile_v3_s7.jpg",
+     "media/full/tileontile_v3_s8.jpg",
+     "media/full/tileontile_v3_s9.jpg"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-26-carousel-tileontile",
+  "what": "v3 per Sharad: 'Joint chhodo' replaced. Slide 7 now says 'Dono tiles ke beech mein jagah chhodo, aur epoxy grout bharo'; recap step 5 says 'Tiles ke beech jagah chhodo, epoxy grout bharo'. Nothing else changed. Needs your Approve.",
+  "by": "Claude (claude.ai chat)"
+ }
+]

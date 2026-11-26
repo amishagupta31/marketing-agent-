@@ -44,8 +44,8 @@ S=[
  dict(photo="wipe.png",label="Step 2 · Saaf karo",title='Chikni tile par <span class="c">grease nahi</span> chahiye',body="Wax, sabun ki parat aur tel poori tarah saaf karo, phir sookhne do."),
  dict(dark=1,label="Step 3 · Sahi adhesive",title='Saada cement nahi, <span class="c">C2TES1</span> adhesive',body="Purani glazed tile chikni hoti hai aur thoda hilti hai. Isliye strong (C2) aur flexible (S1) adhesive.",grey="GoMax Pure Flex P100 · C2TES1",prod=("p100.png",560)),
  dict(photo="trowel.png",label="Step 4 · Poora maal",title='Dot-dot nahi, <span class="c">poori parat</span>',body="Daantedaar trowel se poori parat. Badi tile ke peeche bhi patli parat."),
- dict(photo="grout.png",label="Step 5 · Joint",title='Joint chhodo, phir <span class="c">epoxy grout</span> bharo',body="Bathroom aur kitchen mein epoxy grout, joint kaale nahi padenge."),
- dict(photo="after.png",shade="full",label="Screenshot lo",title='Tile ke upar tile: <span class="c">5 steps</span>',ol=["Khokhli tile nikaalo","Grease poori tarah saaf karo","C2TES1 adhesive lagao","Poori parat, dot-dot nahi","Joint chhodo, epoxy grout bharo"]),
+ dict(photo="grout.png",label="Step 5 · Joint",title='Dono tiles ke beech mein jagah chhodo, aur <span class="c">epoxy grout</span> bharo',body="Bathroom aur kitchen mein epoxy grout, joint kaale nahi padenge."),
+ dict(photo="after.png",shade="full",label="Screenshot lo",title='Tile ke upar tile: <span class="c">5 steps</span>',ol=["Khokhli tile nikaalo","Grease poori tarah saaf karo","C2TES1 adhesive lagao","Poori parat, dot-dot nahi","Tiles ke beech jagah chhodo, epoxy grout bharo"]),
  dict(dark=1,label="Ghar ka kaam chal raha hai?",title='Save karo, apne <span class="c">mistri ko bhejo</span>',body='Sawaal ho to comment mein likho <span class="c">TILE</span>. Hum batayenge kaunsa maal lagega.',tag="GoMax — The Adhesive Makers",prod=("p100.png",400)),
 ]
 def html(i,s):
