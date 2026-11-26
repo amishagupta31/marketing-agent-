@@ -466,7 +466,7 @@ const ISTAT={waiting:["Needs your word","t-warn"],idea:["New","t-neutral"],makin
 /* ---------- state ---------- */
 const state={posts:[],tasks:[],agents:[],ideas:[],ai:[],reports:[],approvals:{},aiAppr:{},fixAppr:{},goal:null,masla:null,stats:null,beat:null,
   db:null,isOwner:false,me:null,email:"",loaded:false,tab:"inbox",sel:null,dtab:"details",cf:{type:"all",view:"active",q:""},ifl:"open",calOff:0,serF:"",
-  carousel:{},mode:{},mStep:"M",showDone:false,editIdea:null};
+  carousel:{},mode:{},fd:{},mStep:"M",showDone:false,editIdea:null};
 
 /* ---------- status ---------- */
 function effStatus(p){
@@ -490,24 +490,25 @@ function coverState(p){
 const sortedPosts=()=>[...state.posts].sort((a,b)=>(a.date+(a.format==="Story"?"0":"1")+(a.time||"")).localeCompare(b.date+(b.format==="Story"?"0":"1")+(b.time||"")));
 
 /* ---------- shell ---------- */
+const setH=(el,h)=>{if(el&&el._h!==h){el._h=h;el.innerHTML=h}};
 function renderShell(){
   const n=needsYou().length, ni=state.ideas.filter(i=>i.status==="waiting").length;
   const badge={inbox:n,ideas:ni};
-  $("#sideNav").innerHTML=TABS.map(([k,t,i])=>`<button class="nv" data-tab="${k}" ${state.tab===k?'aria-current="page"':""}>${ic(i)}${t}${badge[k]?`<span class="n">${badge[k]}</span>`:""}</button>`).join("");
-  $("#tabbar").innerHTML=TABS.map(([k,t,i])=>`<button data-tab="${k}" ${state.tab===k?'aria-current="page"':""}>${ic(i,22)}${t}${badge[k]?`<span class="n">${badge[k]}</span>`:""}</button>`).join("");
-  const sb=$("#sideSettings");sb.innerHTML=`${ic("settings")}Settings`;sb.toggleAttribute("aria-current",state.tab==="settings");if(state.tab==="settings")sb.setAttribute("aria-current","page");
-  $("#mSettings").innerHTML=ic("settings");
-  $("#signOutBtn").innerHTML=`${ic("logout")}Sign out`;
+  setH($("#sideNav"),TABS.map(([k,t,i])=>`<button class="nv" data-tab="${k}" ${state.tab===k?'aria-current="page"':""}>${ic(i)}${t}${badge[k]?`<span class="n">${badge[k]}</span>`:""}</button>`).join(""));
+  setH($("#tabbar"),TABS.map(([k,t,i])=>`<button data-tab="${k}" ${state.tab===k?'aria-current="page"':""}>${ic(i,22)}${t}${badge[k]?`<span class="n">${badge[k]}</span>`:""}</button>`).join(""));
+  const sb=$("#sideSettings");setH(sb,`${ic("settings")}Settings`);sb.toggleAttribute("aria-current",state.tab==="settings");if(state.tab==="settings")sb.setAttribute("aria-current","page");
+  setH($("#mSettings"),ic("settings"));
+  setH($("#signOutBtn"),`${ic("logout")}Sign out`);
   $("#who").textContent=state.email?`${state.email}${state.isOwner?" · can approve":""}`:"";
   const g=state.goal||{},fl=g.followers,tg=g.target||20000,pct=fl?Math.min(100,100*fl/tg):0;
   const b=state.beat,busy=b&&(b.working||[]).length;
   const beat=`<span class="beat" title="${esc(b?(busy?b.working.join(" · "):b.lastNote||""):"")}"><i class="${busy?"busy":b?"ok":""}"></i><span>${b?(busy?"Claude is working: "+esc(b.working.join(" · ")):"Claude checked "+esc(b.lastCheck||"")):"Connecting…"}</span></span>`;
   const goal=`<button class="goal ${state.isOwner?"edit":""}" data-a="goal" title="${state.isOwner?"Tap to update the follower count":"Followers"}"><span class="gbar"><i style="width:${Math.max(pct,1).toFixed(1)}%"></i></span><b>${fl?fl.toLocaleString("en-IN"):"–"}</b><span>/ ${tg.toLocaleString("en-IN")}</span></button>`;
-  $("#hstat").innerHTML=beat+goal; $("#mstat").innerHTML=`<span class="beat"><i class="${busy?"busy":b?"ok":""}"></i><span>${busy?"Claude is working":"Claude ready"}</span></span>`;
+  setH($("#hstat"),beat+goal); setH($("#mstat"),`<span class="beat"><i class="${busy?"busy":b?"ok":""}"></i><span>${busy?"Claude is working":"Claude ready"}</span></span>`);
   const hr=new Date().getHours(),gr=hr<12?"Good morning":hr<17?"Good afternoon":"Good evening";
   const T={inbox:`${gr}${state.isOwner?", <em>Sharad</em>":""}`,calendar:"The <em>plan</em>",content:"All <em>content</em>",ideas:"Idea <em>board</em>",insights:"Growth <em>insights</em>",settings:"Settings"};
   const S={inbox:new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"}),calendar:"Two weeks at a glance. Tap any post to open it.",content:"Every reel, carousel, story and AI reel in one place.",ideas:"Say yes with Make it, pick a date with Schedule, or keep it for later.",insights:"Followers, reach and what the agents found.",settings:"Account, agents, rules and data."};
-  $("#ptitle").innerHTML=`${T[state.tab]}<div class="sub">${esc(S[state.tab])}</div>`;
+  setH($("#ptitle"),`${T[state.tab]}<div class="sub">${esc(S[state.tab])}</div>`);
 }
 function goTab(t,keep){
   state.tab=t; $$("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==t);
@@ -574,7 +575,7 @@ function renderInbox(){
       <div class="list tl">${wk.length?wk.slice(0,8).map(mini).join(""):`<div class="empty">Nothing planned this week.</div>`}</div></div>
     <div class="card side-card"><div class="hd"><h3>To-<em>dos</em></h3>${doneN?`<button class="btn sm quiet" data-a="toggleDone">${state.showDone?"Hide done":"Done ("+doneN+")"}</button>`:""}</div>
       <div class="list">${open.length?open.map(taskRow).join(""):`<div class="empty">No open to-dos.</div>`}</div>
-      <form class="addt" id="addTask"><input type="text" id="taskTxt" placeholder="Add a to-do" aria-label="New to-do"><select id="taskOwner" aria-label="For whom"><option value="sharad">Sharad</option><option value="team">Team</option><option value="Sanidhi">Sanidhi</option><option value="Claude">Claude</option></select><button class="btn sm" type="submit">${ic("plus",16)}Add</button></form></div>
+      <form class="addt" id="addTask"><input type="text" id="taskTxt" placeholder="Add a to-do" aria-label="New to-do" value="${esc(state.fd.taskTxt||"")}"><select id="taskOwner" aria-label="For whom"><option value="sharad">Sharad</option><option value="team">Team</option><option value="Sanidhi">Sanidhi</option><option value="Claude">Claude</option></select><button class="btn sm" type="submit">${ic("plus",16)}Add</button></form></div>
   </div></div>`;
 }
 const own=t=>String(t.owner||"").toLowerCase();
@@ -725,7 +726,7 @@ function composer(key,mode){
     <textarea data-draft="${esc(key)}" placeholder="${mode==="changes"?"What should change? Type, or tap the mic and say it.":"Message Claude…"}" aria-label="Message">${esc(drafts[key]||"")}</textarea>
     <div class="partial" data-partial hidden></div>
     <div class="atts">${atts.map((a,i)=>a.uploading?`<div class="att up">Uploading…</div>`:`<div class="att">${a.type==="video"?`<video src="${esc(a.url)}" muted playsinline></video>`:`<img src="${esc(a.url)}" alt="">`}<button data-a="rmatt" data-k="${esc(key)}" data-i="${i}" aria-label="Remove">${ic("x",12)}</button></div>`).join("")}</div>
-    <div class="bar">${dict?`<button class="btn sm icon mic" data-a="mic" aria-label="Speak">${ic("mic",16)}</button><button class="btn sm quiet" data-a="lang">${dictLang==="hi-IN"?"हिंदी":"English"}</button>`:""}
+    <div class="bar">${dict?`<button class="btn sm icon mic ${dict&&dict.active()&&!dictTarget?"on":""}" data-a="mic" aria-label="Speak">${ic("mic",16)}</button><button class="btn sm quiet" data-a="lang">${dictLang==="hi-IN"?"हिंदी":"English"}</button>`:""}
       ${assetsNS?`<label class="btn sm quiet" style="cursor:pointer">${ic("clip",16)}Attach<input type="file" accept="video/mp4,video/webm,video/quicktime,image/*" data-file="${esc(key)}" hidden multiple></label>`:""}
       <span class="grow"></span><button class="btn sm pri" data-a="send" data-k="${esc(key)}">${ic("send",15)}${mode==="changes"?"Send change request":"Send"}</button></div></div>`;
 }
@@ -739,6 +740,7 @@ function wireDictation(){
   if(!dict)return;
   dict.onPartial(({text})=>{if(dictTarget){dictTarget.placeholder=text||"Listening…";return}if(!activeFb)return;const el=activeFb.querySelector("[data-partial]");if(el){el.hidden=!text;el.textContent=text}});
   dict.onFinal(({text})=>{
+    if(dictTarget&&!dictTarget.isConnected)dictTarget=$("#ideaTxt");
     if(dictTarget){dictTarget.value=dictTarget.value?dictTarget.value+text:text.trimStart();return}
     if(!activeFb||!document.body.contains(activeFb)){const id=activeFb&&activeFb.dataset.fb;activeFb=id?document.querySelector(`[data-fb="${CSS.escape(id)}"]`):null}
     if(!activeFb)return;const ta=activeFb.querySelector("textarea");ta.value=ta.value?ta.value+text:text.trimStart();drafts[activeFb.dataset.fb]=ta.value;const el=activeFb.querySelector("[data-partial]");if(el)el.hidden=true});
@@ -752,11 +754,11 @@ function renderIdeas(){
   const cnt=k=>state.ideas.filter(i=>k==="open"?["idea","waiting","making"].includes(i.status||"idea"):(i.status||"idea")===k).length;
   const list=state.ideas.filter(i=>state.ifl==="open"?["idea","waiting","making"].includes(i.status||"idea"):(i.status||"idea")===state.ifl)
     .sort((a,b)=>(({waiting:0,making:1,idea:2})[a.status]??3)-(({waiting:0,making:1,idea:2})[b.status]??3)||(a.order??99)-(b.order??99)||String(b.created||"").localeCompare(String(a.created||"")));
-  el.innerHTML=`<form class="card composer" id="addIdea"><input type="text" id="ideaTxt" placeholder="New idea… type it, or tap the mic and say it" aria-label="New idea">
+  el.innerHTML=`<form class="card composer" id="addIdea"><input type="text" id="ideaTxt" placeholder="New idea… type it, or tap the mic and say it" aria-label="New idea" value="${esc(state.fd.ideaTxt||"")}">
       <select id="ideaType" aria-label="Idea type">${ITYPES.map(([k,t])=>`<option value="${k}">${t}</option>`).join("")}</select>
       <button type="button" class="btn icon mic" id="ideaMic" aria-label="Say the idea" ${dict?"":"hidden"}>${ic("mic")}</button>
       <button class="btn pri" type="submit">${ic("plus",16)}Add idea</button></form>
-    <form class="card composer copyv" id="copyVid" style="margin-top:12px;grid-template-columns:minmax(0,1fr) auto auto"><input type="url" id="copyUrl" placeholder="Paste a reel link to copy" aria-label="Link of a video to copy">
+    <form class="card composer copyv" id="copyVid" style="margin-top:12px;grid-template-columns:minmax(0,1fr) auto auto"><input type="url" id="copyUrl" value="${esc(state.fd.copyUrl||"")}" placeholder="Paste a reel link to copy" aria-label="Link of a video to copy">
       ${assetsNS?`<label class="btn icon" style="cursor:pointer" aria-label="Upload the video" title="Or upload the video">${ic("clip",18)}<input type="file" id="copyFile" accept="video/mp4,video/webm,video/quicktime,image/*" hidden></label>`:""}
       <button class="btn pri" type="submit">${ic("zap",16)}Make one like this</button></form>
     <div class="chips" style="margin:14px 0">${F.map(([k,t])=>`<button class="chip" data-a="ifl" data-v="${k}" aria-pressed="${state.ifl===k}">${t} <small>${cnt(k)}</small></button>`).join("")}</div>
@@ -861,13 +863,16 @@ function renderSettings(){
 
 /* ---------- render all ---------- */
 function renderAll(){
-  const ls=$(".lscroll"),lsTop=ls?ls.scrollTop:0,wy=window.scrollY;
+  const ls=$(".lscroll"),lsTop=ls?ls.scrollTop:0,wy=window.scrollY,ov=$("#dpane video"),vs=ov&&[ov.getAttribute("src"),ov.currentTime];
   renderShell();
   const t=state.tab;
   if(t==="inbox")renderInbox();else if(t==="calendar")renderCalendar();else if(t==="content")renderContent();
   else if(t==="ideas"){if(!document.activeElement||!document.activeElement.closest||!document.activeElement.closest("#addIdea,#copyVid"))renderIdeas()}
   else if(t==="insights")renderInsights();else if(t==="settings")renderSettings();
   const ls2=$(".lscroll");if(ls2&&lsTop)ls2.scrollTop=lsTop;
+  const nv=$("#dpane video");if(vs&&vs[1]>0&&nv&&nv.getAttribute("src")===vs[0]){try{nv.currentTime=vs[1]}catch{}}
+  const cs=$(".strip [aria-current=true]");if(cs)cs.scrollIntoView({block:"nearest",inline:"nearest"});
+  const to=$("#taskOwner");if(to&&state.fd.taskOwner)to.value=state.fd.taskOwner;const ity=$("#ideaType");if(ity&&state.fd.ideaType)ity.value=state.fd.ideaType;
   if(Math.abs(window.scrollY-wy)>2&&!renderAll.jump)window.scrollTo({top:wy});renderAll.jump=false;
 }
 let rT=null,ptrDown=false,pendingR=false;
@@ -876,7 +881,12 @@ const ptrUp=()=>{ptrDown=false;if(pendingR){pendingR=false;setTimeout(rerender,1
 document.addEventListener("pointerup",ptrUp,true);document.addEventListener("pointercancel",ptrUp,true);
 const playing=()=>[...document.querySelectorAll("video")].some(v=>!v.paused&&!v.ended);
 document.addEventListener("pause",()=>{if(pendingR){pendingR=false;setTimeout(rerender,200)}},true);
-const rerender=()=>{if(ptrDown||menuEl||$(".modal")||playing()){pendingR=true;return}clearTimeout(rT);rT=setTimeout(()=>{if(ptrDown){pendingR=true;return}if(document.activeElement&&document.activeElement.matches("textarea,input[type=text],input[type=url],input[type=search]")&&document.activeElement.closest(".fb,#addTask,#addIdea,#copyVid,[data-editidea],.lfilters")){renderShell();return}renderAll()},60)};
+let picking=false;
+document.addEventListener("click",e=>{if(e.target.matches&&e.target.matches("input[type=file]"))picking=true},true);
+window.addEventListener("focus",()=>setTimeout(()=>{picking=false;if(pendingR){pendingR=false;rerender()}},800));
+const typingNow=()=>{const a=document.activeElement;return a&&a.matches&&a.matches("textarea,input[type=text],input[type=url],input[type=search],select")};
+document.addEventListener("focusout",()=>setTimeout(()=>{if(pendingR&&!typingNow()){pendingR=false;rerender()}},150));
+const rerender=()=>{if(ptrDown||picking||menuEl||$(".modal")||playing()||$("[data-editidea]")){pendingR=true;return}clearTimeout(rT);rT=setTimeout(()=>{if(ptrDown){pendingR=true;return}if(typingNow()&&document.activeElement.closest(".fb,#addTask,#addIdea,#copyVid,[data-editidea],.lfilters")){renderShell();pendingR=true;return}renderAll()},60)};
 
 /* ---------- menus & dialogs ---------- */
 let menuEl=null;
@@ -944,7 +954,7 @@ const ACT={
   coverChanges:(b)=>{state.dtab="chat";state.mode["posts:"+b.dataset.id]="changes";state.coverReq=b.dataset.id;renderAll();focusComposer()},
   askCover:(b)=>{const p=findP(b.dataset.id);run(b,()=>threadSend("posts",p,"Please make a cover for this post: series tag + episode number on top, 3–4 big Hinglish hook words, the real logo in the same spot, safe inside the 3:4 grid crop. Put it in the Cover tab for my approval.",{},{cover:{...(p.cover||{}),status:"changes"}}),"Sent. Claude replies in the chat")},
   aiApprove:(b)=>{const r=findA(b.dataset.id);run(b,async()=>{await state.db.doc("aiApprovals/"+r.id).set({decision:"yes",version:r.version||1,by:state.me,at:new Date().toISOString()});await state.db.doc("aiReels/"+r.id).update({status:"approved",...H(r,"Script approved by Sharad (v"+(r.version||1)+")")})},"Approved")},
-  requestChanges:()=>{const col=state.sel.startsWith("p:")?"posts":"aiReels";state.mode[col+":"+state.sel.slice(2)]="changes";state.dtab="chat";renderAll();focusComposer()},
+  requestChanges:()=>{state.coverReq=null;const col=state.sel.startsWith("p:")?"posts":"aiReels";state.mode[col+":"+state.sel.slice(2)]="changes";state.dtab="chat";renderAll();focusComposer()},
   cancelMode:(b)=>{delete state.mode[b.dataset.k];state.coverReq=null;renderAll()},
   send:(b)=>sendComposer(b),
   markPosted:async(b)=>{const p=findP(b.dataset.id);const v=await dialog({title:"Mark as posted",text:"Paste the Instagram link so the numbers can be tracked.",fields:[{name:"url",label:"Instagram post link (optional)",type:"url",placeholder:"https://www.instagram.com/p/…"}],ok:"Mark as posted"});if(!v)return;
@@ -970,10 +980,10 @@ const ACT={
   copyMsg:(b)=>copyText(findP(b.dataset.id).messages[+b.dataset.i].text),
   dl:(b)=>saveOne(b.dataset.u),
   dtab:(b)=>{state.dtab=b.dataset.v;renderAll()},
-  back:()=>{state.mobileDetail=false;renderAll();window.scrollTo({top:0})},
+  back:()=>{if(history.state&&history.state.d){history.back();return}state.mobileDetail=false;renderAll.jump=true;renderAll();window.scrollTo({top:state.listY||0})},
   car:(b)=>{const k=b.dataset.k,p=findP(k.slice(2)),n=p.media.slides.length;state.carousel[k]=((state.carousel[k]||0)+ +b.dataset.d+n)%n;renderAll()},
   slide:(b)=>{state.carousel[b.dataset.k]=+b.dataset.i;renderAll()},
-  ctype:(b)=>{state.cf.type=b.dataset.v;state.sel=null;renderAll()},
+  ctype:(b)=>{const v=b.dataset.v,x=findSel();state.cf.type=v;if(!x||(v!=="all"&&(state.sel.startsWith("a:")?"ai":typeOfPost(x))!==v))state.sel=null;renderAll()},
   cview:(b)=>{state.cf.view=b.dataset.v;state.sel=null;renderAll()},
   scrollNeed:()=>{const n=$("#needSec");n&&n.scrollIntoView({behavior:"smooth",block:"start"})},
   ifl:(b)=>{state.ifl=b.dataset.v;renderAll()},
@@ -1005,7 +1015,7 @@ const ACT={
   export:()=>exportAll(),
   signout:()=>{const s=$("#signOutBtn");if(s&&s.onclick)s.onclick();else location.reload()}
 };
-function focusComposer(){setTimeout(()=>{const t=$("#dpane .fb textarea");if(t){t.focus();t.scrollIntoView({block:"center",behavior:"smooth"})}},50)}
+function focusComposer(){const t0=$("#dpane .fb textarea");if(t0){try{t0.focus({preventScroll:true})}catch{}}setTimeout(()=>{const t=$("#dpane .fb textarea");if(t){if(document.activeElement!==t)t.focus();t.scrollIntoView({block:"center",behavior:"smooth"})}},50)}
 async function archive(col,x){const ok=await dialog({title:"Archive this?",text:`"${x.title||""}" moves to Archived. You can restore it any time.`,ok:"Archive",danger:true});if(!ok)return;
   run(null,()=>state.db.doc(col+"/"+x.id).update({status:"archived",archivedFrom:x.status||"planned",...H(x,"Archived")}),"Archived")}
 async function sendComposer(b){
@@ -1046,15 +1056,15 @@ document.addEventListener("click",e=>{
   const a=e.target.closest("[data-a]");
   if(a&&ACT[a.dataset.a]){if(a.tagName!=="LABEL")e.preventDefault();e.stopPropagation();ACT[a.dataset.a](a,e);return}
   const o=e.target.closest("[data-open]");
-  if(o){const key=o.dataset.open;const changed=state.sel!==key;state.sel=key;if(changed||o.dataset.dt)state.dtab=o.dataset.dt||"details";state.mobileDetail=true;
-    if(key.startsWith("p:")){const p=findP(key.slice(2));if(p&&p.status==="archived")state.cf.view="archived";else state.cf.view="active"}
+  if(o){const key=o.dataset.open;const changed=state.sel!==key;const small=matchMedia("(max-width:980px)").matches;if(state.tab==="content"&&!state.mobileDetail)state.listY=window.scrollY;state.sel=key;if(changed||o.dataset.dt)state.dtab=o.dataset.dt||"details";
+    if(small&&!state.mobileDetail&&!(history.state&&history.state.d)){try{history.pushState({d:1},"",location.hash)}catch{}}state.mobileDetail=true;
+    if(key.startsWith("p:")){const p=findP(key.slice(2));if(p)state.cf.view=["archived","paused"].includes(p.status)?"archived":"active"}
     const it=key.startsWith("p:")?typeOfPost(findP(key.slice(2))||{}):"ai";if(state.cf.type!=="all"&&state.cf.type!==it)state.cf.type="all";
-    const small=matchMedia("(max-width:980px)").matches;
     if(state.tab!=="content")goTab("content",true);else{renderAll();if(small)window.scrollTo({top:0})}}
 });
-document.addEventListener("input",e=>{const d=e.target.dataset&&e.target.dataset.draft;if(d)drafts[d]=e.target.value;if(e.target.id==="cq"){state.cf.q=e.target.value;clearTimeout(window._cq);window._cq=setTimeout(()=>{const pos=e.target.selectionStart;renderContent();const q=$("#cq");if(q){q.focus();q.setSelectionRange(pos,pos)}},200)}});
+document.addEventListener("input",e=>{if(["taskTxt","ideaTxt","copyUrl"].includes(e.target.id))state.fd[e.target.id]=e.target.value;const d=e.target.dataset&&e.target.dataset.draft;if(d)drafts[d]=e.target.value;if(e.target.id==="cq"){state.cf.q=e.target.value;clearTimeout(window._cq);window._cq=setTimeout(()=>{const pos=e.target.selectionStart;renderContent();const q=$("#cq");if(q){q.focus();q.setSelectionRange(pos,pos)}},200)}});
 document.addEventListener("change",async e=>{
-  const t=e.target;
+  const t=e.target;picking=false;if(t.id==="taskOwner"||t.id==="ideaType")state.fd[t.id]=t.value;if(t.id==="copyFile")state.copyFile=t.files&&t.files[0]||null;
   if(t.id==="serF"){state.serF=t.value;renderAll();return}
   if(t.dataset.task){if(!need())return;try{await state.db.doc("tasks/"+t.dataset.task).update({done:t.checked,doneAt:t.checked?new Date().toISOString():null})}catch(err){toast(errMsg(err));t.checked=!t.checked}return}
   if(t.dataset.file&&assetsNS){const key=t.dataset.file;pending[key]=pending[key]||[];
@@ -1070,7 +1080,7 @@ document.addEventListener("change",async e=>{
 });
 document.addEventListener("submit",async e=>{
   const f=e.target;
-  if(f.id==="copyVid"){e.preventDefault();if(!need())return;const url=($("#copyUrl").value||"").trim();const fi=$("#copyFile"),file=fi&&fi.files&&fi.files[0];
+  if(f.id==="copyVid"){e.preventDefault();if(!need())return;const url=($("#copyUrl").value||"").trim();const fi=$("#copyFile"),file=(fi&&fi.files&&fi.files[0])||state.copyFile;
     if(!url&&!file){toast("Paste a link or upload the video");return}
     const btn=f.querySelector("button[type=submit]");btn.disabled=true;
     try{let att=[];if(file){if(!assetsNS)throw new Error("Uploads are not available here");toast("Uploading the video…");const r=await assetsNS.upload(file,{type:file.type||undefined});att=[{id:r.id,url:r.url,name:file.name,type:file.type}]}
@@ -1081,11 +1091,12 @@ document.addEventListener("submit",async e=>{
   if(f.id==="addIdea"){e.preventDefault();const v=$("#ideaTxt").value.trim();if(!v||!need())return;
     try{if(dict&&dict.active())await dict.stop();await state.db.collection("ideas").add({title:v,type:$("#ideaType").value,emoji:"💡",status:"idea",source:state.isOwner?"Sharad":"Team",added:new Date().toLocaleDateString("en-IN",{day:"numeric",month:"short"}),created:new Date().toISOString(),order:-1,by:state.me||null});$("#ideaTxt").value="";toast("Idea saved. Claude adds a note soon.");renderIdeas()}catch(err){toast(errMsg(err))}return}
   if(f.id==="addTask"){e.preventDefault();const v=$("#taskTxt").value.trim();if(!v||!need())return;
-    try{await state.db.collection("tasks").add({title:v,owner:$("#taskOwner").value,done:false,order:50,createdAt:new Date().toISOString(),by:state.me||null});$("#taskTxt").value="";toast("Added")}catch(err){toast(errMsg(err))}return}
+    try{await state.db.collection("tasks").add({title:v,owner:$("#taskOwner").value,done:false,order:50,createdAt:new Date().toISOString(),by:state.me||null});state.fd.taskTxt="";$("#taskTxt").value="";toast("Added");renderAll();const tt=$("#taskTxt");tt&&tt.focus()}catch(err){toast(errMsg(err))}return}
   if(f.dataset.editidea){e.preventDefault();const id=f.dataset.editidea,i=findI(id),title=f.title.value.trim(),line=f.line.value.trim();if(!title)return;
     try{await state.db.doc("ideas/"+id).update({title,line});state.editIdea=null;toast("Saved");renderIdeas()}catch(err){toast(errMsg(err))}}
 });
 document.addEventListener("click",e=>{const m=e.target.closest("#ideaMic");if(!m||!dict)return;if(dict.active()){dict.stop();return}dictTarget=$("#ideaTxt");activeFb=null;startDict()});
+window.addEventListener("popstate",()=>{if(state.mobileDetail){state.mobileDetail=false;renderAll.jump=true;renderAll();window.scrollTo({top:state.listY||0})}});
 window.addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h&&h!==state.tab&&(TABS.some(t=>t[0]===h)||h==="settings"))goTab(h)});
 
 /* ---------- boot ---------- */

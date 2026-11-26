@@ -92,6 +92,13 @@
     return { docs, size: docs.length, empty: !docs.length, metadata: { fromCache: false } };
   };
   const notify = c => (listeners[c] || new Set()).forEach(fn => { try { fn(); } catch (e) { console.error(e); } });
+  document.addEventListener("visibilitychange", async () => {
+    if (document.visibilityState !== "visible") return;
+    for (const c of Object.keys(cache)) {
+      const { data, error } = await sb.from("docs").select("id,data").eq("collection", c).limit(5000);
+      if (!error && data) { cache[c] = new Map(data.map(r => [r.id, fresh(r.data || {})])); notify(c); }
+    }
+  });
   function live() {
     if (channel) return;
     channel = sb.channel("docs-live").on("postgres_changes", { event: "*", schema: "public", table: "docs" }, p => {
@@ -231,7 +238,7 @@
     start() { return Promise.reject(err("keyboard")); }
   };
   document.addEventListener("click", e => {
-    const m = e.target.closest && e.target.closest("[data-mic],#ideaMic"); if (!m) return;
+    const m = e.target.closest && e.target.closest('[data-mic],[data-a="mic"],#ideaMic'); if (!m) return;
     if (dictation && !micBroken) return;
     const ta = m.id === "ideaMic" ? document.getElementById("ideaTxt") : (m.closest(".fb") || document).querySelector("textarea");
     if (ta) ta.focus(); // inside the tap, so the phone keyboard opens
