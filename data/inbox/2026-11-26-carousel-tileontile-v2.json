@@ -1,0 +1,45 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-26-carousel-tileontile",
+  "data": {
+   "version": 2,
+   "status": "ready",
+   "aiMade": true,
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/tileontile_v2_s1.jpg",
+     "media/tileontile_v2_s2.jpg",
+     "media/tileontile_v2_s3.jpg",
+     "media/tileontile_v2_s4.jpg",
+     "media/tileontile_v2_s5.jpg",
+     "media/tileontile_v2_s6.jpg",
+     "media/tileontile_v2_s7.jpg",
+     "media/tileontile_v2_s8.jpg",
+     "media/tileontile_v2_s9.jpg"
+    ],
+    "download": [
+     "media/full/tileontile_v2_s1.jpg",
+     "media/full/tileontile_v2_s2.jpg",
+     "media/full/tileontile_v2_s3.jpg",
+     "media/full/tileontile_v2_s4.jpg",
+     "media/full/tileontile_v2_s5.jpg",
+     "media/full/tileontile_v2_s6.jpg",
+     "media/full/tileontile_v2_s7.jpg",
+     "media/full/tileontile_v2_s8.jpg",
+     "media/full/tileontile_v2_s9.jpg"
+    ]
+   },
+   "next": "After Sharad's Approve, the team posts it today at about 6:30 pm, before the 7:30 pm epoxy reel. Turn ON Instagram's AI label (Advanced settings > 'Add AI info') because the photos are AI-made. Reply to TILE comments and move them to WhatsApp."
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-26-carousel-tileontile",
+  "what": "v2 per Sharad ('make the visuals interesting, use AI images'): 7 full-bleed AI photos made on Runway (28 of the free Runway credits, approved by Sharad): hammer stopped before hitting old tiles, demolition rubble, knuckle tapping a hollow tile, glove wiping greasy tile, notched trowel ridges, sparkling epoxy joints, finished shaadi-ready bathroom. Product slides keep the real P100 bag photo. Same copy and caption. AI label ON when posting. Needs your Approve.",
+  "by": "Claude (claude.ai chat)"
+ }
+]

@@ -29,22 +29,30 @@ ol{margin-top:44px;list-style:none;counter-reset:s}
 ol li{counter-increment:s;display:flex;gap:26px;align-items:baseline;font-weight:700;font-size:42px;line-height:1.2;padding:20px 0;border-bottom:2px solid rgba(255,255,255,.14)}
 ol li:before{content:counter(s);font-weight:800;color:#E7947B;font-size:42px;width:40px}
 .big-n{position:absolute;right:60px;bottom:-60px;font-weight:800;font-size:640px;letter-spacing:-.06em;line-height:1;color:rgba(27,51,82,.06)}
+.photo{position:absolute;inset:0;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,36,.94) 0%,rgba(10,20,36,.82) 34%,rgba(10,20,36,.35) 58%,rgba(10,20,36,0) 72%)}
+.shade.full{background:linear-gradient(180deg,rgba(10,20,36,.93) 0%,rgba(10,20,36,.8) 55%,rgba(10,20,36,.25) 85%,rgba(10,20,36,.1) 100%)}
+.shade.bot{background:linear-gradient(180deg,rgba(10,20,36,.94) 0%,rgba(10,20,36,.75) 40%,rgba(10,20,36,.25) 62%,rgba(10,20,36,.15) 80%,rgba(10,20,36,.7) 100%)}
+.ph .body{color:rgba(255,255,255,.9);text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.ph .title{text-shadow:0 4px 24px rgba(0,0,0,.35)}
 .tag{position:absolute;left:96px;bottom:96px;font-weight:700;font-size:30px;color:#fff}
 """
 S=[
- dict(dark=1,label="Renovation guide",title='Purani tile<br><span class="c">todo mat</span>',big=1,body="Tile ke upar nayi tile lag sakti hai. Sahi tarika andar.",prod=("p100.png",560)),
- dict(label="Kyun?",title='Todphod matlab malba, dhool aur <span class="c">double kharcha</span>',body="Shaadi se pehle bathroom ya kitchen naya chahiye? Agar purana base mazboot hai, to bina tode bhi ho sakta hai."),
- dict(step=1,label="Step 1 · Thapthapa ke dekho",title='Khokhli tile pehle <span class="c">nikaalo</span>',body="Har purani tile ko halke se thokiye. Khokhli awaaz wali tile hatao aur wahan masala bhar ke level karo. Kamzor base par nayi tile nahi tikti."),
- dict(step=2,label="Step 2 · Saaf karo",title='Chikni tile par <span class="c">grease nahi</span> chahiye',body="Wax, sabun ki parat aur tel poori tarah saaf karo, phir sookhne do. Gandi surface par koi bhi adhesive pakad nahi banata."),
- dict(step=3,label="Step 3 · Sahi adhesive",title='Saada cement nahi, <span class="c">C2TES1</span> adhesive',body="Purani glazed tile chikni hoti hai aur thoda hilti bhi hai. Isliye strong (C2) aur flexible (S1) adhesive chahiye.",grey="GoMax Pure Flex P100 · C2TES1",prod=("p100.png",330)),
- dict(step=4,label="Step 4 · Poora maal",title='Dot-dot nahi, <span class="c">poori parat</span>',body="Daantedaar trowel se poori parat lagao. Badi tile ke peeche bhi patli parat (back buttering). Neeche khaali jagah na rahe."),
- dict(step=5,label="Step 5 · Joint",title='Joint chhodo, phir <span class="c">epoxy grout</span> bharo',body="Tile ke beech joint zaroor chhodo. Bathroom aur kitchen mein epoxy grout bharo, joint kaale nahi padenge.",grey="GoMax Purepoxy HG 1200 · epoxy grout"),
- dict(dark=1,label="Screenshot lo",title='Tile ke upar tile: <span class="c">5 steps</span>',ol=["Khokhli tile nikaalo","Grease poori tarah saaf karo","C2TES1 adhesive lagao","Poori parat, dot-dot nahi","Joint chhodo, epoxy grout bharo"]),
- dict(dark=1,label="Ghar ka kaam chal raha hai?",title='Save karo, apne <span class="c">mistri ko bhejo</span>',body='Sawaal ho to comment mein likho <span class="c">TILE</span>. Hum batayenge kaunsa maal lagega.',tag="GoMax — The Adhesive Makers"),
+ dict(photo="cover.png",shade="bot",label="Renovation guide",title='Purani tile<br><span class="c">todo mat</span>',big=1,body="Tile ke upar nayi tile lag sakti hai. Sahi tarika andar."),
+ dict(photo="rubble.png",label="Kyun?",title='Todphod matlab malba, dhool aur <span class="c">double kharcha</span>',body="Purana base mazboot hai? To bina tode bhi naya bathroom ho sakta hai."),
+ dict(photo="tap.png",label="Step 1 · Thapthapa ke dekho",title='Khokhli tile pehle <span class="c">nikaalo</span>',body="Har tile ko thokiye. Khokhli awaaz wali tile hatao, wahan masala bhar ke level karo."),
+ dict(photo="wipe.png",label="Step 2 · Saaf karo",title='Chikni tile par <span class="c">grease nahi</span> chahiye',body="Wax, sabun ki parat aur tel poori tarah saaf karo, phir sookhne do."),
+ dict(dark=1,label="Step 3 · Sahi adhesive",title='Saada cement nahi, <span class="c">C2TES1</span> adhesive',body="Purani glazed tile chikni hoti hai aur thoda hilti hai. Isliye strong (C2) aur flexible (S1) adhesive.",grey="GoMax Pure Flex P100 · C2TES1",prod=("p100.png",560)),
+ dict(photo="trowel.png",label="Step 4 · Poora maal",title='Dot-dot nahi, <span class="c">poori parat</span>',body="Daantedaar trowel se poori parat. Badi tile ke peeche bhi patli parat."),
+ dict(photo="grout.png",label="Step 5 · Joint",title='Joint chhodo, phir <span class="c">epoxy grout</span> bharo',body="Bathroom aur kitchen mein epoxy grout, joint kaale nahi padenge."),
+ dict(photo="after.png",shade="full",label="Screenshot lo",title='Tile ke upar tile: <span class="c">5 steps</span>',ol=["Khokhli tile nikaalo","Grease poori tarah saaf karo","C2TES1 adhesive lagao","Poori parat, dot-dot nahi","Joint chhodo, epoxy grout bharo"]),
+ dict(dark=1,label="Ghar ka kaam chal raha hai?",title='Save karo, apne <span class="c">mistri ko bhejo</span>',body='Sawaal ho to comment mein likho <span class="c">TILE</span>. Hum batayenge kaunsa maal lagega.',tag="GoMax — The Adhesive Makers",prod=("p100.png",400)),
 ]
 def html(i,s):
-    d=s.get('dark')
-    b=f'<img class="logo" src="{"logo_white.png" if d else "logo_navy.png"}"><div class="handle">@_gomax_industries</div>'
+    d=s.get('dark') or s.get('photo')
+    b=''
+    if s.get('photo'): b+=f'<div class="photo" style="background-image:url({s["photo"]})"></div><div class="shade {s.get("shade","")}"></div>'
+    b+=f'<img class="logo" src="{"logo_white.png" if d else "logo_navy.png"}"><div class="handle">@_gomax_industries</div>'
     b+=f'<div class="block"><div class="label"><i></i>{s["label"]}</div><div class="title{" big" if s.get("big") else ""}">{s["title"]}</div>'
     if s.get('body'): b+=f'<div class="body">{s["body"]}</div>'
     if s.get('ol'): b+='<ol>'+''.join(f'<li>{x}</li>' for x in s['ol'])+'</ol>'
@@ -54,7 +62,7 @@ def html(i,s):
     if s.get('grey'): b+=f'<div class="grey">{s["grey"]}</div>'
     if s.get('tag'): b+=f'<div class="tag">{s["tag"]}</div>'
     if not s.get('prod'): b+=f'<div class="num">{i}/9</div>'
-    return f'<html><head><meta charset="utf-8"><style>{CSS}</style></head><body class="{"dark" if d else ""}">{b}</body></html>'
+    return f'<html><head><meta charset="utf-8"><style>{CSS}</style></head><body class="{"dark" if d else ""} {"ph" if s.get("photo") else ""}">{b}</body></html>'
 async def main():
     async with async_playwright() as p:
         br=await p.chromium.launch();pg=await br.new_page(viewport={"width":1080,"height":1350},device_scale_factor=2)
