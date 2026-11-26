@@ -1,0 +1,27 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "data": {
+   "version": 2,
+   "status": "ready",
+   "media": {
+    "src": "media/tau_ep01_v2.mp4",
+    "type": "video",
+    "poster": "media/tau_ep01_v2_poster.jpg",
+    "download": [
+     "media/full/tau_ep01_v2.mp4"
+    ]
+   },
+   "audio": "Kaala Joint speaks his line (Flow Veo voice). Other shots: their own courtroom sound + gavel/whoosh SFX. Team can still record Tau and Tile Rani's lines; add a courtroom laugh at the end."
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "what": "v2 per Sharad ('Kaala Joint is not speaking'): new talking Kaala Joint shot made on Google Flow (10 free credits), his lazy shrug + Hindi line with mouth moving; caption moved below his face; each shot now keeps its own courtroom sound under the SFX. Flow burned a garbled Hindi subtitle into that clip, hidden under the bottom band. 37 s. Needs your Approve.",
+  "by": "Claude (claude.ai chat)"
+ }
+]
