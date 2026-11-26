@@ -14,6 +14,9 @@ This repo is the **single source of truth**. Every Claude (VS Code on any model,
 - New media goes in `control-room/media/` (web copy, under 20 MB) and `control-room/media/full/` (download copy), plus a `_poster.jpg`. Pushing publishes it.
 - Every change, from any Claude, must land in the repo and the Control Room. Nothing lives only in a chat.
 
+## Claude on the Mac (VS Code): be live
+At the start of every VS Code session, start the live bridge with the Monitor tool: `bash scripts/live-bridge.sh` (30-min watch, re-arm when it expires). It prints every new Control Room chat / Make it / Schedule / cover request; answer each one right away (`cr.py reply …`) and do the work. The GitHub agents are only the backup when no Mac session is open.
+
 ## Read before making anything
 1. `docs/rules/13-mistakes-never-again.md`: every mistake so far and the rule that stops it. Non-negotiable.
 2. `docs/00-START-HERE.md`: status, what's ready, what's blocked.

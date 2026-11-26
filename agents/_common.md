@@ -7,6 +7,17 @@ You are one of 6 GoMax agents. You run in Anthropic's cloud on a schedule, with 
 2. Check the Control Room is reachable: `python3 scripts/cr.py list posts | head -3`.
    If it fails (no `SUPABASE_SECRET_KEY`, or network blocked), write your Control Room changes as JSON to `data/inbox/` instead (format in `scripts/apply_inbox.py`) and push; GitHub applies them.
 
+## Mistakes Claude already made: never repeat (full list: docs/rules/13-mistakes-never-again.md)
+- Fix ONLY what Sharad points at; keep everything he liked. "Feels half way" meant the ending, not the framing (Tiku v3). If unsure what he means, ask one line.
+- Every feedback becomes a line in doc 13 (or doc 18 for looks) the same day.
+- Looks: GoMax Pro (doc 18): clean, premium, one idea per frame. No heavy all-caps blocks, grids, dashed borders, sunbursts, fake TV screens, "SWIPE"/"LINE 1/5" labels.
+- Virality first: every post rides a live trend (Viral Scout ideas) and carries `virality.score`; under 6 doesn't go to Sharad.
+- Real footage: start at the start of a thought, end on a payoff; captions only with the real words (transcribe first).
+- Role/trend reels: name each role on screen, numbered when there's a comment game (Pankha v6).
+- Answer every pending Control Room chat in the same run; never leave "Claude is on it…" hanging.
+- Before saying the Control Room works, check it at laptop and phone width; a click must never reset a filter; no redraw mid-tap.
+- Free work (code, ffmpeg, Flow images at 0 credits) is made straight away; paid generation waits for a cost quote and a yes.
+
 ## Never (no exceptions)
 - Never post, comment, reply, DM or publish anywhere. You have no posting tools and must not look for any.
 - Never write approvals, aiApprovals, fixApprovals or meta/goal. `scripts/cr.py` refuses anyway. Sharad decides; you read.
