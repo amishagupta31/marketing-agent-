@@ -1,0 +1,30 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "data": {
+   "version": 1,
+   "status": "ready",
+   "claimedBy": null,
+   "aiMade": true,
+   "media": {
+    "src": "media/tau_ep01_v1.mp4",
+    "type": "video",
+    "poster": "media/tau_ep01_v1_poster.jpg",
+    "download": [
+     "media/full/tau_ep01_v1.mp4"
+    ]
+   },
+   "audio": "Sound effects only (gavel, whooshes, room tone). Team records the voices from the burned-in lines (Tau, Tile Rani, Kaala Joint) and adds a courtroom laugh at the end; or add a trending song at low volume.",
+   "next": "Approve → team adds voices + laugh in the app, posts with Instagram's AI label ON."
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "what": "v1 made (33 s): title 'Tau Ki Adalat · Mukadma No. 01' → Tau bangs lathi + Tile Rani's charge → Kaala Joint's excuse (zoom on the finalised still; Flow's video for this shot failed twice on audio and was refunded) → Saboot: lathi taps the black joint → Faisla: epoxy grout + 'Koi bhi chalega? Nahi chalega!' → Aaj ki seekh card → GoMax end card. 3 Veo Lite clips on Google Flow's free credits (≈30). Needs your Approve.",
+  "by": "Claude (claude.ai chat)"
+ }
+]
