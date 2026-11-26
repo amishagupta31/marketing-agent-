@@ -1,4 +1,5 @@
 # All links in one place
+On the Desktop as **GoMax Links.html** (double-click; regenerate with `python3 scripts/make-links-page.py`).
 
 ## GoMax
 | What | Link |
