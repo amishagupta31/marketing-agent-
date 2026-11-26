@@ -1,0 +1,64 @@
+[
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-11-26-carousel-tileontile",
+  "data": {
+   "title": "Purani tile todo mat: tile ke upar tile, 5 steps",
+   "date": "2026-11-26",
+   "time": "6:30 pm",
+   "format": "Carousel",
+   "series": "Education",
+   "status": "ready",
+   "version": 1,
+   "audience": "Homeowners renovating before shaadi + their mistri",
+   "postedBy": "Team (not Sharad)",
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/tileontile_s1.jpg",
+     "media/tileontile_s2.jpg",
+     "media/tileontile_s3.jpg",
+     "media/tileontile_s4.jpg",
+     "media/tileontile_s5.jpg",
+     "media/tileontile_s6.jpg",
+     "media/tileontile_s7.jpg",
+     "media/tileontile_s8.jpg",
+     "media/tileontile_s9.jpg"
+    ],
+    "download": [
+     "media/full/tileontile_s1.jpg",
+     "media/full/tileontile_s2.jpg",
+     "media/full/tileontile_s3.jpg",
+     "media/full/tileontile_s4.jpg",
+     "media/full/tileontile_s5.jpg",
+     "media/full/tileontile_s6.jpg",
+     "media/full/tileontile_s7.jpg",
+     "media/full/tileontile_s8.jpg",
+     "media/full/tileontile_s9.jpg"
+    ]
+   },
+   "caption": "Purani tile tod ke nayi lagane ka plan hai? Ruko, pehle yeh padho 👇\n\nBathroom ya kitchen naya karna ho to har baar todphod zaroori nahi. Agar purana base mazboot hai, to tile ke upar tile lag sakti hai: khokhli tile nikaalo, grease saaf karo, C2TES1 tile adhesive lagao, poori parat, aur joint mein epoxy grout.\n\nSave karo aur apne mistri ko bhejo. Sawaal ho to comment mein TILE likho.\n\n#tileontile #tileadhesive #bathroomrenovation #homerenovation #gomax",
+   "alt": "9-slide guide on fixing new tiles over old tiles without breaking them: check and remove hollow tiles, clean grease and soap layers, use a C2TES1 flexible tile adhesive such as GoMax Pure Flex P100, apply a full bed with a notched trowel and back-butter large tiles, leave joints and fill them with epoxy grout. Last slides: 5-step summary and ask to save and send to your mason.",
+   "hooks": [
+    "Purani tile todo mat",
+    "Tile ke upar tile lag sakti hai",
+    "Todphod se pehle yeh padho"
+   ],
+   "why": "Education post in the GoMax Pro style, like the Bag Code explainer. Wedding season (24–26 Nov muhurats): families redo bathrooms and kitchens and fear the breaking, dust and cost. A save-worthy 5-step how-to with a screenshot recap slide drives saves and sends (our main reach signals). Only class claims from the bag: Pure Flex P100 = C2TES1, Purepoxy HG 1200 = epoxy grout. Pairs with tonight's epoxy grout reel (step 5). Made in code, free.",
+   "virality": {
+    "score": 7,
+    "gate": "Save/send driver: practical how-to + recap slide + timely (shaadi renovations); not a live trend, so 7 not 9."
+   },
+   "audio": "Carousel: add a soft trending instrumental in the app if you like.",
+   "next": "After Sharad's Approve, the team posts it today at about 6:30 pm, before the 7:30 pm epoxy reel. Reply 'Sahi!' to TILE comments and send them to WhatsApp.",
+   "history": [
+    {
+     "what": "v1 made for today (Sharad asked for an education carousel for the team to post). 9 slides, 2160×2700 downloads, caption checker READY. Needs your Approve before the team posts.",
+     "by": "Claude (claude.ai chat)",
+     "when": "26 Nov"
+    }
+   ]
+  }
+ }
+]
