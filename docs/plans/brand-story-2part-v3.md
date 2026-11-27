@@ -1,4 +1,4 @@
-# GoMax Brand Story · 2 parts · script v3 (27 Nov 2026)
+# GoMax Brand Story · 2 parts · script v3 FINAL (27 Nov 2026)
 
 Talking-tools world (cute 3D, like the viral talking fruit dramas). Made in Google Flow (Veo, 8 s shots). Real GoMax logo and bags are added by Claude in the edit, never AI packaging. Tagline exactly: "हौसला ईंधन बदला".
 
@@ -11,6 +11,7 @@ Characters
 ## Part 1 · "Shuruaat" (about 32 s)
 | Shot | Picture (8 s) | Voice |
 |---|---|---|
+| Hook (0–1.5 s) | VISUAL HOOK (motion at the lens): a heavy bunch of keys is snatched straight at the camera; crash zoom on Chhotu's shocked big eyes. | (whoosh, keys jangle, bass hit) |
 | 1 | Busy old godown. Karni Baba with his two sons; Seth Cement grabs the keys and the old signboard, rolls away on his forklift. Chhotu is left holding nothing. Dust settles. | NARRATOR: "कुछ लोग जब अपनों से धोखा खाते हैं और सब कुछ खो देते हैं, तो हार मान लेते हैं।" |
 | 2 | Empty dusty godown at dawn. Karni Baba taps an old mixer; it coughs, then roars. Chhotu's eyes light up. | NARRATOR: "लेकिन कुछ लोग उसी जगह से अपनी सबसे बड़ी कहानी लिखना शुरू करते हैं।" |
 | 3 | A label flies through the air and slaps onto Chhotu (real GoMax logo added in edit). Chhotu stands tall. | NARRATOR: "न पुराना नाम, न पुरानी पहचान, न तैयार बाज़ार। बस अनुभव, मेहनत और एक नाम — GoMax." |
@@ -20,6 +21,7 @@ Characters
 ## Part 2 · "Aaj ka GoMax" (about 32 s)
 | Shot | Picture (8 s) | Voice |
 |---|---|---|
+| Hook (0–1.5 s) | VISUAL HOOK (pattern break + slam): a giant tile slams onto a wall toward the camera, dust bursts, "TAK!"; the team stands behind it. | (TAK! hit) |
 | 1 | Chhotu, now captain, marches into town with a strong team: spirit level, notch trowels, tile-spacer gang, mixing paddle, bucket. Word cards pop: ज्ञान · तकनीक | NARRATOR: "आज वही छोटू एक पूरी टीम का कप्तान है।" |
 | 2 | Trowels teach young tiles to comb adhesive; the GoMax bag family lines up in a sharp row. Cards: जागरूकता · ब्रांडिंग | NARRATOR: "ज्ञान में आगे, तकनीक में आगे, टीम में आगे।" |
 | 3 | The team lifts a giant tile onto a wall together. It holds. Tak-tak: solid. Karni Baba watches proudly from the gate. Card: हौसला | (tak-tak, cheer) |
