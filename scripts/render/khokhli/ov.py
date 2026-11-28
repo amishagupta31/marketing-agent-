@@ -30,15 +30,15 @@ O={
  "hdr":'<div class="hdr"><div class="t"><i></i>Khokhli Tile <b>· Sikka test</b></div><img src="logo_white.png"></div>',
  "burst":f'<div class="burst">{burst_svg}<b>THUK!</b></div>',
  "ring":'<div class="ring"></div>',
- "s_boy":sub("Beta","Mumma, ye tile toh <em>khokhli</em> hai!"),
+ "s_boy":sub("Beta","Mumma, ye tile toh <em>khokhli</em> bolti hai!"),
  "s_mum":sub("Mummy","Abhi chhe mahine pehle hi toh lagwayi thi…"),
- "s_t1":sub("Tau","Behenji… neeche masala poora nahi laga. Yahin se aage chalkar tile tootegi."),
- "s_x":sub("Tau","Dekho… masala sookhkar sikud gaya, aur neeche <em>khaali jagah</em> reh gayi."),
- "s_kb":sub("Tau","Koi bhi chalega? <em>Nahi chalega!</em>",330,330),
- "s_t2":sub("Tau","GoMax Tile Adhesive. Kanghi karke lagao…",330,330),
- "s_t3":sub("Tau","Poori pakad… koi <em>khaali jagah nahi.</em>"),
- "x1":'<div class="xl" style="top:430px"><small><i></i>Tile ke neeche</small>Masala sookh ke sikuda</div>',
- "x2":'<div class="xl" style="top:600px">Bacha sirf <em>khaali jagah</em></div>',
+ "s_t1":sub("Tau","Behenji… neeche masala poora nahi laga. Khaali jagah reh gayi… yahin se tile tootegi."),
+ "s_x":sub("Tau","Cement ki moti, oonchi-neechi layer… sookh ke sikudi, <em>peeche gap.</em>"),
+ "s_kb":sub("Tau","Koi bhi chalega? <em>Nahi chalega!</em>"),
+ "s_t2":sub("Tau","GoMax Tile Adhesive. Kanghi karke lagao… poori pakad, koi <em>khaali jagah nahi.</em>",330,330),
+ "s_t3":sub("Tau","Sahi tarika: adhesive, <em>notch trowel</em> se kanghi karke."),
+ "x1":'<div class="xl" style="top:430px"><small><i></i>Tile ke neeche</small>Moti, oonchi-neechi layer</div>',
+ "x2":'<div class="xl" style="top:600px">Sookh ke sikudi = <em>peeche gap</em></div>',
  "scan":'<div class="scan"></div>',
  "nahi":'<div class="nahi"><small>Koi bhi masala?</small>Nahi <span style="color:#E7947B">chalega.</span></div>',
  "chk":'<div class="chk"><span><svg width="46" height="46" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Poori pakad</div>',
@@ -57,7 +57,7 @@ async def main():
             pg=await b.new_page(viewport={"width":w,"height":h})
             css=CSS.replace("html,body{width:1080px;height:1920px",f"html,body{{width:{w}px;height:{h}px")
             open(f'q_{k}.html','w').write(f'<html><head><meta charset="utf-8"><style>{css}</style></head><body>{v}</body></html>')
-            await pg.goto(f'file:///home/claude/kh9/q_{k}.html');await pg.wait_for_timeout(200)
+            await pg.goto(f'file:///home/claude/kh10/q_{k}.html');await pg.wait_for_timeout(200)
             await pg.screenshot(path=f'q_{k}.png',omit_background=True); await pg.close()
         await b.close()
 asyncio.run(main())

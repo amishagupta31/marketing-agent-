@@ -40,9 +40,9 @@ only=sys.argv[1:]
 _shot=shot
 def shot(o,*a,**k):
     if not only or o in only: _shot(o,*a,**k)
-shot("k1","213206_adc0f1dc.mp4",5.25,1.0,[H,("q_ring.png","ring",0.62,560,1500),("q_ring.png","ring",0.82,560,1500),("q_burst.png","pop",0.62,2.0,600,1290,460),("q_s_boy.png","fade",1.35,5.1)],z=(1.0,1.08))
-shot("k2","213206_7ec9a293.mp4",4.25,1.0,[H,("q_ring.png","ring",0.95,640,1640),("q_s_mum.png","fade",1.35,4.1)])
-shot("k3","211414_855c2c1b.mp4",6.45,1.07,[H,("q_s_t1.png","fade",0.25,6.3)])
-shot("k4","202319_80a68c95.mp4",6.05,1.49,[H,("q_scan.png","scan",0.0,5.8),("q_x1.png","slide",1.0,5.85),("q_x2.png","slide",3.4,5.85),("q_s_x.png","fade",0.15,5.9)],z=(1.0,1.04))
-shot("k5","213206_ddad84a4.mp4",7.25,1.43,[H,("q_bag.png","drop",3.3,770,1200),("q_nahi.png","slide",1.2,3.1),("q_s_kb.png","fade",0.2,3.05),("q_s_t2.png","fade",3.3,7.1)])
-shot("k6","202319_0734cbca.mp4",4.4,1.08,[H,("q_chk.png","slide",1.0,4.25),("q_s_t3.png","fade",0.3,4.25)])
+shot("k1","213206_adc0f1dc.mp4",5.25,1.0,[H,("q_ring.png","ring",0.62,560,1500),("q_ring.png","ring",0.82,560,1500),("q_burst.png","pop",0.62,2.0,600,1290,460),("q_s_boy.png","fade",1.2,5.1)],z=(1.0,1.08))
+shot("k2","213206_7ec9a293.mp4",5.1,1.0,[H,("q_ring.png","ring",0.95,640,1640),("q_s_mum.png","fade",3.05,4.95)])
+shot("k3","211414_855c2c1b.mp4",6.45,1.07,[H,("q_s_t1.png","fade",1.25,6.3)])
+shot("k4","202319_80a68c95.mp4",7.5,1.85,[H,("q_scan.png","scan",0.0,4.9),("q_x1.png","slide",0.6,4.9),("q_x2.png","slide",2.6,4.9),("q_nahi.png","slide",5.1,7.35),("q_s_x.png","fade",0.2,4.95),("q_s_kb.png","fade",5.1,7.35)],z=(1.0,1.05))
+shot("k5","213206_ddad84a4.mp4",5.2,1.0,[H,("q_bag.png","drop",0.35,770,1200),("q_s_t2.png","fade",0.3,5.05)])
+shot("k6","202319_0734cbca.mp4",4.4,1.08,[H,("q_chk.png","slide",2.6,4.25),("q_s_t3.png","fade",0.15,4.25)])

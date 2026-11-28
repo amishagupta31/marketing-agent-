@@ -1,5 +1,5 @@
 import numpy as np, subprocess, wave
-SR=48000; D=38.55; N=int(D*SR); rng=np.random.default_rng(7)
+SR=48000; D=38.9; N=int(D*SR); rng=np.random.default_rng(7)
 def load(p):
     return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",p,"-f","f32le","-ac","1","-ar",str(SR),"-"],capture_output=True).stdout,np.float32).copy()
 mix=np.zeros(N,np.float32)
@@ -38,15 +38,15 @@ def scrape(d):
 # room tone
 rt=lp(rng.standard_normal(N),300); mix+=rt/np.max(np.abs(rt))*0.018
 # voices
-for n,t in (("boy",1.35),("mummy",6.6),("tau1",9.75),("xray",16.1),("koibhi",22.2),("tau2",25.3),("tau3",29.55),("boyend",34.05)):
+for n,t in (("boy",1.2),("mummy",8.37),("tau1",11.73),("xray",17.1),("koibhi",22.05),("tau2",24.77),("trowel",29.82),("boyend",34.47)):
     put(load(f"vo/{n}.wav"),t,1.0)
 # sfx
 put(thuk(),0.62); put(coin(),0.64)
-put(tak(),5.65); put(tak(),5.95,0.8); put(thuk(),6.2,0.8)
-for c in (5.25,9.5,15.95,22.0,29.25,33.65): put(whoosh(),c-0.2,0.45)
-put(drone(6.1),15.95); put(pop(),17.0); put(pop(),19.4)
-put(pop(),23.2); put(thud(),25.52)
-put(scrape(1.8),29.3); put(ding(),30.3)
-put(pop(),34.2); put(tak(),35.2,0.6); put(thuk(),35.55,0.6)
+put(tak(),5.65); put(tak(),5.95,0.8); put(thuk(),6.25,0.8)
+for c in (5.267,10.433,16.9,24.467,29.667,34.067): put(whoosh(),c-0.2,0.45)
+put(drone(7.5),16.9); put(pop(),17.5); put(pop(),19.5); put(pop(),22.0)
+put(thud(),24.467+0.57)
+put(scrape(1.8),29.7); put(ding(),32.3)
+put(pop(),34.27); put(tak(),35.3,0.6); put(thuk(),35.65,0.6)
 pk=np.max(np.abs(mix)); mix=mix/pk*0.95 if pk>0.95 else mix
 w=wave.open("mix.wav","wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(mix,-1,1)*32767).astype(np.int16).tobytes()); w.close()
