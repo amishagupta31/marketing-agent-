@@ -1,4 +1,8 @@
-# GoMax Brand Story · 2 parts · script v4 (28 Nov 2026, after the second-check review)
+# GoMax Brand Story · 2 parts · script v5 HUMANS (28 Nov 2026)
+
+Sharad, 28 Nov: real AI-made humans, not cement/tool characters. Characters: BAUJI (father, ~65, white kurta, calm) · BADE BHAIYA (elder son, flashy, gold chain, funny not evil; replaces Seth Cement) · CHHOTU (younger son, ~28, full of josh) · two CHAMCHE (laughing yes-men). The GoMax bag stays a real bag photo added in the edit. Same shots and lines as below, with Karni Baba = Bauji, Seth Cement = Bade Bhaiya, the tool team = Chhotu's human team (mason, engineer, designer, sales).
+
+## Original v4 (tool characters) kept for reference
 
 Talking-tools world (cute 3D). Sharad's own lines are word for word from the v2 script. Tone: strong and funny, never pity. Tagline exactly: "हौसला ईंधन बदला". Real GoMax logo and bags added by Claude in the edit.
 
