@@ -38,7 +38,7 @@ def scrape(d):
 # room tone
 rt=lp(rng.standard_normal(N),300); mix+=rt/np.max(np.abs(rt))*0.018
 # voices
-for n,t in (("boy",2.75),("mummy",8.37),("tau1",11.73),("xray",17.1),("koibhi",22.05),("tau2",24.77),("trowel",29.82),("boyend",34.47)):
+for n,t in (("boy",2.9),("mummy",8.37),("tau1",11.73),("xray",17.1),("koibhi",22.05),("tau2",24.77),("trowel",29.82),("boyend",34.47)):
     put(load(f"vo/{n}.wav"),t,1.0)
 # sfx
 put(thuk(),0.62); put(coin(),0.64)

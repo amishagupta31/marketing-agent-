@@ -1,0 +1,8 @@
+[{"name":"boy","start":2.9,"file":"vo/boy.wav","shot_end":5.27,"min_dur":1.8},
+ {"name":"mummy","start":8.37,"file":"vo/mummy.wav","shot_end":10.43,"min_dur":1.5},
+ {"name":"tau1","start":11.73,"file":"vo/tau1.wav","shot_end":16.9,"min_dur":3.5},
+ {"name":"xray","start":17.1,"file":"vo/xray.wav","shot_end":22.0,"min_dur":3.0},
+ {"name":"koibhi","start":22.05,"file":"vo/koibhi.wav","shot_end":24.47,"min_dur":1.5},
+ {"name":"tau2","start":24.77,"file":"vo/tau2.wav","shot_end":29.67,"min_dur":3.5},
+ {"name":"trowel","start":29.82,"file":"vo/trowel.wav","shot_end":34.07,"min_dur":3.0},
+ {"name":"boyend","start":34.47,"file":"vo/boyend.wav","shot_end":38.87,"min_dur":3.0}]

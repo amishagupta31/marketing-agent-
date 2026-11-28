@@ -30,7 +30,7 @@ O={
  "hdr":'<div class="hdr"><div class="t"><i></i>Khokhli Tile <b>· Sikka test</b></div><img src="logo_white.png"></div>',
  "burst":f'<div class="burst">{burst_svg}<b>THUK!</b></div>',
  "ring":'<div class="ring"></div>',
- "s_boy":sub("Beta","Mumma, ye tile toh <em>khokhli</em> bolti hai!"),
+ "s_boy":sub("Beta","Mumma, ye tile toh <em>khokhli</em> hai!"),
  "s_mum":sub("Mummy","Abhi chhe mahine pehle hi toh lagwayi thi…"),
  "s_t1":sub("Tau","Behenji… neeche masala poora nahi laga. Khaali jagah reh gayi… yahin se tile tootegi."),
  "s_x":sub("Tau","Cement ki moti, oonchi-neechi layer… sookh ke sikudi, <em>peeche gap.</em>"),
