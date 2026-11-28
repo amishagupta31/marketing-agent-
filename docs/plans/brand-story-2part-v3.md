@@ -23,3 +23,10 @@ Characters: KARNI BABA (old steel trowel, round specs; the father) · SETH CEMEN
 - Shot 3: the team lifts a giant tile onto the wall together; tak-tak, solid; Karni Baba proud at the gate (टीम-भावना · हौसला). NARRATOR: "…और टीम, टीम-भावना और हौसले में सबसे आगे।"
 - Shot 4: Seth Cement sees the wall, nods: "हम्म… चिपकता तो है!"
 - End: NARRATOR "हौसला ईंधन बदला।" · real GoMax bags · GoMax — The Adhesive Makers.
+
+## v6 ENDING (Sharad, 28 Nov): show Chhotu has become bigger than Bade Bhaiya
+Replaces Part 2 shot 4 and the end:
+- Shot 4a: Bade Bhaiya drives on the highway past a huge GoMax factory: trucks loading GoMax bags, a giant GoMax board. His own old signboard (seen in the mirror) looks tiny next to it.
+- Shot 4b: he stops at the GoMax gate. Chhotu walks out with his whole team; Bauji proud behind. CHHOTU (smiling, not mocking): "भैया… Go तो कर लिया। अब Max देखो।"
+- Shot 4c: the camera cranes up: Chhotu and the factory tower over Bade Bhaiya's car. CHAMCHA (whisper): "सर… छोटू तो आपसे भी बड़ा हो गया!" Bade Bhaiya takes off his sunglasses, smiles and nods (respect, not humiliation).
+- End: NARRATOR "हौसला ईंधन बदला।" · real GoMax bags · GoMax — The Adhesive Makers.
