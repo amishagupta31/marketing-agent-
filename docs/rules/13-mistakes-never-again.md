@@ -111,3 +111,7 @@ Don't restrict the formats: funny and non-funny, small clips, random stories tha
 - The Control Room is published by several sessions. On a 409 conflict, retry with the live version and never republish an old index.html.
 - db_write needs ifVersion; on a mismatch, read again and retry.
 - Control Room collections: posts (now also hold `hooks`, `picked`, `messages`), aiReels, ideas, reports, tasks, growth (MASLA board), agents, approvals/aiApprovals/fixApprovals (owner only). The old `studio` collection is gone.
+
+## Voice lines cut off (Khokhli v10, 28 Nov)
+- The boy's line stopped after "Mumma": I cut the original audio using transcript times that were relative to an extract starting at 1.7 s, not to the clip. Rule: transcript/word times are relative to the file you sent; add the extract's start offset before cutting.
+- Rule (automatic): before any reel is sent, run `python3 scripts/qa/voice_check.py <video> <lines.json>` (one entry per spoken line: name, start, file, shot_end, min_dur). It fails if a line is mostly silent or shorter than expected (cut-off words), if the video is quiet in that window, if a line runs past its shot, or if lines overlap. A FAIL means fix it, never send it.
