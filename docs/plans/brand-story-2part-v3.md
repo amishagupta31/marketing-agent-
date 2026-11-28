@@ -28,5 +28,5 @@ Characters: KARNI BABA (old steel trowel, round specs; the father) · SETH CEMEN
 Replaces Part 2 shot 4 and the end:
 - Shot 4a: Bade Bhaiya drives on the highway past a huge GoMax factory: trucks loading GoMax bags, a giant GoMax board. His own old signboard (seen in the mirror) looks tiny next to it.
 - Shot 4b: he stops at the GoMax gate. Chhotu walks out with his whole team; Bauji proud behind. CHHOTU (smiling, not mocking): "भैया… Go तो कर लिया। अब Max देखो।"
-- Shot 4c: the camera cranes up: Chhotu and the factory tower over Bade Bhaiya's car. CHAMCHA (whisper): "सर… छोटू तो आपसे भी बड़ा हो गया!" Bade Bhaiya takes off his sunglasses, bursts into a big happy laugh, gets out of the car and hugs Chhotu tight, proud: "वाह छोटे! तूने तो सच में Max कर दिया!" Bauji smiles at both sons together (Sharad, 28 Nov: Bade Bhaiya is very happy).
+- Shot 4c: the camera cranes up: Chhotu and the factory tower over Bade Bhaiya's car. CHAMCHA (whisper): "सर… छोटू तो आपसे भी बड़ा हो गया!" Bade Bhaiya is HAIRAN (stunned): his sunglasses slide down his nose, his mouth falls open, he looks up at the giant factory, then at Chhotu, and can only say: "ये… छोटू ने बनाया?" (Sharad, 28 Nov: Bade Bhaiya is hairan. Amazed, not humiliated.)
 - End: NARRATOR "हौसला ईंधन बदला।" · real GoMax bags · GoMax — The Adhesive Makers.
