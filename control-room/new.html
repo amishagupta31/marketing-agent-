@@ -495,7 +495,7 @@ async function api(action,body){const sb=window.__sb;const {data}=sb?await sb.au
 const accList=()=>(state.accounts&&state.accounts.list&&state.accounts.list.length?state.accounts.list:DEF_ACCOUNTS);
 const accOf=p=>Array.isArray(p.accounts)&&p.accounts.length?p.accounts:["main"];
 const accName=id=>{const a=accList().find(x=>x.id===id);return a?(a.handle||a.name):id};
-const vposts=()=>state.acc==="all"?state.posts:vposts().filter(p=>accOf(p).includes(state.acc));
+const vposts=()=>(state.acc==="all"||!accList().some(a=>a.id===state.acc))?state.posts:state.posts.filter(p=>accOf(p).includes(state.acc));
 const sortedPosts=()=>[...vposts()].sort((a,b)=>(a.date+(a.format==="Story"?"0":"1")+(a.time||"")).localeCompare(b.date+(b.format==="Story"?"0":"1")+(b.time||"")));
 
 /* ---------- shell ---------- */
