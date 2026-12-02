@@ -490,7 +490,7 @@ function coverState(p){
   const a=state.approvals[p.id+"__cover"];
   return a&&a.decision==="yes"&&a.version===(c.version||1)?"approved":"ready";
 }
-const DEF_ACCOUNTS=[{id:"main",name:"GoMax old account",handle:"@_gomax_industries",postedBy:"team"},{id:"new",name:"GoMax new account",handle:"",postedBy:"claude"},{id:"sanidhi",name:"Sanidhi Garg business",handle:"",postedBy:"claude"}];
+const DEF_ACCOUNTS=[{id:"main",name:"GoMax old account",handle:"@_gomax_industries",postedBy:"team"},{id:"new",name:"GoMax new account",handle:"",postedBy:"claude"},{id:"sanidhi",name:"Sanidhi Garg · Control Room (consultancy)",handle:"",postedBy:"claude"}];
 async function api(action,body){const sb=window.__sb;const {data}=sb?await sb.auth.getSession():{data:null};const t=data&&data.session&&data.session.access_token;if(!t)throw new Error("Sign in first");const r=await fetch("/api/ig?action="+action,{method:"POST",headers:{Authorization:"Bearer "+t,"Content-Type":"application/json"},body:JSON.stringify(body||{})});const j=await r.json().catch(()=>({}));if(!j.ok)throw new Error(j.why||"Didn't work");return j}
 const accList=()=>(state.accounts&&state.accounts.list&&state.accounts.list.length?state.accounts.list:DEF_ACCOUNTS);
 const accOf=p=>Array.isArray(p.accounts)&&p.accounts.length?p.accounts:["main"];

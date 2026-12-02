@@ -7,7 +7,7 @@ Research behind the numbers: `docs/platform/research-free-stack-2026-12.md` (pri
 |---|---|---|---|
 | 1 | GoMax **old** account (@_gomax_industries) | GoMax content | Team, from the phone |
 | 2 | GoMax **new** account | The same GoMax content | The system, automatically, after Sharad's Approve |
-| 3 | **Sanidhi Garg** business | Its own content, separate brand | The system, automatically, after approval |
+| 3 | **Sanidhi Garg** (consultancy that sells Control Room, control-room-hq.vercel.app) | Its own content: showing what Control Room makes, for manufacturer clients | The system, automatically, after approval |
 
 If the month works (see "Pass or fail" below), the same setup opens to outside businesses.
 
@@ -28,7 +28,7 @@ Brand brain ──▶ Planner + Viral Scout ──▶ Makers ──▶ Reviewer 
 | Code-made reels, carousels, stories, covers | ffmpeg + headless Chrome templates (GoMax Pro style) | Free; most posts are made this way |
 | AI images | Google Flow (Nano Banana, 0 credits) on the Mac; later Gemini API (NB2 Lite ≈ ₹1.5/image) | Free now, cheap later |
 | AI video | Flow Veo 3.1 Lite (10 credits per clip; 50 free a day, Pro adds 1,000 a month) | The only real cost. Cap at 2–4 AI reels per brand a month. |
-| Voice | ElevenLabs (characters), Kokoro (free, local) and Sarvam/Gemini TTS for Indian voices | ₹0–20 per brand |
+| Voice | **ElevenLabs first** (Sanidhi: its free tier gives really good Hindi voices), Kokoro (free, local) as a backup | ₹0 on the free tier |
 | Transcription and caption check | whisper.cpp (local, free) | Free |
 | Design extras | Canva (autofill templates) and Figma connectors, both available in Claude | Free with existing accounts |
 | Stock footage | Pexels / Pixabay APIs | Free |
@@ -102,7 +102,7 @@ Brand brain ──▶ Planner + Viral Scout ──▶ Makers ──▶ Reviewer 
    - Add the redirect URL `https://gomax-control-room.vercel.app/api/ig?action=callback`.
    - Add the new GoMax and Sanidhi Garg accounts as **Instagram testers** and accept the invites in each app.
    - Copy the App ID and App Secret.
-2. Both auto accounts set to **Business or Creator**, each linked to a Facebook Page.
+2. Both auto accounts set to **Business or Creator**. With Instagram login, no Facebook Page is needed.
 3. **Vercel keys:**
    - `META_APP_ID`, `META_APP_SECRET`
    - `SUPABASE_SECRET_KEY` (from `.env.local`; Claude can add it with your OK)
