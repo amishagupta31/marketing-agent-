@@ -581,8 +581,7 @@ function renderInbox(){
   el.innerHTML=`<div class="kpis">
     <button class="kpi ${need.length?"hot":""}" data-a="scrollNeed"><span class="k">${ic("inbox",15)}Waiting for you</span><span class="v">${need.length}</span><span class="s">${need.length?"approvals and decisions":"all clear"}</span></button>
     <button class="kpi" data-tab="calendar"><span class="k">${ic("calendar",15)}Coming up this week</span><span class="v">${wk.filter(p=>typeOfPost(p)!=="story").length}</span><span class="s">${approvedN} approved and ready to post</span></button>
-    <button class="kpi" data-tab="content"><span class="k">${ic("check",15)}Posted this week</span><span class="v">${postedWk}</span><span class="s">since Monday</span></button>
-    <button class="kpi" data-tab="insights"><span class="k">${ic("chart",15)}Followers</span><span class="v">${fl?fl.toLocaleString("en-IN"):"–"}<small> / ${(tg/1000)}K</small></span><div class="prog"><i style="width:${fl?Math.max(1,100*fl/tg).toFixed(1):0}%"></i></div></button></div>
+    <button class="kpi" data-tab="content"><span class="k">${ic("check",15)}Posted this week</span><span class="v">${postedWk}</span><span class="s">since Monday</span></button>${isGoMax()?`<button class="kpi" data-tab="insights"><span class="k">${ic("chart",15)}Followers</span><span class="v">${fl?fl.toLocaleString("en-IN"):"–"}<small> / ${(tg/1000)}K</small></span><div class="prog"><i style="width:${fl?Math.max(1,100*fl/tg).toFixed(1):0}%"></i></div></button>`:`<button class="kpi" data-tab="settings"><span class="k">${ic("link",15)}Instagram</span><span class="v" style="font-size:22px">${accList().filter(a=>a.connected).length}/${accList().length}</span><span class="s">accounts connected</span></button>`}</div>
   <div class="dash"><div>
     <div class="sec" id="needSec"><div class="sech"><h2>Waiting for <em>you</em></h2><span class="c">${need.length||""}</span></div>
       ${need.length?`<div class="tiles">${need.map(inboxTile).join("")}</div>`:`<div class="card empty">${ic("check",22)}<br>All clear. Nothing is waiting for you.</div>`}</div>
@@ -775,7 +774,7 @@ function renderIdeas(){
   const list=state.ideas.filter(i=>state.ifl==="open"?["idea","waiting","making"].includes(i.status||"idea"):(i.status||"idea")===state.ifl)
     .sort((a,b)=>(({waiting:0,making:1,idea:2})[a.status]??3)-(({waiting:0,making:1,idea:2})[b.status]??3)||(a.order??99)-(b.order??99)||String(b.created||"").localeCompare(String(a.created||"")));
   el.innerHTML=`<form class="card composer" id="addIdea"><input type="text" id="ideaTxt" placeholder="New idea… type it, or tap the mic and say it" aria-label="New idea" value="${esc(state.fd.ideaTxt||"")}">
-      <select id="ideaType" aria-label="Idea type">${ITYPES.map(([k,t])=>`<option value="${k}">${t}</option>`).join("")}</select>
+      <select id="ideaType" aria-label="Idea type">${(isGoMax()?ITYPES:[["trend","Trend"],["knowledge","Explainer"],["real","Real work"],["human","Behind the scenes"],["game","Game"],["meme","Meme"],["story","Story"],["ai","AI"],["collab","Collab"]]).map(([k,t])=>`<option value="${k}">${t}</option>`).join("")}</select>
       <button type="button" class="btn icon mic" id="ideaMic" aria-label="Say the idea" ${dict?"":"hidden"}>${ic("mic")}</button>
       <button class="btn pri" type="submit">${ic("plus",16)}Add idea</button></form>
     <form class="card composer copyv" id="copyVid" style="margin-top:12px;grid-template-columns:minmax(0,1fr) auto auto"><input type="url" id="copyUrl" value="${esc(state.fd.copyUrl||"")}" placeholder="Paste a reel link to copy" aria-label="Link of a video to copy">
@@ -829,7 +828,7 @@ function lineChart(pts){
     ${pts.map((p,i)=>(i===0||i===pts.length-1||pts.length<8)?`<text x="${X(i)}" y="${H-10}" text-anchor="middle">${esc(new Date(p.date+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short"}))}</text>`:"").join("")}</svg>`;
 }
 function renderInsights(){
-  const el=$('[data-panel="insights"]'),g=state.goal||{},fl=g.followers,tg=g.target||20000,st=state.stats||{};
+  const el=$('[data-panel="insights"]'),g=isGoMax()?(state.goal||{}):{},fl=g.followers,tg=g.target||20000,st=isGoMax()?(state.stats||{}):{};
   const dl=g.deadline||"2026-12-19",days=Math.max(1,Math.round((new Date(dl+"T00:00:00")-new Date(TODAY+"T00:00:00"))/864e5));
   const d=new Date(TODAY+"T00:00:00"),mon=addDays(TODAY,-((d.getDay()+6)%7));
   const postedWk=vposts().filter(p=>effStatus(p)==="posted"&&p.date>=mon&&p.date<=addDays(mon,6)).length;
@@ -837,7 +836,7 @@ function renderInsights(){
   const fol=(st.followers||[]).slice().sort((a,b)=>a.date.localeCompare(b.date));
   const posts=(st.posts||[]).slice().sort((a,b)=>(b.reach||0)-(a.reach||0)),mx=Math.max(1,...posts.map(p=>p.reach||0));
   const avg=posts.length?Math.round(posts.reduce((s,p)=>s+(p.reach||0),0)/posts.length):0;
-  const m=state.masla,step=m&&(m.steps||[]).find(x=>(x.id||x.k)===state.mStep);
+  const m=isGoMax()?state.masla:null,step=m&&(m.steps||[]).find(x=>(x.id||x.k)===state.mStep);
   const reps=[...state.reports].sort((a,b)=>(b.date||"").localeCompare(a.date||"")||(b.order||0)-(a.order||0));
   el.innerHTML=`<div class="kpis">
     <div class="card kpi"><span class="k">Followers</span><span class="v">${fl?fl.toLocaleString("en-IN"):"–"}</span><div class="prog"><i style="width:${fl?Math.max(1,100*fl/tg).toFixed(1):0}%"></i></div><span class="s">Goal ${tg.toLocaleString("en-IN")} by ${esc(g.deadlineLabel||"19 Dec")}${g.updated?" · updated "+esc(g.updated):""}</span></div>
