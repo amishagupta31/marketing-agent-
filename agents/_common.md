@@ -58,9 +58,10 @@ Requests like "add X to the fan video", "make this carousel a video", "change th
 - Idea status: `idea` (new) · `waiting` (needs Sharad) · `making` (Make it pressed) · `planned` · `made` · `future` (later) · `dropped`. Requests from buttons: `request: {action: "make"|"schedule", date?}`; replies go in `thread` via `cr.py reply ideas <id> "..."`.
 - Numbers for Insights: `growth/stats` = `{followers: [{date:"YYYY-MM-DD", n}], posts: [{title, date, reach, sends, saves, views}], followersSource, postsSource}`. Only real numbers from a tool; never estimates.
 
-## Two Instagram accounts (2 Dec)
-- `meta/accounts` lists the accounts: `main` = @_gomax_industries, `new` = a second GoMax account (handle not created yet; how content is split is still to be decided by Sanidhi).
-- Each post has `accounts: ["main"]`, `["new"]` or `["main","new"]`. Missing = main. Until Sanidhi decides, plan and make for `main` only and never put anything on `new` by yourself.
+## Three Instagram accounts (2 Dec)
+- `meta/accounts`: `main` = old GoMax account (@_gomax_industries): content is made, the team posts it. `new` = new GoMax account and `sanidhi` = Sanidhi Garg's business: the system posts automatically after Sharad's Approve (api/ig.js, official Instagram API).
+- GoMax content is the same for `main` and `new`: new GoMax posts get `accounts: ["main","new"]`. Sanidhi Garg's business has its own content; never mix brands. Missing `accounts` = main.
+- Business profile per brand in `meta/business` (GoMax). Read it before writing anything.
 
 ## End of every run
 1. `python3 scripts/cr.py agent <your-agent-id> "<one line: what you did>"`.

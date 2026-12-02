@@ -4,8 +4,7 @@ On the Desktop as **GoMax Links.html** (double-click; regenerate with `python3 s
 ## GoMax
 | What | Link |
 |---|---|
-| Control Room | https://gomax-control-room.vercel.app (also /new) |
-| Control Room (old design, backup) | https://gomax-control-room.vercel.app/old |
+| Control Room | https://gomax-control-room.vercel.app |
 | Instagram | https://www.instagram.com/_gomax_industries/ |
 | Repo (rules, plans, agents, code) | https://github.com/Sanidhiaitest/gomax_marketing_agent |
 | Agent runs (GitHub Actions) | https://github.com/Sanidhiaitest/gomax_marketing_agent/actions |
