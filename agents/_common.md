@@ -58,6 +58,10 @@ Requests like "add X to the fan video", "make this carousel a video", "change th
 - Idea status: `idea` (new) · `waiting` (needs Sharad) · `making` (Make it pressed) · `planned` · `made` · `future` (later) · `dropped`. Requests from buttons: `request: {action: "make"|"schedule", date?}`; replies go in `thread` via `cr.py reply ideas <id> "..."`.
 - Numbers for Insights: `growth/stats` = `{followers: [{date:"YYYY-MM-DD", n}], posts: [{title, date, reach, sends, saves, views}], followersSource, postsSource}`. Only real numbers from a tool; never estimates.
 
+## Two Instagram accounts (2 Dec)
+- `meta/accounts` lists the accounts: `main` = @_gomax_industries, `new` = a second GoMax account (handle not created yet; how content is split is still to be decided by Sanidhi).
+- Each post has `accounts: ["main"]`, `["new"]` or `["main","new"]`. Missing = main. Until Sanidhi decides, plan and make for `main` only and never put anything on `new` by yourself.
+
 ## End of every run
 1. `python3 scripts/cr.py agent <your-agent-id> "<one line: what you did>"`.
 2. If you changed files in the repo: commit with a clear message and push to `main`. If pushing to main is refused, push a branch `agents/<agent-id>-<date>` instead.
