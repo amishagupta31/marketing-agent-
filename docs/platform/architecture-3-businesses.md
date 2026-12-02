@@ -104,7 +104,7 @@ Brand brain ──▶ Planner + Viral Scout ──▶ Makers ──▶ Reviewer 
    - Copy the App ID and App Secret.
 2. Both auto accounts set to **Business or Creator**. With Instagram login, no Facebook Page is needed.
 3. **Vercel keys:**
-   - `META_APP_ID`, `META_APP_SECRET`
+   - `META_APP_SECRET` only (App ID 2848547265546140 and configuration ID 1463737938650106 are built in)
    - `SUPABASE_SECRET_KEY` (from `.env.local`; Claude can add it with your OK)
    - `CRON_SECRET` (Claude generates it)
    - `ANTHROPIC_API_KEY` (console.anthropic.com, about $5 a month for 3 brands)

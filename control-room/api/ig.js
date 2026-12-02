@@ -1,9 +1,12 @@
-// Instagram, the official way (the same way Scalio does it): Meta's "Instagram API with Instagram Login".
+// Instagram, the official way (the same way Scalio does it). New Meta apps (from late Oct 2026) use "Instagram API with
+// Unified login" = Facebook Login for Business with a configuration (config_id) that grants an Instagram account as a
+// business asset and returns a system-user token that never expires. Publishing goes through graph.facebook.com.
 // No passwords, no app automation: the account owner signs in on instagram.com and grants permissions;
 // we get a token and publish through Meta's Content Publishing API. That is why the account is not at risk.
 //
 // Vercel env vars (Settings → Environment Variables):
-//   META_APP_ID, META_APP_SECRET   from developers.facebook.com → your app → Instagram → API setup with Instagram login
+//   META_APP_SECRET                developers.facebook.com → app "Marketing control room" → App settings → Basic → App secret
+//   META_APP_ID (optional, default 2848547265546140), META_CONFIG_ID (optional, default 1463737938650106)
 //   SUPABASE_SECRET_KEY            service key of the GoMax Supabase project (stores tokens in public.ig_connections)
 //   CRON_SECRET                    any long random string; the scheduler sends it to publish due posts
 //   IG_API_VERSION (optional, default v23.0)
@@ -18,9 +21,10 @@ const SB_URL = "https://dmpyizhgwuogusqoftxr.supabase.co";
 const SB_PUB = "sb_publishable_kR31LcsysarL7ShO21_eLw_GenC6jNx";
 const SITE = process.env.SITE_URL || "https://gomax-control-room.vercel.app";
 const V = process.env.IG_API_VERSION || "v23.0";
-const G = `https://graph.instagram.com/${V}`;
+const G = `https://graph.facebook.com/${V}`;
+const APP_ID = process.env.META_APP_ID || "2848547265546140";
+const CONFIG_ID = process.env.META_CONFIG_ID || "1463737938650106";
 const REDIRECT = `${SITE}/api/ig?action=callback`;
-const SCOPES = "instagram_business_basic,instagram_business_content_publish,instagram_business_manage_insights,instagram_business_manage_comments";
 
 const env = k => process.env[k] || "";
 const svc = () => ({ apikey: env("SUPABASE_SECRET_KEY"), Authorization: "Bearer " + env("SUPABASE_SECRET_KEY"), "Content-Type": "application/json" });
@@ -62,12 +66,7 @@ async function waitReady(id, token) {
 async function tokenFor(account) {
   const c = (await sbGet(`ig_connections?account_id=eq.${encodeURIComponent(account)}&select=*`))[0];
   if (!c) throw new Error("This account isn't connected yet (Settings → Instagram accounts → Connect)");
-  // refresh long-lived tokens that are older than 7 days (they last 60 days)
-  if (Date.now() - Date.parse(c.refreshed_at || c.created_at) > 7 * 864e5) {
-    const r = await fetch(`https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${c.token}`).then(r => r.json()).catch(() => ({}));
-    if (r.access_token) { c.token = r.access_token; await fetch(`${SB_URL}/rest/v1/ig_connections?account_id=eq.${encodeURIComponent(account)}`, { method: "PATCH", headers: svc(), body: JSON.stringify({ token: r.access_token, refreshed_at: new Date().toISOString() }) }); }
-  }
-  return c;
+  return c; // system-user token from Unified login: never expires
 }
 function approvedNow(p, appr) { return appr && appr.decision === "yes" && appr.version === (p.version || 1); }
 
@@ -117,29 +116,40 @@ function dueIST(p) {
 module.exports = async (req, res) => {
   const action = (req.query && req.query.action) || "";
   let body = req.body; if (typeof body === "string") { try { body = JSON.parse(body); } catch { body = {}; } } body = body || {};
-  if (!env("META_APP_ID") || !env("META_APP_SECRET") || !env("SUPABASE_SECRET_KEY")) return res.status(200).json({ ok: false, why: "Instagram connection not set up yet: META_APP_ID, META_APP_SECRET and SUPABASE_SECRET_KEY are needed in Vercel" });
+  if (!env("META_APP_SECRET") || !env("SUPABASE_SECRET_KEY")) return res.status(200).json({ ok: false, why: "Instagram connection not set up yet: META_APP_SECRET and SUPABASE_SECRET_KEY are needed in Vercel" });
   try {
     if (action === "start" && req.method === "POST") {
       if (!(await ownerFrom(req))) return res.status(403).json({ ok: false, why: "Only the owner can connect Instagram" });
       const acc = String(body.account || ""); if (!/^[a-z0-9_-]{1,20}$/.test(acc)) return res.status(400).json({ ok: false });
       const exp = Date.now() + 15 * 60e3, state = `${acc}.${exp}.${sign(acc + "." + exp)}`;
-      const url = `https://www.instagram.com/oauth/authorize?enable_fb_login=0&force_authentication=1&client_id=${env("META_APP_ID")}&redirect_uri=${encodeURIComponent(REDIRECT)}&response_type=code&scope=${SCOPES}&state=${encodeURIComponent(state)}`;
+      const url = `https://www.facebook.com/${V}/dialog/oauth?client_id=${APP_ID}&config_id=${CONFIG_ID}&display=popup&override_default_response_type=true&redirect_uri=${encodeURIComponent(REDIRECT)}&response_type=code&state=${encodeURIComponent(state)}&prompt=login`;
       return res.status(200).json({ ok: true, url });
     }
     if (action === "callback" && req.method === "GET") {
       const [acc, exp, sig] = String(req.query.state || "").split(".");
       if (!acc || sign(acc + "." + exp) !== sig || +exp < Date.now()) return res.redirect(302, `${SITE}/#settings`);
       if (req.query.error || !req.query.code) return res.redirect(302, `${SITE}/?ig=cancelled#settings`);
-      const short = await fetch("https://api.instagram.com/oauth/access_token", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams({ client_id: env("META_APP_ID"), client_secret: env("META_APP_SECRET"), grant_type: "authorization_code", redirect_uri: REDIRECT, code: String(req.query.code).replace(/#_$/, "") }) }).then(r => r.json());
-      if (!short.access_token) throw new Error((short.error_message || short.error && short.error.message) || "Instagram sign-in failed");
-      const long = await fetch(`https://graph.instagram.com/access_token?grant_type=ig_exchange_token&client_secret=${env("META_APP_SECRET")}&access_token=${short.access_token}`).then(r => r.json());
-      const token = long.access_token || short.access_token;
-      const me = await igGet("me", { fields: "user_id,username,account_type", access_token: token });
+      const tk = await fetch(`${G}/oauth/access_token?${new URLSearchParams({ client_id: APP_ID, client_secret: env("META_APP_SECRET"), redirect_uri: REDIRECT, code: String(req.query.code) })}`).then(r => r.json());
+      if (!tk.access_token) throw new Error((tk.error && tk.error.message) || "Meta sign-in failed");
+      const token = tk.access_token;
+      // Find the Instagram account(s) this login granted: system-user path first, then the Page-linked path.
+      let igs = [];
+      const a1 = await fetch(`${G}/me/assigned_instagram_accounts?fields=id,username&access_token=${token}`).then(r => r.json()).catch(() => ({}));
+      if (a1.data && a1.data.length) igs = a1.data.map(x => ({ id: x.id, username: x.username }));
+      if (!igs.length) {
+        const a2 = await fetch(`${G}/me/accounts?fields=instagram_business_account{id,username}&access_token=${token}`).then(r => r.json()).catch(() => ({}));
+        igs = (a2.data || []).filter(p => p.instagram_business_account).map(p => ({ id: p.instagram_business_account.id, username: p.instagram_business_account.username }));
+      }
+      if (!igs.length) throw new Error("No Instagram account was shared in the Meta sign-in");
+      const accts0 = (await getDoc("meta", "accounts")) || { list: [] };
+      const want = String(((accts0.list || []).find(a => a.id === acc) || {}).handle || "").replace(/^@/, "").toLowerCase();
+      const me = igs.find(x => (x.username || "").toLowerCase() === want) || igs[0];
+      me.user_id = me.id; me.account_type = "BUSINESS";
       await fetch(`${SB_URL}/rest/v1/ig_connections`, { method: "POST", headers: { ...svc(), Prefer: "resolution=merge-duplicates" },
-        body: JSON.stringify({ account_id: acc, ig_user_id: String(me.user_id || short.user_id), username: me.username || "", account_type: me.account_type || "", token, created_at: new Date().toISOString(), refreshed_at: new Date().toISOString() }) });
+        body: JSON.stringify({ account_id: acc, ig_user_id: String(me.user_id), username: me.username || "", account_type: me.account_type || "", token, created_at: new Date().toISOString(), refreshed_at: new Date().toISOString() }) });
       const accts = (await getDoc("meta", "accounts")) || { list: [] };
-      const list = (accts.list || []).map(a => a.id === acc ? { ...a, handle: me.username ? "@" + me.username : a.handle, connected: true, connectedAt: now() } : a);
+      const others = igs.filter(x => x.id !== me.id).map(x => "@" + x.username);
+      const list = (accts.list || []).map(a => a.id === acc ? { ...a, handle: me.username ? "@" + me.username : a.handle, connected: true, connectedAt: now(), alsoShared: others } : a);
       await mergeDoc("meta", "accounts", { list });
       return res.redirect(302, `${SITE}/?ig=connected#settings`);
     }
