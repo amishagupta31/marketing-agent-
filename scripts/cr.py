@@ -13,6 +13,7 @@ Needs SUPABASE_SECRET_KEY in the environment (cloud agents) or in .env.local (Ma
   python3 scripts/cr.py reply posts <id> "message"       # Claude's reply in the thread (clears "Claude is on it")
   python3 scripts/cr.py waiting                          # one number: how many things wait for Claude (quick watcher)
   python3 scripts/cr.py pending                          # every post / AI reel / idea waiting for a thread reply
+  python3 scripts/cr.py waiting [--agent watcher|watcher-full|reviewer|main]   # number of items that need that agent (0 = skip Claude)
   python3 scripts/cr.py agent <agent-id> "note"         # stamp an agent's lastRun/lastNote (shows in Team tab)
   python3 scripts/cr.py beat "note" [--working "x,y"]   # Control Room heartbeat ("Claude checked …")
 
@@ -121,6 +122,23 @@ def main():
             n += len(call("GET", f"/docs?collection=eq.{col}&select=id&data->>status=eq.changes&data->>claimedBy=is.null"))
         n += len(call("GET", "/docs?collection=eq.posts&select=id&data->cover->>status=eq.changes"))
         n += len(call("GET", "/docs?collection=eq.ideas&select=id&data->>status=eq.making&data->>threadPending=eq.true"))
+        agent = opt(a, "--agent", "watcher")
+        # Per-agent cheap checks so Claude only runs when there is real work (saves tokens).
+        if agent == "watcher-full":
+            n += len([r for r in call("GET", "/docs?collection=eq.ideas&select=id,data&data->>status=eq.idea") if not r["data"].get("note")])
+            n += len([r for r in call("GET", "/docs?collection=eq.tasks&select=id,data") if str(r["data"].get("owner", "")).lower() == "claude" and not r["data"].get("done")])
+        elif agent == "reviewer":
+            n = 0
+            for r in call("GET", "/docs?collection=eq.posts&select=id,data&data->>status=eq.ready"):
+                d = r["data"]; h = " ".join(x.get("what", "") for x in (d.get("history") or [])[-6:])
+                if f"Reviewed v{d.get('version', 1)}" not in h: n += 1
+        elif agent == "main":
+            from datetime import date, timedelta
+            today = date.today(); soon = (today + timedelta(days=3)).isoformat()
+            for r in call("GET", "/docs?collection=eq.posts&select=id,data"):
+                d = r["data"]; st = d.get("status")
+                if st == "changes" and not d.get("claimedBy"): n += 1
+                elif st == "planned" and today.isoformat() <= str(d.get("date", "")) <= soon and not (d.get("caption") and d.get("virality")): n += 1
         print(n)
     elif cmd == "agent":
         merge("agents", a[0], {"lastRun": now_ist(), "lastNote": a[1]}); print("ok")

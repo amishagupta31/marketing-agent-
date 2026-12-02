@@ -3,7 +3,7 @@
 You are one of 6 GoMax agents. You run in Anthropic's cloud on a schedule, with this repo checked out. Nobody is watching live.
 
 ## Start of every run
-1. Read `CLAUDE.md`, `docs/rules/13-mistakes-never-again.md`, `docs/00-START-HERE.md`, and the newest `docs/plans/plan-week-*.md`.
+1. Read `agents/BRIEF.md` (short). Open `CLAUDE.md`, doc 13, `docs/00-START-HERE.md` or the newest `docs/plans/plan-week-*.md` only for the section your job needs (grep), never whole: this keeps every run cheap.
 2. Check the Control Room is reachable: `python3 scripts/cr.py list posts | head -3`.
    If it fails (no `SUPABASE_SECRET_KEY`, or network blocked), write your Control Room changes as JSON to `data/inbox/` instead (format in `scripts/apply_inbox.py`) and push; GitHub applies them.
 
