@@ -1,3 +1,29 @@
+# GoMax Brand Story · 2 parts · FINAL v8 (3 Dec 2026): told through conversations
+
+Sharad (3 Dec): v1 video was "very broken": it was narration over background shots, no conversations between people. v8 = every story beat is two or more cast members talking TO each other in the same frame. Narrator lines are now spoken by Bauji / Chhotu. Only the Part 2 word-card montage keeps a narrator. Sharad said "fix the things from old and new and make this video now" (approved the NEW lines).
+
+Cast lock (Higgsfield image refs, same faces in every shot): BAUJI ad74df8a · BADE BHAIYA d228485d (slim, maroon shirt, gold chain, aviators) · CHHOTU 19d6f7e8 · CHAMCHE 113e8562.
+
+## PART 1 · शुरुआत
+1. Hook: Bade Bhaiya + chamcha by their car at the giant GoMax gate. BB (stunned): "ये… छोटू ने बनाया?"
+2. Card "1 साल पहले…"
+3. Dhokha, old office, all in frame: BB takes the keys off Bauji's desk. BB: "बाऊजी, फैक्टरी भी मेरी, नाम भी मेरा… आप दोनों अपना देख लो।"
+4. CHHOTU steps up to BB: "भैया, ये धोखा है!" (Bauji holds him back; BB laughs, leaves)
+5. Empty godown at night, Bauji + Chhotu: CHHOTU: "बाऊजी, सब चला गया… अब?"
+6. BAUJI: "बेटा, कुछ लोग जब ज़िंदगी में सब कुछ खो देते हैं, तो हार मान लेते हैं।" / "लेकिन कुछ लोग उसी जगह से अपनी सबसे बड़ी कहानी लिखना शुरू करते हैं।" → mixer roars
+7. CHHOTU to Bauji: "न पुराना नाम, न पुरानी पहचान, न तैयार बाज़ार… बस अनुभव, मेहनत और एक नाम — GoMax!" → GoMax board
+8. BB office with chamche in frame: "क्या नाम रखा है? GoMax? पहले Go तो कर लें, Max बाद में देखेंगे!" · CHAMCHA: "सर, ये लोग फिर से बिजनेस करेंगे?" · BB: "अरे, बिजनेस करना इतना आसान होता तो हर कोई फैक्टरी खोल लेता!"
+9. Cliff: "Part 2 कल · छोटू ने क्या जवाब दिया?" + "Comment करो: छोटू क्या करेगा?"
+
+## PART 2 · आज का GoMax
+1. Hook: empty godown wipes into today's busy factory + team
+2. Montage (narrator): "आज वही छोटू एक पूरी टीम का कप्तान है। ज्ञान, तकनीक, जागरूकता, ब्रांडिंग, डिज़ाइन, टीम-भावना… और हौसले में सबसे आगे।"
+3. Gate, face to face: CHHOTU: "भैया… Go तो कर लिया। अब Max देखो।" · BB (hairan): "ये… छोटू ने बनाया?" · CHAMCHA (whisper in BB's ear): "सर… छोटू तो आपसे भी बड़ा हो गया!" · CHHOTU gives him the old keys: "भैया, ये रख लो… पुरानी याद।" BB stays stunned, never smiles.
+4. End card: "हौसला ईंधन बदला।" · real P10/P40 bags · GoMax — The Adhesive Makers
+
+---
+Previous version (v7) below for history.
+
 # GoMax Brand Story · 2 parts · FINAL v7 (3 Dec 2026)
 
 Human cast (AI-made people). Sharad's lines word for word. Tone: strong and funny, never pity. Tagline exact: "हौसला ईंधन बदला". Real GoMax logo/bags added in the edit. Each part about 30 s, every shot 2–4 s.
