@@ -68,6 +68,33 @@ async function tokenFor(account) {
   if (!c) throw new Error("This account isn't connected yet (Settings → Instagram accounts → Connect)");
   return c; // system-user token from Unified login: never expires
 }
+// ---- Upload-Post (beta fallback while Meta's own login is held back): an approved scheduler with an API.
+const UP = "https://api.upload-post.com";
+const upHead = () => ({ Authorization: "Apikey " + env("UPLOAD_POST_API_KEY") });
+const upUser = acc => "cr-" + acc;
+async function upJson(method, path, body) {
+  const r = await fetch(UP + path, { method, headers: { ...upHead(), ...(body ? { "Content-Type": "application/json" } : {}) }, body: body ? JSON.stringify(body) : undefined });
+  const j = await r.json().catch(() => ({})); if (!r.ok && r.status !== 409) throw new Error(j.message || j.error || ("Upload-Post " + r.status)); return j;
+}
+async function upPublish(p, account, appr) {
+  const m = p.media || {}, fmt = String(p.format || "").toLowerCase(), fd = new FormData();
+  fd.append("user", upUser(account)); fd.append("platform[]", "instagram"); fd.append("title", p.caption || ""); fd.append("is_ai_generated", "true");
+  let path;
+  if (m.type === "video" && m.src) {
+    path = "/api/upload"; fd.append("video", abs(m.src)); fd.append("async_upload", "true");
+    if (fmt.startsWith("story")) fd.append("media_type", "STORIES");
+    const coverAppr = await getDoc("approvals", p.id + "__cover");
+    if (p.cover && p.cover.src && coverAppr && coverAppr.decision === "yes") fd.append("cover_url", abs(p.cover.src));
+  } else if ((m.slides || []).length) {
+    path = "/api/upload_photos"; (m.slides || []).slice(0, 10).forEach(u => fd.append("photos[]", abs(u))); fd.append("async_upload", "true");
+    if (fmt.startsWith("story")) fd.append("media_type", "STORIES");
+  } else throw new Error("This post has no media to publish");
+  const r = await fetch(UP + path, { method: "POST", headers: upHead(), body: fd });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || j.success === false) throw new Error((j.message || j.error || "Upload-Post " + r.status) + (r.status === 429 ? " (free plan: 10 uploads a month used up)" : ""));
+  const ig = j.results && j.results.instagram || {};
+  return { id: ig.post_id || j.request_id || j.job_id || "", permalink: ig.url || "", requestId: j.request_id || "", via: "upload-post" };
+}
 function approvedNow(p, appr) { return appr && appr.decision === "yes" && appr.version === (p.version || 1); }
 
 async function publishPost(postId, account, by) {
@@ -76,6 +103,13 @@ async function publishPost(postId, account, by) {
   if (!approvedNow(p, appr)) throw new Error("Only an approved post (this exact version) can be published");
   if (!(p.accounts && p.accounts.length ? p.accounts : ["main"]).includes(account)) throw new Error("This post isn't set for that account");
   if (p.published && p.published[account]) return { already: true, ...p.published[account] };
+  const accInfo = ((((await getDoc("meta", "accounts")) || {}).list) || []).find(a => a.id === account) || {};
+  if (accInfo.provider === "uploadpost") {
+    const rec = { ...(await upPublish(p, account, appr)), at: new Date().toISOString(), by };
+    await mergeDoc("posts", postId, { published: { ...(p.published || {}), [account]: rec },
+      history: [...(p.history || []), { when: now(), what: `Sent to Instagram ${accInfo.handle || account} via Upload-Post${rec.permalink ? ": " + rec.permalink : " (processing; link appears when done)"}`, by }].slice(-30) });
+    return rec;
+  }
   const c = await tokenFor(account), uid = c.ig_user_id, tok = c.token, m = p.media || {};
   const fmt = String(p.format || "").toLowerCase(), caption = p.caption || "";
   let creation;
@@ -116,8 +150,25 @@ function dueIST(p) {
 module.exports = async (req, res) => {
   const action = (req.query && req.query.action) || "";
   let body = req.body; if (typeof body === "string") { try { body = JSON.parse(body); } catch { body = {}; } } body = body || {};
-  if (!env("META_APP_SECRET") || !env("SUPABASE_SECRET_KEY")) return res.status(200).json({ ok: false, why: "Instagram connection not set up yet: META_APP_SECRET and SUPABASE_SECRET_KEY are needed in Vercel" });
+  if (!env("SUPABASE_SECRET_KEY")) return res.status(200).json({ ok: false, why: "SUPABASE_SECRET_KEY is needed in Vercel" });
   try {
+    if ((action === "upconnect" || action === "upcheck") && req.method === "POST") {
+      if (!(await ownerFrom(req))) return res.status(403).json({ ok: false, why: "Only the owner can connect Instagram" });
+      if (!env("UPLOAD_POST_API_KEY")) return res.status(200).json({ ok: false, why: "Add UPLOAD_POST_API_KEY in Vercel first" });
+      const acc = String(body.account || ""); if (!/^[a-z0-9_-]{1,20}$/.test(acc)) return res.status(400).json({ ok: false });
+      if (action === "upconnect") {
+        await upJson("POST", "/api/uploadposts/users", { username: upUser(acc), display_name: acc }).catch(() => {});
+        const j = await upJson("POST", "/api/uploadposts/users/generate-jwt", { username: upUser(acc) });
+        return res.status(200).json({ ok: true, url: j.access_url });
+      }
+      const u = await upJson("GET", `/api/uploadposts/users/${upUser(acc)}`);
+      const prof = u.profile || u.user || u; const ig = (prof.social_accounts || {}).instagram;
+      const handle = ig && (ig.username || ig.handle || ig.display_name) || "";
+      const accts = (await getDoc("meta", "accounts")) || { list: [] };
+      await mergeDoc("meta", "accounts", { list: (accts.list || []).map(a => a.id === acc ? { ...a, provider: "uploadpost", connected: !!ig, connectedAt: ig ? now() : a.connectedAt, handle: handle ? "@" + String(handle).replace(/^@/, "") : a.handle } : a) });
+      return res.status(200).json({ ok: true, connected: !!ig, handle });
+    }
+    if ((action === "start" || action === "callback") && !env("META_APP_SECRET")) return res.status(200).json({ ok: false, why: "META_APP_SECRET is needed in Vercel" });
     if (action === "start" && req.method === "POST") {
       if (!(await ownerFrom(req))) return res.status(403).json({ ok: false, why: "Only the owner can connect Instagram" });
       const acc = String(body.account || ""); if (!/^[a-z0-9_-]{1,20}$/.test(acc)) return res.status(400).json({ ok: false });
