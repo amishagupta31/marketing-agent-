@@ -1,0 +1,340 @@
+{
+ "masla": {
+  "ideas": [
+   {
+    "n": 1,
+    "diff": "Easy",
+    "idea": "Dhab Dhab sikka test",
+    "angle": "Real coin knock, khokhli vs solid",
+    "proof": "MYK pays for sound in stores; short Hindi wins for us"
+   },
+   {
+    "n": 2,
+    "diff": "Easy",
+    "idea": "Pankha Ghooma (fan trend)",
+    "angle": "Mistri → Thekedaar → Architect → Ghar wale, 'tum kaunse ho?'",
+    "proof": "Fan transition is trending"
+   },
+   {
+    "n": 3,
+    "diff": "Easy",
+    "idea": "Sahi tarika: trowel ASMR",
+    "angle": "Comb, press, twist, lift check",
+    "proof": "Satisfying installs get millions"
+   },
+   {
+    "n": 4,
+    "diff": "Easy",
+    "idea": "Tile ki awaaz pehchano",
+    "angle": "3 knocks, guess khokhli or solid",
+    "proof": "Games get comments"
+   },
+   {
+    "n": 5,
+    "diff": "Done",
+    "idea": "Galti Pakdo Ep 1",
+    "angle": "2 revealed, 3rd in comments",
+    "proof": "Ready"
+   },
+   {
+    "n": 6,
+    "diff": "Medium",
+    "idea": "Mistri vs Engineer",
+    "angle": "Debate, both sides funny",
+    "proof": "Blue-collar creator boom"
+   },
+   {
+    "n": 7,
+    "diff": "Medium",
+    "idea": "Lab Test: weight on a wall tile",
+    "angle": "Real numbers only",
+    "proof": "Proof of work"
+   },
+   {
+    "n": 8,
+    "diff": "Easy",
+    "idea": "Bag Code 10-second quiz",
+    "angle": "Code flash, answer in comments",
+    "proof": "Save-worthy"
+   },
+   {
+    "n": 9,
+    "diff": "Medium",
+    "idea": "Asli Hero mistri collab",
+    "angle": "A real mason's day",
+    "proof": "Collabs reach both audiences"
+   },
+   {
+    "n": 10,
+    "diff": "Done",
+    "idea": "Expectation vs Reality meme",
+    "angle": "Khokhli joke",
+    "proof": "Ready"
+   }
+  ],
+  "steps": [
+   {
+    "k": "M",
+    "id": "M",
+    "name": "Map profile",
+    "agent": "Viral Scout",
+    "items": [
+     "Niche: tile adhesive and grout know-how for mistris, contractors and dealers, in Hinglish, from the people who make it",
+     "Pillars: proof you can hear (khokhli, Galti Pakdo, Lab Test) · bag code charts · mistri pride + humour · dealer business",
+     "What wins for us: short emotional Hindi (Chhath: 13 shares, ~15% of reach) · reels reach 2–3x carousels · real people (8 Nov team reel, 715 views)",
+     "Weak spot: no human in second 1, so 85% skip · 0 saves ever · English corporate posts get 0 sends"
+    ],
+    "summary": "Who we are, 4 pillars, our weak spot"
+   },
+   {
+    "k": "A",
+    "id": "A1",
+    "name": "Analyse competitors",
+    "agent": "Viral Scout",
+    "items": [
+     "Gap nobody fills: real failure sounds + mistri humour + the 'why', in Hinglish. Brands make ads; creators make satisfying videos without the why."
+    ],
+    "table": [
+     [
+      "Who",
+      "What wins",
+      "Format",
+      "Hook"
+     ],
+     [
+      "Roff (Pidilite)",
+      "Funny brand films",
+      "TV ad",
+      "Absurd situation"
+     ],
+     [
+      "MYK Laticrete",
+      "Tile-cracking sound",
+      "In-store",
+      "Sound"
+     ],
+     [
+      "Indian blue-collar creators",
+      "Real work, 100K+ views a reel",
+      "POV",
+      "Watch this"
+     ],
+     [
+      "Global tile creators",
+      "Satisfying installs, millions of views",
+      "Close-up ASMR",
+      "Visual"
+     ],
+     [
+      "Fan-transition trend",
+      "Look changes on each fan pass",
+      "Overhead",
+      "Surprise"
+     ]
+    ],
+    "summary": "What wins for others, and the gap"
+   },
+   {
+    "k": "S",
+    "id": "S",
+    "name": "Spot winning ideas",
+    "agent": "Weekly planner",
+    "summary": "10 ideas, ranked demand × ease"
+   },
+   {
+    "k": "L",
+    "id": "L",
+    "name": "Launch scripts",
+    "agent": "Main agent + Reviewer",
+    "summary": "Top 3 ideas, 3 hooks each, full scripts"
+   },
+   {
+    "k": "A",
+    "id": "A2",
+    "name": "A/B test",
+    "agent": "Post tracker",
+    "items": [
+     "Trial Reels show a reel to non-followers first. Needs a minimum follower count (about 1,000 in our check). We're at 866: target 1,000 this week.",
+     "Until then: post the strongest hook, test hook B in a story poll, compare 3-second hold, sends and follows across reels.",
+     "After unlock: 3 hook versions as Trial Reels, winner after 24–72 h by 3 s hold → sends → follows, then shared to followers.",
+     "Double followers (866 → 1,732): a real-people reel every day, trends within 48 h, comment-keyword DM, one mason collab a week, Trial Reels at 1K. No guarantees."
+    ],
+    "summary": "3 hooks per reel; Trial Reels from ~1,000 followers"
+   }
+  ],
+  "scripts": [
+   {
+    "cta": "Comment khokhli or solid, send it to your mistri",
+    "hooks": [
+     "Is tile mein kuch chhupa hai. Suno.",
+     "Ek sikka bata dega tile andar se khokhli hai ya nahi.",
+     "Nayi tile, phir bhi ukhad gayi? Ye awaaz suno."
+    ],
+    "lines": [
+     [
+      "0–2 s",
+      "(dhab dhab) Ye awaaz suni?",
+      "DHAB DHAB"
+     ],
+     [
+      "2–5 s",
+      "Matlab tile ke peeche khaali jagah. Khokhli.",
+      "= KHOKHLI"
+     ],
+     [
+      "5–9 s",
+      "(tak tak) Aur ye? Poori pakdi hui.",
+      "TAK TAK = SOLID"
+     ],
+     [
+      "9–14 s",
+      "Cement ka masala sookh ke sikudta hai, peeche gap chhodta hai.",
+      "WAJAH: SIKUDTA MASALA"
+     ],
+     [
+      "14–18 s",
+      "Tile adhesive, notch trowel se kanghi karke.",
+      "SAHI: ADHESIVE + KANGHI"
+     ],
+     [
+      "18–21 s",
+      "Dhab dhab = dhokha. Apni tile bajao.",
+      "KHOKHLI YA SOLID?"
+     ]
+    ],
+    "title": "Dhab Dhab = Dhokha"
+   },
+   {
+    "cta": "Tum kaunse ho? Comment 1, 2, 3 ya 4",
+    "hooks": [
+     "Pankha ghooma… aur mistri badal gaya.",
+     "Har role ki ek hi demand: tile na hile.",
+     "Thekedaar bole jaldi, architect bole perfect, ghar wale bole tikau."
+    ],
+    "lines": [
+     [
+      "Look 1",
+      "Mistri (banyan, trowel)",
+      "Koi bhi chalega?"
+     ],
+     [
+      "Look 2",
+      "Thekedaar (kurta, tape)",
+      "Jaldi khatam karo"
+     ],
+     [
+      "Look 3",
+      "Architect (shirt, plan)",
+      "Ekdum level chahiye"
+     ],
+     [
+      "Look 4",
+      "Ghar wale, glossy floor",
+      "Tile kabhi na hile"
+     ],
+     [
+      "End",
+      "Real GoMax bag photo",
+      "Sab ki ek hi demand: sahi adhesive"
+     ]
+    ],
+    "title": "Pankha Ghooma"
+   },
+   {
+    "cta": "Save it, send it to your mistri",
+    "hooks": [
+     "Tile aise lagti hai. Awaaz suno.",
+     "Tile lagane ka sahi tarika. Baaki sab jugaad.",
+     "Tile ke kone uthe hue? Ye 4 step chhoot gaye."
+    ],
+    "lines": [
+     [
+      "1",
+      "Pehle deewar saaf.",
+      "1 SAAF"
+     ],
+     [
+      "2",
+      "Adhesive, notch trowel se, ek direction mein kanghi.",
+      "2 KANGHI"
+     ],
+     [
+      "3",
+      "Tile dabao, halka sa ghumao.",
+      "3 DABAO + GHUMAO"
+     ],
+     [
+      "4",
+      "Uthao aur dekho: poori pakad.",
+      "4 CHECK"
+     ],
+     [
+      "End",
+      "Save karo, mistri ko bhejo.",
+      "GoMax — The Adhesive Makers"
+     ]
+    ],
+    "title": "Sahi Tarika (trowel ASMR)"
+   }
+  ],
+  "updated": "28 Nov",
+  "scoutNote": "29 Nov: no verified India trend in last 7 days (search weak). Wedding season Nov-Feb is the live moment. Check Instagram trending audio on phone.",
+  "scoutNote25Nov": "Map: Social Ketchup 20 Nov roundup (Shanaya village, GTA 6, Sajan Sajan Batman edits, Your life must be cool right, Pattinson Bond jobs). Analyse: meme/chaos formats fit mistri humour best; no tile-specific viral reel found this week; web search could not see Instagram directly."
+ },
+ "stats": {
+  "posts": [
+   {
+    "date": "2026-11-14",
+    "reach": 85,
+    "sends": 13,
+    "title": "14 Nov Chhath image"
+   },
+   {
+    "date": "2026-11-20",
+    "reach": 140,
+    "sends": 0,
+    "title": "20 Nov Reel 1 Kaunsa Adhesive"
+   },
+   {
+    "date": "2026-11-15",
+    "reach": 65,
+    "sends": 1,
+    "title": "15 Nov carousel Bag par likhi detail"
+   },
+   {
+    "date": "2026-11-18",
+    "reach": 39,
+    "sends": 0,
+    "title": "18 Nov Myth vs Reality (English)"
+   },
+   {
+    "date": "2026-11-20",
+    "reach": 37,
+    "sends": 0,
+    "title": "20 Nov Strong Foundation (English)"
+   },
+   {
+    "date": "2026-11-21",
+    "reach": 22,
+    "sends": 1,
+    "title": "21 Nov Bag Code carousel (first 2.5 h)"
+   }
+  ],
+  "followers": [
+   {
+    "n": 862,
+    "date": "2026-11-14"
+   },
+   {
+    "n": 862,
+    "date": "2026-11-20"
+   },
+   {
+    "n": 866,
+    "date": "2026-11-21"
+   }
+  ],
+  "postsSource": "Source: Windsor, pulled 21 Nov 10:13 pm (docs/plans/plan-week-2026-11-23.md).",
+  "followersSource": "Source: Post Tracker (Windsor), last pulled 21 Nov 10:13 pm. Instagram is disconnected in Windsor since then."
+ }
+}

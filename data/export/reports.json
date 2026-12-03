@@ -1,0 +1,874 @@
+{
+ "2026-11-20-actions": {
+  "date": "20 Nov",
+  "type": "daily",
+  "order": 3,
+  "title": "Your Control Room changes: done (2:10 am)",
+  "images": [
+   {
+    "src": "media/reports/khokhli_ai_frames.jpg",
+    "caption": "Khokhli AI reel: frames from all 5 shots + end card"
+   },
+   {
+    "src": "media/reports/c2v2_sheet.jpg",
+    "caption": "Bag-code carousel v2"
+   },
+   {
+    "src": "media/reports/reel1_v3_frames.jpg",
+    "caption": "Reel 1 v3"
+   }
+  ],
+  "summary": "All 3 things you did in the Control Room are done and waiting for your approval in Today.",
+  "sections": [
+   {
+    "h": "1. Bag-code carousel: your voice note",
+    "items": [
+     "'isi' replaced, it looked like the ISI mark",
+     "E explained simply: more time to set the tile after spreading; doesn't dry fast in heat; a big room can be spread at once",
+     "S2 in plain words: building ka bahar wala hissa, paani wali jagah, bhaari pathar ('Pool' and 'facade' removed)",
+     "Type 1-4 added: P10 Type 1, P20 Type 2, P40 Type 2, IS100 Type 2, P100 Type 3, Ultra Type 4"
+    ]
+   },
+   {
+    "h": "2. Khokhli Tile AI reel: you approved the script",
+    "items": [
+     "5 shots on Higgsfield, Seedance 2.5, 720p, upscaled to 1080x1920; 140 credits; balance 859",
+     "Same mother in shots 2 and 5 (reference image)",
+     "No AI voice: natural coin knocks and room sound + big on-screen text",
+     "One honest note: in shot 2 she smiles more than she worries. I can re-make just that shot (about 28 credits) if you want"
+    ]
+   },
+   {
+    "h": "3. Reel 1 v3: your go-ahead",
+    "items": [
+     "19.6 s (was 27 s), the full question visible from frame 1",
+     "No Hindi AI voice: you said the Marcus voice sounded AI. For a real voice, a team member or mistri records the lines on a phone and attaches it with Request changes",
+     "AI opening shot not made (that one needs your separate go-ahead)"
+    ]
+   },
+   {
+    "h": "New rule saved",
+    "text": "Voices must sound natural, never AI-like. Use real people's recordings first."
+   }
+  ],
+  "highlights": [
+   "Bag-code carousel v2 ready (your voice note applied)",
+   "Khokhli AI reel made on Higgsfield (140 credits), ready for 23 Nov",
+   "Reel 1 v3 ready: 19.6 s, no AI voice"
+  ]
+ },
+ "2026-11-20-daily": {
+  "date": "20 Nov",
+  "type": "daily",
+  "order": 2,
+  "title": "What Claude did (19-20 Nov) and what needs you",
+  "images": [
+   {
+    "src": "media/reports/1120_epoxy_frames.jpg",
+    "caption": "Epoxy grout explainer reel v2 (30 s, look L2 Editorial magazine)"
+   },
+   {
+    "src": "media/reports/1120_galtipakdo.jpg",
+    "caption": "Galti Pakdo bathroom reel v2 (21.5 s, look L6 'The Mistri Times')"
+   },
+   {
+    "src": "media/reports/1120_stories.jpg",
+    "caption": "Today's 4 story frames"
+   },
+   {
+    "src": "media/reports/1120_dealer.jpg",
+    "caption": "Dealer Sunday carousel (L11 Bahi-khata)"
+   },
+   {
+    "src": "media/reports/1120_gurpurab.jpg",
+    "caption": "Gurpurab: Kirat Karo"
+   },
+   {
+    "src": "media/reports/1120_ai_backgrounds.jpg",
+    "caption": "AI backgrounds made in Runway (no logos, real bags added on top)"
+   },
+   {
+    "src": "media/reports/1119_reel_hd_compare.jpg",
+    "caption": "Reel 1: old (left) vs HD (right)"
+   }
+  ],
+  "summary": "5 new posts made, an AI reel script written for your approval, Reel 1 re-made in HD, and a first virality check run on Higgsfield.",
+  "sections": [
+   {
+    "h": "Made and ready for your review",
+    "items": [
+     "Today (20 Nov): story set, 4 frames: teaser, mason quiz, answer (P20 = C1TE), reel share",
+     "Fri 20 Nov 7:30 pm: Reel 1 'Ek adhesive har kaam ke liye?' re-rendered in HD (about 5 Mbps, was 1.5)",
+     "Sat 21 Nov: carousel 'Bag par likha code samjho', now 2160x2700",
+     "Sun 22 Nov: Dealer Sunday carousel in a new look, L11 'Bahi-khata ledger'",
+     "Mon 24 Nov: Gurpurab post 'Kirat Karo', a salute to masons",
+     "Tue 24 Nov: Galti Pakdo reel 'Is bathroom mein 3 galtiyan hain' (made 3:25 am by the hourly watcher, no Higgsfield credits used)",
+     "AI Reels: 'Khokhli Tile: Sikka Test' full story, script and 5-shot director plan (nothing generated)",
+     "Thu 26 Nov: Epoxy grout explainer 'Tile saaf hai, joint kaale kyun?' (made 4:20 am by the hourly watcher, no Higgsfield credits used)"
+    ]
+   },
+   {
+    "h": "Control Room upgrades",
+    "items": [
+     "AI Reels tab: full story, script and shots; only Sharad can approve; nothing goes to Higgsfield before that",
+     "Voice (Hindi/English) and video/photo attachments on Request changes",
+     "Analysis tab (this page) and Today's briefing",
+     "Audience shown on every post"
+    ]
+   },
+   {
+    "h": "Rules saved (skills + playbook doc 12)",
+    "items": [
+     "All formats: daily stories, Threads, broadcast channel, Notes, Instants, Live, collabs, FB groups",
+     "Five audiences: masons, contractors, architects, dealers, homeowners",
+     "Tiku ji: real ad clips can be cut and framed; never AI",
+     "Higgsfield: think first, script approved in AI Reels, NATURAL, situation-led, model named, 720p, regenerate only the changed shot"
+    ]
+   },
+   {
+    "h": "Blocked / needs you",
+    "items": [
+     "Allow d8j0ntlcm91z4.cloudfront.net so Claude can read Higgsfield's virality report (or add a screenshot of it to the virality report below)",
+     "Tiku ji videos in Drive (for Tiku clips)",
+     "Team: hollow-tile phone clip still useful as real footage",
+     "Galti Pakdo uses an AI bathroom photo; a real site photo with these 3 mistakes would be even better if the team has one"
+    ]
+   }
+  ],
+  "highlights": [
+   "Raat ke 2 baje (AI reel): your approval is in, but I need 3 answers first (210 credits OK? voices OK? which bag: P100 or IS100?). See AI Reels.",
+   "Approve today's stories before the morning (countdown for the 7:30 pm reel)",
+   "Khokhli Tile v5 is finished and in the Calendar (23 Nov) for your review",
+   "New: Epoxy grout explainer reel (Thu 26 Nov) is ready for your review",
+   "New: Galti Pakdo bathroom reel (Tue 24 Nov) is ready for your review",
+   "Reel 1 virality: my review says add a real-footage hook + voice (see Analysis)"
+  ]
+ },
+ "2026-11-20-daily-am": {
+  "date": "20 Nov",
+  "type": "daily",
+  "order": 4,
+  "title": "Morning run (8:41 am): meme made, today's reel is approved",
+  "images": [
+   {
+    "src": "media/reports/1120_meme.jpg",
+    "caption": "25 Nov meme: Expectation vs Reality (look L4 Brutalist bold)"
+   }
+  ],
+  "summary": "No change requests to fix. Today's reel and tomorrow's carousel are approved. Made the 25 Nov meme. 5 posts are waiting for your review.",
+  "sections": [
+   {
+    "h": "Done this run",
+    "items": [
+     "Checked changes: none requested. The Reel 1 v3 go-ahead was already done",
+     "Approvals: Reel 1 (v3) and the bag-code carousel (v2) are approved for the versions shown",
+     "Made 25 Nov meme: 2 Runway AI scene photos (about 12 Runway credits, 148 left on the free plan), look L4, caption check passed, reviewer agent PASS"
+    ]
+   },
+   {
+    "h": "Yesterday's numbers (Windsor)",
+    "items": [
+     "19 Nov: no post. Account reach 14, new followers 0",
+     "Last post (18 Nov carousel 'Myth vs Reality'): 118 views, 36 reach, 0 saves, 0 shares",
+     "Followers: 860 (862 on 18 Nov)"
+    ]
+   },
+   {
+    "h": "Waiting for Sharad",
+    "items": [
+     "Stories 20 Nov (v1), Khokhli reel (v6), Gurpurab static (v1), Galti Pakdo reel (v2), epoxy reel (v2), meme (v1)",
+     "Budget for 20K, who plays Tau, new Instagram name/bio, approve plan v3 (To-do tab)"
+    ]
+   },
+   {
+    "h": "Waiting for the team",
+    "items": [
+     "Post Reel 1 at 7:30 pm with a trending sound, then tap Mark as posted with the link",
+     "Hollow tile tap clip, dealer WhatsApp list + mason names, daily 20-min engagement round"
+    ]
+   }
+  ],
+  "highlights": [
+   "Tonight 7:30 pm: Reel 1 is approved, team posts it from the phone with a trending sound",
+   "Approve today's 4 story frames (the countdown frame goes up this morning)",
+   "New: 25 Nov Expectation vs Reality meme is ready for your review",
+   "Waiting for you too: Khokhli reel (23), Gurpurab + Galti Pakdo (24), epoxy reel (26)",
+   "Followers 860. No post went out on 19 Nov (reach 14)"
+  ]
+ },
+ "2026-11-20-plan-3weeks": {
+  "date": "20 Nov",
+  "type": "weekly",
+  "order": 100,
+  "title": "3-week viral plan: series, catchphrases, challenge, collabs",
+  "summary": "Built from research on Orry, Cipla, Instagram series and humour in our category. Fixed series every day, recurring characters and catchphrases, #ThapkiChallenge, collabs. Full plan and scripts in project doc claude/plan-week-2026-11-21.md.",
+  "sections": [
+   {
+    "h": "Needed from Sharad",
+    "items": [
+     "Approve the plan",
+     "Tiku videos",
+     "Manoj's handle + more creators",
+     "Who plays Tau and the Sharma family (real people best) or AI credits",
+     "Lab Test Ep 1 filmed this week",
+     "Challenge prize",
+     "Khokhli reel edit notes"
+    ]
+   }
+  ],
+  "highlights": [
+   "Catchphrases: 'Koi bhi chalega? Nahi chalega.' · 'Thapki maaro, sach jaano.' · 'Dhab dhab = dhokha.'",
+   "Mon Galti Pakdo · Tue Ghar Banao Diaries · Wed Tau Ki Thapki · Thu Lab Test · Fri Tiku ji Ka Gyaan · Sat Bag Code/Meme · Sun Dealer",
+   "#ThapkiChallenge launches Wed 2 Dec; collabs from Week 2 (Manoj first)",
+   "Raat ke 2 baje dropped"
+  ]
+ },
+ "2026-11-20-tracker-pm": {
+  "date": "20 Nov",
+  "type": "daily",
+  "order": 5,
+  "title": "Post tracker (10:14 pm)",
+  "summary": "Reel 1 is live 2.5 h: 118 views, 84 reach, but 84% skip in the first 3 s and 0 saves/shares so far. Stories reached 38 people; frame 1 lost a quarter of viewers. Followers 862.",
+  "sections": [
+   {
+    "h": "Reel 1 'Ek adhesive har kaam ke liye?' (posted 7:32 pm)",
+    "items": [
+     "Views 118, reach 84, likes 4, saves 0, shares 0, comments 0",
+     "Skip in first 3 s: 84.1%. Avg watch 5.5 s out of 17.3 s (about a third)",
+     "Reach is above our feed average (53), so Instagram is showing it. People are not stopping in second 1",
+     "Verdict: too early to judge fully, but the hook is not holding. Check again at the 1:13 pm run"
+    ]
+   },
+   {
+    "h": "Stories 20 Nov (4 frames, in order)",
+    "items": [
+     "Frame 1 (4:42 pm): reach 38, views 63, taps forward 36, exits 16, swipe away 4",
+     "Frame 2 (5:01 pm): reach 31, views 51, taps forward 31, exits 10, taps back 4",
+     "Frame 3 (7:36 pm): reach 15, views 23, taps forward 16, exits 2",
+     "Frame 4 (7:51 pm): reach 15, views 20, taps forward 13, exits 1",
+     "Drop-off: frame 1 lost the most (16 exits). The fall from 31 to 15 is mostly because frames 3-4 went up 2.5 h later and fewer people came back, not exits",
+     "Replies 0, shares 0. Quiz sticker taps are not available through Windsor; check them in the app before 24 h ends"
+    ]
+   },
+   {
+    "h": "Other posts (last 7 days, Instagram)",
+    "items": [
+     "20 Nov 3 pm carousel 'Strong Foundation': 84 views, 30 reach, 3 likes, 0 saves",
+     "18 Nov 'Myth vs Reality' carousel: 121 views, 37 reach, 6 likes",
+     "15 Nov 'Bag par likhi har detail': 187 views, 64 reach, 14 likes, 1 share",
+     "14 Nov Chhath post: 151 views, 85 reach, 13 likes, 13 shares (still our best for shares)",
+     "14 Nov Children's Day: 86 views, 51 reach, 11 likes"
+    ]
+   },
+   {
+    "h": "Facebook Page",
+    "items": [
+     "20 Nov 'Strong Foundation': 16 impressions, 3 people, 1 like",
+     "Reel 1 not on the Facebook Page yet (Windsor shows no video post today)"
+    ]
+   },
+   {
+    "h": "Comments",
+    "items": [
+     "Only 1 comment this week: '👏👏' on the Chhath post (liked it). No reply needed; a ❤️ is enough"
+    ]
+   },
+   {
+    "h": "Data warning",
+    "items": [
+     "Windsor shows 26,206 non-follower views for 20 Nov. That does not match the post numbers (about 400 views in total), so it looks like a data glitch. Please check Insights in the app before trusting it",
+     "Windsor serves cached data on our plan (no on-demand refresh)"
+    ]
+   },
+   {
+    "h": "One change for next time",
+    "items": [
+     "Reels: put a moving person or real site footage in second 1 (tile popping, a mason's hand). Text on bags in the first frame is being skipped by 84%",
+     "Stories: start with the quiz/poll frame, not the teaser, because frame 1 loses the most people"
+    ]
+   }
+  ],
+  "highlights": [
+   "Reel 1: 118 views, 84 reach (1.6x our feed average of 53), 4 likes, 0 saves, 0 shares, 0 comments",
+   "Reel 1 skip rate 84% (our 18 Nov baseline reel: 75%). Avg watch 5.5 s of 17.3 s",
+   "Stories: 4 frames, reach 38 → 31 → 15 → 15; frame 1 had 16 exits (25% of views). 0 replies, 0 shares",
+   "3 pm carousel ('Strong Foundation', team post): 84 views, 30 reach, 3 likes, the weakest post this week",
+   "No comment needs a reply. Followers 862 (860 this morning)"
+  ]
+ },
+ "2026-11-20-virality-reel1": {
+  "date": "20 Nov",
+  "type": "virality",
+  "order": 1,
+  "title": "Virality check: Reel 1 'Ek adhesive har kaam ke liye?'",
+  "images": [
+   {
+    "src": "media/reports/reel1_frames.jpg",
+    "caption": "v1 frames (27 s)"
+   },
+   {
+    "src": "media/reports/reel1_v3_frames.jpg",
+    "caption": "v3 frames (19.6 s)"
+   }
+  ],
+  "actions": [
+   {
+    "id": "reel1-v3",
+    "done": true,
+    "label": "Make Reel 1 v3 with these fixes (no AI)",
+    "detail": "Shorter cut + stronger first frame.",
+    "result": "Done 20 Nov 2:08 am: 19.6 s, first frame shows the full question, ends 'Sahi bag, sahi jagah'. No AI voice (per your feedback). It's waiting in Today.",
+    "inProgress": false
+   },
+   {
+    "id": "reel1-v3-ai-hook",
+    "label": "Also write an AI opening shot for Reel 1 (tile popping off a wall)",
+    "detail": "Claude writes the shot and script in AI Reels first. Nothing goes to Higgsfield until you approve that script."
+   }
+  ],
+  "summary": "Ran Higgsfield's Virality Predictor on the first 15.5 s (it only takes videos up to 16 s). It used no credits: balance still 1,000. Its dashboard opened in your chat; Claude can't read it yet (blocked domain). Claude's own review is below.",
+  "sections": [
+   {
+    "h": "Higgsfield result",
+    "text": "Job 94edb52f-7b49-45c3-ba50-be740ebd20d1 completed. It's a 'brain activity' dashboard: peak hook moment, sustain % and Editor's Notes (2 notes). Add a screenshot of it here with 'Add screenshot', or allow d8j0ntlcm91z4.cloudfront.net and Claude will read and summarise it."
+   },
+   {
+    "h": "Claude's virality review (honest)",
+    "items": [
+     "Strong: clear question hook in 2 s, one idea per beat, real bags, save-worthy (people save 'which adhesive where' charts)",
+     "Weak: no human, no real footage, no voice. Pure text-and-bag motion graphics usually get saves but little reach on Instagram",
+     "Weak: 27 s is long for a text reel; a 15-18 s cut would hold more viewers to the end",
+     "Weak: frame 2 is nearly empty for a moment (text animating in), a scroll-away risk"
+    ]
+   },
+   {
+    "h": "Recommended fixes (v3)",
+    "items": [
+     "Open with 2 s of real footage: a tile popping off a wall or a mason's hand (team phone clip, or an AI shot after your script approval)",
+     "Add a Hindi voiceover (a mason's voice) + a trending sound in the app",
+     "Cut to about 18 s: hook, P10, P20, P40, the 'sahi bag sahi jagah' end",
+     "Post as a Trial Reel first once the account passes 1,000 followers"
+    ]
+   }
+  ]
+ },
+ "2026-11-21-daily": {
+  "date": "21 Nov",
+  "type": "daily",
+  "order": 20261121,
+  "title": "Daily run, 21 Nov: Reel 1 day-1 numbers",
+  "summary": "Nothing in Changes. Today's Bag Code carousel (v3, new caption) and the Sikka Test story need your Approve before 7:30 pm. Reel 1 reached 116 people but 85 of 100 swiped away in the first 3 seconds.",
+  "sections": [
+   {
+    "h": "Reel 1 (20 Nov)",
+    "items": [
+     "158 views, 116 reach, 6 likes, 0 comments, saves or shares",
+     "Skip rate 85% (8 Nov reel: 75%); average watch 5.4 s of 17.3 s",
+     "Reach is 1.4x our usual feed post (~80), but far below the 8 Nov reel (715 views)",
+     "Not on the Facebook Page yet"
+    ]
+   },
+   {
+    "h": "Stories (20 Nov, final numbers)",
+    "items": [
+     "Reach 47 / 37 / 28 / 26 across the 4 frames",
+     "Exits 16 / 12 / 2 / 1: the first two frames lose about a third",
+     "0 replies, 0 shares"
+    ]
+   },
+   {
+    "h": "What we change",
+    "items": [
+     "Reels: the first second must show the surprise (sound or visual), not a question card. Applies to the Khokhli and Galti Pakdo reels when you send notes.",
+     "Stories: open with the game/sticker frame, not a teaser."
+    ]
+   }
+  ],
+  "highlights": [
+   "Approve today: Bag Code carousel v3 + Sikka story",
+   "Reel 1: 158 views, 116 reach, 85% skipped in 3 s, 0 saves/shares",
+   "Stories: frame 1 lost 16 of 47 viewers; frames 3-4 held",
+   "Followers 862 (no change)"
+  ]
+ },
+ "2026-11-21-redesign": {
+  "date": "21 Nov",
+  "type": "daily",
+  "order": 60,
+  "title": "Control Room redesign + Karnal & Germany on everything",
+  "summary": "New visual Control Room (Home, Calendar, Series, Ideas, Archive). 3-week plan and every idea from chat are on the board. Karnal & Germany added to all made posts. Galti Pakdo rebuilt as GoMax Mistri Times v3. Dadi reel archived, Khokhli AI reel paused, Brand Story moved to Future.",
+  "sections": [
+   {
+    "h": "Made today",
+    "items": [
+     "Bag Code carousel v4",
+     "Dealer Sunday carousel v2",
+     "Gurpurab v2",
+     "Meme v2",
+     "Sikka story v2",
+     "Galti Pakdo v3 (GoMax Mistri Times, 2 reveals + 3rd in comments)",
+     "Brand Story scripts A and B v2 (Future, no Higgsfield)"
+    ]
+   },
+   {
+    "h": "Missed",
+    "items": [
+     "Bag Code didn't go out at 7:30 pm: v4 needed re-approval and the phone for music, and Claude didn't flag it in time. Rule added to the mistakes doc."
+    ]
+   }
+  ],
+  "highlights": [
+   "Approve: Bag Code v4 (post tonight from the phone with music), Dealer v2 (tomorrow), Galti Pakdo v3 (Mon)",
+   "Ideas tab: every idea from chat, plus a Future ideas lane (GoMax Brand Story)",
+   "Archive tab: Dadi reel. Khokhli AI reel: paused",
+   "Epoxy reel still needs Karnal & Germany (Claude rebuilds before Thu)"
+  ]
+ },
+ "2026-11-21-tracker-am": {
+  "date": "21 Nov",
+  "type": "daily",
+  "order": 20261121.13,
+  "title": "Post tracker (1:13 pm)",
+  "summary": "Reel 1 is slowing down: 177 views, 132 reach after ~18 h (+19 views since morning). 87 of 100 people skip it in the first 3 s, 0 saves/shares/comments. Stories got their last numbers before expiry: frames 1-2 lose most people, frames 3-4 hold. No comments, followers 862 (0 new all week).",
+  "sections": [
+   {
+    "h": "Reel 1 'Ek adhesive har kaam ke liye? Galat' (20 Nov, 7:32 pm)",
+    "items": [
+     "Views 177, reach 132, likes 6, saves 0, shares 0, comments 0",
+     "Skip in first 3 s: 87.1% (10:14 pm 84.1%, morning 85.2%). Avg watch 5.0 s of 17.3 s",
+     "vs morning run: +19 views, +16 reach in ~10 h. Growth has nearly stopped",
+     "vs GoMax: 2.9x our carousel reach this week (45), but far under the 8 Nov reel (715 views, 483 reach, 75% skip)",
+     "Verdict: Instagram showed it to people, but most did not stop. Nobody saved or sent it"
+    ]
+   },
+   {
+    "h": "Stories 20 Nov (4 frames, last pull before they expire)",
+    "items": [
+     "Frame 1 (4:42 pm): reach 51, views 75, taps forward 42, exits 16, swipe away 8",
+     "Frame 2 (5:01 pm): reach 39, views 64, taps forward 38, taps back 5, exits 12, swipe away 4",
+     "Frame 3 (7:36 pm): reach 32, views 43, taps forward 30, taps back 3, exits 2",
+     "Frame 4 (7:51 pm): reach 30, views 38, taps forward 29, taps back 3, exits 1",
+     "Drop-off: frames 1-2 lose 28 people to exits (about 1 in 5 views). Frames 3-4 keep almost everyone",
+     "Replies 0, shares 0, interactions 0"
+    ]
+   },
+   {
+    "h": "Carousels (last 7 days, Instagram)",
+    "items": [
+     "20 Nov 'Strong Foundation': 106 views, 34 reach, 5 likes, 0 saves (weakest)",
+     "18 Nov 'Myth vs Reality': 122 views, 37 reach, 6 likes, 0 saves",
+     "15 Nov 'Bag par likhi detail': 187 views, 64 reach, 14 likes, 1 share (best carousel)"
+    ]
+   },
+   {
+    "h": "Facebook Page",
+    "items": [
+     "20 Nov 'Strong Foundation': 4 people, 1 like",
+     "18 Nov 'Myth vs Reality': 10 people, 1 like",
+     "15 Nov 'Bag par likhi detail': 16 people, 2 likes",
+     "Reel 1 still not on the Facebook Page"
+    ]
+   },
+   {
+    "h": "Comments",
+    "items": [
+     "No comments on any post in the last 7 days. Nothing needs a reply"
+    ]
+   },
+   {
+    "h": "Followers and audience",
+    "items": [
+     "Followers 862 (same as last run). New followers 0 on every day 14-20 Nov",
+     "Views from non-followers: 78-129 a day on 14-19 Nov (about half of all views)",
+     "Data warning: 20 Nov shows 72,944 views, 72,284 from non-followers. Post totals are ~600, so this is a Windsor/Meta glitch. Please check Insights in the app"
+    ]
+   },
+   {
+    "h": "One change for next time",
+    "items": [
+     "Today's Bag Code carousel: put the code chart on slide 1 so people save it (we have 0 saves on everything)",
+     "Reels: second 1 must show the problem (tile popping, hollow knock sound), no text card first",
+     "Stories: open with the quiz/game frame; frames 1-2 are where people leave"
+    ]
+   }
+  ],
+  "highlights": [
+   "Reel 1: 177 views, 132 reach (2.9x our carousel average of 45), 6 likes, 0 saves/shares/comments",
+   "Reel 1 skip 87.1% (morning 85.2%), avg watch 5.0 s of 17.3 s. It is getting worse, not better",
+   "Stories 20 Nov final: reach 51 → 39 → 32 → 30; exits 16 / 12 / 2 / 1; 0 replies, 0 shares",
+   "No comments to reply to. Followers 862, 0 new followers every day 14-20 Nov",
+   "Data warning: Windsor shows 72,284 non-follower views on 20 Nov (glitch, posts total ~600)"
+  ]
+ },
+ "2026-11-21-tracker-pm": {
+  "date": "21 Nov",
+  "type": "daily",
+  "order": 20261121.22,
+  "title": "Post tracker (10:13 pm)",
+  "summary": "Bag Code carousel is 2.5 h old: 72 views, 22 reach, 2 likes, 1 share. Bag Code story got our first ever story share, but only 8 people saw it and 5 exits on 14 views. Reel 1 has nearly stopped (191 views, +14 since 1:13 pm). Followers 866, up 4 (first gain this week). No comments.",
+  "sections": [
+   {
+    "h": "Bag Code carousel (21 Nov, 8:08 pm)",
+    "items": [
+     "Views 72, reach 22, likes 2, shares 1, saves 0, comments 0 (about 2.5 h live)",
+     "vs GoMax: our carousels average ~45 reach after a few days; Bag par likhi detail is at 65. Too early to call, but 1 share already (Strong Foundation and Myth have 0 ever)",
+     "Saves still 0, the chart was meant to get saves. Check again tomorrow",
+     "Not on the Facebook Page yet"
+    ]
+   },
+   {
+    "h": "Bag Code story (21 Nov, 8:14 pm)",
+    "items": [
+     "Reach 8, views 14, taps forward 3, taps back 0, exits 5, swipe away 1",
+     "Shares 1, replies 0, interactions 2",
+     "Drop-off: 5 of 14 views ended in an exit (36%). 20 Nov frame 1 was 21%, so this frame loses more people",
+     "Reach is low: 20 Nov frame 1 had 38 at the same point. Only one frame, posted late at night",
+     "Expires ~8:14 pm 22 Nov: the 1:13 pm run must pull the final numbers"
+    ]
+   },
+   {
+    "h": "Reel 1 (20 Nov, 7:32 pm)",
+    "items": [
+     "Views 191, reach 140, likes 7, saves 0, shares 0, comments 0",
+     "Skip 85.7% (1:13 pm 87.1%), avg watch 5.2 s of 17.3 s",
+     "+14 views, +8 reach since 1:13 pm: it has nearly stopped",
+     "Still about 3x our carousel reach"
+    ]
+   },
+   {
+    "h": "Older carousels (Instagram / Facebook)",
+    "items": [
+     "Bag par likhi detail (15 Nov): 191 views, 65 reach, 14 likes, 1 share. FB 16 people, 2 likes",
+     "Myth vs Reality (18 Nov): 129 views, 39 reach, 6 likes. FB 10 people, 1 like",
+     "Strong Foundation (20 Nov): 115 views, 37 reach, 6 likes. FB 4 people, 1 like"
+    ]
+   },
+   {
+    "h": "Comments",
+    "items": [
+     "No comments on any post in the last 7 days. Nothing to reply to"
+    ]
+   },
+   {
+    "h": "Followers and audience",
+    "items": [
+     "Instagram followers 866 (862 at 1:13 pm): +4, first gain this week",
+     "Facebook Page follows 547 (no change)",
+     "Data warning: Windsor again shows huge non-follower views (17,306 on 21 Nov, 73,194 on 20 Nov). Post totals don't match; treat as glitch",
+     "Reposts are not available on our Instagram connection (Instagram Login)"
+    ]
+   },
+   {
+    "h": "One change for next time",
+    "items": [
+     "Stories: post 3-4 frames in the evening, not one frame at 8 pm. Open with a question sticker or quiz so people tap instead of exit",
+     "Ask the team to put Bag Code carousel on the Facebook Page too"
+    ]
+   }
+  ],
+  "highlights": [
+   "Bag Code carousel (~2.5 h): 72 views, 22 reach, 2 likes, 1 share, 0 saves",
+   "Bag Code story (~2 h): reach 8, views 14, exits 5, taps forward 3, 1 share (our first story share)",
+   "Reel 1: 191 views, 140 reach, 7 likes, skip 85.7%, avg watch 5.2 s of 17.3 s",
+   "Followers 866 (+4 since 1:13 pm). Facebook Page 547, no change",
+   "No comments anywhere. Nothing needs a reply"
+  ]
+ },
+ "2026-11-22-daily": {
+  "date": "22 Nov",
+  "type": "daily",
+  "order": 20261122,
+  "title": "Sunday 22 Nov: 2 Approves needed, Instagram numbers offline",
+  "images": [
+   {
+    "src": "/_blob/8c89fa2c22cd85e0a9a63ef1df2fa998",
+    "caption": "Today's dealer poll story"
+   }
+  ],
+  "summary": "No change requests to fix. Dealer carousel v3 and the new dealer poll story both need your Approve. Instagram is no longer selected in Windsor, so no Instagram numbers today.",
+  "sections": [
+   {
+    "h": "Waiting for you",
+    "items": [
+     "Dealer Sunday carousel v3: only change from your approved v1 is page 6 ('Karnal & Germany. 2006 se.'). Needs Approve again.",
+     "Dealer poll story: same look as the Sikka Test frame; poll sticker 1–2 / 3–5 / 5+ added on the phone."
+    ]
+   },
+   {
+    "h": "Numbers",
+    "items": [
+     "Instagram: unavailable. Windsor says no Instagram account is configured; only the Facebook Page is connected.",
+     "Facebook Page: 547 follows, flat for 3 days. Myth post 11 people, Strong Foundation 6. Reel 1 and Bag Code are still not on the Page.",
+     "Last known Instagram: Bag Code carousel 72 views / 22 reach / 1 share at 2.5 h; Reel 1 191 views, 86% skip; followers 866."
+    ]
+   },
+   {
+    "h": "Suggestions (nothing changed, waiting for your yes)",
+    "items": [
+     "Monday slot: post the Expectation vs Reality meme (already made, ready) on Mon instead of Wed, or keep Monday empty.",
+     "Post Reel 1 and the Bag Code carousel on the Facebook Page too (FB has had nothing new since 20 Nov)."
+    ]
+   }
+  ],
+  "highlights": [
+   "Approve Dealer carousel v3 (your earlier approval was for v1)",
+   "Approve the new Dealer Sunday poll story (1 frame)",
+   "Reconnect Instagram in Windsor before ~8 pm or the Bag Code story numbers are lost",
+   "Mon 23 has no main post: Khokhli reel is paused"
+  ]
+ },
+ "2026-11-22-tracker-pm": {
+  "date": "22 Nov",
+  "type": "daily",
+  "order": 20261122.22,
+  "title": "Post tracker (10:13 pm)",
+  "summary": "Instagram is still not connected in Windsor (checked 10:14 pm), so there are no numbers for Reel 1, the Bag Code carousel, any story or comments. Any story posted today will lose its numbers after 24 h unless Instagram is reconnected. Facebook Page: small rise on the two old posts, no new posts, 547 follows.",
+  "sections": [
+   {
+    "h": "Instagram",
+    "items": [
+     "Windsor lists only the Facebook Page; no Instagram account is selected, so nothing could be pulled",
+     "Bag Code story expired ~8:14 pm 22 Nov; final numbers lost. Last pull (21 Nov, ~2 h): reach 8, views 14, exits 5, 1 share",
+     "Fix: Sharad reconnects Instagram in Windsor with Instagram Login and selects @_gomax_industries (link in the tracker message)"
+    ]
+   },
+   {
+    "h": "Facebook Page",
+    "items": [
+     "Myth vs Reality (18 Nov): 84 impressions (+5 since morning), 11 people, 1 like, 2 clicks",
+     "Strong Foundation (20 Nov): 58 impressions (+5), 9 people (+2), 2 likes, 1 click",
+     "No new Page posts since 20 Nov. Reel 1 and Bag Code still not on the Page",
+     "Page follows 547 (flat 20-22 Nov)"
+    ]
+   },
+   {
+    "h": "Comments",
+    "items": [
+     "Instagram comments could not be read. No Facebook comments seen. No replies to draft"
+    ]
+   },
+   {
+    "h": "One change for next time",
+    "items": [
+     "Reconnect Instagram in Windsor before posting any new story, or its numbers will be lost",
+     "Put Reel 1 and the Bag Code carousel on the Facebook Page too"
+    ]
+   }
+  ],
+  "highlights": [
+   "Instagram still disconnected in Windsor (10:14 pm): no reel, carousel, story, comment or follower numbers",
+   "Bag Code story final numbers lost (expired ~8:14 pm). Last seen: reach 8, views 14, 1 share",
+   "Facebook: Myth vs Reality 84 impressions / 11 people / 1 like / 2 clicks; Strong Foundation 58 / 9 people / 2 likes / 1 click",
+   "Facebook Page follows 547 (flat 20-22 Nov). Instagram followers unknown (last 866)"
+  ]
+ },
+ "2026-11-22-weekly": {
+  "date": "22 Nov",
+  "type": "weekly",
+  "order": 20261122.3,
+  "title": "Weekly review + plan for 23–29 Nov",
+  "summary": "Best sends: the short Hindi Chhath image (13 shares, 15% of reach). Best reach: Reel 1 (140, 2.3x our feed average) but 86% skip in 3 s. English team carousels were weakest (37–39 reach, 0 shares). 0 saves anywhere. Followers 866 (last known, Instagram disconnected) vs 20K by 19 Dec: about 709 a day needed. Next week: 3 new ideas plus the ready posts. Full plan in project doc claude/plan-week-2026-11-23.md.",
+  "sections": [
+   {
+    "h": "Ranked last week (outlier x reach, sends / reach)",
+    "items": [
+     "1. Chhath image: reach 85 (1.4x), 13 sends (15.3%)",
+     "2. Bag Code carousel: 22 reach in 2.5 h, 1 send (final numbers missing)",
+     "3. Reel 1 Kaunsa Adhesive: reach 140 (2.3x, best this week), 0 sends, 85.7% skip, 5.2 s avg watch",
+     "4. Bag par likhi detail: 65 (1.1x), 1 send",
+     "5–6. Myth vs Reality 39 and Strong Foundation 37 (English team posts): 0 sends"
+    ]
+   },
+   {
+    "h": "What we change",
+    "items": [
+     "Every reel opens on a sound or a shock in second 1 (coin knock, DHAB)",
+     "Short Hindi lines only; no English corporate carousels",
+     "Give a reason to save: code chart and dealer range card"
+    ]
+   },
+   {
+    "h": "Research this week",
+    "items": [
+     "Wedding muhurats 24–26 Nov: homes get tiled before a shaadi",
+     "India vs NZ 2nd Test from 27 Nov (play overnight IST): post in the morning, never name players",
+     "Gurpurab Tue 24: respectful greeting only (made)",
+     "Competitors spend on TV (Roff prison ad) and stores (MYK tile-cracking sound). GoMax can own sound and proof on Reels",
+     "No verifiable Haryanvi/Punjabi trending audio found: team picks from the in-app Trending list"
+    ]
+   },
+   {
+    "h": "Reviewer check",
+    "items": [
+     "All product codes, brand line, Tiku rules, no-scheme rule passed",
+     "Fixed: hook no longer blames the mistri; removed lifespan hint ('test saalon ka'); T = 'neeche nahi khiskti' (reduced slip); arithmetic 709/day"
+    ]
+   }
+  ],
+  "highlights": [
+   "Top 3 new: 'Dhab Dhab = Dhokha' coin-tap reel (Mon), 'Test Match Wali Tile' reel (Fri 9:30 am), 'Asli Hero: Mistri' collab (Sat)",
+   "Approve 4 ready posts: Galti Pakdo Ep 1, Gurpurab, Expectation vs Reality, Epoxy reel",
+   "Team: coin-tap clip by Mon 2 pm, one real mason by Thu, Lab Test shoot this week",
+   "Reconnect Instagram in Windsor: no follower count since 21 Nov"
+  ]
+ },
+ "2026-11-23-daily": {
+  "date": "23 Nov",
+  "type": "daily",
+  "order": 20261123,
+  "title": "Mon 23 Nov: waiting on the coin clip and approvals",
+  "summary": "Nothing to fix. Today's reel needs the team's coin-tap clip by 2 pm. Tomorrow's two posts are ready and need Sharad's Approve. Instagram numbers still missing (Windsor).",
+  "sections": [
+   {
+    "h": "Waiting on Sharad",
+    "items": [
+     "Reconnect Instagram in Windsor (Instagram Login)",
+     "Approve Gurpurab static v3 and Galti Pakdo v3 for Tue 24",
+     "Approve the week plan (23–29 Nov) and the other ready posts (Expectation vs Reality v3, Epoxy reel v2)",
+     "Tau casting story: OK to promise a role? (needed by Tue for Wed's story)",
+     "Tiku videos for Fri 27, or skip"
+    ]
+   },
+   {
+    "h": "Waiting on the team",
+    "items": [
+     "Coin-tap clip, hollow vs solid tile, sound ON, by 2 pm today (m1)",
+     "Pick this week's trending song in the Instagram app",
+     "Mark Sun's dealer carousel as Posted with its link (if it went out)",
+     "One real mason for Asli Hero by Thu (m2)"
+    ]
+   },
+   {
+    "h": "Numbers (Facebook only)",
+    "items": [
+     "Page follows 547, flat for 6 days",
+     "Myth vs Reality: 79 impressions / 11 people / 1 like",
+     "Strong Foundation: 61 impressions / 9 people / 2 likes",
+     "No new Facebook posts since 20 Nov; no comments"
+    ]
+   }
+  ],
+  "highlights": [
+   "Coin-tap clip not in Drive yet (due 2 pm). If none by 4 pm, the reel moves to Wed morning.",
+   "Approve tomorrow: Gurpurab static v3 (9 am) and Galti Pakdo Ep 1 v3 (7:30 pm).",
+   "Instagram still not connected in Windsor: no reel, carousel or follower numbers since 21 Nov."
+  ]
+ },
+ "2026-11-23-tracker-am": {
+  "date": "23 Nov",
+  "type": "daily",
+  "order": 20261123.13,
+  "title": "Post tracker (1:13 pm)",
+  "summary": "Instagram is still not connected in Windsor (checked 1:13 pm, third day). No numbers for Reel 1, the Bag Code carousel, any story, comments or followers. Any story posted today (1 pm poll) will lose its numbers after 24 h unless Instagram is reconnected. Facebook: both old team posts got their first share; no new Page posts since 20 Nov.",
+  "sections": [
+   {
+    "h": "Instagram",
+    "items": [
+     "Windsor lists only the Facebook Page, so nothing could be pulled for @_gomax_industries",
+     "Today's 1 pm story poll and 7:30 pm Sikka reel (if they go out) will need Instagram reconnected to be tracked",
+     "Fix: Sharad reconnects Instagram in Windsor with Instagram Login and selects @_gomax_industries"
+    ]
+   },
+   {
+    "h": "Facebook Page",
+    "items": [
+     "Myth vs Reality (18 Nov): 87 impressions (+8 since morning), 12 people (+1), 1 like, 2 clicks, 1 share (new)",
+     "Strong Foundation (20 Nov): 62 impressions (+1), 10 people (+1), 2 likes, 1 click, 1 share (new)",
+     "Both are tiny vs the Chhath image (2 shares on FB, 13 on IG). No comments",
+     "Page follows 547, 0 new follows this week"
+    ]
+   },
+   {
+    "h": "A/B (MASLA)",
+    "items": [
+     "No hook test live yet. First one: Sikka reel (6 hooks ready in the Control Room) + hook B in a story poll",
+     "Trial Reels: followers unknown (last 866), still under the ~1,000 minimum"
+    ]
+   },
+   {
+    "h": "One change for next time",
+    "items": [
+     "Reconnect Instagram before tonight's posts, or the story and first-day reel numbers are lost",
+     "Post the Sikka reel on the Facebook Page too: the Page has had nothing new since 20 Nov"
+    ]
+   }
+  ],
+  "highlights": [
+   "Instagram still disconnected in Windsor: no reel, carousel, story, comment or follower numbers",
+   "Facebook: Myth vs Reality 87 impressions / 12 people / 1 like / 2 clicks / 1 share; Strong Foundation 62 / 10 / 2 likes / 1 click / 1 share",
+   "Page follows 547 (flat 18-23 Nov, 0 new)",
+   "No A/B result: no hook-tested reel has gone live yet"
+  ],
+  "highlights_note": "Facebook numbers are from Windsor's cache (plan has no on-request refresh)."
+ },
+ "2026-11-24-gomax-pro-style": {
+  "date": "24 Nov",
+  "type": "weekly",
+  "order": 200,
+  "title": "New look: GoMax Pro, rolled out (24 Nov)",
+  "images": [
+   {
+    "src": "media/reports/pro_grid_preview.jpg",
+    "caption": "6 covers as your profile grid will show them"
+   },
+   {
+    "src": "media/reports/pro_compare.jpg",
+    "caption": "Old vs new"
+   },
+   {
+    "src": "media/reports/pro_sample_p20_s1.jpg",
+    "caption": "Carousel sample: P20 one-liner"
+   },
+   {
+    "src": "media/reports/pro_sample_dealer_s1.jpg",
+    "caption": "Carousel sample: Dealer Sunday"
+   },
+   {
+    "src": "media/reports/pro_sample_story_quiz.jpg",
+    "caption": "Story sample: grout quiz (sticker space in the middle)"
+   }
+  ],
+  "actions": [],
+  "summary": "Sharad said yes to everything: covers, P20 one-liners, Dealer Sunday 2, stories 25–30 Nov and the Test Match reel are now in the GoMax Pro style. Each needs its Approve in the Inbox.",
+  "highlights": [
+   "One clean font (Manrope) + Noto Sans Devanagari for Hindi, sentence case",
+   "Navy, off-white, soft grey; coral only on one word",
+   "Real photos large, logo small top-left, handle top-right, 96 px margins",
+   "No grids, dashed borders, sunbursts, chips or SWIPE labels"
+  ]
+ },
+ "2026-11-27-scout": {
+  "by": "Viral Scout",
+  "date": "27 Nov",
+  "type": "scout",
+  "title": "Viral Scout (27 Nov): no fresh verified trend today",
+  "summary": "Web search found no India construction/tiles/mistri trend or audio from the last 7 days that I could verify. No new ideas added on purpose (virality gate needs a live trend + proof). Seen but skipped: (1) AI Bhagwan-ji-in-car + Just a Boy audio: 2025-early 2026, likely peaked, and deity AI imagery drew backlash (Rinku Singh), off-brand risk. (2) Delhi Metro phone-sticking stunt (Nikhil Kochar, ~138M views claimed, staged, early Sep 2026): over 10 weeks old, DMRC warned creators, unsafe. (3) Mere Mehboob Qayamat Hogi / Teri Galiyon Mein Mohabbat Hogi nostalgic reel trend: Aug 2026, old. (4) Labourer smashing tiles over non-payment: Dec 2025 news clip, negative for tile trade. Next step for Sanidhi/Sharad: open Instagram Trending Audio (India) on the phone and share 2-3 live audios; Scout will turn them into ideas. Existing waiting ideas (Sajan Sajan, GTA 6, No No No, etc.) still need Sharad review."
+ },
+ "5bceae390bf84c95bf91": {
+  "date": "2026-11-29",
+  "type": "scout",
+  "title": "Viral Scout 29 Nov 2026",
+  "summary": "Web search found NO India-specific viral construction/mistri trend or audio dated within the last 7 days. Verified-only signals: wedding season Nov-Feb, GTA 6 (19 Nov, already an idea), generic formats (myth vs fact, this or that) from a 9 Nov roundup. A 28 Nov trending-songs tracker lists Guzarish (Javed Ali) and Aarzu but region is unclear: check Instagram trending audio on phone before using. Mistri Dental Service tile-polisher clip and tile-smashing labourer clip are undated/old: skipped. Added 2 modest ideas (score 6). Sanidhi: please look at Reels trending tab on phone and add a real proof link."
+ },
+ "a5ed9234ea024bc1808a": {
+  "id": "scout-2026-11-26",
+  "date": "2026-11-26",
+  "text": "No new idea added today. Searches for India Instagram/mistri/tile trends in the last 7 days returned only old or undated items (Pehle mein ek kaan se: Jul 2024; Mere Mehboob Qayamat Hogi: Aug 2026; Bhagwan ji car AI prompt + Just a boy audio: undated; Mistri Dental Service tile-polisher clip: undated, risky/unsafe so not a fit). Nothing could be verified as under 10 days old with a proof link, so per rules nothing was invented. The 7 waiting ideas from earlier scouts (Bag patko, Sajan Sajan, No No No, GTA 6, Shanaya, Naya Bond, 5 stages of mistri) still need Sharad. Suggest Sanidhi/Sharad paste 2-3 reels they saw trending this week so the scout can turn them into ideas.",
+  "type": "scout",
+  "title": "Viral Scout 26 Nov"
+ },
+ "bcf5bb68f9ec48d4aac4": {
+  "id": "2026-11-28-scout",
+  "date": "2026-11-28",
+  "type": "scout",
+  "agent": "scout",
+  "title": "Viral Scout (28 Nov): no new verified trend today",
+  "summary": "Web search found no India reel trend verified for the last 7 days. Shanaya discourse (Deccan Herald, updated 27 Nov) and wedding season are already in Inbox as ideas. Vendor trackers (Virlo: First to react loses) are not independent proof and do not fit GoMax, so no new ideas added (would score under 6). Brand watch: Birla White Talking Tiles and Kajaria Log Toh Poochenge Hi campaigns, ads not reel trends. Need live Trending Audio from the phone."
+ },
+ "scout-2026-11-25": {
+  "date": "2026-11-25",
+  "type": "scout",
+  "title": "Viral Scout 25 Nov",
+  "summary": "Web search found no dated construction/tile viral reels this week; best source is Social Ketchup roundup of 20 Nov. Shanaya and GTA 6 trends are already in Ideas. Added 3 new ideas: Your life must be cool right (7/10), new-Bond jobs meme (6/10), Sajan Sajan hero edit (6/10). No proof reel links found, only news mentions: confirm audio in the Instagram app. Creator claims not verified."
+ }
+}

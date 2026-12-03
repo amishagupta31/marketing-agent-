@@ -1,0 +1,306 @@
+{
+ "307902094f4f45caa8ed": {
+  "done": false,
+  "order": 5,
+  "owner": "Sharad",
+  "title": "Next week plan is ready (30 Nov – 6 Dec): approve Tau Adalat; Sharad decide who plays Tau",
+  "detail": "1) Galti Pakdo Ep 2 kitchen Mon, Lab Test Thu (needs factory shoot), bathroom carousel Fri, Dealer carousel Sun. 2) Ghar Banao Ep 1 and Tau Ep 1 are blocked: no actors/Tau (s5). 3) Instagram is still disconnected in Windsor, so no new numbers since 21 Nov. Full plan: docs/plans/plan-week-2026-11-30.md"
+ },
+ "398087a58e1c4648bc52": {
+  "done": false,
+  "order": 52,
+  "owner": "Sanidhi",
+  "title": "Haryanvi anchor: pick the person who records 4 lines per episode",
+  "detail": "Human voice, free. Claude will write the 4 lines once someone is chosen."
+ },
+ "4515f9f71172432f9eb8": {
+  "due": "2026-11-24",
+  "done": false,
+  "order": 1,
+  "owner": "Sanidhi",
+  "title": "⚡ Finish Instant: make the GitHub key and run setup-instant.sh",
+  "detail": "GitHub → Settings → Developer settings → Fine-grained tokens → New: repo gomax_marketing_agent only, Actions = Read and write. Then in Terminal: cd ~/Desktop/\"Gomax content and marketing\" && bash scripts/setup-instant.sh"
+ },
+ "4c10df2d6d29492daaaf": {
+  "done": false,
+  "order": 50,
+  "owner": "Team",
+  "title": "Sahi Tarika reel (Thu 26): shoot 1-min real site clip of tile fixing, close-up sound ON",
+  "detail": "Steps in order: saaf, kanghi, dabao + ghumao, lift check. Real site, trowel and tile close-up, no music. Due Wed 25 Nov so Claude can edit for Thu 7:30 pm."
+ },
+ "678340c1bdde44e883e5": {
+  "done": false,
+  "order": 51,
+  "owner": "Team",
+  "title": "Post Gurpurab story from the phone (same image as the static)",
+  "detail": "Planned 1 pm today; use media/full/gurpurab.jpg. Skip if already put up."
+ },
+ "6b23feb6d92c411897a2": {
+  "done": false,
+  "order": 2,
+  "owner": "Sanidhi",
+  "title": "🔑 Switch Claude account (keep for later)",
+  "detail": "1) THIS CHAT only (Claude Code / VS Code): type /logout then /login and pick the account. Office account sees only this chat.\n\n2) AGENTS + 💬 replies (personal account only, never office): in Terminal run\ncd ~/Desktop/\"Gomax content and marketing\" && bash scripts/setup-agents.sh --switch\nBrowser opens → log in → approve → paste the token.\n\nNothing in GitHub, Supabase or the Control Room changes either way."
+ },
+ "6d658729c3ce43fc9d28": {
+  "done": false,
+  "order": 5,
+  "owner": "Sanidhi",
+  "title": "Tell the claude.ai chat: Control Room moved (paste the message from Claude Code)",
+  "detail": "The old artifact is retired. New: gomax-control-room.vercel.app. Changes go through the GitHub repo (CLAUDE.md explains)."
+ },
+ "c1": {
+  "due": "Sat 21 Nov",
+  "done": true,
+  "order": 1,
+  "owner": "claude",
+  "title": "Make Sunday dealer carousel",
+  "detail": "Made: L11 'Bahi-khata ledger' carousel, waiting for approval in Today (Sun 22 Nov).",
+  "doneAt": "2026-11-19T20:38:34Z"
+ },
+ "c2": {
+  "due": "Mon 23 Nov",
+  "done": true,
+  "order": 2,
+  "owner": "claude",
+  "title": "Guru Nanak Jayanti static + story",
+  "detail": "Made: 'Kirat Karo' static (also post as a story), waiting for approval in Today (Tue 24 Nov).",
+  "doneAt": "2026-11-19T20:38:34Z"
+ },
+ "c3": {
+  "due": "Mon 23 Nov",
+  "done": true,
+  "order": 3,
+  "owner": "claude",
+  "title": "Galti Pakdo bathroom reel",
+  "detail": "Made: 21.5 s reel in look L6 'The Mistri Times', waiting for approval in Calendar (Tue 24 Nov).",
+  "doneAt": "2026-11-19T21:55:00Z"
+ },
+ "c4": {
+  "due": "Wed 25 Nov",
+  "done": true,
+  "order": 4,
+  "owner": "claude",
+  "title": "Epoxy grout explainer reel",
+  "detail": "Made: 30 s explainer reel in look L2 'Editorial magazine' with the real Purepoxy bucket, waiting for approval in Calendar (Thu 26 Nov).",
+  "doneAt": "2026-11-19T22:52:00Z"
+ },
+ "c5": {
+  "due": "Mon 23 Nov",
+  "done": false,
+  "order": 5,
+  "owner": "claude",
+  "title": "Edit 'Dhab Dhab = Dhokha' reel from the team's clip",
+  "detail": "Look L8, 13 s, sound first. Put in Today as ready."
+ },
+ "c6": {
+  "due": "Thu 26 Nov",
+  "done": false,
+  "order": 6,
+  "owner": "claude",
+  "title": "Make 'Test Match Wali Tile' reel (new look L12 Scoreboard)",
+  "detail": "Motion graphics + real P40 bag photo, no credits. Ready for Approve by Thu night."
+ },
+ "c7": {
+  "due": "Fri 27 Nov",
+  "done": false,
+  "order": 7,
+  "owner": "claude",
+  "title": "Make P20 one-liners animated carousel",
+  "detail": "6 slides, 4 s MP4 loops, look L9."
+ },
+ "c8": {
+  "due": "Sat 28 Nov",
+  "done": false,
+  "order": 8,
+  "owner": "claude",
+  "title": "Make Dealer Sunday carousel 'Sasta kya hai?'",
+  "detail": "6 slides, look L7, range card save slide."
+ },
+ "cb6df76d9c8f428f8425": {
+  "done": false,
+  "order": 51,
+  "owner": "Sanidhi",
+  "title": "Tiku ji Ka Gyaan: share Tiku ji real video clips (Drive link)",
+  "detail": "Needed for the Friday series. Real clips only, no AI."
+ },
+ "d284b5c1037b4bd7a7f8": {
+  "done": false,
+  "order": 50,
+  "owner": "Sanidhi",
+  "title": "Galti Pakdo Ep 2 (Mon 30 Nov): kitchen image + render",
+  "detail": "Needs one kitchen scene image (wall tile gaps, uneven joints, dark grout). Tool: Google Flow image, 0 credits, asks first; or a real kitchen photo. Then Claude renders with scripts/render/galti-pakdo. Also add task for Sharad to pin the answer the day after posting (text is in the post's followUps)."
+ },
+ "d4045eb2475d4d9782a8": {
+  "done": false,
+  "order": 50,
+  "owner": "Team",
+  "title": "Post Purani tile todo mat carousel (approved) from the phone, AI label ON",
+  "detail": "Post 2026-11-26-carousel-tileontile (approved, date 26 Nov already past: post at the next free evening slot, ~6:30 pm). Instagram AI label ON (Advanced settings > Add AI info). Reply to TILE comments and move them to WhatsApp."
+ },
+ "d629ab1d112b4ee3be19": {
+  "done": false,
+  "order": 50,
+  "owner": "Sanidhi",
+  "title": "Tag-salesmen story: collect all salesmen Instagram handles",
+  "detail": "Needed for Wed 9 Dec story. Public accounts, real name + GoMax in bio. Max 20 mentions per story."
+ },
+ "e2dfe454740d45f59002": {
+  "due": "2026-12-04",
+  "done": false,
+  "order": 15,
+  "owner": "Sanidhi",
+  "title": "Bathroom carousel: send 1 real Purepoxy bucket photo (for slide 5) + pick the trend to ride",
+  "detail": "Post 2026-12-05-carousel-bathroom (Fri 4 Dec 7:30 pm) is held for the Reviewer change request. Send: (1) a real, uncropped Purepoxy bucket photo (no mock-up) to control-room/media/full/ or to the chat; (2) say which live trend or audio it rides, or OK to post as a save-chart without a trend (score 6 min). Claude then makes v2: caption + slide 5 claim fixed to \"aksar kaala padta hai\", bucket photo in slide 5. Free, no credits."
+ },
+ "fb8133642e0048c895dc": {
+  "done": false,
+  "order": 5,
+  "owner": "Team",
+  "title": "Post Pankha Ghooma reel (v7, approved) from the phone, add trending song first",
+  "detail": "Approved by Sharad 25 Nov 6:19 PM. Planned 24 Nov 9:30 am, now overdue: post today. Download media/full copy from the Control Room, add the trending song in Instagram, turn ON the AI label (Flow clip), caption from the post. Reply in the Inbox when posted."
+ },
+ "galti1-pin-answer": {
+  "due": "Day after the reel goes live",
+  "done": false,
+  "order": 0,
+  "owner": "sharad",
+  "title": "Galti Pakdo Ep 1: pin the answer to galti 3 (day after posting)",
+  "detail": "Post this as a comment on the reel and pin it:\n📌 Teesri galti: joints mein saada cement. Geele bathroom mein woh paani aur gandagi sokhta hai, isliye joint kaale pad jaate hain. Sahi tarika: bathroom aur kitchen mein epoxy grout. Kitne logon ne pakdi? 👏\n(Reply to the first few right answers with 'Sahi pakda! 🔥' to boost comments.)"
+ },
+ "m1": {
+  "due": "Mon 23 Nov, 2 pm",
+  "done": false,
+  "order": 1,
+  "owner": "team",
+  "title": "Shoot coin-tap clip: hollow vs solid tile (2 min, sound ON)",
+  "detail": "For Mon's #1 reel 'Dhab Dhab = Dhokha'. Phone vertical 15–20 cm away, 1-rupee coin, 2 knocks per tile, 3 takes each, no music. Optional 5 s of notch-trowel combing. Upload to Drive Site and Application Photos-Videos or chat by 2 pm."
+ },
+ "m2": {
+  "due": "Thu 26 Nov",
+  "done": false,
+  "order": 2,
+  "owner": "team",
+  "title": "Find 1 real GoMax mason for the 'Asli Hero' collab (+ dealer WhatsApp list)",
+  "detail": "He films 20 s of his hands at work + face + two knuckle knocks, agrees on camera, posts from his account and invites @_gomax_industries as collaborator. His real name and years only."
+ },
+ "m3": {
+  "due": "Sat 28 Nov",
+  "done": false,
+  "order": 3,
+  "owner": "team",
+  "title": "Factory Lab Test Ep 1 shoot: 'Deewar pe tile sarki ya nahi?'",
+  "detail": "Shot list in plan-week-2026-11-21 (tripod, one take, 60 s, stopwatch in frame). Needed this week for Thu 3 Dec."
+ },
+ "m4": {
+  "done": false,
+  "order": 4,
+  "owner": "team",
+  "title": "Daily 20-min engagement round",
+  "detail": "Reply to comments, story poll. Claude drafts replies."
+ },
+ "phone-bagcode-1121": {
+  "due": "21 Nov, tonight",
+  "done": false,
+  "order": 1,
+  "owner": "team",
+  "title": "Add music to tonight's Bag Code carousel (already posted)",
+  "detail": "Open the post on Instagram (https://www.instagram.com/p/DgAdoZQjGiB/) > ⋯ > Edit > Add / Replace audio > pick a soft Trending song > Done."
+ },
+ "phone-posting-1120": {
+  "due": "20 Nov",
+  "done": false,
+  "order": 1,
+  "owner": "team",
+  "title": "Today's phone posting (stickers + Facebook)",
+  "detail": "Claude posts everything the Instagram API allows (frame 1 is done; Reel 1 goes out on Instagram automatically at 7:30 pm). From the phone: (1) Now: story frame 2 + Poll sticker 'Kaunsa adhesive?' P10 / P20 / Koi bhi chalega, Share to Facebook ON. (2) About 1 hour later: frame 3 (answer), Share to Facebook ON. (3) 7:35 pm: frame 4 + share Reel 1 into the box + WhatsApp link sticker (wa.me/919215844410), Share to Facebook ON. (4) Post Reel 1's video on the Facebook Page from Meta Business Suite (download it from the Reel 1 post). (5) Reshare frame 1 to the Facebook story."
+ },
+ "s1": {
+  "done": false,
+  "order": 1,
+  "owner": "sharad",
+  "title": "Approve plan v3 and the first 2 posts",
+  "detail": "Approve on the Today tab",
+  "doneAt": null,
+  "doneBy": "u_nFQEWDNETALKSL8SiQOUhQ"
+ },
+ "s10": {
+  "due": "Tue 24 Nov",
+  "done": false,
+  "order": 8,
+  "owner": "sharad",
+  "title": "Tau casting story: OK to promise entrants a role?",
+  "detail": "Wed 25 story asks 'Haryana ka sabse sakht Tau kaun?'. Frame 3 (winner stars in Tau Ki Thapki) runs only if you say yes."
+ },
+ "s2": {
+  "done": false,
+  "order": 2,
+  "owner": "sharad",
+  "title": "Decide the budget for 20K",
+  "detail": "Collabs ₹1.5–3L · boosted reels ₹1–2.5L · contest ₹25–60K. Without budget, realistic is 2K–6K."
+ },
+ "s3": {
+  "done": true,
+  "order": 3,
+  "owner": "sharad",
+  "title": "Connect Higgsfield",
+  "detail": "Unlocks the AI version of the Khokhli Tile reel",
+  "doneAt": "2026-11-19T19:25:55.484Z",
+  "doneBy": "u_nFQEWDNETALKSL8SiQOUhQ"
+ },
+ "s4": {
+  "done": true,
+  "order": 4,
+  "owner": "sharad",
+  "title": "Allow photo domains in claude.ai",
+  "detail": "Settings → Capabilities: images.unsplash.com, api.unsplash.com, images.pexels.com, dnznrvs05pmza.cloudfront.net",
+  "doneAt": "2026-11-19T19:38:33.015Z",
+  "doneBy": "u_nFQEWDNETALKSL8SiQOUhQ"
+ },
+ "s5": {
+  "done": false,
+  "order": 5,
+  "owner": "sharad",
+  "title": "Choose who plays Tau",
+  "detail": "Team member, local elder or a paid Haryanvi creator. Plus one Haryanvi voice."
+ },
+ "s6": {
+  "done": false,
+  "order": 6,
+  "owner": "sharad",
+  "title": "Update Instagram name, bio and link",
+  "detail": "Text is in doc 07 (profile audit)"
+ },
+ "s7": {
+  "due": "Mon 23 Nov",
+  "done": false,
+  "order": 0,
+  "owner": "sharad",
+  "title": "Reconnect Instagram in Windsor (Instagram Login)",
+  "detail": "Disconnected since 22 Nov: no reel/story numbers, no follower count, story numbers lost after 24 h."
+ },
+ "s8": {
+  "due": "Mon 23 Nov",
+  "done": false,
+  "order": 1,
+  "owner": "sharad",
+  "title": "Approve this week's ready posts",
+  "detail": "Galti Pakdo Ep 1 + Gurpurab static (Tue 24), Expectation vs Reality meme (Wed 25), Epoxy reel (Thu 26). Plus today's Dealer carousel v3."
+ },
+ "s9": {
+  "due": "Thu 26 Nov",
+  "done": false,
+  "order": 7,
+  "owner": "sharad",
+  "title": "Send Tiku ji's real ad videos (or say skip Fri 27)",
+  "detail": "For Tiku ji Ka Gyaan Ep 1. Real clips only, no AI."
+ },
+ "t5": {
+  "due": "Mon 23 Nov",
+  "done": false,
+  "order": 5,
+  "owner": "team",
+  "title": "Pick this week's song from Instagram's in-app Trending list",
+  "detail": "Research found no verifiable Haryanvi/Punjabi trending audio this week. Check the Reels editor Monday and tell Claude."
+ }
+}
