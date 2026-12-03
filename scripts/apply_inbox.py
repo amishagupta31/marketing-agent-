@@ -7,6 +7,7 @@ Each file in data/inbox/ is JSON: one change or a list of changes.
   {"op": "history", "collection": "posts", "id": "...", "what": "v4: ...", "by": "Claude (claude.ai chat)"}
   {"op": "add",     "collection": "ideas", "data": {...}}
   {"op": "set",     "collection": "reports", "id": "...", "data": {...}}
+  {"op": "export",  "collection": "posts"}   -> writes the whole collection to data/export/posts.json (full JSON, read-only; lets keyless Claudes read the Control Room)
 Applied files move to data/inbox/applied/. Sharad's decisions (approvals, aiApprovals, fixApprovals, meta/goal) are refused.
 """
 import glob, json, os, shutil, subprocess, sys
@@ -26,6 +27,11 @@ def apply(c):
     if op == "set":     return run("set", col, c["id"], json.dumps(c["data"], ensure_ascii=False))
     if op == "add":     return run("add", col, json.dumps(c["data"], ensure_ascii=False))
     if op == "history": return run("history", col, c["id"], c["what"], "--by", c.get("by") or "Claude")
+    if op == "export":
+        out = run("dump", col)
+        d = os.path.join(HERE, "..", "data", "export"); os.makedirs(d, exist_ok=True)
+        open(os.path.join(d, f"{col}.json"), "w").write(out + "\n")
+        return out
     raise RuntimeError(f"unknown op {op}")
 
 def main():

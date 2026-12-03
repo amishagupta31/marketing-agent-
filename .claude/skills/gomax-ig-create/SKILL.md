@@ -13,6 +13,7 @@ Adapted from github.com/Jakeschincariol/instagram-agent-skill (ig-reel, ig-carou
 3. Assets: Google Drive folder `GoMax Instagram/01 Brand Assets` (logo, product bags, ambassador, site and application videos). Use the real logo and real bags, never AI packaging.
 
 ## Reel (15 to 45 seconds)
+- FIRST apply `docs/playbooks/20-reel-script-framework.md`: write the ONE goal (followers/comments/saves/shares/leads) at the top; pick one audience and one item from `docs/brands/gomax-audience-research.md` (their problem + their words); HOOK = on-screen text hook + spoken/sound hook together in 0–1.5 s; VALUE (make them feel understood) → SOLUTION (one clear action, product as the tool) → exactly ONE CTA matched to the goal. Run the doc 20 gate before showing Sharad.
 - VISUAL HOOK FIRST (Sharad, 27 Nov): every video opens with a visual hook in 0–1.5 s from the list in `docs/rules/19-visual-hook.md`, on top of the voice and text hook. No visual hook = not sent.
 - Shape: HOOK 0-2s (spoken line and on-screen line written separately) > STAKE to 7s > one idea per beat, frame changes every beat > PAYOFF and one ask > last line echoes a hook word so it loops.
 - Write 3 hooks from 3 different formulas in /tmp/ig/skills/ig-reel/hooks.json. Score the English version: `python3 /tmp/ig/skills/ig-reel/hookscore.py hooks.txt`. Use the top one if it scores 50 or more, then write it in Hinglish with the same structure. The scorer is English-tuned, so don't score the Hinglish line.

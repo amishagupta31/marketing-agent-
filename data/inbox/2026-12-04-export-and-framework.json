@@ -1,0 +1,10 @@
+[
+{"op":"export","collection":"posts"},
+{"op":"export","collection":"growth"},
+{"op":"export","collection":"ideas"},
+{"op":"export","collection":"tasks"},
+{"op":"export","collection":"reports"},
+{"op":"set","collection":"reports","id":"2026-12-04-why-reels-dont-grow","data":{"title":"Why GoMax reels and followers aren't growing, and the new script framework","date":"2026-12-04","by":"Claude","summary":"From our own numbers up to 21 Nov: reels lose 84–87% of viewers in the first 3 s (avg watch 5 s of 17 s); 0 saves on every post; 0 comments in a week; followers flat at 860–866; English corporate posts do worst, short Hindi practical posts do best; and since 22 Nov we have no Instagram numbers because Windsor is disconnected. New rule for every brand (doc 20): one goal per reel; HOOK = text hook + verbal hook in 0–1.5 s from the audience's own problem and words; VALUE makes them feel understood; one clear SOLUTION; ONE CTA matched to the goal (follow/comment/save/share/lead). GoMax audience research (5 audiences x 8 lists) is in docs/brands/gomax-audience-research.md. Needed from Sharad: reconnect Instagram in Windsor, or sign in to Instagram once in the cloud browser, so real numbers come back."}},
+{"op":"add","collection":"tasks","data":{"title":"Reconnect Instagram (_gomax_industries) so we get real numbers again","owner":"Sharad","done":false,"order":5,"detail":"Instagram has been disconnected in Windsor since 22 Nov and the profile can't be read signed out (login wall). Sign in yourself in Windsor (Instagram Login) or in the cloud browser via Take control. Then Claude backfills views, 3-second hold, saves, shares and follows for every post since 23 Nov."}},
+{"op":"add","collection":"tasks","data":{"title":"Phone team: paste the live Instagram link into the Control Room right after posting","owner":"Team","done":false,"order":6,"detail":"Posts marked 'posted' without a link can't be measured. Galti Pakdo Ep 1, Gurpurab, Tiku Ep 1, Khokhli, Pankha etc. still have no link."}}
+]

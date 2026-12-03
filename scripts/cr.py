@@ -85,6 +85,9 @@ def main():
             d = r["data"]
             if status and d.get("status") != status: continue
             print(f'{r["id"]}\t{d.get("status","")}\t{d.get("date","")}\t{d.get("format") or d.get("type") or ""}\t{d.get("title") or d.get("name") or ""}')
+    elif cmd == "dump":
+        rows = call("GET", f"/docs?collection=eq.{a[0]}&select=id,data&order=id")
+        print(json.dumps({r["id"]: r["data"] for r in rows}, ensure_ascii=False, indent=1))
     elif cmd == "get":
         print(json.dumps(get(a[0], a[1]), ensure_ascii=False, indent=2))
     elif cmd == "merge":

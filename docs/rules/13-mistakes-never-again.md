@@ -126,3 +126,7 @@ Rules from now on:
 - After lip-sync generation, check each clip's own audio against the voice file (`scripts/render/brandstory_v2/wordcheck.py`). Where words are missing, lay the clean ElevenLabs line over it, timed with `dub.py`.
 - Before sending, an independent checker agent (one that didn't make the video) reviews every shot against the script and the client's past complaints. Not sent until it says ready, or every remaining issue is listed for Sharad.
 - No clip appears twice in one part. Word cards switch hard, never crossfade into each other.
+
+
+## Reels built product-first, with no single goal (Sharad, 4 Dec)
+Numbers to 21 Nov: 84–87% skip in 3 s, 0 saves, 0 comments, followers flat. Rule: every script follows doc 20: one goal → text + verbal hook from the audience's own problem in 0–1.5 s → value → one solution → ONE CTA matched to the goal. No logo or product before second 2. Log 24 h / 72 h numbers for every post (link required) or we can't learn.
