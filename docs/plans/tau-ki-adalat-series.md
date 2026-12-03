@@ -45,3 +45,15 @@ Recurring: same courtroom set, same Tau (the look from Flow, 25 Nov: white pagdi
 - **Video shots:** Google Flow Veo 3.1 Lite, about 10 free credits per 8-second clip, 3–4 clips per episode = 30–40 credits (one episode per day on the 50 free daily credits).
 - **Voices:** Sharad's team records them. Claude keeps the clips silent, adds text cards, gavel and laugh SFX slots, end card and captions.
 - **Approval:** each episode's script and storyboard goes to the Control Room before any video credits.
+
+## Episode 2 script: "Sarakti Tile vs Mistri" (draft 3 Dec, for Sharad's OK)
+- **Opener (0–3 s):** Tau bangs the lathi. **Tau:** "Adalat ki kaarvayi shuru!" Text: TAU KI ADALAT · MUKADMA NO. 02.
+- **Charge (3–8 s):** **Malik** (owner, pointing): "Tau, iss mistri ne meri deewar ki tile lagayi, aur ek hafte mein neeche sarak gayi!" Text: SARAKTI TILE vs MISTRI.
+- **Excuse (8–13 s):** **Mistri** (witness box, trowel in hand): "Tau, maine toh wahi masala lagaya jo floor pe lagata hoon… koi bhi chalega na?" Behind him, a wall tile slowly slides down (visual gag, no words).
+- **Evidence (13–18 s):** Close-up: Tau taps the slipped tile with his lathi, frowns. Text: SABOOT.
+- **Verdict + lesson (18–26 s):** **Tau:** "Mistri, deewar pe tile ka wazan neeche khinchta hai. Deewar ke liye bag pe T dekho: C1TE. Tile neeche nahi sarakti." Card: AAJ KI SEEKH: deewar = C1TE (bag par T).
+- **Catchphrase (26–29 s):** Lathi bang. **Tau:** "Koi bhi chalega? Nahi chalega!" Malik and mistri look at each other; laugh track.
+- **End card (29–32 s):** Real Pure Tile P20 (C1TE) bag photo, "GoMax — The Adhesive Makers".
+- **Caption:** "Tau Ki Adalat, Mukadma No. 2: Sarakti Tile vs Mistri. Deewar ki tile ke liye bag par T dekho. Apne mistri ko bhejo 😄 #gomax #tauKiAdalat #tileadhesive #walltiles #mistri"
+- **Claims check:** only "C1TE / T on the bag = tile doesn't slide on walls" (brand guide: P20 C1TE for walls). No numbers.
+- **How it's made:** storyboard stills made free in Google Flow on 3 Dec (judge, malik, mistri with sliding tile, lathi tap). Still needed: 3 Veo Lite clips (30 free Flow credits, one day's budget) and the voices (Sharad's team records them, or an ElevenLabs top-up; the free ElevenLabs quota is used up for this month).
