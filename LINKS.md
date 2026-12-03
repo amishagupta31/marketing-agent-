@@ -20,6 +20,9 @@ On the Desktop as **GoMax Links.html** (double-click; regenerate with `python3 s
 | HQ console (switch clients ON/OFF, only sanidhiaitest@gmail.com) | https://control-room-hq.vercel.app/console |
 | Hosting (Vercel) | https://vercel.com/sanidhiaitests-projects/control-room-hq |
 | Licence database (Supabase `control-room-hq`) | not created yet |
+| Privacy policy (for the Meta app) | https://control-room-hq.vercel.app/privacy |
+| Data deletion page (for the Meta app) | https://control-room-hq.vercel.app/data-deletion |
+| Meta developer app (Marketing control room) | https://developers.facebook.com/apps/2848547265546140 |
 | Client pitch deck (9 slides, diagram + GoMax numbers) | https://claude.ai/artifact/EWUB9s2wFwJTvz1FBSXqJA |
 | Platform plan | docs/platform/control-room-platform-plan.md |
 
