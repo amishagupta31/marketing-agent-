@@ -1,0 +1,133 @@
+[
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-04-reel-cement-vs-adhesive",
+  "data": {
+   "date": "2026-12-04",
+   "time": "7:30 pm",
+   "format": "Reel",
+   "series": "Demo",
+   "audience": "Homeowners + mistri",
+   "title": "Cement ya Adhesive? Kaun tikega? (GoMax version of the viral CGI reel)",
+   "version": 4,
+   "status": "ready",
+   "accounts": [
+    "main",
+    "new"
+   ],
+   "media": {
+    "src": "media/cement_vs_adhesive_v4.mp4",
+    "type": "video",
+    "poster": "media/cement_vs_adhesive_v4_poster.jpg",
+    "download": [
+     "media/full/cement_vs_adhesive_v4.mp4"
+    ]
+   },
+   "caption": "Cement ya adhesive? Same tile, same deewar, fark sirf neeche ka. Cement ke neeche khaali jagah reh jaati hai, tile khokhli hoti hai aur pehle chhodti hai. Tile lagao GoMax adhesive se, masale se nahi.\n\nBag par code dekho: C1T, C1TE, C2TE.\nComment karo ADHESIVE.\n\n#gomax #tileadhesive #cementvsadhesive #tilefixing #mistri",
+   "why": "Made from the viral reel Sharad sent (DbcLvdoITR4), with Google Flow clips marked 'Demo animation'. Female Hindi voiceover; on-screen text matches the voice word for word; GoMax logo on every shot. No pull-test claim. Turn on the AI label.",
+   "cost": "Google Flow ~40 free daily credits; ElevenLabs free tier.",
+   "history": [
+    {
+     "when": "4 Dec, 1:45 am",
+     "what": "v2: voiceover, GoMax logo, checker fixes",
+     "by": "Claude"
+    },
+    {
+     "when": "4 Dec, 1:45 am",
+     "what": "v3: text matches voice",
+     "by": "Claude"
+    },
+    {
+     "when": "4 Dec, 1:45 am",
+     "what": "v4 (Sharad 3 Dec 6:50 pm): female voice; 'Tile lagao GoMax adhesive se'. Needs your Approve.",
+     "by": "Claude"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-04-reel-pureclean-talking-tile",
+  "data": {
+   "date": "2026-12-05",
+   "time": "7:30 pm",
+   "format": "Reel",
+   "series": "Talking objects",
+   "audience": "Homeowners",
+   "title": "GoMax Pure Clean: talking tile + bottle character",
+   "version": 3,
+   "status": "changes",
+   "accounts": [
+    "main",
+    "new"
+   ],
+   "media": {
+    "src": "media/pureclean_talkingtile_v2.mp4",
+    "type": "video",
+    "poster": "media/pureclean_talkingtile_v2_poster.jpg",
+    "download": [
+     "media/full/pureclean_talkingtile_v2.mp4"
+    ]
+   },
+   "why": "Cute 3D talking-object story (from the reel Sharad sent). The bottle's label is corrected to the real Pure Clean label.",
+   "history": [
+    {
+     "when": "4 Dec, 1:45 am",
+     "what": "v3 made (real label, subtitle positions, music fade). Sharad: voice and lip-sync don't match in 4 talking shots. Fix with free Google Flow credits: needs Sharad's yes to Flow's 'I agree' image-rights click.",
+     "by": "Claude"
+    }
+   ]
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-galti2",
+  "data": {
+   "version": 3,
+   "status": "ready",
+   "media": {
+    "src": "media/galti2_v3.mp4",
+    "type": "video",
+    "poster": "media/galti2_v3_poster.jpg",
+    "download": [
+     "media/full/galti2_v3.mp4"
+    ]
+   },
+   "caption": "Is kitchen mein 3 galtiyan hain. Tumne kitni pakdi? 1, 2 ya 3? Comment karo.\n\n#gomax #galtipakdo #kitchentiles #tileadhesive #epoxygrout"
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-30-reel-galti2",
+  "what": "v3 (Sharad 3 Dec): female voice; GoMax named on answers + logo on cards; cards no longer overlap the header. 38 s. Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-tiku2",
+  "data": {
+   "version": 3,
+   "status": "ready",
+   "media": {
+    "src": "media/tiku2_v3.mp4",
+    "type": "video",
+    "poster": "media/tiku2_v3_poster.jpg",
+    "download": [
+     "media/full/tiku2_v3.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-tiku2",
+  "what": "v3: opens with his own set-up line ('Bas isi talent ne mujhe…'), every word captioned, card 'Pure Tile P20 · C1TE'. Real footage only. 30 s. Needs your Approve.",
+  "by": "Claude"
+ }
+]
