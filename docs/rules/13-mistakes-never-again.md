@@ -117,3 +117,12 @@ Don't restrict the formats: funny and non-funny, small clips, random stories tha
 ## Voice lines cut off (Khokhli v10, 28 Nov)
 - The boy's line stopped after "Mumma": I cut the original audio using transcript times that were relative to an extract starting at 1.7 s, not to the clip. Rule: transcript/word times are relative to the file you sent; add the extract's start offset before cutting.
 - Rule (automatic): before any reel is sent, run `python3 scripts/qa/voice_check.py <video> <lines.json>` (one entry per spoken line: name, start, file, shot_end, min_dur). It fails if a line is mostly silent or shorter than expected (cut-off words), if the video is quiet in that window, if a line runs past its shot, or if lines overlap. A FAIL means fix it, never send it.
+
+## Brand Story v1 was "very very broken" (3 Dec 2026)
+What went wrong: I only ran the audio voice check and never watched the video shot by shot. It was narration over unrelated B-roll with no real conversations, Bade Bhaiya's face changed from shot to shot, one clip was reused twice, word cards overlapped, and the ending showed Bade Bhaiya smiling.
+Rules from now on:
+- Story videos are told through conversations: two or more characters in the same frame talking to each other. Narration only for a short montage.
+- Lock the cast: make one reference photo per character and use it as the image reference for every start frame. Check faces side by side before making video.
+- After lip-sync generation, check each clip's own audio against the voice file (`scripts/render/brandstory_v2/wordcheck.py`). Where words are missing, lay the clean ElevenLabs line over it, timed with `dub.py`.
+- Before sending, an independent checker agent (one that didn't make the video) reviews every shot against the script and the client's past complaints. Not sent until it says ready, or every remaining issue is listed for Sharad.
+- No clip appears twice in one part. Word cards switch hard, never crossfade into each other.

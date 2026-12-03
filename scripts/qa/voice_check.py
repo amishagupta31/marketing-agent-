@@ -19,7 +19,7 @@ for L in spec:
     tail=r[-5:].max() if len(r)>=5 else 0
     seg=rms_frames(load(video,L["start"],dur)); cov=(seg>0.02).mean() if len(seg) else 0
     end=L["start"]+dur; msgs=[]
-    if voiced<0.45: msgs.append(f"line file mostly silent ({voiced:.0%} voiced): words missing?")
+    if voiced<L.get("min_voiced",0.45): msgs.append(f"line file mostly silent ({voiced:.0%} voiced): words missing?")
     if cov<0.45: msgs.append(f"final video quiet in this window ({cov:.0%})")
     if "shot_end" in L and end>L["shot_end"]+0.05: msgs.append(f"runs past its shot by {end-L['shot_end']:.2f}s")
     if L["start"]<prev_end-0.05: msgs.append("overlaps the previous line")
