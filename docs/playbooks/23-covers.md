@@ -19,3 +19,8 @@ GoMax v2 template: `scripts/render/covers/cover_v2.html` (params t=navy|cream|co
 - Top centre: small logo, then the series name in Instrument Serif italic (+ EPISODE n in Space Mono), then the headline in Dela Gothic One, 2 lines, key words in coral.
 - Bottom: one cut-out person (rembg u2net_human_seg on a real frame) or real bags, fading into the background; for scene videos, a white-bordered photo card tilted -3°.
 - Preview of the full grid: control-room/media/covers/grid_preview_v2.jpg.
+
+
+## v3 (10 Dec, Sharad: "add Unsplash backgrounds and something to make it interesting") = CURRENT
+Template: `scripts/render/covers/cover_v3_arch.html`. Solid brand background (navy / cream / coral, rotating) + a thin ring + an ARCH window holding a premium Unsplash interior (marble bathroom, warm marble, teal tiles: `scripts/render/covers/unsplash/`, Unsplash licence = free commercial use, no credit needed) or the real video frame for scene videos. The cut-out person or the real bags stand in front of the arch and may break out of it. Round "EP n" stamp for series. Headline max 2 lines.
+Get more Unsplash photos: open the photo's /download?w=1600 link in a browser to get its images.unsplash.com URL (images.unsplash.com downloads work from the workspace; unsplash.com search does not).

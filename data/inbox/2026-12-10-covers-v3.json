@@ -1,0 +1,242 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-20-reel-kaunsa",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_kaunsa_v3.jpg",
+    "version": 3,
+    "status": "ready",
+    "note": "v3: brand-colour background + arch window with a premium Unsplash interior (free licence) or the real video frame, cut-out subject in front, serif series name, EP stamp. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-20-reel-kaunsa",
+  "what": "Cover v3 (arch window + Unsplash interior). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-24-reel-galtipakdo",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_galti1_v3.jpg",
+    "version": 3,
+    "status": "ready",
+    "note": "v3: brand-colour background + arch window with a premium Unsplash interior (free licence) or the real video frame, cut-out subject in front, serif series name, EP stamp. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-24-reel-galtipakdo",
+  "what": "Cover v3 (arch window + Unsplash interior). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-27-reel-tiku1",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tiku1_v3.jpg",
+    "version": 3,
+    "status": "ready",
+    "note": "v3: brand-colour background + arch window with a premium Unsplash interior (free licence) or the real video frame, cut-out subject in front, serif series name, EP stamp. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-27-reel-tiku1",
+  "what": "Cover v3 (arch window + Unsplash interior). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-23-reel-khokhli",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_khokhli_v3.jpg",
+    "version": 3,
+    "status": "ready",
+    "note": "v3: brand-colour background + arch window with a premium Unsplash interior (free licence) or the real video frame, cut-out subject in front, serif series name, EP stamp. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-23-reel-khokhli",
+  "what": "Cover v3 (arch window + Unsplash interior). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-24-reel-pankha",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_pankha_v3.jpg",
+    "version": 3,
+    "status": "ready",
+    "note": "v3: brand-colour background + arch window with a premium Unsplash interior (free licence) or the real video frame, cut-out subject in front, serif series name, EP stamp. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-24-reel-pankha",
+  "what": "Cover v3 (arch window + Unsplash interior). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tau_v3.jpg",
+    "version": 3,
+    "status": "ready",
+    "note": "v3: brand-colour background + arch window with a premium Unsplash interior (free licence) or the real video frame, cut-out subject in front, serif series name, EP stamp. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "what": "Cover v3 (arch window + Unsplash interior). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-tiku2",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tiku2_v3.jpg",
+    "version": 3,
+    "status": "ready",
+    "note": "v3: brand-colour background + arch window with a premium Unsplash interior (free licence) or the real video frame, cut-out subject in front, serif series name, EP stamp. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-tiku2",
+  "what": "Cover v3 (arch window + Unsplash interior). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-galti2",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_galti2_v3.jpg",
+    "version": 3,
+    "status": "ready",
+    "note": "v3: brand-colour background + arch window with a premium Unsplash interior (free licence) or the real video frame, cut-out subject in front, serif series name, EP stamp. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-30-reel-galti2",
+  "what": "Cover v3 (arch window + Unsplash interior). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-cement-vs-adhesive",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_cement_v3.jpg",
+    "version": 3,
+    "status": "ready",
+    "note": "v3: brand-colour background + arch window with a premium Unsplash interior (free licence) or the real video frame, cut-out subject in front, serif series name, EP stamp. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-cement-vs-adhesive",
+  "what": "Cover v3 (arch window + Unsplash interior). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-pureclean-talking-tile",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_pureclean_v3.jpg",
+    "version": 3,
+    "status": "ready",
+    "note": "v3: brand-colour background + arch window with a premium Unsplash interior (free licence) or the real video frame, cut-out subject in front, serif series name, EP stamp. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-pureclean-talking-tile",
+  "what": "Cover v3 (arch window + Unsplash interior). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-11-reel-tiku3",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tiku3_v3.jpg",
+    "version": 3,
+    "status": "ready",
+    "note": "v3: brand-colour background + arch window with a premium Unsplash interior (free licence) or the real video frame, cut-out subject in front, serif series name, EP stamp. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-11-reel-tiku3",
+  "what": "Cover v3 (arch window + Unsplash interior). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_wrapped_v3.jpg",
+    "version": 3,
+    "status": "ready",
+    "note": "v3: brand-colour background + arch window with a premium Unsplash interior (free licence) or the real video frame, cut-out subject in front, serif series name, EP stamp. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "what": "Cover v3 (arch window + Unsplash interior). Needs your Approve.",
+  "by": "Claude"
+ }
+]
