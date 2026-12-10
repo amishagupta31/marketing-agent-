@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file:///home/claude/fontlib/fonts.css"><style>
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden}
+body{display:flex;align-items:center;justify-content:center}
+.c{width:1000px;height:1000px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.c:after{content:'';position:absolute;inset:60px;border-radius:50%;border:3px solid var(--ring)}
+.c svg{width:300px;height:300px}
+.c b{font:italic 400 140px 'Instrument Serif';margin-top:14px;line-height:1}
+</style></head><body><div id=r></div><script>
+const p=new URLSearchParams(location.search);const th={navy:['#1B3352','#fff','#E7947B'],cream:['#F7F1E8','#1B3352','#E7947B'],coral:['#E7947B','#1B3352','#1B3352']}[p.get('t')];
+document.body.style.background=th[0];
+const I={bag:'<path d="M60 40h80l10 140H50z M80 40l5-15h30l5 15" fill="none" stroke="CLR" stroke-width="7" stroke-linejoin="round"/><path d="M75 90h50M75 115h50" stroke="CLR" stroke-width="7" stroke-linecap="round"/>',
+tile:'<rect x="30" y="30" width="60" height="60" rx="6" fill="none" stroke="CLR" stroke-width="7"/><rect x="110" y="30" width="60" height="60" rx="6" fill="none" stroke="CLR" stroke-width="7"/><rect x="30" y="110" width="60" height="60" rx="6" fill="none" stroke="CLR" stroke-width="7"/><rect x="110" y="110" width="60" height="60" rx="6" fill="CLR"/>',
+drop:'<path d="M100 25C70 70 50 100 50 125a50 50 0 0 0 100 0c0-25-20-55-50-100z" fill="none" stroke="CLR" stroke-width="7"/><path d="M80 130a20 20 0 0 0 20 20" stroke="CLR" stroke-width="7" fill="none" stroke-linecap="round"/>',
+star:'<path d="M100 25l20 50 52 4-40 33 13 51-45-28-45 28 13-51-40-33 52-4z" fill="none" stroke="CLR" stroke-width="7" stroke-linejoin="round"/>',
+eye:'<circle cx="90" cy="90" r="50" fill="none" stroke="CLR" stroke-width="7"/><path d="M127 127l45 45" stroke="CLR" stroke-width="10" stroke-linecap="round"/>',
+shop:'<path d="M35 80l15-45h100l15 45z M45 80v85h110V80" fill="none" stroke="CLR" stroke-width="7" stroke-linejoin="round"/><rect x="85" y="115" width="30" height="50" fill="none" stroke="CLR" stroke-width="7"/>'};
+document.getElementById('r').innerHTML=`<div class=c style="--ring:${th[2]};color:${th[1]}"><svg viewBox="0 0 200 200">${I[p.get('i')].replace(/CLR/g,th[2])}</svg><b>${p.get('w')}</b></div>`;
+</script></body></html>

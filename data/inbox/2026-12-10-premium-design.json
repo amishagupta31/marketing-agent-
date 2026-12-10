@@ -1,0 +1,39 @@
+[
+ {
+  "op": "add",
+  "collection": "ideas",
+  "data": {
+   "title": "Premium page look (Asian Paints level): 6 highlight covers + premium P40 post template",
+   "status": "waiting",
+   "by": "Claude",
+   "detail": "Highlight covers: media/premium/hl_products/adhesive/epoxy/tiku/galti/dealers.jpg (team sets them in the app: Profile > highlight > Edit > Edit cover). Example product post: media/premium/post_p40_premium.jpg. Rules: docs/rules/24-gomax-premium-design-system.md",
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/premium/highlights_preview.jpg",
+     "media/premium/post_p40_premium.jpg"
+    ]
+   }
+  }
+ },
+ {
+  "op": "add",
+  "collection": "tasks",
+  "data": {
+   "title": "VS Code: generate the 8 premium backgrounds in Google Flow (0 credits, prompts in doc 24) after Sharad's OK, then redo the team's product posts in the premium template",
+   "owner": "Claude",
+   "done": false,
+   "order": 8
+  }
+ },
+ {
+  "op": "add",
+  "collection": "tasks",
+  "data": {
+   "title": "Team: set the 6 new highlight covers (Control Room > Ideas > Premium page look)",
+   "owner": "Team",
+   "done": false,
+   "order": 13
+  }
+ }
+]
