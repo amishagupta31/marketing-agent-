@@ -149,3 +149,11 @@ Sanidhi said "no auto posting". Do not build or turn on the publish scheduler (p
 
 ## Covers looked kiddish (Sharad, 10 Dec)
 Heavy rounded fonts, gradient big words, cartoon illustrations and stickers read as kiddish. Rule: covers and posts follow the Asian Paints look in doc 23 v6 (full-bleed real photo + Playfair serif + spaced caps + paint-chip cards).
+
+## Voice-over didn't match the on-screen text (Sharad, 10 Dec)
+The girl's voice said different words from the stickers/subtitles, at different times. Sharad: "every time I have to tell you this". Rule, for every reel with a voice-over, every Claude and every agent:
+1. **The voice says the on-screen text word for word.** Read each sticker from the frames first (grab a frame per sticker). Make a table: start time, end time, exact text. The script IS that table. No extra lines, no rewording. Fillers ("chalo", "na") only if they are on screen too.
+2. **Each line starts when its sticker appears** (+0.1–0.2 s) and ends before the next sticker. If a line is too long for its slot, shorten the sticker AND the line together, or speed it up at most 1.12×. Never let the voice run behind the picture.
+3. **Generate one take with all lines split by [long pause]**, split at the silences, check the count matches the table, then place each line at its sticker time.
+4. **Check before sending:** transcribe the final mix (ElevenLabs transcribe) and compare it line by line with the sticker table. Any mismatch → fix before Sharad sees it.
+5. **Sound human, not AI:** casual Hinglish delivery (ElevenLabs v4, chatty young voice like "Neerja M", tags like [casually]), natural pace, light room feel, never a formal announcer voice.

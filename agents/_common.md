@@ -38,6 +38,8 @@ Any post that promises something later ("answer kal pin karenge", "part 2 kal", 
 - Main agent, every run: for every post with status `posted` (or approved and past its date), check `followUps`; any not `done` whose `when` has come → make sure its task exists and is in the Inbox, and add history "Follow-up due: <what>".
 - Never post the follow-up yourself: Sharad approves and posts it (same rule as every comment).
 
+- **Voice-over = on-screen text, word for word, in sync** (doc 13, 10 Dec). Every reel with narration: sticker table first, one line per sticker at its start time, transcribe and compare before sending.
+
 ## Media edits you CAN do yourself (free, no AI generation)
 Requests like "add X to the fan video", "make this carousel a video", "change the end card", "trim / speed up / add text / add the logo" can be done with ffmpeg + Python (Pillow) from files already in the repo (`control-room/media/`, `control-room/media/full/`, `scripts/`, `assets/`). ffmpeg is installed; `pip install pillow` if needed.
 - Reuse the existing render scripts when there is one (e.g. `scripts/render/pankha/render_v4.py`), copy to a new version file, change only what was asked.

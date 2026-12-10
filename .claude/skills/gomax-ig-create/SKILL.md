@@ -40,6 +40,9 @@ Cut and crop only from GoMax's real Tiku ad videos in Drive: 9:16 reframe, text 
 ## AI video
 Any Higgsfield video goes through skill `gomax-higgsfield-video` (script FINAL from Sharad before any generation).
 
+## Voice-over (any reel with narration)
+Follow doc 13 "Voice-over didn't match the on-screen text": the voice says the sticker text word for word, each line starts when its sticker appears, transcribe the final mix and compare with the sticker table before Sharad sees it. Human, casual voice (ElevenLabs v4), never an announcer.
+
 ## Caption
 - Job A (reel): the video is the hook, so the caption gives context, search words and the ask. Job B (carousel or photo): line 1 is the hook, under 125 characters, ending on a cliff.
 - One ask (save / comment a keyword like DEALER or TILE / DM). At most 5 specific hashtags at the bottom, always including #gomax. No links in the caption. Put the search phrase (e.g. "tile adhesive", "epoxy grout") in a normal sentence.
