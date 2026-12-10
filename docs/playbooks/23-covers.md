@@ -24,3 +24,9 @@ GoMax v2 template: `scripts/render/covers/cover_v2.html` (params t=navy|cream|co
 ## v3 (10 Dec, Sharad: "add Unsplash backgrounds and something to make it interesting") = CURRENT
 Template: `scripts/render/covers/cover_v3_arch.html`. Solid brand background (navy / cream / coral, rotating) + a thin ring + an ARCH window holding a premium Unsplash interior (marble bathroom, warm marble, teal tiles: `scripts/render/covers/unsplash/`, Unsplash licence = free commercial use, no credit needed) or the real video frame for scene videos. The cut-out person or the real bags stand in front of the arch and may break out of it. Round "EP n" stamp for series. Headline max 2 lines.
 Get more Unsplash photos: open the photo's /download?w=1600 link in a browser to get its images.unsplash.com URL (images.unsplash.com downloads work from the workspace; unsplash.com search does not).
+
+
+## v4 (10 Dec, Sharad: "sabke different banao, series ke same") = CURRENT
+Template `scripts/render/covers/cover_v4_series.html`, param `sh` = the series shape. Same shape for every episode of a series, a different shape for each series:
+Tiku ji Ka Gyaan = arch · Galti Pakdo = magnifier circle with a brand illustration (scripts/render/covers/ill_*.svg) · Tau Ki Adalat = court portrait frame + "MUKADMA NO. n" plaque · Khokhli = tile grid · Pankha/trends = fan circle · Pure Clean = water drop + sparkles · Kaunsa Adhesive = tilted white card · Wrapped = ticket. New series → pick a new shape and add it here.
+Where a real frame looks raw (grimy scene), draw a clean flat illustration in brand colours instead.

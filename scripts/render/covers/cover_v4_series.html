@@ -1,0 +1,53 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file:///home/claude/fontlib/fonts.css"><style>
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden}
+.bg{position:absolute;inset:0}
+.logo{position:absolute;left:50%;top:290px;transform:translateX(-50%);height:40px}
+.series{position:absolute;left:0;right:0;top:370px;text-align:center;font:italic 400 50px 'Instrument Serif'}
+.series i{font-style:normal;font:700 22px 'Space Mono';letter-spacing:.14em;display:block;margin-top:8px;opacity:.75}
+.h{position:absolute;left:50px;right:50px;top:500px;text-align:center;font:400 104px/0.98 'Dela Gothic One';letter-spacing:-.02em;z-index:5}
+.arch{position:absolute;left:150px;width:780px;top:790px;height:1200px;border-radius:390px 390px 0 0;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.25)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.arch:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.25))}
+.ring{position:absolute;left:120px;width:840px;top:760px;height:1260px;border-radius:420px 420px 0 0;border:3px solid var(--ring)}
+.subj{position:absolute;left:50%;transform:translateX(-50%);bottom:0;filter:drop-shadow(0 30px 40px rgba(0,0,0,.4));z-index:4}
+.bags{position:absolute;left:0;right:0;bottom:250px;display:flex;justify-content:center;align-items:flex-end;gap:6px;z-index:4}
+.bags img{height:500px;filter:drop-shadow(0 26px 30px rgba(0,0,0,.45))}
+.stamp{position:absolute;right:120px;top:830px;width:170px;height:170px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(12deg);z-index:6;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.stamp b{font:400 64px/1 'Dela Gothic One'}.stamp span{font:700 18px 'Space Mono';letter-spacing:.1em}
+
+.w{position:absolute;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.25)}
+.w img{width:100%;height:100%;object-fit:cover}
+.w.circle{left:150px;top:800px;width:780px;height:780px;border-radius:50%;border:16px solid var(--fr)}
+.handle{position:absolute;left:760px;top:1470px;width:70px;height:320px;border-radius:35px;transform:rotate(-40deg);z-index:3}
+.w.rect{left:170px;top:790px;width:740px;height:960px;border:22px solid var(--fr);outline:3px solid var(--ring);outline-offset:14px}
+.plaque{position:absolute;left:50%;top:1700px;transform:translateX(-50%);padding:14px 34px;font:700 26px 'Space Mono';letter-spacing:.14em;z-index:6;border-radius:6px}
+.w.tiles{left:120px;top:790px;width:840px;height:1000px;box-shadow:none}
+.tilegrid{position:absolute;left:120px;top:790px;width:840px;height:1000px;background-image:linear-gradient(var(--bgc) 14px,transparent 14px),linear-gradient(90deg,var(--bgc) 14px,transparent 14px);background-size:210px 250px;z-index:2}
+.khok{position:absolute;left:540px;top:1290px;width:196px;height:236px;border:6px dashed var(--em2);transform:rotate(8deg);z-index:3}
+.w.fan{left:150px;top:800px;width:780px;height:780px;border-radius:50%}
+.fanring{position:absolute;left:110px;top:760px;width:860px;height:860px;border-radius:50%;border:5px dashed var(--ring);z-index:1}
+.w.drop{left:180px;top:780px;width:720px;height:940px;border-radius:50% 50% 50% 50% / 62% 62% 38% 38%;}
+.spark{position:absolute;font:400 70px serif;z-index:6}
+.w.card{left:150px;top:820px;width:780px;height:900px;border-radius:44px;transform:rotate(-3deg);border:14px solid #fff}
+.w.ticket{left:140px;top:800px;width:800px;height:920px;border-radius:30px;-webkit-mask:radial-gradient(circle 46px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 46px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat}
+</style></head><body><div id=r></div><script>
+const p=new URLSearchParams(location.search);
+const T={navy:{bg:'#1B3352',fg:'#fff',em:'#E7947B',ring:'rgba(231,148,123,.7)',logo:'logo_white.png',sb:'#E7947B',sf:'#1B3352'},
+cream:{bg:'#F4ECDF',fg:'#1B3352',em:'#C96A4E',ring:'rgba(27,51,82,.35)',logo:'logo_navy.png',sb:'#1B3352',sf:'#fff'},
+coral:{bg:'#E7947B',fg:'#1B3352',em:'#fff',ring:'rgba(27,51,82,.4)',logo:'logo_navy.png',sb:'#1B3352',sf:'#fff'}}[p.get('t')];
+const h=p.get('h').replace(/\*(.+?)\*/g,`<em style="font-style:normal;color:${T.em}">$1</em>`);
+let s='';const k=p.get('k');
+if(k=='cut')s=`<img class=subj src="${p.get('src')}" style="height:${p.get('hh')||900}px">`;
+if(k=='bags')s=`<div class=bags><img src=p10.png style="transform:rotate(-6deg)"><img src=p20.png style="height:560px"><img src=p40.png style="transform:rotate(6deg)"></div>`;
+const st=p.get('ep')?`<div class=stamp style="background:${T.sb};color:${T.sf}"><span>EP</span><b>${p.get('ep')}</b></div>`:'';
+const sh=p.get('sh')||'arch';const ph=`<img src="${p.get('photo')}">`;let win='';
+if(sh=='arch')win=`<div class=ring style="--ring:${T.ring}"></div><div class=arch>${ph}</div>`;
+if(sh=='circle')win=`<div class="w circle" style="--fr:${T.sb}">${ph}</div><div class=handle style="background:${T.sb}"></div>`;
+if(sh=='rect')win=`<div class="w rect" style="--fr:#6B4A2E;--ring:${T.ring}">${ph}</div><div class=plaque style="background:${T.sb};color:${T.sf}">${p.get('pl')||''}</div>`;
+if(sh=='tiles')win=`<div class="w tiles">${ph}</div><div class=tilegrid style="--bgc:${T.bg}"></div><div class=khok style="--em2:${T.em}"></div>`;
+if(sh=='fan')win=`<div class=fanring style="--ring:${T.ring}"></div><div class="w fan">${ph}</div>`;
+if(sh=='drop')win=`<div class="w drop">${ph}</div><div class=spark style="left:150px;top:820px;color:${T.em}">✦</div><div class=spark style="left:860px;top:1000px;color:${T.em};font-size:50px">✦</div><div class=spark style="left:880px;top:880px;color:#fff;font-size:34px">✦</div>`;
+if(sh=='card')win=`<div class="w card">${ph}</div>`;
+if(sh=='ticket')win=`<div class="w ticket">${ph}</div>`;
+document.getElementById('r').innerHTML=`<div class=bg style="background:${T.bg}"></div>${win}${s}${st}<img class=logo src="${T.logo}"><div class=series style="color:${T.fg}">${p.get('s')}</div><div class=h style="color:${T.fg}">${h}</div>`;
+</script></body></html>

@@ -1,0 +1,242 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-20-reel-kaunsa",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_kaunsa_v4.jpg",
+    "version": 4,
+    "status": "ready",
+    "note": "v4: each series has its own window shape (Tiku arch, Galti Pakdo magnifier with illustration, Tau court frame, Khokhli tile grid, Pankha fan circle, Pure Clean drop, Kaunsa Adhesive tilted card, Wrapped ticket). Team changes posted covers in the app: Reel > ... > Edit > Edit cover."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-20-reel-kaunsa",
+  "what": "Cover v4 (own design per series, same inside a series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-24-reel-galtipakdo",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_galti1_v4.jpg",
+    "version": 4,
+    "status": "ready",
+    "note": "v4: each series has its own window shape (Tiku arch, Galti Pakdo magnifier with illustration, Tau court frame, Khokhli tile grid, Pankha fan circle, Pure Clean drop, Kaunsa Adhesive tilted card, Wrapped ticket). Team changes posted covers in the app: Reel > ... > Edit > Edit cover."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-24-reel-galtipakdo",
+  "what": "Cover v4 (own design per series, same inside a series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-27-reel-tiku1",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tiku1_v4.jpg",
+    "version": 4,
+    "status": "ready",
+    "note": "v4: each series has its own window shape (Tiku arch, Galti Pakdo magnifier with illustration, Tau court frame, Khokhli tile grid, Pankha fan circle, Pure Clean drop, Kaunsa Adhesive tilted card, Wrapped ticket). Team changes posted covers in the app: Reel > ... > Edit > Edit cover."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-27-reel-tiku1",
+  "what": "Cover v4 (own design per series, same inside a series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-23-reel-khokhli",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_khokhli_v4.jpg",
+    "version": 4,
+    "status": "ready",
+    "note": "v4: each series has its own window shape (Tiku arch, Galti Pakdo magnifier with illustration, Tau court frame, Khokhli tile grid, Pankha fan circle, Pure Clean drop, Kaunsa Adhesive tilted card, Wrapped ticket). Team changes posted covers in the app: Reel > ... > Edit > Edit cover."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-23-reel-khokhli",
+  "what": "Cover v4 (own design per series, same inside a series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-24-reel-pankha",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_pankha_v4.jpg",
+    "version": 4,
+    "status": "ready",
+    "note": "v4: each series has its own window shape (Tiku arch, Galti Pakdo magnifier with illustration, Tau court frame, Khokhli tile grid, Pankha fan circle, Pure Clean drop, Kaunsa Adhesive tilted card, Wrapped ticket). Team changes posted covers in the app: Reel > ... > Edit > Edit cover."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-24-reel-pankha",
+  "what": "Cover v4 (own design per series, same inside a series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tau_v4.jpg",
+    "version": 4,
+    "status": "ready",
+    "note": "v4: each series has its own window shape (Tiku arch, Galti Pakdo magnifier with illustration, Tau court frame, Khokhli tile grid, Pankha fan circle, Pure Clean drop, Kaunsa Adhesive tilted card, Wrapped ticket). Team changes posted covers in the app: Reel > ... > Edit > Edit cover."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "what": "Cover v4 (own design per series, same inside a series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-tiku2",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tiku2_v4.jpg",
+    "version": 4,
+    "status": "ready",
+    "note": "v4: each series has its own window shape (Tiku arch, Galti Pakdo magnifier with illustration, Tau court frame, Khokhli tile grid, Pankha fan circle, Pure Clean drop, Kaunsa Adhesive tilted card, Wrapped ticket). Team changes posted covers in the app: Reel > ... > Edit > Edit cover."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-tiku2",
+  "what": "Cover v4 (own design per series, same inside a series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-galti2",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_galti2_v4.jpg",
+    "version": 4,
+    "status": "ready",
+    "note": "v4: each series has its own window shape (Tiku arch, Galti Pakdo magnifier with illustration, Tau court frame, Khokhli tile grid, Pankha fan circle, Pure Clean drop, Kaunsa Adhesive tilted card, Wrapped ticket). Team changes posted covers in the app: Reel > ... > Edit > Edit cover."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-30-reel-galti2",
+  "what": "Cover v4 (own design per series, same inside a series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-cement-vs-adhesive",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_cement_v4.jpg",
+    "version": 4,
+    "status": "ready",
+    "note": "v4: each series has its own window shape (Tiku arch, Galti Pakdo magnifier with illustration, Tau court frame, Khokhli tile grid, Pankha fan circle, Pure Clean drop, Kaunsa Adhesive tilted card, Wrapped ticket). Team changes posted covers in the app: Reel > ... > Edit > Edit cover."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-cement-vs-adhesive",
+  "what": "Cover v4 (own design per series, same inside a series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-pureclean-talking-tile",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_pureclean_v4.jpg",
+    "version": 4,
+    "status": "ready",
+    "note": "v4: each series has its own window shape (Tiku arch, Galti Pakdo magnifier with illustration, Tau court frame, Khokhli tile grid, Pankha fan circle, Pure Clean drop, Kaunsa Adhesive tilted card, Wrapped ticket). Team changes posted covers in the app: Reel > ... > Edit > Edit cover."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-pureclean-talking-tile",
+  "what": "Cover v4 (own design per series, same inside a series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-11-reel-tiku3",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tiku3_v4.jpg",
+    "version": 4,
+    "status": "ready",
+    "note": "v4: each series has its own window shape (Tiku arch, Galti Pakdo magnifier with illustration, Tau court frame, Khokhli tile grid, Pankha fan circle, Pure Clean drop, Kaunsa Adhesive tilted card, Wrapped ticket). Team changes posted covers in the app: Reel > ... > Edit > Edit cover."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-11-reel-tiku3",
+  "what": "Cover v4 (own design per series, same inside a series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_wrapped_v4.jpg",
+    "version": 4,
+    "status": "ready",
+    "note": "v4: each series has its own window shape (Tiku arch, Galti Pakdo magnifier with illustration, Tau court frame, Khokhli tile grid, Pankha fan circle, Pure Clean drop, Kaunsa Adhesive tilted card, Wrapped ticket). Team changes posted covers in the app: Reel > ... > Edit > Edit cover."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "what": "Cover v4 (own design per series, same inside a series). Needs your Approve.",
+  "by": "Claude"
+ }
+]
