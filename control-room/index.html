@@ -476,16 +476,16 @@ const state={posts:[],tasks:[],agents:[],ideas:[],ai:[],reports:[],approvals:{},
 
 /* ---------- status ---------- */
 function effStatus(p){
-  if(p.status==="posted")return"posted";
+  if(["posted","archived","paused","changes","making","working"].includes(p.status))return p.status;
   const a=state.approvals[p.id];
   if(a&&a.decision==="yes"&&a.version===(p.version||1))return"approved";
   if(p.status==="approved")return"ready";
   return p.status||"planned";
 }
-function aiStatus(r){const a=state.aiAppr[r.id];if(["generating","review","done","dropped","paused","future","archived"].includes(r.status))return r.status;if(a&&a.decision==="yes"&&a.version===(r.version||1))return"approved";return r.status||"draft"}
+function aiStatus(r){const a=state.aiAppr[r.id];if(["generating","review","done","dropped","paused","future","archived"].includes(r.status))return r.status;if(a&&a.decision==="yes"&&a.version===(r.version||1))return"approved";return r.status==="script"?"draft":(r.status||"draft")}
 const aiNeeds=r=>["ready","review"].includes(aiStatus(r));
 function typeOfPost(p){const f=String(p.format||"").toLowerCase();if(f.startsWith("story"))return"story";if(f.includes("reel")||f.includes("video"))return"reel";if(f.includes("carousel"))return"carousel";return"meme"}
-const thumbOf=p=>{const m=p.media||{};return (p.cover&&p.cover.src)||m.poster||(m.slides&&m.slides[0])||null};
+const thumbOf=p=>{const m=p.media||{};return (p.cover&&p.cover.src)||m.poster||(m.slides&&m.slides[0])||(m.src&&(m.type==="image"||/\.(jpe?g|png|webp|gif)$/i.test(m.src))?m.src:null)||null};
 const filesOf=p=>{const m=p.media||{};return m.download||[m.src].filter(Boolean).concat(m.slides||[])};
 function coverState(p){
   const c=p.cover;if(!c||!c.src)return c&&c.status==="changes"?"changes":"none";
@@ -541,7 +541,7 @@ function goTab(t,keep){
 function needsYou(){
   const out=[];
   sortedPosts().filter(p=>effStatus(p)==="ready").forEach(p=>out.push({k:"post",p,ask:"Approve the post"}));
-  vposts().filter(p=>p.status!=="archived"&&coverState(p)==="ready").forEach(p=>out.push({k:"cover",p,ask:"Approve the cover"}));
+  vposts().filter(p=>!["archived","posted","paused"].includes(p.status)&&coverState(p)==="ready").forEach(p=>out.push({k:"cover",p,ask:"Approve the cover"}));
   state.ai.filter(aiNeeds).forEach(r=>out.push({k:"ai",r,ask:aiStatus(r)==="review"?"Watch the video and approve":"Read the script and approve"}));
   state.ideas.filter(i=>i.status==="waiting").forEach(i=>out.push({k:"idea",i,ask:"Make it, schedule it or leave it for later"}));
   state.reports.forEach(r=>(r.actions||[]).forEach(a=>{if(!state.fixAppr[r.id+"__"+a.id])out.push({k:"fix",r,a,ask:"Go ahead or skip"})}));
@@ -572,7 +572,7 @@ function renderInbox(){
     ...state.ideas.filter(i=>i.threadPending).map(i=>({k:"i",x:i}))];
   const wk=sortedPosts().filter(p=>p.status!=="archived"&&p.date>=TODAY&&p.date<=addDays(TODAY,6)&&effStatus(p)!=="posted");
   const d=new Date(TODAY+"T00:00:00"),mon=addDays(TODAY,-((d.getDay()+6)%7));
-  const postedWk=vposts().filter(p=>effStatus(p)==="posted"&&p.date>=mon&&p.date<=addDays(mon,6)).length;
+  const postedWk=vposts().filter(p=>effStatus(p)==="posted"&&dayOf(p)>=mon&&dayOf(p)<=addDays(mon,6)).length;
   const approvedN=vposts().filter(p=>effStatus(p)==="approved").length;
   const g=state.goal||{},fl=latestFollowers(),tg=g.target||20000;
   const open=state.tasks.filter(t=>own(t)!=="claude"&&(state.showDone||!t.done)).sort((a,b)=>(a.done-b.done)||((own(a)==="sharad"?0:1)-(own(b)==="sharad"?0:1))||((a.order||99)-(b.order||99)));
@@ -588,7 +588,7 @@ function renderInbox(){
     ${working.length?`<div class="sec"><div class="sech"><h2>Claude is <em>working on</em></h2><span class="c">${working.length}</span></div><div class="card list">${working.map(w=>{
       if(w.k==="i")return `<div class="row"><span class="thumb">${ic("bulb")}</span><div class="tx"><span class="tt">${esc(w.x.title)}</span><span class="sb">Idea · ${esc(lastMsg(w.x))}</span></div>${pill("working")}</div>`;
       const isA=w.k==="a",x=w.x,th=isA?null:thumbOf(x);
-      return `<div class="row click" data-open="${isA?"a":"p"}:${esc(x.id)}"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic(isA?"sparkles":TYPES[typeOfPost(x)][1])}</span><div class="tx"><span class="tt">${esc(x.title)}</span><span class="sb">${esc(x.changeNote?"You asked: "+x.changeNote:x.threadPending?"Message: "+lastMsg(x):"")}</span></div>${pill(isA?(aiStatus(x)==="generating"?"generating":"changes"):x.threadPending&&effStatus(x)!=="changes"?"working":"changes")}</div>`}).join("")}</div></div>`:""}
+      return `<div class="row click" data-open="${isA?"a":"p"}:${esc(x.id)}"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic(isA?"sparkles":TYPES[typeOfPost(x)][1])}</span><div class="tx"><span class="tt">${esc(x.title)}</span><span class="sb">${esc(x.changeNote?"You asked: "+x.changeNote:x.threadPending?"Message: "+lastMsg(x):"")}</span></div>${pill(isA?(aiStatus(x)==="generating"?"generating":"changes"):x.threadPending&&effStatus(x)!=="changes"?"working":(["making","working"].includes(effStatus(x))?effStatus(x):"changes"))}</div>`}).join("")}</div></div>`:""}
   </div><div style="display:flex;flex-direction:column;gap:18px">
     <div class="card side-card"><div class="hd"><h3>This <em>week</em></h3><button class="btn sm quiet" data-tab="calendar">Calendar ${ic("right",14)}</button></div>
       <div class="list tl">${wk.length?wk.slice(0,8).map(mini).join(""):`<div class="empty">Nothing planned this week.</div>`}</div></div>
@@ -608,9 +608,10 @@ function contentItems(){
   state.typeCount={all:0};
   const arch=it=>it.k==="p"?["archived","paused"].includes(it.x.status):["dropped","archived","paused","future"].includes(it.st);
   const inView=it=>f.view==="archived"?arch(it):!arch(it);
-  all.filter(inView).forEach(it=>{state.typeCount.all++;state.typeCount[it.t]=(state.typeCount[it.t]||0)+1});
-  all=all.filter(inView).filter(it=>f.type==="all"||it.t===f.type);
+  all=all.filter(inView);
   if(f.q){const q=f.q.toLowerCase();all=all.filter(it=>String(it.x.title||"").toLowerCase().includes(q)||String(it.x.series||"").toLowerCase().includes(q))}
+  all.forEach(it=>{state.typeCount.all++;state.typeCount[it.t]=(state.typeCount[it.t]||0)+1});
+  all=all.filter(it=>f.type==="all"||it.t===f.type);
   if(f.view==="archived")return [["Archived",all]];
   const need=all.filter(it=>it.k==="p"?["ready","changes"].includes(it.st):["ready","review","changes","draft"].includes(it.st));
   const posted=all.filter(it=>!need.includes(it)&&["posted","done"].includes(it.st)).sort((a,b)=>String(b.x.date||"").localeCompare(String(a.x.date||"")));
@@ -619,7 +620,7 @@ function contentItems(){
 }
 function liHTML(it){
   const x=it.x,key=(it.k==="p"?"p:":"a:")+x.id,th=it.k==="p"?thumbOf(x):null;
-  const st=it.k==="p"&&x.date<TODAY&&!["posted","approved","paused","archived"].includes(it.st)?"missed":it.st;
+  const st=it.k==="p"&&x.date<TODAY&&["planned","making","working"].includes(it.st)?"missed":it.st;
   return `<button class="li" data-open="${esc(key)}" aria-current="${state.sel===key}"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic(TYPES[it.t][1])}</span><span class="tx"><b>${esc(x.title)}</b><span class="sb">${dot(st)}${(ST[st]||ST.planned)[0]}${it.k==="p"&&x.date?" · "+esc(fmtD(x.date)):it.k==="a"?" · v"+(x.version||1):""}</span></span></button>`;
 }
 function renderContent(){
@@ -770,8 +771,8 @@ function wireDictation(){
 function renderIdeas(){
   const el=$('[data-panel="ideas"]');
   const F=[["open","Open"],["waiting","Needs your word"],["making","In progress"],["planned","Planned"],["made","Made"],["future","Later"],["dropped","Discarded"]];
-  const cnt=k=>state.ideas.filter(i=>k==="open"?["idea","waiting","making"].includes(i.status||"idea"):(i.status||"idea")===k).length;
-  const list=state.ideas.filter(i=>state.ifl==="open"?["idea","waiting","making"].includes(i.status||"idea"):(i.status||"idea")===state.ifl)
+  const cnt=k=>state.ideas.filter(i=>k==="open"?!["planned","made","future","dropped"].includes(i.status||"idea"):(i.status||"idea")===k).length;
+  const list=state.ideas.filter(i=>state.ifl==="open"?!["planned","made","future","dropped"].includes(i.status||"idea"):(i.status||"idea")===state.ifl)
     .sort((a,b)=>(({waiting:0,making:1,idea:2})[a.status]??3)-(({waiting:0,making:1,idea:2})[b.status]??3)||(a.order??99)-(b.order??99)||String(b.created||"").localeCompare(String(a.created||"")));
   el.innerHTML=`<form class="card composer" id="addIdea"><input type="text" id="ideaTxt" placeholder="New idea… type it, or tap the mic and say it" aria-label="New idea" value="${esc(state.fd.ideaTxt||"")}">
       <select id="ideaType" aria-label="Idea type">${(isGoMax()?ITYPES:[["trend","Trend"],["knowledge","Explainer"],["real","Real work"],["human","Behind the scenes"],["game","Game"],["meme","Meme"],["story","Story"],["ai","AI"],["collab","Collab"]]).map(([k,t])=>`<option value="${k}">${t}</option>`).join("")}</select>
@@ -804,7 +805,7 @@ function renderCalendar(){
   const d=new Date(TODAY+"T00:00:00"),dow=(d.getDay()+6)%7,start=addDays(TODAY,-dow+state.calOff*7);
   const series=[...new Set(vposts().map(p=>p.series).filter(Boolean))].sort();
   const by={};vposts().filter(p=>p.status!=="archived"&&(!state.serF||p.series===state.serF)).forEach(p=>{const k=dayOf(p);(by[k]=by[k]||[]).push(p)});
-  const stOf=p=>{const s=effStatus(p);return p.date<TODAY&&!["posted","paused","approved"].includes(s)?"missed":s};
+  const stOf=p=>{const s=effStatus(p);return p.date<TODAY&&["planned","making","working"].includes(s)?"missed":s};
   let h="";
   for(let w=0;w<2;w++){
     const ws=addDays(start,w*7),rel=state.calOff+w;
@@ -834,9 +835,9 @@ function renderInsights(){
   const el=$('[data-panel="insights"]'),g=isGoMax()?(state.goal||{}):{},fl=isGoMax()?latestFollowers():g.followers,tg=g.target||20000,st=isGoMax()?(state.stats||{}):{};
   const dl=g.deadline||"2026-12-19",days=Math.max(1,Math.round((new Date(dl+"T00:00:00")-new Date(TODAY+"T00:00:00"))/864e5));
   const d=new Date(TODAY+"T00:00:00"),mon=addDays(TODAY,-((d.getDay()+6)%7));
-  const postedWk=vposts().filter(p=>effStatus(p)==="posted"&&p.date>=mon&&p.date<=addDays(mon,6)).length;
-  const plannedWk=vposts().filter(p=>p.status!=="archived"&&typeOfPost(p)!=="story"&&p.date>=mon&&p.date<=addDays(mon,6)).length;
-  const fol=(st.followers||[]).slice().sort((a,b)=>a.date.localeCompare(b.date));
+  const postedWk=vposts().filter(p=>effStatus(p)==="posted"&&typeOfPost(p)!=="story"&&dayOf(p)>=mon&&dayOf(p)<=addDays(mon,6)).length;
+  const plannedWk=vposts().filter(p=>!["archived","paused"].includes(p.status)&&typeOfPost(p)!=="story"&&p.date>=mon&&p.date<=addDays(mon,6)).length;
+  const fol=(st.followers||[]).filter(x=>x&&x.n&&x.date).sort((a,b)=>a.date.localeCompare(b.date));
   const pv=p=>p.views||p.reach||0,byViews=(st.posts||[]).some(p=>p.views),posts=(st.posts||[]).slice().sort((a,b)=>pv(b)-pv(a)),mx=Math.max(1,...posts.map(pv));
   const avg=posts.length?Math.round(posts.reduce((s,p)=>s+pv(p),0)/posts.length):0;
   const m=isGoMax()?state.masla:null,step=m&&(m.steps||[]).find(x=>(x.id||x.k)===state.mStep);
@@ -1034,7 +1035,7 @@ const ACT={
   toggleDone:()=>{state.showDone=!state.showDone;renderAll()},
   delTask:async(b)=>{const ok=await dialog({title:"Remove this to-do?",ok:"Remove",danger:true});if(ok)run(null,()=>state.db.doc("tasks/"+b.dataset.id).delete(),"Removed")},
   fix:(b)=>{const k=b.dataset.k;run(b,()=>state.db.doc("fixApprovals/"+k).set({decision:b.dataset.v,note:"",by:state.me,at:new Date().toISOString()}),b.dataset.v==="go"?"Go-ahead sent to Claude":"Skipped")},
-  ideaMake:(b)=>{const i=findI(b.dataset.id);run(b,()=>threadSend("ideas",i,"Make it",{},{status:"making",request:{action:"make",at:new Date().toISOString(),by:state.me}}),"Sent. Claude replies on the card with what it'll make and the cost")},
+  ideaMake:(b)=>{const i=findI(b.dataset.id);if(!i||i.status==="making")return;run(b,()=>threadSend("ideas",i,"Make it",{},{status:"making",request:{action:"make",at:new Date().toISOString(),by:state.me}}),"Sent. Claude replies on the card with what it'll make and the cost")},
   ideaSchedule:async(b)=>{const i=findI(b.dataset.id);const v=await dialog({title:"Schedule this idea",text:i.title,fields:[{name:"date",label:"Post on",type:"date",min:TODAY,required:true,value:i.plannedFor||addDays(TODAY,3)}],ok:"Schedule"});if(!v||!v.date)return;
     run(null,()=>threadSend("ideas",i,"Schedule it for "+fmtD(v.date),{},{status:"planned",plannedFor:v.date,request:{action:"schedule",date:v.date,at:new Date().toISOString(),by:state.me}}),"Scheduled. Claude adds it to the calendar")},
   ideaLater:(b)=>{const i=findI(b.dataset.id);run(b,()=>state.db.doc("ideas/"+i.id).update({status:"future",moved:new Date().toISOString()}),"Moved to Later")},
@@ -1046,7 +1047,7 @@ const ACT={
     if(i.status!=="made")items.push({label:"Mark as made",icon:"check",run:()=>run(null,()=>state.db.doc("ideas/"+i.id).update({status:"made"}),"Marked as made")});
     if(i.status!=="dropped")items.push("-",{label:"Discard",icon:"trash",danger:true,run:async()=>{const ok=await dialog({title:"Discard this idea?",text:"You can restore it from Discarded.",ok:"Discard",danger:true});if(ok)run(null,()=>state.db.doc("ideas/"+i.id).update({status:"dropped",moved:new Date().toISOString()}),"Discarded")}});
     openMenu(b,items)},
-  goal:async()=>{if(!state.isOwner||!state.db)return;const v=await dialog({title:"Update followers",text:"The current Instagram follower count.",fields:[{name:"n",label:"Followers",value:state.goal&&state.goal.followers||""}],ok:"Save"});if(!v)return;
+  goal:async()=>{if(!state.isOwner||!state.db)return;const v=await dialog({title:"Update followers",text:"The current Instagram follower count.",fields:[{name:"n",label:"Followers",value:latestFollowers()||""}],ok:"Save"});if(!v)return;
     const n=parseInt(String(v.n||"").replace(/[^0-9]/g,""),10);if(!n)return;
     run(null,async()=>{await state.db.doc("meta/goal").set({...(state.goal||{target:20000,deadlineLabel:"19 Dec"}),followers:n,updated:new Date().toLocaleDateString("en-IN",{day:"numeric",month:"short"})});
       const s=state.stats||{};const f=(s.followers||[]).filter(x=>x.date!==TODAY).concat([{date:TODAY,n}]);await state.db.doc("growth/stats").set({...s,followers:f})},"Updated")},
@@ -1108,7 +1109,7 @@ document.addEventListener("input",e=>{if(["taskTxt","ideaTxt","copyUrl"].include
 document.addEventListener("change",async e=>{
   const t=e.target;picking=false;if(t.id==="taskOwner"||t.id==="ideaType")state.fd[t.id]=t.value;if(t.id==="copyFile")state.copyFile=t.files&&t.files[0]||null;
   if(t.id==="serF"){state.serF=t.value;renderAll();return}
-  if(t.dataset.bizf!==undefined){state.biz=t.value;try{localStorage.setItem("cr_biz",t.value)}catch{};state.sel=null;state.mobileDetail=false;applyBiz();renderAll.jump=true;renderAll();window.scrollTo({top:0});toast("Now showing "+curBiz().name);return}
+  if(t.dataset.bizf!==undefined){state.biz=t.value;try{localStorage.setItem("cr_biz",t.value)}catch{};state.sel=null;state.mobileDetail=false;state.serF="";state.cf.q="";state.editIdea=null;applyBiz();renderAll.jump=true;renderAll();window.scrollTo({top:0});toast("Now showing "+curBiz().name);return}
   if(t.dataset.acchandle!==undefined){return}
   if(t.dataset.task){if(!need())return;try{await state.db.doc("tasks/"+t.dataset.task).update({done:t.checked,doneAt:t.checked?new Date().toISOString():null})}catch(err){toast(errMsg(err));t.checked=!t.checked}return}
   if(t.dataset.file&&assetsNS){const key=t.dataset.file;pending[key]=pending[key]||[];
@@ -1131,9 +1132,9 @@ document.addEventListener("submit",async e=>{
       const now=new Date();const msg="Make one like this"+(url?": "+url:" (video attached)")+". Study the hook, the edit and why it works, then tell me how you'd make it for us, with which tool and the cost.";
       await state.db.collection("ideas").add({business:state.biz,title:"Make one like this"+(url?" · "+url.replace(/^https?:\/\/(www\.)?/,"").slice(0,40):" · uploaded video"),type:"trend",emoji:"🎬",status:"making",source:state.isOwner?"Sharad":"Team",refUrl:url||null,refFiles:att,added:now.toLocaleDateString("en-IN",{day:"numeric",month:"short"}),created:now.toISOString(),order:-1,by:state.me||null,
         request:{action:"recreate",url:url||null,at:now.toISOString(),by:state.me||null},threadPending:true,thread:[{who:"me",name:state.me||"You",text:msg,when:now.toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}),attachments:att}]});
-      $("#copyUrl").value="";if(fi)fi.value="";toast("Sent. Claude studies it and replies on the card in a few minutes");state.ifl="open";renderIdeas()}catch(err){toast(errMsg(err))}finally{btn.disabled=false}return}
+      $("#copyUrl").value="";state.fd.copyUrl="";state.copyFile=null;if(fi)fi.value="";toast("Sent. Claude studies it and replies on the card in a few minutes");state.ifl="open";renderIdeas()}catch(err){toast(errMsg(err))}finally{btn.disabled=false}return}
   if(f.id==="addIdea"){e.preventDefault();const v=$("#ideaTxt").value.trim();if(!v||!need())return;
-    try{if(dict&&dict.active())await dict.stop();await state.db.collection("ideas").add({business:state.biz,title:v,type:$("#ideaType").value,emoji:"💡",status:"idea",source:state.isOwner?"Sharad":"Team",added:new Date().toLocaleDateString("en-IN",{day:"numeric",month:"short"}),created:new Date().toISOString(),order:-1,by:state.me||null});$("#ideaTxt").value="";toast("Idea saved. Claude adds a note soon.");renderIdeas()}catch(err){toast(errMsg(err))}return}
+    try{if(dict&&dict.active())await dict.stop();await state.db.collection("ideas").add({business:state.biz,title:v,type:$("#ideaType").value,emoji:"💡",status:"idea",source:state.isOwner?"Sharad":"Team",added:new Date().toLocaleDateString("en-IN",{day:"numeric",month:"short"}),created:new Date().toISOString(),order:-1,by:state.me||null});$("#ideaTxt").value="";state.fd.ideaTxt="";toast("Idea saved. Claude adds a note soon.");renderIdeas()}catch(err){toast(errMsg(err))}return}
   if(f.id==="addTask"){e.preventDefault();const v=$("#taskTxt").value.trim();if(!v||!need())return;
     try{await state.db.collection("tasks").add({business:state.biz,title:v,owner:$("#taskOwner").value,done:false,order:50,createdAt:new Date().toISOString(),by:state.me||null});state.fd.taskTxt="";$("#taskTxt").value="";toast("Added");renderAll();const tt=$("#taskTxt");tt&&tt.focus()}catch(err){toast(errMsg(err))}return}
   if(f.dataset.editidea){e.preventDefault();const id=f.dataset.editidea,i=findI(id),title=f.title.value.trim(),line=f.line.value.trim();if(!title)return;

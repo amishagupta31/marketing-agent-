@@ -137,3 +137,9 @@ Reels got views but no saves, shares or comments. Rule: doc 21. Every reel build
 
 ## 10 Dec 2026: no auto-posting
 Sanidhi said "no auto posting". Do not build or turn on the publish scheduler (publish.yml / cron to api/ig?action=due). Posting only by a person: phone, or "Post now" in the Control Room after Approve.
+
+## 10 Dec 2026: Control Room out of date / bugs (Sanidhi: "many bugs, fix all")
+- The calendar placed posts on the PLANNED day, so a reel posted 5 Dec showed on 30 Nov. Posted items now show on `postedOn` (real day). **When marking something posted, write `postedOn: YYYY-MM-DD` (the real Instagram day).**
+- The header showed 866 followers because it read the old goal record. It now shows the newest count from `growth/stats.followers`. **Every new follower count goes into growth/stats.followers.**
+- 31 plans whose date passed were never made and cluttered every tab; 4 ideas showed "In progress" for 16 days with nothing made. **Weekly: archive passed plans, move unposted ready work to the next free days, never leave an idea in "making" without work happening.**
+- 13 code bugs fixed (stale approvals overriding archived/changes, cover approvals of posted posts in the Inbox, "script" AI reels invisible, ideas with odd status invisible, idea box not clearing → duplicates, series filter kept across clients, "Make it" re-sent on "On it", search counts, "Date passed" hiding "Needs review", image thumbnails, follower chart guards).
