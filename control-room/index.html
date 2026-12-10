@@ -834,18 +834,18 @@ function renderInsights(){
   const postedWk=vposts().filter(p=>effStatus(p)==="posted"&&p.date>=mon&&p.date<=addDays(mon,6)).length;
   const plannedWk=vposts().filter(p=>p.status!=="archived"&&typeOfPost(p)!=="story"&&p.date>=mon&&p.date<=addDays(mon,6)).length;
   const fol=(st.followers||[]).slice().sort((a,b)=>a.date.localeCompare(b.date));
-  const posts=(st.posts||[]).slice().sort((a,b)=>(b.reach||0)-(a.reach||0)),mx=Math.max(1,...posts.map(p=>p.reach||0));
-  const avg=posts.length?Math.round(posts.reduce((s,p)=>s+(p.reach||0),0)/posts.length):0;
+  const pv=p=>p.views||p.reach||0,byViews=(st.posts||[]).some(p=>p.views),posts=(st.posts||[]).slice().sort((a,b)=>pv(b)-pv(a)),mx=Math.max(1,...posts.map(pv));
+  const avg=posts.length?Math.round(posts.reduce((s,p)=>s+pv(p),0)/posts.length):0;
   const m=isGoMax()?state.masla:null,step=m&&(m.steps||[]).find(x=>(x.id||x.k)===state.mStep);
   const reps=[...state.reports].sort((a,b)=>(b.date||"").localeCompare(a.date||"")||(b.order||0)-(a.order||0));
   el.innerHTML=`<div class="kpis">
     <div class="card kpi"><span class="k">Followers</span><span class="v">${fl?fl.toLocaleString("en-IN"):"–"}</span><div class="prog"><i style="width:${fl?Math.max(1,100*fl/tg).toFixed(1):0}%"></i></div><span class="s">Goal ${tg.toLocaleString("en-IN")} by ${esc(g.deadlineLabel||"19 Dec")}${g.updated?" · updated "+esc(g.updated):""}</span></div>
     <div class="card kpi"><span class="k">Needed per day</span><span class="v">${fl?Math.max(0,Math.ceil((tg-fl)/days)).toLocaleString("en-IN"):"–"}</span><span class="s">${days} days left</span></div>
     <div class="card kpi"><span class="k">Posted this week</span><span class="v">${postedWk}<span class="muted" style="font-size:16px"> / ${plannedWk}</span></span><span class="s">feed posts planned this week</span></div>
-    <div class="card kpi"><span class="k">Average reach per post</span><span class="v">${avg||"–"}</span><span class="s">${posts.length?`last ${posts.length} posts`:"waiting for Instagram numbers"}</span></div></div>
+    <div class="card kpi"><span class="k">${byViews?"Average views per post":"Average reach per post"}</span><span class="v">${avg?avg.toLocaleString("en-IN"):"–"}</span><span class="s">${posts.length?`last ${posts.length} posts`:"waiting for Instagram numbers"}</span></div></div>
   <div class="charts" style="margin-top:12px">
     <div class="card chart"><h3>Followers</h3>${fol.length>1?lineChart(fol):`<div class="empty">The chart starts when there are two follower counts.</div>`}<span class="src">${esc(st.followersSource||"Source: Post Tracker runs (Windsor). Sharad can update the count from the header.")}</span></div>
-    <div class="card chart"><h3>Reach by post</h3>${posts.length?`<div class="bars">${posts.slice(0,8).map(p=>`<div class="bar"><div class="nm"><span>${esc(p.title)}</span><span class="muted">${p.sends!=null&&p.reach?`${(100*p.sends/p.reach).toFixed(1)}% sent`:""}</span></div><div class="tr"><i style="width:${(100*(p.reach||0)/mx).toFixed(1)}%"></i></div><span class="vv">${p.reach||0}</span></div>`).join("")}</div>`:`<div class="empty">Post numbers show up here when Instagram is reconnected in Windsor.</div>`}<span class="src">${esc(st.postsSource||"")}</span></div></div>
+    <div class="card chart"><h3>${byViews?"Views by post":"Reach by post"}</h3>${posts.length?`<div class="bars">${posts.slice(0,8).map(p=>`<div class="bar"><div class="nm"><span>${esc(p.title)}</span><span class="muted">${p.sends!=null&&p.reach?`${(100*p.sends/p.reach).toFixed(1)}% sent`:""}</span></div><div class="tr"><i style="width:${(100*pv(p)/mx).toFixed(1)}%"></i></div><span class="vv">${pv(p).toLocaleString("en-IN")}</span></div>`).join("")}</div>`:`<div class="empty">Post numbers show up here when Instagram is reconnected in Windsor.</div>`}<span class="src">${esc(st.postsSource||"")}</span></div></div>
   ${m?`<div class="sec" style="margin-top:28px"><div class="sech"><h2>MASLA cycle</h2><span class="c">${m.updated?"run "+esc(m.updated):""}</span></div>
     <div class="masla">${(m.steps||[]).map(s=>`<button class="ms" data-a="mstep" data-v="${esc(s.id||s.k)}" aria-pressed="${state.mStep===(s.id||s.k)}"><span class="L">${esc(s.k)}</span><b>${esc(s.name)}</b><small>${esc(s.summary||"")}</small></button>`).join("")}</div>
     ${step?`<div class="card mbody"><h3 style="font-size:16px">${esc(step.name)}</h3>${step.items?`<ul>${step.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>`:""}

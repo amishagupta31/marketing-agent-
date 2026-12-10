@@ -4,7 +4,7 @@
 - **Sanidhi Garg's Control Room** runs Instagram for client businesses. Clients are listed in `cr.py list businesses`, and each has a `profile` (what they sell, audience, voice, never-say list, formats).
 - **GoMax Industries** (tile adhesives) runs two accounts:
   - `main` (@_gomax_industries): the team posts by hand.
-  - `new` (@gomaxindustries): the system posts automatically after Sharad's Approve.
+  - `new` (@gomaxindustries): NO auto-posting (Sanidhi, 10 Dec). Posting happens only when a person presses "Post now" after Approve; no scheduler.
   - GoMax content is the same for both: `accounts: ["main","new"]`.
 - **Mehshafa** (websites, apps, AI agents, automation) has one account, `mehshafa`, which the system posts after approval. Its brand is separate: never mix brands.
 - **Every doc you create** gets `business: "<id>"`. Missing `business` means `gomax`.

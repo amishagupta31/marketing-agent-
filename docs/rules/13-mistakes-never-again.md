@@ -134,3 +134,6 @@ Numbers to 21 Nov: 84–87% skip in 3 s, 0 saves, 0 comments, followers flat. Ru
 
 ## Videos never asked people to share, save or comment (Sharad, 10 Dec)
 Reels got views but no saves, shares or comments. Rule: doc 21. Every reel builds in a save moment, share arrows and a comment game. Designs must be clean, minimal and premium (doc 22).
+
+## 10 Dec 2026: no auto-posting
+Sanidhi said "no auto posting". Do not build or turn on the publish scheduler (publish.yml / cron to api/ig?action=due). Posting only by a person: phone, or "Post now" in the Control Room after Approve.
