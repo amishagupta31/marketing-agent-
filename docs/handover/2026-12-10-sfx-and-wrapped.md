@@ -31,3 +31,28 @@ Sharad asked for three things: "kadak" factory sounds on the Made at GoMax reel,
 - Add free-licence stock clips (Pexels/Mixkit) of tiling, construction sites and modern rooms. Only clips that don't show other brands. Credit the source in `docs/log`.
 - Add ElevenLabs SFX (whoosh, bag thud) plus a share/save/comment moment (doc 21).
 - Tell Sharad the plan and the cost first. Push as `wrapped_v2` with status `ready`.
+
+## Added 10 Dec, 18:45: girl narrating in the background (Sharad chose: factory + epoxy sampling reels)
+- Voice: ElevenLabs, warm young Hindi/Hinglish female voice (pick one from `creative_list_voices`, say which). Model multilingual v2/v3. One take per line.
+- Mix: voice on top at about -16 LUFS. Duck the music bed and the SFX about 8 dB under the voice. Final loudness -14 LUFS. Keep the burned-in stickers as they are.
+- Do it together with the SFX above. The result is factory v3 and sampling v2, each with history "SFX + female narration. Needs your Approve."
+
+**Factory (22.7 s), each line starts at its time:**
+- 0.3 s: "Aapki site tak pahunchne se pehle…"
+- 2.2 s: "har GoMax bag, yahan dhyaan se bhara jaata hai."
+- 5.2 s: "Pakka sila jaata hai."
+- 8.2 s: "P10, P40, P100… sab yahin bante hain."
+- 13.2 s: "Aur phir… seedha aapki site tak."
+- 16.3 s: "Apne dealer bhai ko bhejo!"
+- 20.2 s: "Comment karo, aapka favourite kaunsa? P10, P40 ya P100?"
+
+**Epoxy sampling (29.7 s):**
+- 0.3 s: "Epoxy ka sampling kaise hota hai? Step by step dekho."
+- 3.2 s: "Pehle, ek tile ka sample rakho."
+- 6.2 s: "Epoxy ka pack kholo, thoda sa nikaalo."
+- 9.2 s: "Tile pe sample lagao."
+- 12.2 s: "Malik aur contractor, dono saath dekhein."
+- 15.2 s: "Pasand aaye, toh joint mein bharo."
+- 18.2 s: "Sponge se saaf karo."
+- 21.2 s: "Ab result dekho!"
+- 23.4 s: "Ye video apne contractor ko bhejo."
