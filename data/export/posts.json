@@ -150,10 +150,10 @@
   "time": "7:30 pm",
   "audio": "v4: real recorded voice (team member, read from the script) + a soft background tune made by Claude (no credits), ducked under the voice. The AI voice is gone. You can still add an Instagram song at low volume, or post with this tune.",
   "cover": {
-   "src": "media/covers/cover_kaunsa_final.jpg",
-   "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll.",
+   "src": "media/covers/cover_kaunsa_v8.jpg",
+   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
    "status": "ready",
-   "version": 8
+   "version": 9
   },
   "media": {
    "src": "media/reel1_v4_realvoice.mp4",
@@ -179,10 +179,6 @@
   "status": "posted",
   "caption": "Floor, deewar aur badi tile, teeno ke liye ek hi tile adhesive? Yahin se tile girni shuru hoti hai.\n\nNormal floor tile ke liye Pure Tile P10 (C1T). Deewar ke liye Pure Tile P20 (C1TE), jo lagate waqt neeche nahi sarakti. Vitrified aur bade size ke liye Pure Set P40 (C2TE), zyada pakad ke saath.\n\nBag par likha code hi batata hai adhesive kahan lagega.\n\nIs reel ko save karo aur apne mistri ko bhejo.\n\n#tileadhesive #tilefixing #vitrifiedtiles #construction #gomax",
   "history": [
-   {
-    "what": "Made by Claude (v2, animated)",
-    "when": "19 Nov"
-   },
    {
     "what": "Re-rendered in HD",
     "when": "19 Nov"
@@ -272,6 +268,11 @@
     "by": "Claude",
     "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
     "when": "10 Dec, 06:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+    "when": "10 Dec, 06:42 PM IST"
    }
   ],
   "version": 4,
@@ -705,10 +706,10 @@
   "time": "7:30 pm",
   "audio": "No music in the file. The characters' own voices and natural sounds only. Add an Instagram song in the app at low volume if you like (confirm the song with Claude before posting).",
   "cover": {
-   "src": "media/covers/cover_khokhli_final.jpg",
-   "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll.",
+   "src": "media/covers/cover_khokhli_v8.jpg",
+   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
    "status": "ready",
-   "version": 8
+   "version": 9
   },
   "media": {
    "src": "media/khokhli_v10.mp4",
@@ -753,11 +754,6 @@
   ],
   "caption": "Sikke se apni tile baja ke dekho. Dhab dhab awaaz aayi? Matlab tile khokhli hai, peeche khaali jagah.\n\nCement ka masala sookh ke sikudta hai aur tile ke neeche gap chhod deta hai. Wahi gap aage chalkar crack aur ukhadti tile banta hai. GoMax tile adhesive notch trowel se kanghi karke lagao, tile poori pakdi jaati hai.\n\nApni tile bajao aur comment karo: khokhli ya solid?\nRates ke liye DM karo. Architect, mason ya contractor ho? Aapke liye special offers.\n\n#tileadhesive #khokhlitile #hollowtiles #tilefixing #gomax",
   "history": [
-   {
-    "by": "Claude",
-    "what": "26 Nov: Sharad restarted the Khokhli reel. Voice script for ElevenLabs sent in chat (6 lines: Boy 'Mummy, yeh tile toh khokhli hai!', Mother 'Abhi six months pehle hi toh lagwayi thi…', Tau explains the empty masala, Tau with the GoMax bag 'Kanghi karke lagao…', Tau 'Poori pakad, koi khaali jagah nahi', Boy end line 'Aapki tile khokhli ya solid? Sikka baja ke dekho!'). Waiting for his audio files; then v9 with his voices on the v8 visuals.",
-    "when": "26 Nov, 10:01 PM IST"
-   },
    {
     "by": "Claude",
     "what": "v9: all 8 lines in Sharad's ElevenLabs voices (boy, mummy, Tau, new x-ray line, 'Koi bhi chalega? Nahi chalega', boy's end line); rebuilt from the clean original clips; THUK burst + ripple on the coin, slow push-in on every shot, x-ray scan line with 'Masala sookh ke sikuda / Bacha sirf khaali jagah', real P40 bag drops in with a thud, 'Poori pakad' tick, animated end card with P10 + P40 and 'Aapki tile khokhli ya solid?'; tak-tak-thuk knocks, trowel scrape, whooshes. 38.5 s, no music. Needs a new date and your Approve.",
@@ -852,6 +848,11 @@
     "by": "Claude",
     "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
     "when": "10 Dec, 06:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+    "when": "10 Dec, 06:42 PM IST"
    }
   ],
   "version": 10,
@@ -943,10 +944,10 @@
   "time": "7:30 pm",
   "audio": "Knocks (tak-tak), countdown ticks, whoosh + ding on each reveal and a soft beat are in the file. Voice slot ready: if a team member records the Haryanvi 'news anchor' lines, Claude adds them. You can also add a soft Instagram song in the app.",
   "cover": {
-   "src": "media/covers/cover_galti1_final.jpg",
-   "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll.",
+   "src": "media/covers/cover_galti1_v8.jpg",
+   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
    "status": "ready",
-   "version": 8
+   "version": 9
   },
   "media": {
    "src": "media/galtipakdo_v5.mp4",
@@ -971,10 +972,6 @@
   "status": "posted",
   "caption": "Is bathroom mein 3 galtiyan hain. Asli mistri teeno pakad lega. Tumne kitni pakdi?\n\nGalti 1: floor ka dhalaan nali ki taraf nahi, paani kone mein ruk gaya.\nGalti 2: tile ke neeche khaali jagah reh gayi, tile toot gayi.\nGalti 3: comment mein batao. Kal answer pin karenge.\n\nSahi tarika: nali ki taraf dhalaan, pehle waterproofing, phir tile adhesive.\n\nYe reel apne mistri ko bhejo, dekhte hain woh teeno pakadta hai ya nahi.\n\n#bathroomdesign #waterproofing #tileadhesive #tilefixing #gomax",
   "history": [
-   {
-    "what": "v3: GoMax Mistri Times masthead ('Mistri Edition', no Karnal), 2 mistakes revealed + 3rd in comments, new end card",
-    "when": "21 Nov, 9:05 pm"
-   },
    {
     "by": "GoMax / Sharad",
     "what": "Changes requested: why is intially the istri times cming and then the gomax mistri fix it",
@@ -1069,6 +1066,11 @@
     "by": "Claude",
     "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
     "when": "10 Dec, 06:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+    "when": "10 Dec, 06:42 PM IST"
    }
   ],
   "version": 5,
@@ -1097,10 +1099,10 @@
   "time": "9:30 am",
   "audio": "Sound effects only in the file (fan hum, whoosh + bass hit on each change, riser into the end card, stamp hit, bag thud). Add a trending song in the Instagram app: music note > Trending; Mix audio: song ~100, original audio ~40. Turn ON Instagram's 'AI info' label (the photos are AI-made in Google Flow).",
   "cover": {
-   "src": "media/covers/cover_pankha_final.jpg",
-   "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll.",
+   "src": "media/covers/cover_pankha_v8.jpg",
+   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
    "status": "ready",
-   "version": 8
+   "version": 9
   },
   "hooks": [
    "Pankha ghooma… aur mistri badal gaya.",
@@ -1131,11 +1133,6 @@
   "status": "posted",
   "caption": "Pankha ghooma… aur mistri badal gaya 😄 Tum inme se kaun ho?\n\n1️⃣ Mistri: \"Koi bhi chalega?\"\n2️⃣ Thekedaar: \"Jaldi khatam karo!\"\n3️⃣ Architect: \"Ekdum level chahiye.\"\n4️⃣ Ghar wale: \"Tile kabhi na hile.\"\n\nSab ki ek hi demand: sahi tile adhesive.\n\nComment mein apna number likho, aur us dost ko bhejo jo 2 number wala hai 😅\n\n#tileadhesive #mistri #construction #fantrend #gomax",
   "history": [
-   {
-    "by": "Claude (claude.ai chat)",
-    "what": "v4: hook and role text removed; zoom punch, flash, speed ramp, stamp and bag-drop effects; sound effects only so a trending song can go on top in the app. Needs your Approve.",
-    "when": "23 Nov, 06:41 PM IST"
-   },
    {
     "by": "Claude (claude.ai chat)",
     "what": "v5: new fan like the trend reference: dark wood blades very close to the camera, soft focus, round cream light with a gold ring at the top; blades now frame the corners all the time and sweep wide over him on each change. Everything else as v4. Needs your Approve.",
@@ -1230,6 +1227,11 @@
     "by": "Claude",
     "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
     "when": "10 Dec, 06:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+    "when": "10 Dec, 06:42 PM IST"
    }
   ],
   "version": 7,
@@ -1829,10 +1831,10 @@
   "time": "7:30 pm",
   "audio": "Tiku ji's original voice from the ad only (no song added). The bag and end cards (2.4 s) are silent; if Sharad wants an Instagram song under them, pick it on the phone at low volume and approve it.",
   "cover": {
-   "src": "media/covers/cover_tiku1_final.jpg",
-   "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll.",
+   "src": "media/covers/cover_tiku1_v8.jpg",
+   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
    "status": "ready",
-   "version": 8
+   "version": 9
   },
   "hooks": [
    "\"Ghar ka TALENTED member\" — Tiku ji",
@@ -1863,11 +1865,6 @@
   "status": "posted",
   "caption": "Ek baar GoMax lag gaya, toh tile ke saath bharosa bhi chipak jaata hai. 😄\n\nTiku ji ka gyaan, Episode 1. Aapke ghar ka talented member kaun hai? Comment mein batao 👇\n\n#tileadhesive #tikutalsania #gomax #ghar #tilefixing",
   "history": [
-   {
-    "by": "Claude",
-    "what": "Doubt for Sharad: Please listen before approving: his words weren't machine-checked. Clip = real ad 47.85–60.35 s, uncut audio. Confirm he says 'ghar ka talented member' exactly.",
-    "when": "24 Nov, 12:19 PM IST"
-   },
    {
     "by": "Claude",
     "what": "Cover v2: GoMax Pro style (clean, premium). Approve it in the Cover tab.",
@@ -1962,6 +1959,11 @@
     "by": "Claude",
     "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
     "when": "10 Dec, 06:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+    "when": "10 Dec, 06:42 PM IST"
    }
   ],
   "version": 5,
@@ -2434,10 +2436,10 @@
   "time": "7:30 pm",
   "audio": "Same as Ep 1: knocks, 3-2-1 countdown ticks, whoosh + ding on each reveal, soft beat. Add a soft in-app Instagram song if Sharad wants.",
   "cover": {
-   "src": "media/covers/cover_galti2_final.jpg",
-   "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll.",
+   "src": "media/covers/cover_galti2_v8.jpg",
+   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
    "status": "ready",
-   "version": 8
+   "version": 9
   },
   "hooks": [
    "Is kitchen mein 3 galtiyan hain. Tum kitni pakdoge? (curiosity)",
@@ -2561,6 +2563,11 @@
     "by": "Claude",
     "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
     "when": "10 Dec, 06:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+    "when": "10 Dec, 06:42 PM IST"
    }
   ],
   "version": 3,
@@ -2591,10 +2598,10 @@
   "next": "Approve → team adds voices + laugh in the app, posts with Instagram's AI label ON.",
   "audio": "Voices from Sharad's 6 files (Tau ×4, Tile Rani, Kaala Joint), courtroom sound under, SFX: gavel, whooshes, boing, lathi knocks, claps, ding. Optional: add Instagram's laugh sound at the verdict.",
   "cover": {
-   "src": "media/covers/cover_tau_final.jpg",
-   "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll.",
+   "src": "media/covers/cover_tau_v8.jpg",
+   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
    "status": "ready",
-   "version": 8
+   "version": 9
   },
   "hooks": [
    "Tau Ki Adalat: Mukadma No. 01",
@@ -2627,11 +2634,6 @@
   "status": "posted",
   "caption": "Tau Ki Adalat, Mukadma No. 1: Tile Rani vs Kaala Joint 😄\n\nBathroom aur kitchen mein saada cement ka joint paani aur gandagi sokh leta hai, isliye kaala padta hai. Geeli jagah ke liye epoxy grout.\n\nIs reel ko apne mistri ko bhejo.\n\n#tilegrout #epoxygrout #bathroomtiles #tilefixing #gomax",
   "history": [
-   {
-    "by": "Reviewer",
-    "what": "Reviewed v2: claims OK, but virality score/gate missing. Sent back to changes.",
-    "when": "26 Nov, 07:21 PM IST"
-   },
    {
     "by": "Claude (claude.ai chat)",
     "what": "v3: all voices in from Sharad's files (Tau: opening, saboot, faisla, catchphrase; Tile Rani; Kaala Joint replaces Flow's voice), each placed on its shot and levelled; added boing on Kaala Joint's shrug, double knock on the saboot tap, claps at the verdict, ding on the lesson card. Visuals unchanged. Needs your Approve.",
@@ -2726,6 +2728,11 @@
     "by": "Claude",
     "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
     "when": "10 Dec, 06:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+    "when": "10 Dec, 06:42 PM IST"
    }
   ],
   "version": 5,
@@ -3017,10 +3024,10 @@
   "link": "https://www.instagram.com/reel/DgmjNonh8mR/",
   "time": "7:30 pm",
   "cover": {
-   "src": "media/covers/cover_cement_final.jpg",
-   "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll.",
+   "src": "media/covers/cover_cement_v8.jpg",
+   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
    "status": "ready",
-   "version": 8
+   "version": 9
   },
   "media": {
    "src": "media/cement_vs_adhesive_v4.mp4",
@@ -3124,6 +3131,11 @@
     "by": "Claude",
     "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
     "when": "10 Dec, 06:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+    "when": "10 Dec, 06:42 PM IST"
    }
   ],
   "version": 4,
@@ -3146,10 +3158,10 @@
   "link": "https://www.instagram.com/reel/DgpN690Qnna/",
   "time": "7:30 pm",
   "cover": {
-   "src": "media/covers/cover_pureclean_final.jpg",
-   "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll.",
+   "src": "media/covers/cover_pureclean_v8.jpg",
+   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
    "status": "ready",
-   "version": 8
+   "version": 9
   },
   "media": {
    "src": "media/pureclean_v4.mp4",
@@ -3253,6 +3265,11 @@
     "by": "Claude",
     "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
     "when": "10 Dec, 06:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+    "when": "10 Dec, 06:42 PM IST"
    }
   ],
   "version": 4,
@@ -3275,10 +3292,10 @@
   "link": "https://www.instagram.com/reel/DgiBXsLhat2/",
   "time": "7:30 pm",
   "cover": {
-   "src": "media/covers/cover_tiku2_final.jpg",
-   "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll.",
+   "src": "media/covers/cover_tiku2_v8.jpg",
+   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
    "status": "ready",
-   "version": 8
+   "version": 9
   },
   "media": {
    "src": "media/tiku2_v3.mp4",
@@ -3371,6 +3388,11 @@
     "by": "Claude",
     "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
     "when": "10 Dec, 06:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+    "when": "10 Dec, 06:42 PM IST"
    }
   ],
   "version": 3,
@@ -4076,10 +4098,10 @@
   "date": "2026-12-12",
   "time": "7:30 pm",
   "cover": {
-   "src": "media/covers/cover_wrapped_final.jpg",
-   "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll.",
+   "src": "media/covers/cover_wrapped_v8.jpg",
+   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
    "status": "ready",
-   "version": 8
+   "version": 9
   },
   "media": {
    "src": "media/wrapped_v1.mp4",
@@ -4144,6 +4166,11 @@
     "by": "Claude",
     "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
     "when": "10 Dec, 06:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+    "when": "10 Dec, 06:42 PM IST"
    }
   ],
   "version": 1,
@@ -4233,6 +4260,16 @@
     "by": "Claude",
     "what": "v1 from the real site video, new sticker design. Needs your Approve.",
     "when": "10 Dec, 03:04 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "ElevenLabs SFX made (lid pop, trowel scrape, sponge wipe, sparkle, whoosh). Mixing on the Mac → v2. Plan: docs/handover/2026-12-10-sfx-and-wrapped.md",
+    "when": "10 Dec, 06:39 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Sharad wants a girl narrating in the background. Script + timings: docs/handover/2026-12-10-sfx-and-wrapped.md. To be made with ElevenLabs on the Mac together with the SFX → v2.",
+    "when": "10 Dec, 06:46 PM IST"
    }
   ],
   "version": 1,
@@ -4328,6 +4365,16 @@
     "by": "Claude",
     "what": "v2: new premium sticker design (white rounded stickers like the covers, blurred-frame end card with A/B/C answers). Sanidhi: the old design wasn't good. Same real clips and lines.",
     "when": "10 Dec, 03:04 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "ElevenLabs factory SFX made (stitching kadak, belt, bag thud, truck, whoosh). Mixing on the Mac → v3. Plan: docs/handover/2026-12-10-sfx-and-wrapped.md",
+    "when": "10 Dec, 06:39 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Sharad wants a girl narrating in the background. Script + timings: docs/handover/2026-12-10-sfx-and-wrapped.md. To be made with ElevenLabs on the Mac together with the SFX → v3.",
+    "when": "10 Dec, 06:46 PM IST"
    }
   ],
   "version": 2,
