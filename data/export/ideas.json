@@ -1,14 +1,26 @@
 {
+ "09812a058cd748a39945": {
+  "line": "Aapka 2026 Wrapped: 1 saal, kitne bag, kitni deewarein",
+  "note": "Trend: 2026 Wrapped year-end recap format (Gen Z graphics, slide per stat); even PM Modi posted one on 6 Dec 2026 so it is live this week. Proof: https://www.indiatvnews.com/news/india/the-constant-track-india-first-pm-modi-joins-2026-wrapped-trend-highlights-country-s-key-achievements-2026-12-06-1061205 . Mechanic: slide 1 = \"Your 2026 Wrapped\" title, each slide one big stat/title card (Top adhesive, Top mistri mistake, Most asked question), last slide recap + one CTA. GoMax version: ONLY real facts (bag codes, our own posts, real questions from comments); no invented numbers. Made free in code (Pillow, GoMax Pro style), no AI, no cost. Virality 7/10 (live trend, clean fit, but must use real data; trend peaks before end of Dec so post within ~week).",
+  "type": "carousel",
+  "added": "2026-12-07",
+  "emoji": "🔥",
+  "order": 50,
+  "title": "GoMax 2026 Wrapped: mistri ka saal",
+  "source": "Viral Scout",
+  "status": "made"
+ },
  "1d9f808a85f64da5990e": {
   "line": "Ek deewar, do bag. Aap kaunsa chunoge?",
   "note": "Trend: This-or-That (two options on screen + comment question) listed in Pixtale Nov-2026 roundup https://thepixtale.com/blog/instagram-reels-trends/ (updated 9 Nov; format, not a dated viral clip). Mechanic: two options split-screen, a tap/beat changes each pair, each pair numbered 1/2 for comments, last pair is the GoMax pick with a reason. How made: free in code with real bag photos, no AI. Virality score 6/10 (comment game fits doc 13 gate 4; trend proof is weak).",
   "type": "reel",
   "added": "2026-11-29",
   "emoji": "🤔",
+  "moved": "2026-12-10T09:12:08.787Z",
   "order": 51,
   "title": "This or That: mistri edition (P10 ya P20? comment karo)",
   "source": "Viral Scout",
-  "status": "waiting"
+  "status": "dropped"
  },
  "2b6487d2148d4f5e8c11": {
   "line": "\"Har kaam ka apna bag.\" Every thud of the bag swaps the bag and the job: floor > wall > vitrified > big slab > tile-on-tile > pool.",
@@ -19,7 +31,32 @@
   "order": -7,
   "title": "Bag patko, kaam badlo (outfit-transition trend)",
   "source": "Viral Scout",
-  "status": "waiting"
+  "status": "making",
+  "thread": [
+   {
+    "who": "you",
+    "name": "Sharad",
+    "text": "Make it",
+    "when": "10 Dec, 2:47 pm"
+   },
+   {
+    "who": "claude",
+    "text": "Needs a quick shoot (free, 10 min): phone fixed on a stand, a mistri drops a bag on each beat. Each drop = new bag + new job: floor P10, wall P20, big vitrified P40, slab. 6 takes of 2 s, same spot. Send the clips and I edit the same day.",
+    "when": "10 Dec, 02:53 PM IST"
+   },
+   {
+    "who": "you",
+    "name": "Sharad",
+    "text": "Make it",
+    "when": "10 Dec, 2:53 pm"
+   }
+  ],
+  "request": {
+   "at": "2026-12-10T09:23:46.531Z",
+   "by": "GoMax / Sharad",
+   "action": "make"
+  },
+  "threadPending": true
  },
  "2cd5d2efe0664a52876f": {
   "line": "Bag ki entry, slow-mo, Sajan Sajan beat.",
@@ -36,14 +73,67 @@
    "score": 6
   }
  },
+ "2d7e4359240142f49259": {
+  "line": "Dear Mistri-ji, mujhe chahiye: pakka kaam, sidha joint, aur ___ (jo size mein nahi aata)",
+  "note": "Trend: Dear Santa, I'm a Size, on-screen wishlist finished with something that doesn't come in sizes (Last Christmas instrumental or original audio): https://newengen.com/insights/instagram-trends/ (4 Dec 2026, one source). Mechanic: 3 wishlist lines appear on tap-beat, last line is the punchline, which is the GoMax bag (real photo, P-code from brand guide, no new claims). Free in code, 30 min. Visual hook: bag pops in on the beat. Seasonal (Christmas tie-in weak in India, so use the format not the theme). Virality score 6/10.",
+  "type": "reel",
+  "added": "2026-12-10",
+  "emoji": "🧰",
+  "order": 50,
+  "title": "Dear Mistri-ji, I am looking for... (wishlist reel)",
+  "source": "Viral Scout",
+  "status": "waiting"
+ },
+ "4cdfaa75269649bf9da8": {
+  "line": "Pencil deewar mein ghus gayi? Tile ke peeche bhi check karo",
+  "note": "Trend: viral video of a man hammering a pencil into the wall of his Rs 1.5 crore Noida flat, sparking construction-quality debate. Proof: https://newsable.asianetnews.com/amp/india/noida-man-hammers-pencil-into-rs-1-5-crore-flat-wall-construction-quality-articleshow-yqe38ai (date not shown in search, check before use; may be older than 10 days). Mechanic: hook = pencil pushes into wall, reaction, then \"quality check\" reveal. GoMax version: tap-test a tiled wall (thapki, our existing Tau ki Thapki idea) / show a good fix. No claims about tests beyond what we really film. 2-min phone footage: pencil/hammer on plain wall, then thapki on tile. No AI, free. Virality 6/10 (date unverified).",
+  "type": "reel",
+  "added": "2026-12-07",
+  "emoji": "🔥",
+  "order": 50,
+  "title": "Pencil test: kya aapki deewar/tile pass hai?",
+  "source": "Viral Scout",
+  "status": "waiting",
+  "thread": [
+   {
+    "who": "you",
+    "name": "Sharad",
+    "text": "Make it",
+    "when": "10 Dec, 2:45 pm"
+   },
+   {
+    "who": "claude",
+    "text": "Needs a real shoot: someone presses a pencil into a weak plaster wall (no damage to anyone's house), then taps a GoMax-fixed tile: solid. I checked repeats: different from the coin test (posted 23 & 28 Nov), so OK. Send the clip and I edit it. Note: the Noida pencil news may be old, I'll keep the hook general.",
+    "when": "10 Dec, 02:53 PM IST"
+   }
+  ],
+  "request": {
+   "at": "2026-12-10T09:15:51.903Z",
+   "by": "GoMax / Sharad",
+   "action": "make"
+  },
+  "threadPending": false
+ },
  "51fc3806401a42d7a83f": {
   "line": "\"Vitrified pe cement ka masala? NO. Bade tile pe sasta adhesive? NO. Kitchen mein cement grout? NO. Sahi class ka GoMax? YESSS.\"",
   "note": "Trend: 'No, No, No… Yes!' (NewEngen Nov 2026 list: https://newengen.com/insights/instagram-trends/ ; also in our 21 Nov scout notes). Mechanic: 3-4 very short labelled clips, each gets a flat 'no' (head shake / red X) on the beat, the last one gets an over-the-top 'YES' payoff with the music drop; under 12 s. GoMax: mistri's face shaking head at each wrong practice (label on screen), then grin + thumbs up holding a GoMax bag, sparkle epoxy joint, end card. Audience: masons, contractors, homeowners (teaches 3 positions from the voice doc in 10 s). Effort: low. Make: footage: one mistri, 4 head-shakes + 1 big YES with bag (2 min on a phone); labels, X and stamp free in code. Fallback: free in code from bag photos + Pankha Flow stills. Virality 7/10.",
   "type": "reel",
   "added": "24 Nov",
   "emoji": "🙅",
+  "moved": "2026-12-08T17:12:47.915Z",
   "order": -7,
   "title": "No, No, No… GoMax: Yes!",
+  "source": "Viral Scout",
+  "status": "future"
+ },
+ "57faeb5ba2304bbaae6f": {
+  "line": "Mujhe lagta hai is saal maine kuch khaas nahi kiya... (phir 12 clips)",
+  "note": "Trend: I Feel Like I Haven't Done Much This Year, low-key opener then one clip per month, audio Harry Styles Coming Up Roses (licensed; add in Instagram app): https://newengen.com/insights/instagram-trends/ (4 Dec 2026, one source). Mechanic: modest text opener, then 12 quick real clips Jan-Dec that prove the opposite. For GoMax: real site/lab/factory/team clips from the gallery, no AI. Free: ffmpeg from existing footage; needs Sharad/team to point to a clip per month. Visual hook: first clip is a bag-stack or tile slam. Virality score 6/10.",
+  "type": "reel",
+  "added": "2026-12-10",
+  "emoji": "📅",
+  "order": 50,
+  "title": "Is saal kuch khaas nahi kiya? (1 clip per month, 2026)",
   "source": "Viral Scout",
   "status": "waiting"
  },
@@ -71,7 +161,26 @@
   "order": -7,
   "title": "GTA 6 edition: Mission Tile Passed",
   "source": "Viral Scout",
-  "status": "waiting"
+  "status": "making",
+  "thread": [
+   {
+    "who": "you",
+    "name": "Sharad",
+    "text": "Make it",
+    "when": "10 Dec, 2:47 pm"
+   },
+   {
+    "who": "claude",
+    "text": "Making it (free): game-style text on real tile footage. 'MISSION: shaadi se pehle bathroom'. Wrong way = WASTED, GoMax way = MISSION PASSED. No GTA logo or Rockstar art (copyright), only the meme style.",
+    "when": "10 Dec, 02:53 PM IST"
+   }
+  ],
+  "request": {
+   "at": "2026-12-10T09:17:59.640Z",
+   "by": "GoMax / Sharad",
+   "action": "make"
+  },
+  "threadPending": false
  },
  "8d5698fbd8314c2d9a97": {
   "line": "Mistri bolta hai cement kaafi hai. Sach kya hai? 20 second mein.",
@@ -82,6 +191,19 @@
   "order": 50,
   "title": "Myth vs Fact: \"Tile cement se bhi chipak jaati hai?\" (20 sec)",
   "source": "Viral Scout",
+  "status": "planned"
+ },
+ "a25930fef98e409eabe7": {
+  "by": "Claude",
+  "media": {
+   "type": "carousel",
+   "slides": [
+    "media/premium/highlights_preview.jpg",
+    "media/premium/post_p40_premium.jpg"
+   ]
+  },
+  "title": "Premium page look (Asian Paints level): 6 highlight covers + premium P40 post template",
+  "detail": "Highlight covers: media/premium/hl_products/adhesive/epoxy/tiku/galti/dealers.jpg (team sets them in the app: Profile > highlight > Edit > Edit cover). Example product post: media/premium/post_p40_premium.jpg. Rules: docs/rules/24-gomax-premium-design-system.md",
   "status": "waiting"
  },
  "advocate-army": {
@@ -104,7 +226,26 @@
   "order": -7,
   "title": "5 stages of mistri: 'bas shaadi se pehle ho jaana chahiye'",
   "source": "Viral Scout",
-  "status": "waiting"
+  "status": "making",
+  "thread": [
+   {
+    "who": "you",
+    "name": "Sharad",
+    "text": "Make it",
+    "when": "10 Dec, 1:28 pm"
+   },
+   {
+    "who": "claude",
+    "text": "On it. It needs one mistri acting 5 faces in the same corner. Pick one:\n1) Shoot it (free, best): phone on a stand, same spot, 5 takes of 3 s each: confident 'ho jayega ji', counting tiles, shaadi card arrives, Tau ji ka phone, sitting on bags at night. Plus one shot of a tile solid on the first tap. I add 'Stage 1-5' labels, the trend audio note and the GoMax end card.\n2) AI video (Google Flow, 6 clips x 10 credits, inside the free 50 a day, so ₹0). Looks less real.\nReply 1 or 2.",
+    "when": "10 Dec, 01:30 PM IST"
+   }
+  ],
+  "request": {
+   "at": "2026-12-10T07:58:10.926Z",
+   "by": "GoMax / Sharad",
+   "action": "make"
+  },
+  "threadPending": false
  },
  "birthmonth-adhesive": {
   "line": "12 months mapped to GoMax products (real bag photos with a coral glow). Each gets a personality line plus its real code, so people learn the range while playing.",
@@ -160,7 +301,56 @@
   "order": -7,
   "title": "Haan Shanaya, har ghar site se aaya hai",
   "source": "Viral Scout",
-  "status": "waiting"
+  "status": "waiting",
+  "thread": [
+   {
+    "who": "you",
+    "name": "Sharad",
+    "text": "Make it",
+    "when": "10 Dec, 2:48 pm"
+   },
+   {
+    "who": "claude",
+    "text": "Needs 2 people acting (10 min, phone): a snobby 'Ew, tum toh site wale lagte ho' + the mistri's calm reply 'Haan Shanaya, tumhare ghar ka har tile bhi kisi site wale ne lagaya hai'. Then GoMax bag + end card. Send the clips, I edit with captions.",
+    "when": "10 Dec, 02:53 PM IST"
+   }
+  ],
+  "request": {
+   "at": "2026-12-10T09:18:10.506Z",
+   "by": "GoMax / Sharad",
+   "action": "make"
+  },
+  "threadPending": false
+ },
+ "e755aee7abd34258a77c": {
+  "line": "Dilruba bag, dilnasheen deewar",
+  "note": "Trend: audio Dilruba Dilnasheen (Rito Riba, Siddhant Kaushal) is #2 on Virlo 7-day chart to 6 Dec 2026 and #5 on Snaplytics. Proof: https://virlo.ai/data/trending-songs-on-instagram and https://instagram-trending.snaplytics.io/ (chart is global, not India-only; popularity not a guarantee). Mechanic: beat-synced cuts of real GoMax bags/site shots, text pops on each beat, same cut style as Sajan Sajan idea. Made free with ffmpeg from real photos/clips; add the song inside Instagram (song must be approved by Sharad). Virality 6/10.",
+  "type": "reel",
+  "added": "2026-12-07",
+  "emoji": "🎵",
+  "order": 50,
+  "title": "Dilruba Dilnasheen audio: bag + mistri edit",
+  "source": "Viral Scout",
+  "status": "making",
+  "thread": [
+   {
+    "who": "you",
+    "name": "Sharad",
+    "text": "Make it",
+    "when": "10 Dec, 2:42 pm"
+   },
+   {
+    "who": "claude",
+    "text": "Making it now (free): beat cuts from the real factory + site footage (bags, stitching, slab wall), one word pops on each beat. The team adds the Dilruba Dilnasheen audio inside Instagram when posting (licensed music only works there). Will be in Content for Approve.",
+    "when": "10 Dec, 02:53 PM IST"
+   }
+  ],
+  "request": {
+   "at": "2026-12-10T09:12:00.404Z",
+   "by": "GoMax / Sharad",
+   "action": "make"
+  },
+  "threadPending": false
  },
  "expectation-reality": {
   "line": "Italian marble vs dhab-dhab tile. Contractors relate and forward.",
@@ -173,16 +363,47 @@
   "source": "Claude",
   "status": "made"
  },
+ "f34d4efe96e14489b079": {
+  "line": "Aapka 2026 GoMax Wrapped: kitni deewarein, kitne bags",
+  "note": "Trend: 2026 Wrapped (Spotify-Wrapped style year-end stat slides), listed in New Engen weekly trends, updated 4 Dec 2026: https://newengen.com/insights/instagram-trends/ . Global trend, not India-specific; seen on one source only. Mechanic: 6-8 swipe slides, one big stat per slide, last slide a CTA. For GoMax: slides use ONLY real numbers Sharad gives us (bags sold, dealers, product launches); no invented numbers. Made free in code (Pillow, GoMax Pro style, real bag photos). Needs Sharad to supply real stats first. Virality score 6/10.",
+  "type": "carousel",
+  "added": "2026-12-10",
+  "emoji": "🎁",
+  "order": 50,
+  "title": "GoMax Wrapped 2026: swipeable year-end carousel",
+  "source": "Viral Scout",
+  "status": "waiting",
+  "thread": [
+   {
+    "who": "you",
+    "name": "Sharad",
+    "text": "Make it",
+    "when": "10 Dec, 2:41 pm"
+   },
+   {
+    "who": "claude",
+    "text": "Ready to make, but I need REAL numbers from you (no guessing): bags sold in 2026, number of dealers, number of cities/states, new products launched this year, biggest site of the year. Send whatever you have in this chat.",
+    "when": "10 Dec, 02:53 PM IST"
+   }
+  ],
+  "request": {
+   "at": "2026-12-10T09:11:51.004Z",
+   "by": "GoMax / Sharad",
+   "action": "make"
+  },
+  "threadPending": false
+ },
  "f7a9bc7ea5dc4532a21c": {
   "line": "Naya Bond: mistri ki job bhi le lega? Nahi bhai, tile ka kaam GoMax ka.",
   "note": "TREND: \"Robert Pattinson will take our jobs\" memes after he was announced as new Bond; Social Ketchup 20 Nov: https://www.socialketchup.in/whats-trending/trends-roundup-12827314. MECHANIC: meme card/still of a famous face + caption listing jobs he will take, last line a twist. MADE: static meme in code (free), we cannot use the actor photo without rights: use text-only/silhouette card in navy+coral, no real person image. Trend is a news-site mention, hits peak soon so make in 24h or skip. VIRALITY 6/10 (funny, but weak GoMax link and short shelf life).",
   "type": "meme",
   "added": "2026-11-25",
   "emoji": "😂",
+  "moved": "2026-12-10T09:11:46.992Z",
   "order": 50,
   "title": "Naya Bond aaya: \"Hamari jobs kha jayega\" (mistri edition)",
   "source": "Viral Scout",
-  "status": "waiting",
+  "status": "dropped",
   "virality": {
    "gate": "1 maybe, 2 yes, 3 yes, 4 no",
    "score": 6
@@ -230,7 +451,7 @@
   "order": 3,
   "title": "Ghar Banao Diaries (micro-drama)",
   "source": "Claude",
-  "status": "planned"
+  "status": "idea"
  },
  "haryanvi-anchor": {
   "line": "A team member or dealer records 4 lines per episode. Free, 100% human.",
@@ -241,7 +462,7 @@
   "order": 21,
   "title": "Our own Haryanvi anchor voice",
   "source": "Claude",
-  "status": "making",
+  "status": "waiting",
   "thread": [
    {
     "who": "you",
@@ -253,13 +474,14 @@
     "who": "claude",
     "text": "Plan: ye human recording hai, AI nahi. Team member/dealer har episode ke 4 lines record karega, main script lines Haryanvi Hinglish mein likhungi, aur audio aate hi reel mein lagaungi (ffmpeg, free). Task Sanidhi ko de rahi hun: ek banda chuno + pehle episode ki 4 lines record karwao. Reply 'yes' and I'll send the script.",
     "when": "24 Nov, 01:04 PM IST"
+   },
+   {
+    "who": "claude",
+    "text": "Honest update: this showed 'In progress' since 24 Nov but was never made. I've moved it back to 'Needs your word'. Tap Make it again if you still want it, and I'll tell you what it needs (shoot, or free AI) the same day.",
+    "when": "10 Dec, 01:36 PM IST"
    }
   ],
-  "request": {
-   "at": "2026-11-24T06:38:20.588Z",
-   "by": "GoMax / Sharad",
-   "action": "make"
-  },
+  "request": null,
   "threadPending": false
  },
  "ig-series": {
@@ -271,7 +493,7 @@
   "order": 20,
   "title": "Use Instagram's Series feature",
   "source": "Claude",
-  "status": "making",
+  "status": "made",
   "thread": [
    {
     "who": "you",
@@ -283,10 +505,26 @@
     "who": "claude",
     "text": "Plan: koi file nahi banani. Ye Instagram ka setting hai: post karte waqt 'Add to series' mein Galti Pakdo / Tau / Ghar Banao ke naam se series banani hain. Tool: Instagram app (team), cost: free. Main har ready post ke notes mein series name likh dungi. Reply 'yes' and I'll make it.",
     "when": "24 Nov, 01:03 PM IST"
+   },
+   {
+    "who": "claude",
+    "text": "Honest update: this showed 'In progress' since 24 Nov but was never made. I've moved it back to 'Needs your word'. Tap Make it again if you still want it, and I'll tell you what it needs (shoot, or free AI) the same day.",
+    "when": "10 Dec, 01:36 PM IST"
+   },
+   {
+    "who": "you",
+    "name": "Sharad",
+    "text": "Make it",
+    "when": "10 Dec, 2:48 pm"
+   },
+   {
+    "who": "claude",
+    "text": "How to group episodes on Instagram (on the phone, @_gomax_industries): open the profile, tap + (create), choose Series if you see it, else open any reel, tap ⋯ > 'Add to series'. Make 3 series: 'Galti Pakdo' (Ep 1 bathroom, Ep 2 kitchen), 'Tiku ji Ka Gyaan' (Ep 1, Ep 2), 'Tau Ki Adalat' (Mukadma 01). Every new episode: add it to its series while posting. In the Control Room, Content already groups by series (series filter).",
+    "when": "10 Dec, 02:53 PM IST"
    }
   ],
   "request": {
-   "at": "2026-11-24T06:38:30.608Z",
+   "at": "2026-12-10T09:18:04.581Z",
    "by": "GoMax / Sharad",
    "action": "make"
   },
@@ -344,7 +582,7 @@
   "order": -3,
   "title": "Aap kaunsi deewar ho?",
   "source": "Sharad",
-  "status": "making",
+  "status": "made",
   "thread": [
    {
     "who": "you",
@@ -356,13 +594,30 @@
     "who": "claude",
     "text": "Plan: 1 interactive Story set (4-5 frames, 1080x1920) 'Aap kaunsi deewar ho?': naam ka pehla letter -> seelan / crack / khokhli tile / GoMax mazboot deewar, GoMax pe soft lesson, real bag photo + end card. Tool: code (Pillow), cost: free; slot: agle khaali story day. Reply 'yes' and I'll make it.",
     "when": "24 Nov, 01:03 PM IST"
+   },
+   {
+    "who": "claude",
+    "text": "Honest update: this showed 'In progress' since 24 Nov but was never made. I've moved it back to 'Needs your word'. Tap Make it again if you still want it, and I'll tell you what it needs (shoot, or free AI) the same day.",
+    "when": "10 Dec, 01:36 PM IST"
+   },
+   {
+    "who": "you",
+    "name": "Sharad",
+    "text": "Make it",
+    "when": "10 Dec, 2:47 pm"
+   },
+   {
+    "who": "claude",
+    "text": "Making it now (free): swipe carousel. Slide 1: 'Apne naam ka pehla akshar dekho'. Then letter groups → seelan wali / crack wali / khokhli tile wali / GoMax wali mazboot deewar, each with one simple fix. Last slide: 'Comment karo, aap kaunsi deewar ho?'",
+    "when": "10 Dec, 02:53 PM IST"
+   },
+   {
+    "who": "claude",
+    "text": "Made: 6-slide carousel, in Content for 16 Dec. Approve it there.",
+    "when": "10 Dec, 02:56 PM IST"
    }
   ],
-  "request": {
-   "at": "2026-11-24T06:36:42.002Z",
-   "by": "GoMax / Sharad",
-   "action": "make"
-  },
+  "request": null,
   "threadPending": false
  },
  "lab-test-slip": {
@@ -374,7 +629,7 @@
   "order": 4,
   "title": "Lab Test: 'Deewar pe tile sarki ya nahi?'",
   "source": "Claude",
-  "status": "planned"
+  "status": "idea"
  },
  "lab-test-stain": {
   "line": "Ketchup / tea on cement grout vs Purepoxy. Wipe. Visible in 1 second.",
@@ -385,7 +640,7 @@
   "order": 5,
   "title": "Lab Test: kaala joint vs sparkle joint",
   "source": "Claude",
-  "status": "planned"
+  "status": "idea"
  },
  "mistri-rashifal": {
   "line": "Funny weekly horoscope for site life, 12 rashis. 'Mesh: aaj cement time pe aayega. Vrishabh: thekedaar payment dega... shayad.' Recurring series.",
@@ -396,7 +651,7 @@
   "order": -3,
   "title": "Mistri Rashifal (weekly)",
   "source": "Sharad",
-  "status": "making",
+  "status": "made",
   "thread": [
    {
     "who": "you",
@@ -408,13 +663,30 @@
     "who": "claude",
     "text": "Plan: weekly carousel (6 slides, 2 rashi per slide, GoMax Pro style, navy/coral) 'Mistri Rashifal', funny site-life lines, last slide GoMax end card. Tool: code (Pillow), cost: free; pehla episode agle khaali slot mein. Reply 'yes' and I'll make it.",
     "when": "24 Nov, 01:04 PM IST"
+   },
+   {
+    "who": "claude",
+    "text": "Honest update: this showed 'In progress' since 24 Nov but was never made. I've moved it back to 'Needs your word'. Tap Make it again if you still want it, and I'll tell you what it needs (shoot, or free AI) the same day.",
+    "when": "10 Dec, 01:36 PM IST"
+   },
+   {
+    "who": "you",
+    "name": "Sharad",
+    "text": "Make it",
+    "when": "10 Dec, 2:48 pm"
+   },
+   {
+    "who": "claude",
+    "text": "Making Week 1 now (free): 12 rashi carousel, one funny site-life line each ('Mesh: aaj cement time pe aayega'), clean GoMax look. If you like it, it becomes a weekly series.",
+    "when": "10 Dec, 02:53 PM IST"
+   },
+   {
+    "who": "claude",
+    "text": "Made Week 1 (14-20 Dec), 6 slides, in Content for 14 Dec. Approve it there.",
+    "when": "10 Dec, 02:56 PM IST"
    }
   ],
-  "request": {
-   "at": "2026-11-24T06:36:54.371Z",
-   "by": "GoMax / Sharad",
-   "action": "make"
-  },
+  "request": null,
   "threadPending": false
  },
  "mistri-vs-engineer": {
@@ -423,10 +695,11 @@
   "type": "funny",
   "added": "21 Nov",
   "emoji": "😂",
+  "moved": "2026-12-10T09:11:25.242Z",
   "order": 6,
   "title": "Mistri vs Engineer POV",
   "source": "Claude",
-  "status": "idea"
+  "status": "dropped"
  },
  "moment-marketing": {
   "line": "When something trends, Tau or the P20 bag gives GoMax's take the same day (like Fevicol with Orry).",
@@ -437,7 +710,26 @@
   "order": 9,
   "title": "Moment marketing in 24 hours",
   "source": "Claude",
-  "status": "idea"
+  "status": "made",
+  "thread": [
+   {
+    "who": "you",
+    "name": "Sharad",
+    "text": "Make it",
+    "when": "10 Dec, 2:41 pm"
+   },
+   {
+    "who": "claude",
+    "text": "Done as a rule: Viral Scout checks trends 3x a week and files a same-day GoMax take as an idea marked 'Needs your word'. You tap Make it, I make it within the day.",
+    "when": "10 Dec, 02:53 PM IST"
+   }
+  ],
+  "request": {
+   "at": "2026-12-10T09:11:14.429Z",
+   "by": "GoMax / Sharad",
+   "action": "make"
+  },
+  "threadPending": false
  },
  "p20-one-liners": {
   "line": "'Main chipakta hoon, par chipku nahi.' Deadpan bag memes.",
@@ -448,7 +740,7 @@
   "order": 8,
   "title": "P20 bag one-liners (Orry-style persona)",
   "source": "Claude",
-  "status": "planned"
+  "status": "made"
  },
  "raat-2-baje": {
   "line": "Archived: Sharad dropped it (nobody liked it).",
@@ -490,10 +782,11 @@
   "type": "story",
   "added": "21 Nov",
   "emoji": "🔁",
+  "moved": "2026-12-10T08:07:51.701Z",
   "order": 17,
   "title": "Reshare yesterday's reel: 'Kal ka reel dekha?'",
   "source": "Claude",
-  "status": "idea"
+  "status": "dropped"
  },
  "shaadi-season": {
   "line": "Renovation rush before weddings. Tau episode + dealer post.",
@@ -501,10 +794,11 @@
   "type": "funny",
   "added": "21 Nov",
   "emoji": "💍",
+  "moved": "2026-12-10T09:10:54.742Z",
   "order": 15,
   "title": "Shaadi season: 'Shaadi se pehle ghar ki thapki'",
   "source": "Claude",
-  "status": "planned"
+  "status": "dropped"
  },
  "sikka-test": {
   "line": "'Apne ghar ki tile par sikka bajao. Awaaz kaisi aayi?' Poll: thak thak / dhab dhab.",
@@ -571,7 +865,26 @@
   "order": 13,
   "title": "Talking-object dramas (tile, cement, onion, tomato)",
   "source": "Sharad",
-  "status": "idea"
+  "status": "waiting",
+  "thread": [
+   {
+    "who": "you",
+    "name": "Sharad",
+    "text": "Make it",
+    "when": "10 Dec, 2:40 pm"
+   },
+   {
+    "who": "claude",
+    "text": "This needs AI video (Google Flow): about 3-4 clips x 10 credits, inside the free 50 a day, so ₹0. Say 'yes AI' and I make a talking tile + cement bag + onion drama. Rule 24: it will have a Hindi voice (ElevenLabs key needed).",
+    "when": "10 Dec, 02:53 PM IST"
+   }
+  ],
+  "request": {
+   "at": "2026-12-10T09:10:58.221Z",
+   "by": "GoMax / Sharad",
+   "action": "make"
+  },
+  "threadPending": false
  },
  "tau-ki-adalat": {
   "line": "Courtroom parody, Judge Tau with a gavel-lathi. Each episode a new case: 'Kaala Joint vs Bahu', 'Seelan vs Deewar', 'Sarakti Tile vs Mistri'. Witness is the tile itself, accused is the wrong method. Verdict line every time: 'Faisla: koi bhi chalega? Nahi chalega.' Like Gresbond's humour series and Roff's absurd ads, but desi.",
@@ -594,7 +907,7 @@
   "order": 2,
   "title": "Tau Ki Thapki (weekly series)",
   "source": "Claude",
-  "status": "planned"
+  "status": "idea"
  },
  "tau-rishta-bathroom": {
   "line": "Shaadi-season rishta visit. Everyone talks about the boy's job and salary; Tau quietly walks into the family's bathroom, sees black grout joints and announces: 'Naukri baad mein dekhenge… pehle joint kaale kyun se?' Rishta on hold. Punchline: 'Jo ghar ke joint na sambhal sake, woh chhori ne ke sambhalega?' Fix: epoxy grout, Purepoxy 22 sparkle shades.",
@@ -616,7 +929,26 @@
   "order": -8,
   "title": "Tau Ki Thapki: Tile bhi bhaag rahi se",
   "source": "Claude",
-  "status": "waiting"
+  "status": "making",
+  "thread": [
+   {
+    "who": "you",
+    "name": "Sharad",
+    "text": "Make it",
+    "when": "10 Dec, 1:27 pm"
+   },
+   {
+    "who": "claude",
+    "text": "On it. This one needs people acting, so pick one:\n1) Shoot it (free, best for views): a mistri + an owner + Tau with chai, one wall in the background. 3 short takes on a phone stand. Send the clips and I edit with the sliding-tile gag, captions and the 'T likha ho bag pe' end card the same day.\n2) AI video (Google Flow, about 3 clips x 10 credits, inside the free 50 a day, so ₹0). Looks less real than option 1.\nReply 1 or 2.",
+    "when": "10 Dec, 01:30 PM IST"
+   }
+  ],
+  "request": {
+   "at": "2026-12-10T07:57:31.127Z",
+   "by": "GoMax / Sharad",
+   "action": "make"
+  },
+  "threadPending": false
  },
  "thapki-challenge": {
   "line": "Two knocks on any tile + 'Khokhli ya solid?' + tag 3 friends. Weekly winners.",
@@ -627,7 +959,7 @@
   "order": 7,
   "title": "#ThapkiChallenge",
   "source": "Claude",
-  "status": "planned"
+  "status": "idea"
  },
  "tiku-gyaan": {
   "line": "10–15 s cuts from Tiku ji's real videos + text cards. Never AI.",
@@ -638,7 +970,7 @@
   "order": 14,
   "title": "Tiku ji Ka Gyaan (Fridays)",
   "source": "Sharad",
-  "status": "making",
+  "status": "planned",
   "thread": [
    {
     "who": "you",
@@ -652,11 +984,7 @@
     "when": "24 Nov, 01:04 PM IST"
    }
   ],
-  "request": {
-   "at": "2026-11-24T06:30:49.603Z",
-   "by": "GoMax / Sharad",
-   "action": "make"
-  },
+  "request": null,
   "threadPending": false
  },
  "walk-and-screen-reel": {
