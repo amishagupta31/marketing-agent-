@@ -1,0 +1,39 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-14-carousel-rashifal-w1",
+  "data": {
+   "format": "Reel",
+   "title": "Mistri Rashifal · 14–20 Dec (pause-the-reel trend)",
+   "version": 2,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-14-reel-rashifal-w1_v1.mp4",
+    "type": "video",
+    "poster": "media/2026-12-14-reel-rashifal-w1_v1_poster.jpg",
+    "download": [
+     "media/full/2026-12-14-reel-rashifal-w1_v1.mp4"
+    ]
+   },
+   "cover": {
+    "src": "media/covers/cover_rashifal_w1.jpg",
+    "status": "ready",
+    "version": 1
+   },
+   "caption": "Mistri ho? Apni rashi pe video roko 🔮\nScreenshot lo, aur rashi wale mistri dost ko tag karo.\n\nComment mein apni rashi likho: is hafte sach hua ya nahi? 👇\nHar somvaar naya Mistri Rashifal.\n\n#mistrirashifal #rashifal #mistri #construction #gomax",
+   "why": "Sharad, 11 Dec: make Rashifal better designed, interactive, built to go viral (10K views). Turned into the 'pause the video at your sign' trend: 12 premium cosmic cards, 1 second each, so people have to pause, rewatch and screenshot (watch time + loops), then comment their rashi and tag friends. Same 12 funny site lines as v1. Add a trending Instagram audio when posting (music only from IG's library).",
+   "virality": {
+    "score": 8,
+    "gate": "pass: proven pause/screenshot mechanic, identity hook (rashi), tag + comment ask, loops at 17.8 s"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-14-carousel-rashifal-w1",
+  "what": "v2: redesigned as a 17.8 s reel ('apni rashi pe video roko'): navy-cosmic premium cards, Hindi rashi names, 1 s per sign for pause/rewatch, comment + tag ask. Pick a trending IG audio when posting. Needs your Approve.",
+  "by": "Claude"
+ }
+]

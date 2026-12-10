@@ -1,0 +1,25 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file:///home/claude/fontlib/fonts.css"><link rel="stylesheet" href="file:///home/claude/covers/u/fonts2.css"><style>
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;color:#FBF6EE;font-family:'Familjen Grotesk';
+background:radial-gradient(90% 55% at 50% 42%,#24456b 0%,#14263f 55%,#0b1626 100%)}
+#stars{position:absolute;inset:0}
+.logo{position:absolute;left:50%;top:300px;transform:translateX(-50%);height:80px}
+.k{position:absolute;left:0;right:0;top:420px;text-align:center;font:700 30px 'Familjen Grotesk';letter-spacing:.34em;text-transform:uppercase;color:#F2C2AF}
+.ring{position:absolute;left:50%;top:520px;width:380px;height:380px;margin-left:-190px;border-radius:50%;border:3px solid rgba(231,148,123,.85);box-shadow:0 0 80px rgba(231,148,123,.35),inset 0 0 60px rgba(231,148,123,.15);display:flex;align-items:center;justify-content:center;font:400 190px/1 'DejaVu Sans';color:#F2A58C}
+.ring:before{content:'';position:absolute;inset:-26px;border-radius:50%;border:1px dashed rgba(242,194,175,.4)}
+.hi{position:absolute;left:0;right:0;top:950px;text-align:center;font:400 150px/1.1 'Tiro Devanagari Hindi';color:#FBF6EE}
+.en{position:absolute;left:0;right:0;top:1130px;text-align:center;font:700 34px 'Familjen Grotesk';letter-spacing:.4em;text-transform:uppercase;color:#C9D3E0}
+.line{position:absolute;left:90px;right:90px;top:1230px;text-align:center;font:italic 500 74px/1.15 Corm;color:#FBF6EE}
+.line b{color:#F2A58C;font-weight:700}
+.n{position:absolute;left:0;right:0;top:1580px;text-align:center;font:600 28px 'Familjen Grotesk';letter-spacing:.3em;color:rgba(201,211,224,.7)}
+.big{position:absolute;left:60px;right:60px;text-align:center}
+.s{font:italic 500 96px/1.05 Corm;color:#F2C2AF}.h{font:700 190px/.95 Bodoni;letter-spacing:-.02em}
+</style></head><body><canvas id=stars width=1080 height=1920></canvas><img class=logo src=logo_white.png><div id=x></div>
+<script>
+const c=document.getElementById('stars').getContext('2d');let s=7;const R=()=>{s=(s*9301+49297)%233280;return s/233280};
+for(let i=0;i<260;i++){c.fillStyle=`rgba(255,240,225,${.15+R()*.6})`;c.beginPath();c.arc(R()*1080,R()*1920,R()*2.2+.3,0,7);c.fill()}
+const D=[['♈','मेष','Mesh','Aaj cement time pe aayega. <b>Chai bhi.</b>'],['♉','वृषभ','Vrishabh','Thekedaar payment dega… <b>shayad.</b>'],['♊','मिथुन','Mithun','Do site ek saath. Dono pe <b>"bas aa raha hoon".</b>'],['♋','कर्क','Kark','Ghar wale shaadi se pehle kaam chahte hain. <b>Saans lo.</b>'],['♌','सिंह','Singh','Aaj aapka level <b>ekdum seedha</b> aayega.'],['♍','कन्या','Kanya','Tile ka dabba khula, <b>ek piece kam.</b> Shaant raho.'],['♎','तुला','Tula','Malik aur malkin ki pasand alag. <b>Dono ko sample dikhao.</b>'],['♏','वृश्चिक','Vrishchik','Purana mistri aapka kaam dekh ke <b>jalega.</b>'],['♐','धनु','Dhanu','Aaj seedhi deewar milegi, <b>kone nahi.</b>'],['♑','मकर','Makar','Chhutti maangoge, <b>kaam milega.</b>'],['♒','कुंभ','Kumbh','Naya auzaar, <b>nayi izzat.</b>'],['♓','मीन','Meen','Paani ki pipe wahi nikli jahan tile lagni thi. <b>Ruko.</b>']];
+const n=+new URLSearchParams(location.search).get('n');const X=document.getElementById('x');
+if(n==0){X.innerHTML='<div class=big style="top:560px"><div class=s>Mistri ho?</div><div class=h>Apni rashi</div><div class=s style="margin-top:18px">pe video roko 🔮</div></div><div class=k style="top:1260px">Mistri Rashifal · 14–20 Dec</div><div class=n style="top:1380px;font-size:34px;color:#F2C2AF">📸 Screenshot lo · dost ko tag karo</div>'}
+else if(n==13){X.innerHTML='<div class=big style="top:520px"><div class=s>Aapki rashi ka hafta</div><div class=h style="font-size:170px">sach hua?</div></div><div class=big style="top:980px;font:600 54px/1.5 Familjen Grotesk">Comment mein rashi likho 👇<br><span style="color:#F2A58C">Mesh · Singh · Meen…</span></div><div class=k style="top:1290px">Rashi wale mistri dost ko tag karo</div><div class=n style="top:1400px;font-size:30px;color:#C9D3E0">Har somvaar naya rashifal · Follow @_gomax_industries</div>'}
+else{const d=D[n-1];X.innerHTML=`<div class=k>Mistri Rashifal · 14–20 Dec</div><div class=ring>${d[0]}&#xFE0E;</div><div class=hi>${d[1]}</div><div class=en>${d[2]}</div><div class=line>${d[3]}</div><div class=n>${n} / 12</div>`}
+</script></body></html>
