@@ -65,3 +65,7 @@ After 24 h and 72 h, log in the post log: views, reach, non-follower %, **3-seco
 - Follows / reach < 0.5% → no reason to follow. Make it a series with a promise.
 
 Double down on whatever beats the brand's median by 2x or more (outlier multiple, doc 06). Keep a winning hook formula and re-run it on a new topic.
+
+
+## Add-on (10 Dec): the CTA is built into the video
+The ONE CTA appears inside the video too: a save moment, share arrows to IG's share button with a named person to send it to, and the comment question on the end card. Details: docs/rules/21-share-save-comment.md.

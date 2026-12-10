@@ -130,3 +130,7 @@ Rules from now on:
 
 ## Reels built product-first, with no single goal (Sharad, 4 Dec)
 Numbers to 21 Nov: 84–87% skip in 3 s, 0 saves, 0 comments, followers flat. Rule: every script follows doc 20: one goal → text + verbal hook from the audience's own problem in 0–1.5 s → value → one solution → ONE CTA matched to the goal. No logo or product before second 2. Log 24 h / 72 h numbers for every post (link required) or we can't learn.
+
+
+## Videos never asked people to share, save or comment (Sharad, 10 Dec)
+Reels got views but no saves, shares or comments. Rule: doc 21. Every reel builds in a save moment, share arrows and a comment game. Designs must be clean, minimal and premium (doc 22).

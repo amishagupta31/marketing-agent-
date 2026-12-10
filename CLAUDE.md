@@ -23,6 +23,7 @@ At the start of every VS Code session, start the live bridge with the Monitor to
 3. `docs/rules/02-brand-guide.md` (allowed claims, product codes), `docs/rules/03-voice-profile.md` (how we sound).
 4. `docs/playbooks/06-what-works.md` (caption formula, viral notes) and the current week plan (`docs/plans/plan-week-*.md`, newest date).
 4d. `docs/playbooks/20-reel-script-framework.md` + `docs/brands/gomax-audience-research.md`: EVERY reel/carousel script = one goal → HOOK (text + verbal, 0–1.5 s, from the audience's own problem/words) → VALUE → SOLUTION → ONE CTA matched to the goal (Sharad, 4 Dec: reels must be built to travel). Works for every brand; each brand gets its own `docs/brands/<brand>-audience-research.md`.
+4e. `docs/rules/21-share-save-comment.md`: every video builds in a save moment, a share moment (arrows to IG's share/save) and a comment game (Sharad, 10 Dec). `docs/rules/22-premium-clean-minimal.md`: Sharad's taste is clean, minimal, premium.
 4c. `docs/rules/19-visual-hook.md`: every video opens with a visual hook in 0–1.5 s (Sharad, 27 Nov).
 4b. `docs/rules/18-gomax-pro-style.md`: the visual style for every post and cover (clean, premium; Sharad asked 24 Nov).
 5. `docs/playbooks/12-playbook-formats-audiences-ai-video.md` for formats, audiences, Tiku rules, AI reels.
