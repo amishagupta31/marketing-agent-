@@ -56,3 +56,18 @@ Sharad: v6 was a copy-paste of Asian Paints; go one level up. Template `scripts/
 4. **GoMax logo big** (78 px tall, top centre) on every cover.
 5. **Hooks (from Sanjeev Jain's grid: "TOYOTA REJECTED HIM", "DANGER", "CHOCOLATE STORY", "Don't ignore these 5"), but in our premium design and always true:** curiosity ("Raaz khula: Itna Perfect kaise?"), warning ("Galat bag = Tile gayi!"), secret ("Mistri ye nahi batayega"), challenge ("3 galtiyan chhupi hain. Dikhi?"), self-check ("Aapki tile bhi Khokhli?"), verdict ("Faisla aa gaya"). Never invent numbers or claims (no "99%", no "1 minute"); only claims from the brand guide (Pure Clean = rinse-free -> "baad mein dhona nahi!").
 6. Series look: Tiku ji = cream wall + polaroid + note + bag; Galti Pakdo = navy wall + two polaroids + red circles; Tau = terracotta wall + court polaroid + verdict note; Khokhli/Cement = full-bleed tile photo + editorial serif; products = dark marble + bags + paint chip; Pankha/trends = cream wall + "Mistri. Thekedaar. Ghar wale." list + polaroid.
+
+
+## FINAL (10 Dec, Sharad: "sab ek jaise mat rakho; har series ka ek pick karo, main cheez highlight karo") = USE THIS
+One look per series, the same for every episode; different looks across series so the grid has variety. Main subject is the biggest word.
+| Series | Look (source) | Hero |
+|---|---|---|
+| Tiku ji Ka Gyaan | v7 cream wall + polaroid + pinned hook note + real bag (mk7.py `tiku`) | "Tiku ji" big Bodoni, "ka Gyaan" small script |
+| Tau Ki Adalat | v7 terracotta wall + polaroid + verdict note | "Tau" big, "ki Adalat" script |
+| Galti Pakdo | v6 simple: full-bleed premium room + thin numbered rings + serif (c6.html) | "3 galtiyan" |
+| Khokhli Tile | v3 arch window (c3.html) | the boy in the arch |
+| Trends (Pankha) | v7 cream list "Mistri. Thekedaar. Ghar wale." + polaroid | the list |
+| Kaunsa Adhesive / Cement | v7 full-bleed tile + editorial serif + red hand note + chip | "Cement ya Adhesive?" |
+| Products (bags, Wrapped) | v6 dark marble + real bags + paint chip | product |
+| Pure Clean | v7 navy + bottle + chip + hand note | "Pure Clean" |
+Final files: control-room/media/covers/cover_<name>_final.jpg, grid: grid_preview_final.jpg.

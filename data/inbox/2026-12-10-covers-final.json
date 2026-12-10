@@ -1,0 +1,242 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-20-reel-kaunsa",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_kaunsa_final.jpg",
+    "version": 8,
+    "status": "ready",
+    "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-20-reel-kaunsa",
+  "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-24-reel-galtipakdo",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_galti1_final.jpg",
+    "version": 8,
+    "status": "ready",
+    "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-24-reel-galtipakdo",
+  "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-27-reel-tiku1",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tiku1_final.jpg",
+    "version": 8,
+    "status": "ready",
+    "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-27-reel-tiku1",
+  "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-23-reel-khokhli",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_khokhli_final.jpg",
+    "version": 8,
+    "status": "ready",
+    "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-23-reel-khokhli",
+  "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-24-reel-pankha",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_pankha_final.jpg",
+    "version": 8,
+    "status": "ready",
+    "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-24-reel-pankha",
+  "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tau_final.jpg",
+    "version": 8,
+    "status": "ready",
+    "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-tiku2",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tiku2_final.jpg",
+    "version": 8,
+    "status": "ready",
+    "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-tiku2",
+  "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-galti2",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_galti2_final.jpg",
+    "version": 8,
+    "status": "ready",
+    "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-30-reel-galti2",
+  "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-cement-vs-adhesive",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_cement_final.jpg",
+    "version": 8,
+    "status": "ready",
+    "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-cement-vs-adhesive",
+  "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-pureclean-talking-tile",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_pureclean_final.jpg",
+    "version": 8,
+    "status": "ready",
+    "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-pureclean-talking-tile",
+  "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-11-reel-tiku3",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tiku3_final.jpg",
+    "version": 8,
+    "status": "ready",
+    "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-11-reel-tiku3",
+  "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_wrapped_final.jpg",
+    "version": 8,
+    "status": "ready",
+    "note": "FINAL mix (Sharad, 10 Dec): each series its own look, same inside a series. Team changes posted covers in the app: Reel > ... > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
+  "by": "Claude"
+ }
+]

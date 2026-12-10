@@ -6,10 +6,10 @@ LOGO_W=lambda: {'t':'img','src':'logo_white.png','css':{'left':'50%','top':'285p
 DOODLE='<path d="M120 1180 C 60 1000, 180 880, 300 900"/><path d="M285 885 l22 14 -24 12"/><path d="M930 760 c40 -40 90 -10 70 40"/><path d="M960 1500 c60 20 70 90 20 120"/><path d="M880 640 l18 -40 M905 655 l38 -26 M915 682 l44 -6"/>'
 def tiku(ep,raw,q1,q2,bag):
   return [{'t':'bg','src':'wall_cream.jpg'},LOGO_N(),
-   {'t':'lock','s':'Tiku ji ka','b':'Gyaan','k':f'EPISODE {ep}','css':{'left':'0','right':'0','top':'395px','color':'#1B3352'}},
+   {'t':'ed','html':f'<div style="text-align:center;color:#1B3352"><div style="font:700 178px/0.88 Bodoni;letter-spacing:-.02em">Tiku ji</div><div style="font:400 80px/0.8 Pinyon;color:#B4523B;margin-top:4px">ka Gyaan</div><div style="font:600 22px Familjen Grotesk;letter-spacing:.42em;margin-top:22px">EPISODE {ep}</div></div>','css':{'left':'0','right':'0','top':'385px'}},
    {'t':'svg','col':'#1B3352','w':3,'d':DOODLE},
-   {'t':'pol','src':raw,'op':'50% 25%','cap':'Tiku Talsania','css':{'left':'230px','top':'760px','width':'620px','height':'860px','transform':'rotate(2deg)'}},
-   {'t':'note','s':q1,'b':q2,'css':{'left':'90px','top':'690px','width':'430px','transform':'rotate(-5deg)'}},
+   {'t':'pol','src':raw,'op':'50% 25%','cap':'Tiku Talsania','css':{'left':'230px','top':'800px','width':'620px','height':'840px','transform':'rotate(2deg)'}},
+   {'t':'note','s':q1,'b':q2,'css':{'left':'80px','top':'760px','width':'430px','transform':'rotate(-5deg)'}},
    {'t':'img','src':bag,'css':{'left':'760px','top':'1180px','height':'470px','transform':'rotate(8deg)','filter':'drop-shadow(0 26px 30px rgba(0,0,0,.35))'}}]
 def galti(ep,p1,p2,room):
   return [{'t':'bg','src':'wall_navy.jpg'},LOGO_W(),
@@ -29,7 +29,7 @@ C={
 'tiku3':tiku('03','raw_tiku3.png','Galat bag =','Tile gayi!','p40.png'),
 'galti1':galti('01',D,A,'bathroom'),
 'galti2':galti('02',K2,'k_1580642320204-a8e77935cc7b.jpg','kitchen'),
-'tau':[{'t':'bg','src':'wall_terra.jpg'},LOGO_W(),{'t':'lock','s':'Tau ki','b':'Adalat','k':'MUKADMA NO. 01','css':{'left':'0','right':'0','top':'395px','color':'#FBF6EE'}},
+'tau':[{'t':'bg','src':'wall_terra.jpg'},LOGO_W(),{'t':'lock','s':'ki Adalat','b':'Tau','k':'MUKADMA NO. 01','css':{'left':'0','right':'0','top':'395px','color':'#FBF6EE'}},
   {'t':'pol','src':'raw_tau.png','op':'50% 35%','cap':'Tile Rani vs Kaala Joint','css':{'left':'200px','top':'780px','width':'680px','height':'860px','transform':'rotate(-2deg)'}},
   {'t':'note','s':'Faisla aa gaya:','b':'Joint Kaala kyun?','css':{'left':'600px','top':'700px','width':'380px','transform':'rotate(6deg)'}},
   {'t':'svg','col':'#FBF6EE','w':3,'d':DOODLE}],
