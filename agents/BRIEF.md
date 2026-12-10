@@ -20,6 +20,7 @@
 - Never touch archived or dropped items, or items with `claimedBy` set by another session.
 
 ## How content must be
+- **Rule 24 (10 Dec): every reel has a Hinglish voice (ElevenLabs), is understood in one watch, and never repeats a topic already posted.** Check `docs/rules/24-voice-simple-no-repeats.md` before making anything.
 - **Virality first:** every post rides a live trend or format (Viral Scout ideas) and carries `virality: {score, gate}`. Under 6 doesn't go to the client.
 - **Look:** GoMax Pro style (`docs/rules/18-gomax-pro-style.md`): calm, premium, one idea per frame, one clean font, real photos large, coral on one word. No grids, chips, sunbursts, fake screens or "SWIPE" labels. Other clients use their own colours and logo from their profile, in the same clean style.
 - **Real footage:** start at the start of a thought and end on a payoff. Captions use only the real words (transcribe first).

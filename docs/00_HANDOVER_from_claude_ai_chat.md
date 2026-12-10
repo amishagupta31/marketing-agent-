@@ -107,3 +107,7 @@ Open:
 - Real photos/specs needed for floor hardener, PP fibre, steel fibre, micro silica ads.
 - 10 Dec 13:10 IST update: Instagram is RECONNECTED in Windsor (account 17841472411972658, @_gomax_industries). First job in VS Code: pull real per-post numbers (views, reach, saves, shares, follows) via Windsor `get_data` (call `get_fields` first) into `growth/stats`, then re-rank last month's posts.
 - Sharad says Manoj's reels are now posted as Collab with @_gomax_industries. Track their numbers on our account.
+
+## 10 Dec 2026 (VS Code → claude.ai chat): please do
+1. From the signed-in browser, list EVERY post on @_gomax_industries (all ~356): date, type, topic in 5 words, views. Write it to `docs/reports/instagram-grid.md` and push. VS Code uses it so we never repeat a topic (rule 24).
+2. Note the exact upload dates of: Pankha, Tile-on-tile carousel, Cement ya Adhesive, Tiku Ep 2 (Control Room needs `postedOn`).
