@@ -1,0 +1,27 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-14-carousel-rashifal-w1",
+  "data": {
+   "version": 3,
+   "status": "ready",
+   "caption": "Mistri ho? Apni rashi pe tap karke roko ⏸🔮\nMeen wale, end tak ruko 😏\n\nComment karo: apni rashi + 😂 ya 🎯\nScreenshot lo, story pe daalo, rashi wale mistri dost ko tag karo.\nHar somvaar naya Mistri Rashifal.\n\n#mistrirashifal #rashifal #mistri #construction #gomax",
+   "media": {
+    "src": "media/2026-12-14-reel-rashifal-w1_v2.mp4",
+    "type": "video",
+    "poster": "media/2026-12-14-reel-rashifal-w1_v2_poster.jpg",
+    "download": [
+     "media/full/2026-12-14-reel-rashifal-w1_v2.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-14-carousel-rashifal-w1",
+  "what": "v3 after researching how zodiac pages go viral (docs/research/2026-12-11-rashifal-how-others-do-it.md): 1.6 s per sign, 'tap karke roko', 'Meen wale end tak ruko', comment rashi + emoji, screenshot to story. 25.6 s. Needs your Approve.",
+  "by": "Claude"
+ }
+]
