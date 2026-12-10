@@ -1,0 +1,24 @@
+[
+ {
+  "op": "set",
+  "collection": "reports",
+  "id": "2026-12-10-instagram-review",
+  "data": {
+   "title": "Instagram review 10 Dec: 911 followers (+45 in 19 days); collab and premium finish reels win",
+   "date": "2026-12-10",
+   "by": "Claude",
+   "summary": "Own reels 266-1,380 views, ~0 comments. Team's premium epoxy finish reel 24.8k views/447 likes. Manoj (real mistri) GoMax reels 820k/365k/235k views but on his account, so no GoMax followers. Plan: collab every creator reel, 2 premium finish reels a week, save/share/comment moments in every video (doc 21), clean covers (doc 23), 3-4 reels/week, reply in the first hour.",
+   "file": "docs/reports/2026-12-10-instagram-review.md"
+  }
+ },
+ {
+  "op": "add",
+  "collection": "tasks",
+  "data": {
+   "title": "Ask Manoj to post his next GoMax reels as an Instagram Collab with @_gomax_industries (so views turn into GoMax followers)",
+   "owner": "Sharad",
+   "done": false,
+   "order": 15
+  }
+ }
+]

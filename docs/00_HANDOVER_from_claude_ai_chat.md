@@ -92,3 +92,16 @@ Comment mein apna number likho, aur us dost ko bhejo jo 2 number wala hai 😅
 **Built today:** phone layout fix; cover download; "Make one like this" (Ideas); instant chat replies `control-room/api/reply.js` (needs `ANTHROPIC_API_KEY` in Vercel); instant agent wake `api/nudge.js` (needs `GITHUB_DISPATCH_TOKEN`); hourly backup watcher; follow-up rule (agents/_common.md); Tiku Ep 1 v5 + cover v3; client pitch deck https://claude.ai/artifact/EWUB9s2wFwJTvz1FBSXqJA; plan `docs/platform/control-room-platform-plan.md`; test report `docs/platform/test-report-2026-11-25.md`.
 **Waiting on Sharad:** Vercel keys, Windsor, 2 pilot clients, HQ repo, Tiku live link, approvals (Tiku v5, Galti v5, Pankha v8 later).
 **Next build:** fix plan in `docs/platform/fix-plan.md`.
+
+
+## 10 Dec 2026 (claude.ai chat): handover to VS Code
+Done and in the Control Room (status ready, waiting for Sharad's Approve):
+- Tiku ji Ka Gyaan Ep 3 v1 (`media/tiku3_v1.mp4`, real clip only; render files `scripts/render/tiku3/`) + cover.
+- GoMax Wrapped 2026 reel v1 (`media/wrapped_v1.mp4`; `scripts/render/wrapped/w2.html` + `rec.py`) + cover.
+- Click-to-WhatsApp ads v1: 5 ads x 2 sizes (`media/ads/`, copy + targeting in `docs/plans/ads-click-to-whatsapp.md`). DRAFTS: no ads run, no money spent.
+New rules: doc 21 (share/save/comment in every video), doc 22 (clean minimal premium), doc 23 (covers). Instagram review: `docs/reports/2026-12-10-instagram-review.md`.
+Open:
+- Sharad: reconnect Instagram in Windsor (still inactive "password_changed" at 10 Dec 13:00 IST). The built-in browser on Sharad's Mac IS signed in to @_gomax_industries (read-only use: views from the /reels/ grid, og:description for likes/comments).
+- Brand Story Part 1 fixes (chhote audio, 5 modern backgrounds, ribbon blender, board animation, "phir se business karenge") are still pending; Part 2 v4 waits for feedback.
+- Pure Clean v4, Cement vs Adhesive v4, Galti Pakdo 2 v3: ready, waiting for Approve. Tiku Ep 2 v3: Sharad posts himself.
+- Real photos/specs needed for floor hardener, PP fibre, steel fibre, micro silica ads.
