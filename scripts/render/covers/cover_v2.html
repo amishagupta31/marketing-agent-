@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file:///home/claude/fontlib/fonts.css"><style>
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden}
+.bg{position:absolute;inset:0}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--g) 2px,transparent 2px),linear-gradient(90deg,var(--g) 2px,transparent 2px);background-size:135px 135px;-webkit-mask-image:radial-gradient(70% 55% at 50% 60%,#000,transparent)}
+.glow{position:absolute;left:140px;top:820px;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 65%)}
+.logo{position:absolute;left:50%;top:300px;transform:translateX(-50%);height:42px}
+.series{position:absolute;left:0;right:0;top:390px;text-align:center;font:italic 400 52px 'Instrument Serif',serif;letter-spacing:.01em}
+.series i{font-style:normal;font:700 22px 'Space Mono';letter-spacing:.14em;display:block;margin-top:10px;opacity:.7}
+.h{position:absolute;left:60px;right:60px;top:520px;text-align:center;font:400 108px/0.98 'Dela Gothic One';letter-spacing:-.02em}
+.h em{font-style:normal}
+.subj{position:absolute;left:50%;transform:translateX(-50%);bottom:var(--b,240px);max-width:1000px;max-height:var(--mh,900px);filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
+.fade{position:absolute;left:0;right:0;bottom:0;height:420px}
+.card{position:absolute;left:50%;top:860px;width:760px;transform:translateX(-50%) rotate(-3deg);border-radius:30px;border:14px solid #fff;box-shadow:0 40px 70px rgba(0,0,0,.35);overflow:hidden}
+.card img{display:block;width:100%}
+.bags{position:absolute;left:0;right:0;bottom:300px;display:flex;justify-content:center;align-items:flex-end;gap:10px}
+.bags img{height:520px;filter:drop-shadow(0 26px 30px rgba(0,0,0,.35))}
+</style></head><body><div id=r></div><script>
+const p=new URLSearchParams(location.search);
+const T={navy:{bg:'radial-gradient(120% 90% at 50% 35%,#24426A,#0F1F33)',fg:'#fff',em:'#E7947B',g:'rgba(255,255,255,.06)',glow:'rgba(231,148,123,.28)',logo:'logo_white.png',fade:'linear-gradient(transparent,#0F1F33)'},
+cream:{bg:'radial-gradient(120% 90% at 50% 35%,#FFFDF9,#EFE6D8)',fg:'#1B3352',em:'#C96A4E',g:'rgba(27,51,82,.06)',glow:'rgba(231,148,123,.22)',logo:'logo_navy.png',fade:'linear-gradient(transparent,#EFE6D8)'},
+coral:{bg:'radial-gradient(120% 90% at 50% 35%,#F2A68C,#DE7D61)',fg:'#1B3352',em:'#fff',g:'rgba(27,51,82,.08)',glow:'rgba(255,255,255,.25)',logo:'logo_navy.png',fade:'linear-gradient(transparent,#DE7D61)'}}[p.get('t')];
+let subj='';const k=p.get('k'),src=p.get('src');
+if(k=='cut')subj=`<img class=subj src="${src}" style="--b:${p.get("b")||0}px;--mh:${p.get("mh")||1000}px;${p.get("hh")?"height:"+p.get("hh")+"px;max-height:none":""}"><div class=fade style="background:${T.fade};height:${p.get('fh')||260}px"></div>`;
+if(k=='card')subj=`<div class=card><img src="${src}"></div>`;
+if(k=='bags')subj=`<div class=bags><img src=p10.png style="transform:rotate(-6deg)"><img src=p20.png style="height:580px"><img src=p40.png style="transform:rotate(6deg)"></div>`;
+const h=p.get('h').replace(/\*(.+?)\*/g,`<em style="color:${T.em}">$1</em>`);
+document.getElementById('r').innerHTML=`<div class=bg style="background:${T.bg}"></div><div class=grid style="--g:${T.g}"></div><div class=glow style="--glow:${T.glow}"></div>${subj}<img class=logo src="${T.logo}"><div class=series style="color:${T.fg}">${p.get('s')}<i>${p.get('ep')||''}</i></div><div class=h style="color:${T.fg}">${h}</div>`;
+</script></body></html>
