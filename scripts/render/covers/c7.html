@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file:///home/claude/fontlib/fonts.css"><link rel="stylesheet" href="fonts2.css"><style>
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#222}
+.L{position:absolute}
+.bgimg{inset:0;width:100%;height:100%;object-fit:cover}
+.pol{background:#fff;padding:22px 22px 90px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.pol img{display:block;width:100%;height:100%;object-fit:cover}
+.pol .cap{position:absolute;left:0;right:0;bottom:22px;text-align:center;font:italic 500 40px Corm;color:#2b2b2b}
+.note{background:#FBF7EF;padding:54px 40px 34px;box-shadow:0 14px 30px rgba(0,0,0,.25);color:#1B3352}
+.note:before{content:'';position:absolute;left:24px;right:24px;top:14px;height:20px;background:radial-gradient(circle,#555 5px,transparent 6px) 0 0/34px 20px repeat-x}
+.note .s{font:400 64px/0.9 Pinyon;color:#B4523B}.note .b{font:700 78px/0.95 Bodoni;letter-spacing:-.01em}.note .i{font:italic 500 38px Corm;margin-top:8px}
+.lock{text-align:center}.lock .s{font:400 92px/0.7 Pinyon}.lock .b{font:700 160px/0.9 Bodoni;letter-spacing:-.02em}.lock .k{font:600 22px 'Familjen Grotesk';letter-spacing:.42em;margin-top:18px}
+.hand{font:700 70px 'Caveat';color:#D2462F;transform:rotate(-6deg)}
+.ed{color:#fff}.ed .sm{font:500 46px 'Familjen Grotesk'}.ed .sc{font:400 110px/0.9 Pinyon}.ed .bd{font:700 120px/0.92 Bodoni;letter-spacing:-.02em}
+.chip{background:#fff;padding:14px 14px 18px;width:240px;box-shadow:0 24px 50px rgba(0,0,0,.4)}.chip div{height:160px}.chip b{display:block;margin-top:12px;font:600 24px 'Familjen Grotesk';letter-spacing:.06em;color:#1d1d1d}.chip span{font:500 19px 'Familjen Grotesk';letter-spacing:.1em;color:#555}
+svg.L{overflow:visible}
+</style></head><body><div id=r></div><script>
+const C=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+const st=o=>Object.entries(o||{}).map(([k,v])=>`${k}:${v}`).join(';');
+document.getElementById('r').innerHTML=C.map(e=>{const s=st(e.css);switch(e.t){
+case 'bg':return `<img class="L bgimg" src="${e.src}" style="${s}">`;
+case 'img':return `<img class=L src="${e.src}" style="${s}">`;
+case 'pol':return `<div class="L pol" style="${s}"><img src="${e.src}" style="object-position:${e.op||'center'}"><div class=cap>${e.cap||''}</div></div>`;
+case 'note':return `<div class="L note" style="${s}"><div class=s>${e.s||''}</div><div class=b>${e.b||''}</div><div class=i>${e.i||''}</div></div>`;
+case 'lock':return `<div class="L lock" style="${s}"><div class=s>${e.s}</div><div class=b>${e.b}</div><div class=k>${e.k||''}</div></div>`;
+case 'hand':return `<div class="L hand" style="${s}">${e.txt}</div>`;
+case 'ed':return `<div class="L ed" style="${s}">${e.html}</div>`;
+case 'chip':return `<div class="L chip" style="${s}"><div style="background:${e.c}"></div><b>${e.n}</b><span>${e.code}</span></div>`;
+case 'svg':return `<svg class=L style="${s}" width="1080" height="1920" viewBox="0 0 1080 1920"><g fill="none" stroke="${e.col||'#fff'}" stroke-width="${e.w||4}" stroke-linecap="round" stroke-linejoin="round">${e.d}</g></svg>`;
+case 'shade':return `<div class=L style="inset:0;background:${e.g}"></div>`;}}).join('');
+</script></body></html>

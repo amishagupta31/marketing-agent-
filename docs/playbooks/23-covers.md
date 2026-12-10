@@ -46,3 +46,13 @@ Template `scripts/render/covers/cover_v6_asianpaints.html`.
 - Galti Pakdo: a premium real room + thin white numbered rings (no cartoon).
 - Zoom/crop frames so no baked-in text, logos or subtitles show.
 Series stay recognisable by the label + photo type, while every cover shares the same premium lockup (like Asian Paints).
+
+
+## v7 (10 Dec evening) = CURRENT DEFAULT. "Asian Paints ka design + Sanjeev Jain jaise hooks"
+Sharad: v6 was a copy-paste of Asian Paints; go one level up. Template `scripts/render/covers/c7.html` + configs in `scripts/render/covers/mk7.py` (layers: bg, img, pol(aroid), note, lock(up), hand, ed(itorial text), chip, svg doodles).
+1. **Font pair:** Bodoni Moda 700 (big word) + Pinyon Script (flowing script line) + Cormorant Garamond italic (captions) + Familjen Grotesk spaced caps (labels). Red handwritten call-out in Caveat for the one shocking line. (fonts2.css)
+2. **The word is the subject** (WOOD / Pinks / Reds): our words are TILE, JOINT, GROUT, ADHESIVE, KHOKHLI, and the photo shows exactly that thing.
+3. **Layered composition, not bg + image + text:** wall/texture background -> a polaroid of the real frame -> a pinned notepad note with the hook -> a second element (the real bag, a second polaroid, a paint-chip card) -> thin hand-drawn doodle lines/arrows/heart -> series lockup like "The Home We Make" (Pinyon "Tiku ji ka" + Bodoni "Gyaan").
+4. **GoMax logo big** (78 px tall, top centre) on every cover.
+5. **Hooks (from Sanjeev Jain's grid: "TOYOTA REJECTED HIM", "DANGER", "CHOCOLATE STORY", "Don't ignore these 5"), but in our premium design and always true:** curiosity ("Raaz khula: Itna Perfect kaise?"), warning ("Galat bag = Tile gayi!"), secret ("Mistri ye nahi batayega"), challenge ("3 galtiyan chhupi hain. Dikhi?"), self-check ("Aapki tile bhi Khokhli?"), verdict ("Faisla aa gaya"). Never invent numbers or claims (no "99%", no "1 minute"); only claims from the brand guide (Pure Clean = rinse-free -> "baad mein dhona nahi!").
+6. Series look: Tiku ji = cream wall + polaroid + note + bag; Galti Pakdo = navy wall + two polaroids + red circles; Tau = terracotta wall + court polaroid + verdict note; Khokhli/Cement = full-bleed tile photo + editorial serif; products = dark marble + bags + paint chip; Pankha/trends = cream wall + "Mistri. Thekedaar. Ghar wale." list + polaroid.
