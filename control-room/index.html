@@ -176,7 +176,10 @@ button.kpi{cursor:pointer}button.kpi:hover{border-color:var(--ink3)}
 .lfilters .chips{flex-wrap:wrap}
 .lfilters .chip{font-size:12.5px;padding:4px 10px;min-height:30px}
 .lscroll{overflow:auto}
-.lg{font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--ink3);padding:12px 14px 4px;display:flex;justify-content:space-between}
+.lg{font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--ink3);padding:12px 14px 8px;display:flex;justify-content:space-between;align-items:center;width:100%;background:none;border:0;cursor:pointer;font-family:inherit;text-align:left}
+.lg:hover{color:var(--ink)}.lgt{display:flex;align-items:center;gap:6px}.lg .ic{transition:transform .15s}.lgw.open .lg .ic{transform:rotate(90deg)}
+.sech[data-sk]{cursor:pointer;user-select:none}.sechev{display:inline-flex;align-self:center;color:var(--ink3);margin-right:-2px}.sechev .ic{transition:transform .15s;transform:rotate(90deg)}
+.sec.shut .sechev .ic{transform:none}.sec.shut>:not(.sech){display:none!important}
 .li{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:11px;align-items:center;width:100%;padding:8px 14px}
 .li:hover{background:var(--hover)}
 .li[aria-current=true]{background:var(--sunk)}
@@ -621,7 +624,7 @@ function contentItems(){
 function liHTML(it){
   const x=it.x,key=(it.k==="p"?"p:":"a:")+x.id,th=it.k==="p"?thumbOf(x):null;
   const st=it.k==="p"&&x.date<TODAY&&["planned","making","working"].includes(it.st)?"missed":it.st;
-  return `<button class="li" data-open="${esc(key)}" aria-current="${state.sel===key}"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic(TYPES[it.t][1])}</span><span class="tx"><b>${esc(x.title)}</b><span class="sb">${dot(st)}${(ST[st]||ST.planned)[0]}${it.k==="p"&&x.date?" · "+esc(fmtD(x.date)):it.k==="a"?" · v"+(x.version||1):""}</span></span></button>`;
+  return `<button class="li" data-open="${esc(key)}" aria-current="${state.sel===key}"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic(TYPES[it.t][1])}</span><span class="tx"><b>${esc(x.title)}</b><span class="sb">${dot(st)}${(ST[st]||ST.planned)[0]}${it.k==="p"&&x.date?" · "+esc(fmtD(dayOf(x))):it.k==="a"?" · v"+(x.version||1):""}</span></span></button>`;
 }
 function renderContent(){
   const el=$('[data-panel="content"]'),groups=contentItems(),flat=groups.flatMap(g=>g[1]);
@@ -632,7 +635,7 @@ function renderContent(){
       <input type="search" id="cq" placeholder="Search" value="${esc(state.cf.q)}" aria-label="Search content">
       <div class="chips">${[["all","All"]].concat(Object.entries(TYPES).map(([k,v])=>[k,v[0]+"s"])).map(([k,n])=>`<button class="chip" data-a="ctype" data-v="${k}" aria-pressed="${state.cf.type===k}">${n} <small>${tc[k]||0}</small></button>`).join("")}</div>
       <div class="chips"><button class="chip" data-a="cview" data-v="active" aria-pressed="${state.cf.view==="active"}">Active</button><button class="chip" data-a="cview" data-v="archived" aria-pressed="${state.cf.view==="archived"}">${ic("archive",14)}Archived</button></div>
-    </div><div class="lscroll">${flat.length?groups.filter(g=>g[1].length).map(([t,L])=>`<div class="lg"><span>${t}</span><span>${L.length}</span></div>${L.map(liHTML).join("")}`).join(""):`<div class="empty">Nothing here.</div>`}</div></div>
+    </div><div class="lscroll">${flat.length?groups.filter(g=>g[1].length).map(([t,L])=>{const op=grpOpen("content:"+t,t!=="Posted");return `<div class="lgw ${op?"open":""}"><button class="lg" data-a="grp" data-v="content:${esc(t)}" aria-expanded="${op}"><span class="lgt">${ic("right",13)}${t}</span><span>${L.length}</span></button>${op?L.map(liHTML).join(""):""}</div>`}).join(""):`<div class="empty">Nothing here.</div>`}</div></div>
     <div class="card dpane" id="dpane">${detailHTML()}</div></div>`;
 }
 function findSel(){if(!state.sel)return null;const [k,id]=[state.sel.slice(0,1),state.sel.slice(2)];return k==="p"?state.posts.find(p=>p.id===id):state.ai.find(r=>r.id===id)}
@@ -897,6 +900,8 @@ function renderSettings(){
 }
 
 /* ---------- render all ---------- */
+function grpOpen(k,def){state.grp=state.grp||{};return k in state.grp?state.grp[k]:def}
+function applyCollapse(){const t=state.tab;document.querySelectorAll('[data-panel="'+t+'"] .sec').forEach(sec=>{const h=sec.querySelector(":scope > .sech");if(!h)return;const h2=h.querySelector("h2");const k=t+":"+(h2?h2.textContent.trim():"");const op=grpOpen(k,true);sec.classList.toggle("shut",!op);h.dataset.sk=k;h.setAttribute("role","button");h.setAttribute("aria-expanded",String(op));if(!h.querySelector(".sechev")){const c=document.createElement("span");c.className="sechev";c.innerHTML=ic("right",14);h.prepend(c)}})}
 function renderAll(){
   const ls=$(".lscroll"),lsTop=ls?ls.scrollTop:0,wy=window.scrollY,ov=$("#dpane video"),vs=ov&&[ov.getAttribute("src"),ov.currentTime];
   renderShell();
@@ -904,6 +909,7 @@ function renderAll(){
   if(t==="inbox")renderInbox();else if(t==="calendar")renderCalendar();else if(t==="content")renderContent();
   else if(t==="ideas"){if(!document.activeElement||!document.activeElement.closest||!document.activeElement.closest("#addIdea,#copyVid"))renderIdeas()}
   else if(t==="insights")renderInsights();else if(t==="settings")renderSettings();
+  applyCollapse();
   const ls2=$(".lscroll");if(ls2&&lsTop)ls2.scrollTop=lsTop;
   const nv=$("#dpane video");if(vs&&vs[1]>0&&nv&&nv.getAttribute("src")===vs[0]){try{nv.currentTime=vs[1]}catch{}}
   const cs=$(".strip [aria-current=true]");if(cs)cs.scrollIntoView({block:"nearest",inline:"nearest"});
@@ -918,6 +924,7 @@ const playing=()=>[...document.querySelectorAll("video")].some(v=>!v.paused&&!v.
 document.addEventListener("pause",()=>{if(pendingR){pendingR=false;setTimeout(rerender,200)}},true);
 let picking=false;
 document.addEventListener("click",e=>{if(e.target.matches&&e.target.matches("input[type=file]"))picking=true},true);
+document.addEventListener("click",e=>{const h=e.target.closest&&e.target.closest(".sech[data-sk]");if(!h||e.target.closest("button,a,input,select,label"))return;const k=h.dataset.sk;state.grp=state.grp||{};state.grp[k]=!grpOpen(k,true);applyCollapse()});
 window.addEventListener("focus",()=>setTimeout(()=>{picking=false;if(pendingR){pendingR=false;rerender()}},800));
 const typingNow=()=>{const a=document.activeElement;return a&&a.matches&&a.matches("textarea,input[type=text],input[type=url],input[type=search],select")};
 document.addEventListener("focusout",()=>setTimeout(()=>{if(pendingR&&!typingNow()){pendingR=false;rerender()}},150));
@@ -1030,6 +1037,7 @@ const ACT={
   cview:(b)=>{state.cf.view=b.dataset.v;state.sel=null;renderAll()},
   scrollNeed:()=>{const n=$("#needSec");n&&n.scrollIntoView({behavior:"smooth",block:"start"})},
   ifl:(b)=>{state.ifl=b.dataset.v;renderAll()},
+  grp:(b)=>{const k=b.dataset.v;state.grp=state.grp||{};state.grp[k]=!grpOpen(k,!k.endsWith(":Posted"));renderAll()},
   cal:(b)=>{const v=+b.dataset.v;state.calOff=v===0?0:state.calOff+v;renderAll()},
   mstep:(b)=>{state.mStep=b.dataset.v;renderAll()},
   toggleDone:()=>{state.showDone=!state.showDone;renderAll()},
