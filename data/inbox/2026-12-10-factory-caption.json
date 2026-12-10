@@ -1,0 +1,17 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-14-reel-factory",
+  "data": {
+   "caption": "Aapki site tak pahunchne se pehle, har GoMax bag yahan banta hai. 🏭\n\nBharai dhyaan se, silai pakki, phir seedha truck se aapki site tak. P10, P40, P100: har tile adhesive yahin tayyar hota hai, ISO 9001:2015 factory mein.\n\nAapki site pe kaunsa bag lagta hai? Comment mein likho: P10, P40 ya P100 👇\nVideo apne dealer bhai ko bhejo.\n\n#gomax #tileadhesive #madeinindia #tilefixing #behindthescenes"
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-14-reel-factory",
+  "what": "Caption written (matches the v6 voice + end-card poll). Needs your Approve.",
+  "by": "Claude"
+ }
+]
