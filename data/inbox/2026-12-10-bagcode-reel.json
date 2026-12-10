@@ -1,0 +1,55 @@
+[
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-18-reel-bag-code",
+  "data": {
+   "date": "2026-12-18",
+   "title": "Bag ka code kaise padhein? C2TE ka matlab (reel)",
+   "format": "Reel",
+   "series": "Education",
+   "audience": "Mason / dealer",
+   "goal": "Save",
+   "status": "ready",
+   "version": 1,
+   "media": {
+    "src": "media/2026-12-18-reel-bag-code_v1.mp4",
+    "type": "video",
+    "poster": "media/2026-12-18-reel-bag-code_v1_poster.jpg",
+    "download": [
+     "media/full/2026-12-18-reel-bag-code_v1.mp4"
+    ]
+   },
+   "cover": {
+    "src": "media/covers/cover_bagcode_v1.jpg",
+    "status": "ready",
+    "version": 1
+   },
+   "caption": "Bag pe likha C2TE… matlab kya? 👀\n\nC = cement based · 1/2 = pakad · T = tile slip nahi karti · E = lagane ka zyada time.\nFloor: P10 (C1T) · Deewar: P20 (C1TE) · Badi tile: P40 (C2TE)\n\nSave karo, site pe kaam aayega 🔖\nAapki site pe kaunsa code lagta hai? Comment karo 👇\n\n#gomax #tileadhesive #c2te #tilefixing #mistri",
+   "why": "Sharad, 10 Dec: 'we need reels more'. Carousel idea turned into a 31 s reel: premium cream, real bag photos, voice says every sticker word for word (doc 13), save moment + comment game.",
+   "check": "Code meanings are the standard EN 12004 meanings (C cementitious, 1 normal / 2 improved adhesion, T reduced slip, E extended open time). Sharad please confirm before posting.",
+   "history": [
+    {
+     "by": "Claude",
+     "what": "v1 made: 8 scenes, ElevenLabs 'Neerja M' voice = sticker text, whoosh on cuts. Needs your Approve.",
+     "when": "10 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-18-carousel-bag-code",
+  "data": {
+   "status": "archived"
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-18-carousel-bag-code",
+  "what": "Replaced by the reel version (2026-12-18-reel-bag-code), Sharad wants more reels.",
+  "by": "Claude"
+ }
+]

@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file:///home/claude/fontlib/fonts.css"><link rel="stylesheet" href="file:///home/claude/covers/u/fonts2.css"><style>
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:radial-gradient(120% 70% at 50% 40%,#FFFDF9,#EADFCC);color:#1B3352;font-family:'Familjen Grotesk'}
+.logo{position:absolute;left:50%;top:120px;transform:translateX(-50%);height:54px}
+.k{position:absolute;left:0;right:0;top:210px;text-align:center;font:600 24px 'Familjen Grotesk';letter-spacing:.42em;text-transform:uppercase;color:#B4523B}
+.code{position:absolute;left:0;right:0;top:330px;text-align:center;font:700 250px/1 Bodoni;letter-spacing:.04em;color:rgba(27,51,82,.18)}
+.code b{color:#C96A4E}.code.all{color:#1B3352}
+.cap{position:absolute;left:70px;right:70px;top:640px;text-align:center}
+.s{font:400 76px/1.1 Pinyon;color:#B4523B}.h{font:700 104px/1.02 Bodoni;letter-spacing:-.015em;margin-top:8px}
+.bag{position:absolute;left:50%;bottom:170px;transform:translateX(-50%);height:760px;filter:drop-shadow(0 40px 46px rgba(27,51,82,.3))}
+.rows{position:absolute;left:80px;right:80px;top:620px}
+.row{display:flex;align-items:center;gap:36px;background:#fff;border-radius:8px;padding:28px 40px;margin-bottom:28px;box-shadow:0 16px 34px rgba(27,51,82,.1)}
+.row img{height:230px}.row b{font:700 64px Bodoni;display:block}.row span{font:600 38px 'Familjen Grotesk';color:#4a5a70}
+.row i{margin-left:auto;font:700 40px 'Familjen Grotesk';border:3px solid #1B3352;border-radius:40px;padding:10px 22px;font-style:normal}
+.save{position:absolute;right:70px;bottom:360px;text-align:right;font:italic 400 52px Corm;color:#B4523B}
+.arrow{position:absolute;right:90px;bottom:180px;font:400 140px/1 'Familjen Grotesk';color:#C96A4E}
+.opts{position:absolute;left:120px;right:120px;top:1000px}
+.opts div{background:#fff;border:3px solid #1B3352;border-radius:60px;padding:26px;margin-bottom:30px;text-align:center;font:700 64px Bodoni}
+.h2{position:absolute;left:0;right:0;bottom:90px;text-align:center;font:600 26px 'Familjen Grotesk';letter-spacing:.14em;color:#8a96a6}
+</style></head><body><img class=logo src=logo_navy.png><div class=k id=k>Bag ka code</div><div id=x></div><div class=h2>@_gomax_industries</div>
+<script>
+const n=+new URLSearchParams(location.search).get('n');const X=document.getElementById('x');
+const code=(i)=>'<div class="code'+(i<0?' all':'')+'">'+['C','2','T','E'].map((c,j)=>j==i?'<b>'+c+'</b>':c).join('')+'</div>';
+const cap=(s,h)=>'<div class=cap><div class=s>'+s+'</div><div class=h>'+h+'</div></div>';
+const S=[
+ code(-1)+cap('Bag pe likha C2TE…','matlab kya?')+'<img class=bag src=p40.png>',
+ code(0)+cap('C =','Cement based')+'<img class=bag src=p40.png style="height:640px">',
+ code(1)+cap('1 = normal pakad','2 = zyada pakad')+'<img class=bag src=p40.png style="height:640px">',
+ code(2)+cap('T =','tile slip nahi karti')+'<img class=bag src=p40.png style="height:640px">',
+ code(3)+cap('E =','lagane ka zyada time')+'<img class=bag src=p40.png style="height:640px">',
+ '<div class=rows style="top:420px">'+[['p10.png','Floor','Pure Tile P10','C1T'],['p20.png','Deewar','Pure Tile P20','C1TE'],['p40.png','Badi tile','Pure Set P40','C2TE']].map(r=>'<div class=row><img src='+r[0]+'><div><b>'+r[1]+'</b><span>'+r[2]+'</span></div><i>'+r[3]+'</i></div>').join('')+'</div>',
+ code(-1)+cap('Save karo,','site pe kaam aayega')+'<div class=save>Save 🔖</div><div class=arrow>↘</div>',
+ cap('Aapki site pe','kaunsa code lagta hai?').replace('class=cap','class=cap style="top:420px"')+'<div class=opts><div>C1T</div><div>C1TE</div><div>C2TE</div></div><div style="position:absolute;left:0;right:0;top:1520px;text-align:center;font:italic 400 60px Corm;color:#B4523B">Comment karo 👇</div>'
+];
+X.innerHTML=S[n];if(n==7)document.getElementById('k').textContent='Comment game';
+</script></body></html>
