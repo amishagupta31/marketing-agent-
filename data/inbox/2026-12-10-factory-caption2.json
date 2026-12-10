@@ -1,0 +1,36 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-14-reel-factory",
+  "data": {
+   "caption": "Kaunsa bag aapki site pe lagta hai? 👇\nComment karo: P10, P40 ya P100\n\nJo dealer bhai GoMax rakhna chahte hain, comment mein \"DEALER\" likho, hum DM karenge.\n\n#gomax #tileadhesive #tilefixing #madeinindia #dealer",
+   "followUps": [
+    {
+     "what": "Reply to every DEALER comment with a DM (gomax-ig-engage drafts, Sharad approves)",
+     "when": "after posting",
+     "text": "Namaste! GoMax dealership ke liye apna shehar aur number bhej dijiye, hum call karenge.",
+     "done": false
+    }
+   ]
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-14-reel-factory",
+  "what": "Caption v2: short comment-karo style (P10/P40/P100 poll + comment DEALER for a DM). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "add",
+  "collection": "tasks",
+  "data": {
+   "title": "Factory reel: DM everyone who comments DEALER",
+   "owner": "Sharad",
+   "done": false,
+   "order": 40,
+   "detail": "After the factory reel goes live, reply by DM to each DEALER comment: 'Namaste! GoMax dealership ke liye apna shehar aur number bhej dijiye, hum call karenge.' Claude drafts, you approve."
+  }
+ }
+]
