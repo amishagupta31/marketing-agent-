@@ -1,0 +1,144 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-11-reel-tiku3",
+  "data": {
+   "version": 1,
+   "status": "ready",
+   "format": "Reel",
+   "series": "Tiku ji Ka Gyaan",
+   "title": "Tiku ji Ka Gyaan Ep 3: kaunsi tile pe kaunsa bag?",
+   "audience": "Dealers / contractors",
+   "media": {
+    "src": "media/tiku3_v1.mp4",
+    "type": "video",
+    "poster": "media/tiku3_v1_poster.jpg",
+    "download": [
+     "media/full/tiku3_v1.mp4"
+    ]
+   },
+   "why": "His real ad clip only (no AI, no new words): 'Ek baar GoMax lag gaya, toh phir tile ke saath bharosa bhi chipak jaata hai. GoMax mere ghar ka talented member. Jab tak ghar mein GoMax ka saath hai, tab tak koi stress nahi hai.' (checked with ElevenLabs transcription). Then GoMax bag-code cards P10/P20/P40 with real bag photos, a save sticker, share arrows and a P10/P20/P40 comment game (doc 21).",
+   "caption": "Tiku ji Ka Gyaan, Ep 3: tile ke hisaab se tile adhesive ka code chuno, koi bhi bag nahi chalega.\n\nFloor: P10 (C1T).\nDeewar: P20 (C1TE).\nBadi vitrified: P40 (C2TE).\n\nYe reel us mistri ko bhejo jo kehta hai \"koi bhi chalega\".\nAapki site pe kaunsa code lagta hai? Comment karo.\n\n#tikujikagyaan #tileadhesive #mistri #tilefixing #gomax",
+   "virality": {
+    "score": 6,
+    "gate": "Own series (Ep 2 ~13x page normal) + save frame + share arrows + comment game. No live trend."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-11-reel-tiku3",
+  "what": "v1 (32 s): real Tiku clip + bag-code cards, save/share/comment moments built in. Needs your Approve. Team adds Instagram music.",
+  "by": "Claude"
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "data": {
+   "date": "2026-12-12",
+   "time": "7:30 pm",
+   "format": "Reel",
+   "series": "GoMax Wrapped",
+   "title": "GoMax Wrapped 2026 (humari pick)",
+   "audience": "Masons / contractors / homeowners",
+   "status": "ready",
+   "version": 1,
+   "platforms": "Instagram + Facebook",
+   "language": "Hinglish",
+   "media": {
+    "src": "media/wrapped_v1.mp4",
+    "type": "video",
+    "poster": "media/wrapped_v1_poster.jpg",
+    "download": [
+     "media/full/wrapped_v1.mp4"
+    ]
+   },
+   "why": "'Wrapped' is the December trend (brands joined Wrapped, 3-4 Dec). Animated in code, 17 s, 6 scenes with a different layout each: No. 1 galti khokhli tile, No. 1 sawaal kaunsa adhesive (podium with real bags, save sticker), No. 1 awaaz tak tak, villain kaala joint (wanted poster + Purepoxy), end with comment + share/save arrows. Every 'No. 1' is labelled 'GoMax ki list', not a measured ranking. No Spotify name or logo.",
+   "caption": "GoMax Wrapped 2026: humari list mein tile ki saal ki No. 1 galti.\n\nNo. 1 galti: khokhli tile. Sikka bajao, dhab dhab matlab peeche khaali.\nNo. 1 sawaal: kaunsa tile adhesive. Floor P10 (C1T), deewar P20 (C1TE), badi vitrified P40 (C2TE).\nNo. 1 awaaz: tak tak. Tile poori pakdi hui.\nSaal ka villain: kaala joint. Fix: epoxy grout.\n\nYe Wrapped apne mistri dost ko bhejo.\nAapki saal ki No. 1 galti kya thi? Comment karo.\n\n#gomaxwrapped #tileadhesive #epoxygrout #khokhlitile #gomax",
+   "virality": {
+    "score": 7,
+    "gate": "Live December 'Wrapped' trend, no construction brand on it; save + share + comment built in."
+   },
+   "history": [
+    {
+     "what": "v1 made in code (free). Sound effects only; team adds Instagram music. Needs your Approve.",
+     "by": "Claude",
+     "when": "10 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-10-ads-whatsapp",
+  "data": {
+   "date": "2026-12-10",
+   "format": "Ad (Click-to-WhatsApp)",
+   "series": "Meta ads",
+   "title": "WhatsApp ads v1: epoxy, tile, floor, dealer, export (DRAFT, not running)",
+   "audience": "Contractors / homeowners / dealers / importers",
+   "status": "ready",
+   "version": 1,
+   "platforms": "Meta ads (Instagram + Facebook) to WhatsApp Business",
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/ads/ad_epoxy_feed.jpg",
+     "media/ads/ad_epoxy_story.jpg",
+     "media/ads/ad_tile_feed.jpg",
+     "media/ads/ad_tile_story.jpg",
+     "media/ads/ad_floor_feed.jpg",
+     "media/ads/ad_floor_story.jpg",
+     "media/ads/ad_dealer_feed.jpg",
+     "media/ads/ad_dealer_story.jpg",
+     "media/ads/ad_export_feed.jpg",
+     "media/ads/ad_export_story.jpg"
+    ],
+    "download": [
+     "media/full/ad_epoxy_feed.jpg",
+     "media/full/ad_epoxy_story.jpg",
+     "media/full/ad_tile_feed.jpg",
+     "media/full/ad_tile_story.jpg",
+     "media/full/ad_floor_feed.jpg",
+     "media/full/ad_floor_story.jpg",
+     "media/full/ad_dealer_feed.jpg",
+     "media/full/ad_dealer_story.jpg",
+     "media/full/ad_export_feed.jpg",
+     "media/full/ad_export_story.jpg"
+    ]
+   },
+   "why": "5 ads x 2 sizes (4:5 feed, 9:16 story). Copy, Meta fields, welcome messages and targeting areas are in docs/plans/ads-click-to-whatsapp.md. Nothing runs and no money is spent until you set up Ads Manager and approve. Floor hardener/fibre/micro silica ads use icons: send real photos + specs.",
+   "history": [
+    {
+     "what": "v1 creatives made in code. Needs your Approve + real photos for floor/fibre/micro silica.",
+     "by": "Claude",
+     "when": "10 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "add",
+  "collection": "tasks",
+  "data": {
+   "title": "Send real photos + specs: floor hardener, PP fibre, steel fibre, micro silica (for the WhatsApp ads)",
+   "owner": "Sharad",
+   "done": false,
+   "order": 20
+  }
+ },
+ {
+  "op": "add",
+  "collection": "tasks",
+  "data": {
+   "title": "Reconnect Instagram in Windsor (link in chat, 10 Dec) so real numbers flow into Insights",
+   "owner": "Sharad",
+   "done": false,
+   "order": 10
+  }
+ }
+]
