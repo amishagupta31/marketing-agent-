@@ -105,3 +105,5 @@ Open:
 - Brand Story Part 1 fixes (chhote audio, 5 modern backgrounds, ribbon blender, board animation, "phir se business karenge") are still pending; Part 2 v4 waits for feedback.
 - Pure Clean v4, Cement vs Adhesive v4, Galti Pakdo 2 v3: ready, waiting for Approve. Tiku Ep 2 v3: Sharad posts himself.
 - Real photos/specs needed for floor hardener, PP fibre, steel fibre, micro silica ads.
+- 10 Dec 13:10 IST update: Instagram is RECONNECTED in Windsor (account 17841472411972658, @_gomax_industries). First job in VS Code: pull real per-post numbers (views, reach, saves, shares, follows) via Windsor `get_data` (call `get_fields` first) into `growth/stats`, then re-rank last month's posts.
+- Sharad says Manoj's reels are now posted as Collab with @_gomax_industries. Track their numbers on our account.

@@ -1,0 +1,19 @@
+[
+ {
+  "op": "add",
+  "collection": "tasks",
+  "data": {
+   "title": "Instagram reconnected in Windsor (10 Dec). VS Code: pull real per-post numbers into Insights",
+   "owner": "Claude",
+   "done": false,
+   "order": 5
+  }
+ },
+ {
+  "op": "history",
+  "collection": "reports",
+  "id": "2026-12-10-instagram-review",
+  "what": "Sharad: Manoj's reels now go out as Collab; Instagram reconnected in Windsor.",
+  "by": "Claude"
+ }
+]
