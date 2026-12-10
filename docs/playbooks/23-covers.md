@@ -34,3 +34,15 @@ Where a real frame looks raw (grimy scene), draw a clean flat illustration in br
 
 ## v5 (10 Dec, after Sharad shared 12 reference grids) = CURRENT DEFAULT
 See docs/research/2026-12-10-grid-references.md. Template scripts/render/covers/cover_v5_editorial.html. v4 shapes stay as an alternative.
+
+
+## v6 (10 Dec, Sharad: "yours look kiddish, Asian Paints looks very premium, make it like Asian Paints") = CURRENT DEFAULT, replaces v2-v5
+Template `scripts/render/covers/cover_v6_asianpaints.html`.
+- NEVER: rounded heavy display fonts (Dela Gothic), gradient/coloured big words, cartoons/clip-art illustrations, stickers, outlined circles with emoji, busy colours. Those read as kiddish.
+- ALWAYS: one full-bleed real photo (the person's real frame, a premium interior from Unsplash in scripts/render/covers/unsplash/, or the product on dark marble/stone), lightly warm-graded.
+- Type: Playfair Display only for the headline, three lines = small italic (72px) / ONE big word in 700 (130-150px) / small italic. Then a thin coral rule and a spaced-caps label (Familjen Grotesk 22px, letter-spacing .42em) for the series and episode. Text cream #FBF6EE with a soft shadow, centred.
+- Text sits where the photo is calm: at the bottom over a soft dark gradient for people, at the top for rooms and products.
+- Products: real bags on dark marble with a soft shadow + an Asian Paints style paint-chip card (white card, colour block, PRODUCT NAME, CODE).
+- Galti Pakdo: a premium real room + thin white numbered rings (no cartoon).
+- Zoom/crop frames so no baked-in text, logos or subtitles show.
+Series stay recognisable by the label + photo type, while every cover shares the same premium lockup (like Asian Paints).

@@ -145,3 +145,7 @@ Sanidhi said "no auto posting". Do not build or turn on the publish scheduler (p
 - 13 code bugs fixed (stale approvals overriding archived/changes, cover approvals of posted posts in the Inbox, "script" AI reels invisible, ideas with odd status invisible, idea box not clearing → duplicates, series filter kept across clients, "Make it" re-sent on "On it", search counts, "Date passed" hiding "Needs review", image thumbnails, follower chart guards).
 - **Test Match reel not understood; reels without voice; repeats (Sanidhi, 10 Dec):** the Test Match reel used a cricket third-umpire game to explain C2TE, two ideas deep, so nobody got it. It also repeated the bag-code topic for the 4th time. **Rule 24: every reel has a voice, one message understood in one watch, check the posted-topics register before making anything.**
 - **Design rejected (10 Dec):** "yeh sab nahi achha lag raha, make good things and good designs" about the flat navy end card + plain gradient text. New standard: sticker style v2 (doc 22, scripts/render/sticker/).
+
+
+## Covers looked kiddish (Sharad, 10 Dec)
+Heavy rounded fonts, gradient big words, cartoon illustrations and stickers read as kiddish. Rule: covers and posts follow the Asian Paints look in doc 23 v6 (full-bleed real photo + Playfair serif + spaced caps + paint-chip cards).

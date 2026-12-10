@@ -5,7 +5,7 @@ Applies to EVERY format: reel covers, carousels, single posts, stories, highligh
 
 ## The look
 - **Palette:** navy #1B3352 (deep #0F1F33), coral #E7947B (text-coral #C96A4E), cream #F7F1E8 / #EFE6D8, white. Nothing else.
-- **Type:** small serif italic label (Instrument Serif) → big headline (Dela Gothic One, 2 lines max, key words coral) → tiny chips (Space Mono, caps). Hinglish, 2-6 words.
+- **Type (updated 10 Dec after 'kiddish' feedback):** Playfair Display serif headline: small italic line / one big 700 word / small italic line; spaced-caps label in Familjen Grotesk; no Dela Gothic, no gradient words, no cartoons or stickers. Hinglish, 2-6 words.
 - **Layout:** centred, symmetrical, top 25% for the lockup (logo, label, headline), bottom 60% for ONE hero (real bag cut-out, a real person cut-out, or a framed photo). Lots of empty space.
 - **Backgrounds:** soft radial gradient + faint tile grid + soft glow, OR a generated premium interior (see below). Never a busy frame, never a collage, never clip-art, never ✅ lists.
 - **Rotation:** navy → cream → coral in posting order, so the grid reads as a pattern.
