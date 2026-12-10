@@ -518,7 +518,7 @@ function renderShell(){
   setH($("#mSettings"),ic("settings"));
   setH($("#signOutBtn"),`${ic("logout")}Sign out`);
   $("#who").textContent=state.email?`${state.email}${state.isOwner?" · can approve":""}`:"";
-  const g=state.goal||{},fl=g.followers,tg=g.target||20000,pct=fl?Math.min(100,100*fl/tg):0;
+  const g=state.goal||{},fl=latestFollowers(),tg=g.target||20000,pct=fl?Math.min(100,100*fl/tg):0;
   const b=state.beat,busy=b&&(b.working||[]).length;
   const beat=`<span class="beat" title="${esc(b?(busy?b.working.join(" · "):b.lastNote||""):"")}"><i class="${busy?"busy":b?"ok":""}"></i><span>${b?(busy?"Claude is working: "+esc(b.working.join(" · ")):"Claude checked "+esc(b.lastCheck||"")):"Connecting…"}</span></span>`;
   const goal=`<button class="goal ${state.isOwner?"edit":""}" data-a="goal" title="${state.isOwner?"Tap to update the follower count":"Followers"}"><span class="gbar"><i style="width:${Math.max(pct,1).toFixed(1)}%"></i></span><b>${fl?fl.toLocaleString("en-IN"):"–"}</b><span>/ ${tg.toLocaleString("en-IN")}</span></button>`;
@@ -574,7 +574,7 @@ function renderInbox(){
   const d=new Date(TODAY+"T00:00:00"),mon=addDays(TODAY,-((d.getDay()+6)%7));
   const postedWk=vposts().filter(p=>effStatus(p)==="posted"&&p.date>=mon&&p.date<=addDays(mon,6)).length;
   const approvedN=vposts().filter(p=>effStatus(p)==="approved").length;
-  const g=state.goal||{},fl=g.followers,tg=g.target||20000;
+  const g=state.goal||{},fl=latestFollowers(),tg=g.target||20000;
   const open=state.tasks.filter(t=>own(t)!=="claude"&&(state.showDone||!t.done)).sort((a,b)=>(a.done-b.done)||((own(a)==="sharad"?0:1)-(own(b)==="sharad"?0:1))||((a.order||99)-(b.order||99)));
   const doneN=state.tasks.filter(t=>own(t)!=="claude"&&t.done).length;
   const mini=p=>{const th=thumbOf(p);return `<div class="row click" data-open="p:${esc(p.id)}"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic(TYPES[typeOfPost(p)][1])}</span><div class="tx"><span class="tt">${esc(p.title)}</span><span class="sb">${esc(fmtD(p.date))} · ${esc(p.time||"7:30 pm")}</span></div>${dot(effStatus(p))}</div>`};
@@ -796,11 +796,14 @@ function ideaCard(i){
 }
 
 /* ---------- CALENDAR ---------- */
+function latestFollowers(){const f=((state.stats||{}).followers||[]).filter(x=>x&&x.n).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0).pop();return f?f.n:(state.goal||{}).followers}
+const istDay=iso=>{try{return new Date(new Date(iso).getTime()+330*60000).toISOString().slice(0,10)}catch(e){return ""}};
+const dayOf=p=>p.status==="posted"?(p.postedOn||(p.postedAt?istDay(p.postedAt):"")||p.date):p.date;
 function renderCalendar(){
   const el=$('[data-panel="calendar"]');
   const d=new Date(TODAY+"T00:00:00"),dow=(d.getDay()+6)%7,start=addDays(TODAY,-dow+state.calOff*7);
   const series=[...new Set(vposts().map(p=>p.series).filter(Boolean))].sort();
-  const by={};vposts().filter(p=>p.status!=="archived"&&(!state.serF||p.series===state.serF)).forEach(p=>(by[p.date]=by[p.date]||[]).push(p));
+  const by={};vposts().filter(p=>p.status!=="archived"&&(!state.serF||p.series===state.serF)).forEach(p=>{const k=dayOf(p);(by[k]=by[k]||[]).push(p)});
   const stOf=p=>{const s=effStatus(p);return p.date<TODAY&&!["posted","paused","approved"].includes(s)?"missed":s};
   let h="";
   for(let w=0;w<2;w++){
@@ -828,7 +831,7 @@ function lineChart(pts){
     ${pts.map((p,i)=>(i===0||i===pts.length-1||pts.length<8)?`<text x="${X(i)}" y="${H-10}" text-anchor="middle">${esc(new Date(p.date+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short"}))}</text>`:"").join("")}</svg>`;
 }
 function renderInsights(){
-  const el=$('[data-panel="insights"]'),g=isGoMax()?(state.goal||{}):{},fl=g.followers,tg=g.target||20000,st=isGoMax()?(state.stats||{}):{};
+  const el=$('[data-panel="insights"]'),g=isGoMax()?(state.goal||{}):{},fl=isGoMax()?latestFollowers():g.followers,tg=g.target||20000,st=isGoMax()?(state.stats||{}):{};
   const dl=g.deadline||"2026-12-19",days=Math.max(1,Math.round((new Date(dl+"T00:00:00")-new Date(TODAY+"T00:00:00"))/864e5));
   const d=new Date(TODAY+"T00:00:00"),mon=addDays(TODAY,-((d.getDay()+6)%7));
   const postedWk=vposts().filter(p=>effStatus(p)==="posted"&&p.date>=mon&&p.date<=addDays(mon,6)).length;
