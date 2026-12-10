@@ -1,0 +1,42 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-14-reel-factory",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_factory_v10.jpg",
+    "version": 3,
+    "status": "ready",
+    "note": "v3: readable on the phone grid (darker photo, big Bodoni, big white logo, all text inside the 3:4 grid crop)"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-14-reel-factory",
+  "what": "Cover v3: Sharad said the text and logo weren't visible on the grid. Darker photo, much bigger text and logo, everything inside the grid crop. Change it in the app: Reel > ⋯ > Edit > Edit cover > Add from camera roll.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-13-reel-sampling",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_sampling_v10.jpg",
+    "version": 3,
+    "status": "ready",
+    "note": "v3: readable on the phone grid (darker photo, big Bodoni, big white logo, all text inside the 3:4 grid crop)"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-13-reel-sampling",
+  "what": "Cover v3: Sharad said the text and logo weren't visible on the grid. Darker photo, much bigger text and logo, everything inside the grid crop. Change it in the app: Reel > ⋯ > Edit > Edit cover > Add from camera roll.",
+  "by": "Claude"
+ }
+]

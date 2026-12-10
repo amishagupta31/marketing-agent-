@@ -158,3 +158,10 @@ The girl's voice said different words from the stickers/subtitles, at different 
 4. **Check before sending:** transcribe the final mix (ElevenLabs transcribe) and compare it line by line with the sticker table. Any mismatch → fix before Sharad sees it.
 5. **Sound human, not AI:** casual Hinglish delivery (ElevenLabs v4, chatty young voice like "Neerja M", tags like [casually]), natural pace, light room feel, never a formal announcer voice.
 6. **Voice on top (Sharad, 10 Dec):** background audio and SFX stay low. Bed at about 0.12, SFX about 0.3, voice compressed and loud, strong ducking. Voice must sit about 10 dB above the bed. Script: `scripts/render/voiceover_mix.py`. Product codes are always said in full: "P10, P40, P100" (write "P ten, P forty, P hundred" in the TTS text so none get dropped).
+
+## Cover text not readable in the grid (Sharad, 10 Dec, phone screenshot)
+The factory cover's thin serif text sat at the bottom over a bright, busy photo: on the phone grid it was unreadable, the logo was invisible, and the view count covered it. Rule for every cover:
+1. Put all text and the logo inside the grid crop (1080x1440, centred: y 240–1680), never in the bottom 300 px (the view count sits there).
+2. Darken the photo (about brightness 0.55 + navy scrim) so white text has strong contrast. The headline is at least 200 px Bodoni bold, the logo at least 90 px tall.
+3. Check it at phone-grid size (390 px wide crop) before sending. If you can't read it in one second, it fails.
+Template: `scripts/render/covers/f10.html`.
