@@ -24,3 +24,18 @@
 4. **Fewer, better:** 3-4 reels a week, not 7.
 5. **First hour:** reply to every comment, pin the best (task m4).
 6. **Sharad:** reconnect Instagram in Windsor so saves, shares and follows per post come in automatically (today only views and likes are visible).
+
+## UPDATE 13:45: real Windsor data (last 30 days, 11 Nov to 10 Dec)
+- **Followers 911**, +49 since 14 Nov. New follows by day: 20-23 Nov launch week 3-8 a day; **27 Nov: 27** (epoxy reel day); since 28 Nov: 0-2 a day.
+- **Team epoxy finish reel (27 Nov): 24,721 views, 22,335 reach, 257 saves, 188 shares, 21% skip in 3 s, 17.8 s average watch.** About 90% of the month's reach.
+- Our reels: Galti Pakdo Ep 2 1,199 views · Sikka test 1,012 · Tau Ki Adalat 739 · Tiku Ep 1 325 (22 shares) · Galti Ep 1 301 · Pankha 281 · Kaunsa adhesive 266 · Cement ya adhesive 253 · Tiku Ep 2 222. Saves 0-1 each. **Skip in the first 3 s: 47-82%** (epoxy: 21%).
+- Carousels: bag code 294 views / 14 shares (best carousel); others 160-230 views, 0 saves.
+- Team English feature-list statics and greetings: 100-190 views, 0 saves (greetings get 13 shares each from staff/family).
+- **Comments, 30 days: 6 total.** 4 from one account (karuna37921: "Gud quality gud product", "Right good strength of adhesive", "Yes", "👏👏"), 1 from a chemical brand ("🔥🙌"), 1 our own. No real reviews yet.
+
+### What to change (on top of the plan above)
+1. **Make the epoxy formula our main format:** real, premium, satisfying finish footage (grout going in, sparkle joint, wipe-clean), product hero, no talking for the first 3 s. Our skits lose half the viewers in 3 s; this one kept 79%.
+2. **First 1.5 s = the most beautiful shot**, not a title card or a person starting to talk (doc 19 + doc 22).
+3. Stop English feature-list statics (✅ lists, 7-9 hashtags): 100 views, 0 saves, for months.
+4. The 2 people who comment get a reply every time; ask karuna37921-type fans for a video review.
+5. Windsor's free trial only shows the last 30 days; upgrade only if Sharad wants older history.

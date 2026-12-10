@@ -1,0 +1,699 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-20-reel-kaunsa",
+  "data": {
+   "status": "posted",
+   "link": "https://www.instagram.com/reel/Df90pTzkv3o/",
+   "postedDate": "2026-11-20",
+   "stats": {
+    "views": 266,
+    "reach": 193,
+    "saves": 0,
+    "shares": 0,
+    "pulled": "10 Dec",
+    "skipRate": "82%",
+    "avgWatchSec": 5.1
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-20-reel-kaunsa",
+  "what": "Live on Instagram 2026-11-20: 266 views, 193 reach, 0 saves, 0 shares, 82% skipped in 3 s (Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST).",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-21-carousel-bagcode",
+  "data": {
+   "status": "posted",
+   "link": "https://www.instagram.com/p/DgAdoZQjGiB/",
+   "postedDate": "2026-11-21",
+   "stats": {
+    "views": 294,
+    "reach": 129,
+    "saves": 0,
+    "shares": 14,
+    "pulled": "10 Dec"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-21-carousel-bagcode",
+  "what": "Live on Instagram 2026-11-21: 294 views, 129 reach, 0 saves, 14 shares (Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST).",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-22-carousel-dealer",
+  "data": {
+   "status": "posted",
+   "link": "https://www.instagram.com/p/DgDHXL5k49g/",
+   "postedDate": "2026-11-22",
+   "stats": {
+    "views": 206,
+    "reach": 75,
+    "saves": 0,
+    "shares": 0,
+    "pulled": "10 Dec"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-22-carousel-dealer",
+  "what": "Live on Instagram 2026-11-22: 206 views, 75 reach, 0 saves, 0 shares (Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST).",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-24-reel-galtipakdo",
+  "data": {
+   "status": "posted",
+   "link": "https://www.instagram.com/reel/DgFnQL4ToZS/",
+   "postedDate": "2026-11-23",
+   "stats": {
+    "views": 301,
+    "reach": 223,
+    "saves": 0,
+    "shares": 0,
+    "pulled": "10 Dec",
+    "skipRate": "63%",
+    "avgWatchSec": 7.7
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-24-reel-galtipakdo",
+  "what": "Live on Instagram 2026-11-23: 301 views, 223 reach, 0 saves, 0 shares, 63% skipped in 3 s (Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST).",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-24-static-gurunanak",
+  "data": {
+   "status": "posted",
+   "link": "https://www.instagram.com/p/DgGx0b6Ho-h/",
+   "postedDate": "2026-11-24",
+   "stats": {
+    "views": 193,
+    "reach": 113,
+    "saves": 0,
+    "shares": 13,
+    "pulled": "10 Dec"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-24-static-gurunanak",
+  "what": "Live on Instagram 2026-11-24: 193 views, 113 reach, 0 saves, 13 shares (Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST).",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-27-reel-tiku1",
+  "data": {
+   "status": "posted",
+   "link": "https://www.instagram.com/reel/DgKupjyzARE/",
+   "postedDate": "2026-11-25",
+   "stats": {
+    "views": 325,
+    "reach": 218,
+    "saves": 0,
+    "shares": 22,
+    "pulled": "10 Dec",
+    "skipRate": "65%",
+    "avgWatchSec": 5.7
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-27-reel-tiku1",
+  "what": "Live on Instagram 2026-11-25: 325 views, 218 reach, 0 saves, 22 shares, 65% skipped in 3 s (Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST).",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-26-carousel-tileontile",
+  "data": {
+   "status": "posted",
+   "link": "https://www.instagram.com/p/DgNT4qME_fy/",
+   "postedDate": "2026-11-26",
+   "stats": {
+    "views": 187,
+    "reach": 80,
+    "saves": 0,
+    "shares": 1,
+    "pulled": "10 Dec"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-26-carousel-tileontile",
+  "what": "Live on Instagram 2026-11-26: 187 views, 80 reach, 0 saves, 1 shares (Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST).",
+  "by": "Claude"
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-11-27-team-reel-epoxy-finish",
+  "data": {
+   "date": "2026-11-27",
+   "format": "Reel",
+   "series": "Team post",
+   "title": "Epoxy finish 'Beautiful tiles deserve stronger joints' (team)",
+   "status": "posted",
+   "link": "https://www.instagram.com/reel/DgO4Y0cBoLm/",
+   "postedDate": "2026-11-27",
+   "stats": {
+    "views": 24721,
+    "reach": 22335,
+    "saves": 257,
+    "shares": 188,
+    "pulled": "10 Dec",
+    "skipRate": "21%",
+    "avgWatchSec": 17.8
+   },
+   "audience": "Homeowners / contractors",
+   "why": "BEST POST OF THE MONTH: 24.7k views, 22.3k reach, 257 saves, 188 shares, only 21% skipped in the first 3 s, 17.8 s average watch. Premium, satisfying epoxy finish shots. Gave 27 new followers on 27 Nov (the best day by far). Make more like this.",
+   "history": [
+    {
+     "what": "Found via Windsor (team posted it outside the Control Room).",
+     "by": "Claude",
+     "when": "10 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-23-reel-sikka",
+  "data": {
+   "status": "posted",
+   "link": "https://www.instagram.com/reel/DgSmqhbTl8X/",
+   "postedDate": "2026-11-28",
+   "stats": {
+    "views": 1012,
+    "reach": 857,
+    "saves": 1,
+    "shares": 0,
+    "pulled": "10 Dec",
+    "skipRate": "53%",
+    "avgWatchSec": 11.4
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-23-reel-sikka",
+  "what": "Live on Instagram 2026-11-28: 1012 views, 857 reach, 1 saves, 0 shares, 53% skipped in 3 s (Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST).",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-24-reel-pankha",
+  "data": {
+   "status": "posted",
+   "link": "https://www.instagram.com/reel/DgZ2xZiT6Ph/",
+   "postedDate": "2026-12-01",
+   "stats": {
+    "views": 281,
+    "reach": 214,
+    "saves": 1,
+    "shares": 0,
+    "pulled": "10 Dec",
+    "skipRate": "50%",
+    "avgWatchSec": 5.8
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-24-reel-pankha",
+  "what": "Live on Instagram 2026-12-01: 281 views, 214 reach, 1 saves, 0 shares, 50% skipped in 3 s (Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST).",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "data": {
+   "status": "posted",
+   "link": "https://www.instagram.com/reel/DgfNK8vzHmO/",
+   "postedDate": "2026-12-03",
+   "stats": {
+    "views": 739,
+    "reach": 595,
+    "saves": 0,
+    "shares": 0,
+    "pulled": "10 Dec",
+    "skipRate": "47%",
+    "avgWatchSec": 10.5
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "what": "Live on Instagram 2026-12-03: 739 views, 595 reach, 0 saves, 0 shares, 47% skipped in 3 s (Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST).",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-tiku2",
+  "data": {
+   "status": "posted",
+   "link": "https://www.instagram.com/reel/DgiBXsLhat2/",
+   "postedDate": "2026-12-04",
+   "stats": {
+    "views": 222,
+    "reach": 166,
+    "saves": 0,
+    "shares": 0,
+    "pulled": "10 Dec",
+    "skipRate": "53%",
+    "avgWatchSec": 7.1
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-tiku2",
+  "what": "Live on Instagram 2026-12-04: 222 views, 166 reach, 0 saves, 0 shares, 53% skipped in 3 s (Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST).",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-galti2",
+  "data": {
+   "status": "posted",
+   "link": "https://www.instagram.com/reel/DgkbNNwhbUb/",
+   "postedDate": "2026-12-05",
+   "stats": {
+    "views": 1199,
+    "reach": 1091,
+    "saves": 1,
+    "shares": 1,
+    "pulled": "10 Dec",
+    "skipRate": "53%",
+    "avgWatchSec": 9.9
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-30-reel-galti2",
+  "what": "Live on Instagram 2026-12-05: 1199 views, 1091 reach, 1 saves, 1 shares, 53% skipped in 3 s (Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST).",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-cement-vs-adhesive",
+  "data": {
+   "status": "posted",
+   "link": "https://www.instagram.com/reel/DgmjNonh8mR/",
+   "postedDate": "2026-12-06",
+   "stats": {
+    "views": 253,
+    "reach": 188,
+    "saves": 0,
+    "shares": 0,
+    "pulled": "10 Dec",
+    "skipRate": "64%",
+    "avgWatchSec": 5.9
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-cement-vs-adhesive",
+  "what": "Live on Instagram 2026-12-06: 253 views, 188 reach, 0 saves, 0 shares, 64% skipped in 3 s (Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST).",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "growth",
+  "id": "stats",
+  "data": {
+   "followers": [
+    {
+     "date": "2026-11-14",
+     "n": 862
+    },
+    {
+     "date": "2026-11-21",
+     "n": 866
+    },
+    {
+     "date": "2026-12-10",
+     "n": 911
+    }
+   ],
+   "newFollowersDaily": [
+    [
+     "11-20",
+     6
+    ],
+    [
+     "11-21",
+     5
+    ],
+    [
+     "11-22",
+     3
+    ],
+    [
+     "11-23",
+     8
+    ],
+    [
+     "11-24",
+     3
+    ],
+    [
+     "11-25",
+     3
+    ],
+    [
+     "11-26",
+     2
+    ],
+    [
+     "11-27",
+     27
+    ],
+    [
+     "11-28",
+     2
+    ],
+    [
+     "11-29",
+     1
+    ],
+    [
+     "11-30",
+     0
+    ],
+    [
+     "12-01",
+     1
+    ],
+    [
+     "12-02",
+     2
+    ],
+    [
+     "12-03",
+     2
+    ],
+    [
+     "12-04",
+     2
+    ],
+    [
+     "12-05",
+     1
+    ],
+    [
+     "12-06",
+     0
+    ],
+    [
+     "12-07",
+     0
+    ],
+    [
+     "12-08",
+     1
+    ],
+    [
+     "12-09",
+     0
+    ]
+   ],
+   "posts": [
+    {
+     "title": "Bhai Dooj greeting (team)",
+     "date": "2026-11-11",
+     "reach": 103,
+     "views": 192,
+     "saves": 0,
+     "sends": 1
+    },
+    {
+     "title": "P40 'real strength beneath' (team)",
+     "date": "2026-11-13",
+     "reach": 73,
+     "views": 163,
+     "saves": 0,
+     "sends": 0
+    },
+    {
+     "title": "Children's Day (team)",
+     "date": "2026-11-14",
+     "reach": 60,
+     "views": 104,
+     "saves": 0,
+     "sends": 0
+    },
+    {
+     "title": "Chhath greeting (team)",
+     "date": "2026-11-14",
+     "reach": 98,
+     "views": 179,
+     "saves": 0,
+     "sends": 13
+    },
+    {
+     "title": "Bag par likhi detail (team)",
+     "date": "2026-11-15",
+     "reach": 87,
+     "views": 229,
+     "saves": 0,
+     "sends": 2
+    },
+    {
+     "title": "Myth vs reality cement (team)",
+     "date": "2026-11-18",
+     "reach": 57,
+     "views": 165,
+     "saves": 0,
+     "sends": 0
+    },
+    {
+     "title": "Strong foundation (team)",
+     "date": "2026-11-20",
+     "reach": 65,
+     "views": 173,
+     "saves": 0,
+     "sends": 1
+    },
+    {
+     "title": "Kaunsa adhesive P10/P20/P40",
+     "date": "2026-11-20",
+     "reach": 193,
+     "views": 266,
+     "saves": 0,
+     "sends": 0
+    },
+    {
+     "title": "Bag code C1/C2/T/E/S",
+     "date": "2026-11-21",
+     "reach": 129,
+     "views": 294,
+     "saves": 0,
+     "sends": 14
+    },
+    {
+     "title": "Dealer: ek brand poori range",
+     "date": "2026-11-22",
+     "reach": 75,
+     "views": 206,
+     "saves": 0,
+     "sends": 0
+    },
+    {
+     "title": "Galti Pakdo Ep 1 bathroom",
+     "date": "2026-11-23",
+     "reach": 223,
+     "views": 301,
+     "saves": 0,
+     "sends": 0
+    },
+    {
+     "title": "Guru Nanak Jayanti (team)",
+     "date": "2026-11-24",
+     "reach": 113,
+     "views": 193,
+     "saves": 0,
+     "sends": 13
+    },
+    {
+     "title": "Tiku ji Ka Gyaan Ep 1",
+     "date": "2026-11-25",
+     "reach": 218,
+     "views": 325,
+     "saves": 0,
+     "sends": 22
+    },
+    {
+     "title": "Tile ke upar tile",
+     "date": "2026-11-26",
+     "reach": 80,
+     "views": 187,
+     "saves": 0,
+     "sends": 1
+    },
+    {
+     "title": "Sasta adhesive (team)",
+     "date": "2026-11-26",
+     "reach": 85,
+     "views": 155,
+     "saves": 0,
+     "sends": 0
+    },
+    {
+     "title": "Epoxy finish 'Beautiful tiles deserve stronger joints' (team)",
+     "date": "2026-11-27",
+     "reach": 22335,
+     "views": 24721,
+     "saves": 257,
+     "sends": 188
+    },
+    {
+     "title": "Sikka test: khokhli tile",
+     "date": "2026-11-28",
+     "reach": 857,
+     "views": 1012,
+     "saves": 1,
+     "sends": 0
+    },
+    {
+     "title": "P40 mazbooti (team)",
+     "date": "2026-11-28",
+     "reach": 67,
+     "views": 123,
+     "saves": 0,
+     "sends": 0
+    },
+    {
+     "title": "Floor vs wall P10 (team)",
+     "date": "2026-11-30",
+     "reach": 46,
+     "views": 103,
+     "saves": 0,
+     "sends": 0
+    },
+    {
+     "title": "Pankha ghooma (fan trend)",
+     "date": "2026-12-01",
+     "reach": 214,
+     "views": 281,
+     "saves": 1,
+     "sends": 0
+    },
+    {
+     "title": "P20 bigger tiles (team)",
+     "date": "2026-12-01",
+     "reach": 62,
+     "views": 113,
+     "saves": 0,
+     "sends": 0
+    },
+    {
+     "title": "Tau Ki Adalat Mukadma 1",
+     "date": "2026-12-03",
+     "reach": 595,
+     "views": 739,
+     "saves": 0,
+     "sends": 0
+    },
+    {
+     "title": "Tiku ji Ka Gyaan Ep 2",
+     "date": "2026-12-04",
+     "reach": 166,
+     "views": 222,
+     "saves": 0,
+     "sends": 0
+    },
+    {
+     "title": "P40 khoobsurat tiles (team)",
+     "date": "2026-12-04",
+     "reach": 48,
+     "views": 102,
+     "saves": 0,
+     "sends": 0
+    },
+    {
+     "title": "Galti Pakdo Ep 2 kitchen",
+     "date": "2026-12-05",
+     "reach": 1091,
+     "views": 1199,
+     "saves": 1,
+     "sends": 1
+    },
+    {
+     "title": "Cement ya adhesive?",
+     "date": "2026-12-06",
+     "reach": 188,
+     "views": 253,
+     "saves": 0,
+     "sends": 0
+    },
+    {
+     "title": "Pure Clean 'Ziddi daag' (team)",
+     "date": "2026-12-07",
+     "reach": 215,
+     "views": 273,
+     "saves": 0,
+     "sends": 10
+    }
+   ],
+   "followersSource": "Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST (911 today; daily new-follower counts from Instagram insights).",
+   "postsSource": "Windsor Instagram, pulled 10 Dec 2026 1:45 pm IST (last 30 days, the Windsor trial limit)."
+  }
+ },
+ {
+  "op": "set",
+  "collection": "reports",
+  "id": "2026-12-10-instagram-30-days",
+  "data": {
+   "title": "Instagram, last 30 days (real Windsor data): one premium epoxy reel did 90% of everything",
+   "date": "2026-12-10",
+   "by": "Claude",
+   "summary": "911 followers (+49 since 14 Nov). 27 posts in 30 days. The team's epoxy finish reel (27 Nov): 24.7k views, 257 saves, 188 shares, 21% skip, 27 new followers that day. Every other post: 102-1,199 views, 0-1 saves. Our reels lose 47-82% of viewers in the first 3 s (epoxy: 21%). Best of ours: Galti Pakdo Ep 2 (1,199), Sikka test (1,012), Tau Ki Adalat (739). Team's English feature-list statics: 100-230 views, 0 saves. Comments: 6 in 30 days, 4 from one account (karuna37921: 'gud quality gud product', 'right good strength of adhesive'), 1 from another brand. Follows came only on the epoxy day and the 20-23 Nov launch days.",
+   "file": "docs/reports/2026-12-10-instagram-review.md"
+  }
+ }
+]
