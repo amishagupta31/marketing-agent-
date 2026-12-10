@@ -1,0 +1,222 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-20-reel-kaunsa",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_kaunsa_v8.jpg",
+    "version": 9,
+    "status": "ready",
+    "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-20-reel-kaunsa",
+  "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-24-reel-galtipakdo",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_galti1_v8.jpg",
+    "version": 9,
+    "status": "ready",
+    "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-24-reel-galtipakdo",
+  "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-27-reel-tiku1",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tiku1_v8.jpg",
+    "version": 9,
+    "status": "ready",
+    "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-27-reel-tiku1",
+  "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-23-reel-khokhli",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_khokhli_v8.jpg",
+    "version": 9,
+    "status": "ready",
+    "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-23-reel-khokhli",
+  "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-24-reel-pankha",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_pankha_v8.jpg",
+    "version": 9,
+    "status": "ready",
+    "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-24-reel-pankha",
+  "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tau_v8.jpg",
+    "version": 9,
+    "status": "ready",
+    "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-30-reel-tau-adalat-ep01",
+  "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-tiku2",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_tiku2_v8.jpg",
+    "version": 9,
+    "status": "ready",
+    "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-tiku2",
+  "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-galti2",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_galti2_v8.jpg",
+    "version": 9,
+    "status": "ready",
+    "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-30-reel-galti2",
+  "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-cement-vs-adhesive",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_cement_v8.jpg",
+    "version": 9,
+    "status": "ready",
+    "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-cement-vs-adhesive",
+  "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-pureclean-talking-tile",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_pureclean_v8.jpg",
+    "version": 9,
+    "status": "ready",
+    "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-pureclean-talking-tile",
+  "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_wrapped_v8.jpg",
+    "version": 9,
+    "status": "ready",
+    "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
+  "by": "Claude"
+ }
+]
