@@ -1,0 +1,278 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-14-reel-factory",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_factory_v9.jpg",
+    "version": 2,
+    "status": "ready",
+    "note": "Premium v8 look: real factory frame, 'Aapki site tak · Yahin se · har GoMax bag'"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-14-reel-factory",
+  "what": "Cover v2 (premium look). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-13-reel-sampling",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_sampling_v9.jpg",
+    "version": 2,
+    "status": "ready",
+    "note": "Premium v8 look: real site frame, 'Epoxy ka Sampling kaise hota hai?'"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-13-reel-sampling",
+  "what": "Cover v2 (premium look). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "c6ccefc19ecf4daa861d",
+  "data": {
+   "status": "ready",
+   "version": 1,
+   "format": "Carousel",
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/dealer_sunday_01_s1.jpg",
+     "media/dealer_sunday_01_s2.jpg",
+     "media/dealer_sunday_01_s3.jpg",
+     "media/dealer_sunday_01_s4.jpg",
+     "media/dealer_sunday_01_s5.jpg"
+    ]
+   },
+   "caption": "Customer puchhe 3 sawaal: kaam kaunsa, bag kaunsa, joint kaunsa? 🧱\n\nBag par likha code padho, jawab ready:\nFloor: P10 (C1T)\nDeewar: P20 (C1TE)\nBadi vitrified: P40 (C2TE)\nJoint: Purepoxy HG 1200, 22 shades\n\nDealer ho? Comment karo DEALER ya WhatsApp +91-92158-44410.\nSave karo, counter pe kaam aayega.\n\n#gomax #tileadhesive #dealer #epoxygrout #tilefixing",
+   "followUps": [
+    {
+     "what": "DM every DEALER comment",
+     "when": "after posting",
+     "text": "Namaste! GoMax dealership ke liye apna shehar aur number bhej dijiye, hum call karenge.",
+     "done": false
+    }
+   ]
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "c6ccefc19ecf4daa861d",
+  "what": "v1 made: 5 premium slides (cream, Bodoni, real bags), caption with DEALER ask. Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-15-reel-myth-cement",
+  "data": {
+   "date": "2026-12-15",
+   "title": "Myth vs Fact: Tile cement se bhi chipak jaati hai?",
+   "format": "Reel",
+   "series": "Myth vs Fact",
+   "audience": "Homeowner",
+   "goal": "Share",
+   "status": "planned",
+   "version": 0,
+   "script": "Stickers (voice says exactly these, doc 13): 1 'Mistri bola: tile cement se bhi chipak jaati hai?' 2 'Chipak toh jaati hai…' 3 '…par neeche khaali jagah reh jaati hai' 4 'Sikka bajao: dhab dhab = khokhli' 5 'Sahi code chuno: Floor P10 · Deewar P20 · Badi tile P40' 6 'Apne mistri ko bhejo'. Real footage from khokhli + factory reels, free.",
+   "caption": "Tile cement se bhi chipak jaati hai? Haan, par kab tak? 🤔\n\nKaam ke hisaab se tile adhesive ka code chuno: Floor P10 (C1T), Deewar P20 (C1TE), Badi tile P40 (C2TE).\n\nApne mistri ko bhejo 👇\n\n#gomax #tileadhesive #tilefixing #mythvsfact #homeconstruction",
+   "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+   "history": [
+    {
+     "by": "Claude",
+     "what": "Planned in the 2-week plan",
+     "when": "10 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-17-reel-galti3-balcony",
+  "data": {
+   "date": "2026-12-17",
+   "title": "Galti Pakdo Ep 3: Is balcony mein 3 galtiyan kitni pakdi?",
+   "format": "Reel",
+   "series": "Galti Pakdo",
+   "audience": "Homeowner",
+   "goal": "Comment",
+   "status": "planned",
+   "version": 0,
+   "script": "Same format as Ep 1/2 (bathroom/kitchen). Needs 1 balcony image (Google Flow, 0 credits, on the Mac). Cover: v8 Galti look with 'balcony' in coral.",
+   "caption": "Is balcony mein 3 galtiyan hain. Aapne kitni pakdi? 1, 2 ya 3? Comment karo 👇\n\n#gomax #galtipakdo #balcony #tileadhesive #waterproofing",
+   "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+   "history": [
+    {
+     "by": "Claude",
+     "what": "Planned in the 2-week plan",
+     "when": "10 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-18-carousel-bag-code",
+  "data": {
+   "date": "2026-12-18",
+   "title": "Bag ka code kaise padhein? C1T · C1TE · C2TE",
+   "format": "Carousel",
+   "series": "Education",
+   "audience": "Mason / dealer",
+   "goal": "Save",
+   "status": "planned",
+   "version": 0,
+   "script": "6 slides, premium cream (like Dealer Sunday): 1 'Bag pe likha code, matlab kya?' 2 C = cement based 3 1 / 2 = normal / improved pakad 4 T = slip nahi karti 5 E = zyada open time 6 Floor P10 C1T · Deewar P20 C1TE · Badi tile P40 C2TE + 'Save karo'. Definitions: check with Sharad before making (EN 12004 meanings).",
+   "caption": "Bag pe likha C1T, C1TE, C2TE: matlab kya? 👀\nSwipe karo, 30 second mein samjho.\n\nSave karo, site pe kaam aayega.\n\n#gomax #tileadhesive #c2te #tilefixing #mistri",
+   "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+   "history": [
+    {
+     "by": "Claude",
+     "what": "Planned in the 2-week plan",
+     "when": "10 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-20-carousel-dealer-sunday-02",
+  "data": {
+   "date": "2026-12-20",
+   "title": "Dealer Sunday 02: Shaadi season, ghar time pe ready",
+   "format": "Carousel",
+   "series": "Dealer Sunday",
+   "audience": "Dealer",
+   "goal": "Lead (DEALER)",
+   "status": "planned",
+   "version": 0,
+   "script": "5 slides: 1 'Shaadi season: customer ko ghar time pe chahiye' 2 sahi bag pehli baar (code dekh ke) 3 tile dobara na ukhde 4 joint saaf, epoxy 22 shades 5 'Dealer ho? Comment DEALER / WhatsApp +91-92158-44410'. No scheme, no price (brand guide).",
+   "caption": "Shaadi season mein har customer bolta hai: ghar time pe ready chahiye. 💍\nSahi bag, pehli baar. Swipe karo 👉\n\nDealer ho? Comment karo DEALER ya WhatsApp +91-92158-44410.\n\n#gomax #dealer #tileadhesive #weddingseason #homeconstruction",
+   "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+   "history": [
+    {
+     "by": "Claude",
+     "what": "Planned in the 2-week plan",
+     "when": "10 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-21-carousel-rashifal-w2",
+  "data": {
+   "date": "2026-12-21",
+   "title": "Mistri Rashifal · Week 2 (21–27 Dec)",
+   "format": "Carousel",
+   "series": "Mistri Rashifal",
+   "audience": "Mason",
+   "goal": "Comment / tag",
+   "status": "planned",
+   "version": 0,
+   "script": "Same 6-slide format as Week 1, new lines for 21–27 Dec. Fun only, no product claims.",
+   "caption": "Mistri Rashifal: 21 se 27 Dec 🔮\nApni rashi dhoondo 👉\n\nRashi wale mistri dost ko tag karo.\n\n#gomax #mistri #rashifal #construction #tilefixing",
+   "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+   "history": [
+    {
+     "by": "Claude",
+     "what": "Planned in the 2-week plan",
+     "when": "10 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-22-carousel-grout-shades",
+  "data": {
+   "date": "2026-12-22",
+   "title": "22 shades, sab sparkle mein: Purepoxy HG 1200",
+   "format": "Carousel",
+   "series": "Product",
+   "audience": "Homeowner / designer",
+   "goal": "Save",
+   "status": "planned",
+   "version": 0,
+   "script": "6 slides: cover 'Joint ka rang bhi design hai' + shade swatches (real shade card photo needed from Drive) + room mock-ups + 'Save karo'. Facts: 22 shades, all available in sparkle (brand guide).",
+   "caption": "Tile ke saath joint ka rang bhi design hai. ✨\nPurepoxy HG 1200: 22 shades, sab sparkle mein.\n\nApna favourite shade save karo.\n\n#gomax #epoxygrout #interiordesign #tiles #homedecor",
+   "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+   "history": [
+    {
+     "by": "Claude",
+     "what": "Planned in the 2-week plan",
+     "when": "10 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-23-reel-tiku4",
+  "data": {
+   "date": "2026-12-23",
+   "title": "Tiku ji Ka Gyaan Ep 4",
+   "format": "Reel",
+   "series": "Tiku ji Ka Gyaan",
+   "audience": "All",
+   "goal": "Follow",
+   "status": "planned",
+   "version": 0,
+   "script": "Only real Tiku ad clips (never AI, no new words). If no unused clip is in Drive, skip this slot and post a story instead.",
+   "caption": "",
+   "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+   "history": [
+    {
+     "by": "Claude",
+     "what": "Planned in the 2-week plan",
+     "when": "10 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-24-static-saal-ki-galti",
+  "data": {
+   "date": "2026-12-24",
+   "title": "Saal ki No. 1 tile galti kaunsi thi?",
+   "format": "Static",
+   "series": "Comment game",
+   "audience": "All",
+   "goal": "Comment",
+   "status": "planned",
+   "version": 0,
+   "script": "1 premium static (cream + Bodoni): 'Is saal aapki site pe No. 1 tile galti kaunsi thi?' A khokhli tile · B kaala joint · C galat bag · D dhalaan ulta. 'Comment karo A, B, C ya D'.",
+   "caption": "Is saal aapki site pe No. 1 tile galti kaunsi thi? 🤔\nA) Khokhli tile\nB) Kaala joint\nC) Galat bag\nD) Ulta dhalaan\n\nComment karo A, B, C ya D 👇\n\n#gomax #tilefixing #yearend #construction #tileadhesive",
+   "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+   "history": [
+    {
+     "by": "Claude",
+     "what": "Planned in the 2-week plan",
+     "when": "10 Dec"
+    }
+   ]
+  }
+ }
+]
