@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file:///home/claude/fontlib/fonts.css"><link rel="stylesheet" href="fonts2.css"><style>
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#0d1a2b}
+.bg{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat}
+.sh{position:absolute;inset:0;background:radial-gradient(75% 30% at 50% var(--ty,38%),rgba(13,26,43,.6),rgba(13,26,43,.1) 75%),linear-gradient(180deg,rgba(13,26,43,.55),transparent 28%,transparent 72%,rgba(13,26,43,.55))}
+.logo{position:absolute;left:50%;top:330px;transform:translateX(-50%);height:96px}
+.t{position:absolute;left:30px;right:30px;text-align:center;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.a,.c{font:italic 500 92px/1.05 Corm}.b{font:700 220px/.98 Bodoni;letter-spacing:-.02em;margin:12px 0 6px}
+.hl{color:#F2A58C;font-weight:700}
+.r{width:120px;height:5px;background:#E7947B;margin:30px auto 0}
+.k{margin-top:30px;font:700 32px 'Familjen Grotesk';letter-spacing:.3em;text-transform:uppercase;color:#F2C2AF}
+.prod{position:absolute;left:50%;transform:translateX(-50%);filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))}
+</style></head><body><div class=bg id=bg></div><div class=sh id=sh></div><img class=logo src=logo_white.png><div class=t id=t></div><div id=p></div>
+<script>
+const q=new URLSearchParams(location.search);const g=k=>q.get(k)||'';
+const bg=document.getElementById('bg');bg.style.backgroundImage=`url(${g('bg')})`;bg.style.backgroundPosition=g('op')||'50% 50%';if(g('bs'))bg.style.backgroundSize=g('bs');bg.style.filter=`brightness(${g('br')||.55}) saturate(.92)`+(g('blur')?` blur(${g('blur')}px)`:'');
+const t=document.getElementById('t');t.style.top=(g('ty')||'600')+'px';document.getElementById('sh').style.setProperty('--ty',((+g('ty')||600)+300)/19.2+'%');
+t.innerHTML=`<div class=a>${g('a')}</div><div class=b style="${g('bsz')?'font-size:'+g('bsz')+'px':''}">${g('b')}</div><div class=c>${g('c')}</div><div class=r></div>${g('k')?`<div class=k>${g('k')}</div>`:''}`;
+if(g('prod')){document.getElementById('p').innerHTML=g('prod').split(',').map((s,i,arr)=>{const [src,h,x,y,rot]=s.split(':');return `<img class=prod src=${src} style="height:${h}px;left:${x}%;top:${y}px;transform:translateX(-50%) rotate(${rot||0}deg)">`}).join('')}
+</script></body></html>

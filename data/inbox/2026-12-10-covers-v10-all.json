@@ -1,0 +1,207 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_wrapped_v10.jpg",
+    "version": 10,
+    "status": "ready",
+    "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-pureclean-talking-tile",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_pureclean_v10.jpg",
+    "version": 10,
+    "status": "ready",
+    "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-pureclean-talking-tile",
+  "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-04-reel-cement-vs-adhesive",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_cement_v10.jpg",
+    "version": 10,
+    "status": "ready",
+    "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-04-reel-cement-vs-adhesive",
+  "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-30-reel-galti2",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_galti2_v10.jpg",
+    "version": 10,
+    "status": "ready",
+    "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-30-reel-galti2",
+  "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-24-reel-galtipakdo",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_galti1_v10.jpg",
+    "version": 10,
+    "status": "ready",
+    "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-24-reel-galtipakdo",
+  "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-23-reel-khokhli",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_khokhli_v10.jpg",
+    "version": 10,
+    "status": "ready",
+    "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-23-reel-khokhli",
+  "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-24-reel-pankha",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_pankha_v10.jpg",
+    "version": 10,
+    "status": "ready",
+    "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-24-reel-pankha",
+  "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-20-reel-kaunsa",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_kaunsa_v10.jpg",
+    "version": 10,
+    "status": "ready",
+    "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-20-reel-kaunsa",
+  "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-27-team-reel-epoxy-finish",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_teamepoxy_v10.jpg",
+    "version": 10,
+    "status": "ready",
+    "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll."
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-11-27-team-reel-epoxy-finish",
+  "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "team-reel-823k",
+  "data": {
+   "title": "Team reel: mason applying mortar on tile (823K views, pinned)",
+   "format": "Reel",
+   "series": "Team post",
+   "status": "posted",
+   "why": "Team reel seen on Sharad's grid screenshot (10 Dec), 823K views. Not yet synced from Instagram; link to be added.",
+   "cover": {
+    "src": "media/covers/cover_team823_v10.jpg",
+    "version": 1,
+    "status": "ready",
+    "note": "'Aise Tile lagate ho?' on the reel's own frame (from Sharad's screenshot, low-res; swap in a full-res frame if the team has the video)"
+   },
+   "history": [
+    {
+     "by": "Claude",
+     "what": "Cover v1 made (Aise Tile lagate ho?). Needs your Approve.",
+     "when": "10 Dec"
+    }
+   ]
+  }
+ }
+]

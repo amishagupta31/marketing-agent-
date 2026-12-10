@@ -71,3 +71,6 @@ One look per series, the same for every episode; different looks across series s
 | Products (bags, Wrapped) | v6 dark marble + real bags + paint chip | product |
 | Pure Clean | v7 navy + bottle + chip + hand note | "Pure Clean" |
 Final files: control-room/media/covers/cover_<name>_final.jpg, grid: grid_preview_final.jpg.
+
+## v10 (10 Dec, night): readable on the grid, the current standard
+Sharad's phone screenshot showed the thin-text covers couldn't be read on the grid. All posted reel covers were remade on `scripts/render/covers/u10.html` (`r10.py`): darker photo (brightness 0.55–0.62 + navy scrim), Bodoni bold headline 150–220 px, Cormorant italic lines 92 px, white logo 96 px at y 330, everything inside the grid crop (y 240–1680), the subject's face kept clear of the text. Series looks stay: Tiku Ep 1/2 and Tau = polaroid look (finals), Galti = room word in coral, Kaunsa/Wrapped = dark marble + real bags, Pure Clean = bottle. Team reels get covers too (team epoxy, the 823K reel). Grid: `control-room/media/covers/grid_preview_v10.jpg`.
