@@ -799,7 +799,7 @@ function ideaCard(i){
 /* ---------- CALENDAR ---------- */
 function latestFollowers(){const f=((state.stats||{}).followers||[]).filter(x=>x&&x.n).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0).pop();return f?f.n:(state.goal||{}).followers}
 const istDay=iso=>{try{return new Date(new Date(iso).getTime()+330*60000).toISOString().slice(0,10)}catch(e){return ""}};
-const dayOf=p=>p.status==="posted"?(p.postedOn||(p.postedAt?istDay(p.postedAt):"")||p.date):p.date;
+const dayOf=p=>p.status==="posted"?(String(p.postedDate||"").slice(0,10)||p.postedOn||(p.postedAt?istDay(p.postedAt):"")||p.date):p.date;
 function renderCalendar(){
   const el=$('[data-panel="calendar"]');
   const d=new Date(TODAY+"T00:00:00"),dow=(d.getDay()+6)%7,start=addDays(TODAY,-dow+state.calOff*7);
