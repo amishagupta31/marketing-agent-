@@ -56,3 +56,14 @@ Sharad asked for three things: "kadak" factory sounds on the Made at GoMax reel,
 - 18.2 s: "Sponge se saaf karo."
 - 21.2 s: "Ab result dekho!"
 - 23.4 s: "Ye video apne contractor ko bhejo."
+
+## Added 10 Dec, 20:10: Google Flow videos (Sharad: "make google flow videos as well")
+Use Google Flow (flow-mcp on the Mac) instead of internet stock video for the Wrapped redesign. Before generating, tell Sharad the Flow credit cost and wait for his yes (CLAUDE.md rule).
+AI makes the backgrounds only. Real GoMax bag photos are composited on top (never AI bags or packaging). Turn on the Instagram AI label.
+Clips (8 s, 9:16, Veo, no people's faces, no brand logos):
+1. Slow dolly across a premium white-marble bathroom, warm morning light, clean grout lines, minimal.
+2. Macro: steel notched trowel spreading grey tile adhesive on a concrete floor in even ridges, soft side light.
+3. Large porcelain tile lowered and pressed onto an adhesive bed, hands in work gloves only, close-up.
+4. Modern Indian kitchen, matte teal cabinets, glossy navy tile backsplash, evening light, slow push-in.
+5. Dark Italian marble wall with a gold-veined slab, slow parallax, luxury showroom mood (for the end card behind the bags).
+Then build Wrapped v2 in the premium style (doc 24) with these clips, the real bags, the ElevenLabs voice following the doc 13 voice-over rule (voice = sticker text), and SFX. Push as ready.
