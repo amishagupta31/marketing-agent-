@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&display=block" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:Manrope,sans-serif}
+em{font-style:normal;color:#F2A68C}
+.grad{position:absolute;left:0;right:0;bottom:0;height:900px;background:linear-gradient(to top,rgba(12,20,34,.80),rgba(12,20,34,.4) 55%,rgba(12,20,34,0))}
+.c{position:absolute;left:84px;right:180px;bottom:400px;color:#fff;font-weight:800;font-size:84px;line-height:1.06;letter-spacing:-.025em;text-shadow:0 4px 22px rgba(0,0,0,.35)}
+.s{position:absolute;left:84px;bottom:340px;color:rgba(255,255,255,.8);font-weight:600;font-size:36px}
+.chips{position:absolute;left:84px;bottom:400px;display:flex;gap:18px}
+.chips b{background:#fff;color:#1B3352;font-weight:800;font-size:64px;padding:18px 34px;border-radius:26px;letter-spacing:-.02em}
+.lab{position:absolute;left:84px;bottom:540px;color:#fff;font-weight:700;font-size:44px}
+.share{position:absolute;left:84px;right:200px;top:1300px;color:#fff;font-weight:800;font-size:64px;line-height:1.1;text-shadow:0 4px 22px rgba(0,0,0,.45)}
+.arr{position:absolute;right:120px;top:1390px;font-size:90px;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.5)}
+.end{position:absolute;inset:0;background:#1B3352;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff}
+.end img{height:96px}.end .l{font-weight:800;font-size:66px;margin-top:56px;line-height:1.1;letter-spacing:-.02em}
+.end .ask{margin-top:110px;font-weight:700;font-size:50px;line-height:1.2;padding:0 100px;color:rgba(255,255,255,.9)}
+.end .opts{display:flex;gap:22px;margin-top:40px}.end .opts b{border:3px solid #E7947B;color:#F2A68C;border-radius:50px;padding:14px 36px;font-size:48px;font-weight:800}
+</style></head><body><div id=r></div><script>
+const k=new URLSearchParams(location.search).get('k');
+const T={
+ hook:`<div class=grad></div><div class=c>Badi slab tile. <em>Joint</em> bhi premium.</div>`,
+ test:`<div class=grad></div><div class=c>Site pe <em>live test</em>, contractors ke saath.</div>`,
+ fill:`<div class=grad></div><div class=c>Epoxy se <em>joint</em> bharo…</div>`,
+ wipe:`<div class=grad></div><div class=c>…aur <em>sponge</em> se saaf.</div>`,
+ res:`<div class=grad></div><div class=c>Result <em>khud</em> dekho.</div>`,
+ share:`<div class=grad></div><div class=share>Apne contractor ko <em>bhejo</em> ✈</div><div class=arr>➜</div>`,
+ end:`<div class=end><img src="logo_white.png"><div class=l>Construction beyond<br>imagination.</div><div class=ask>Comment karo: aapki site pe kaunsa joint?</div><div class=opts><b>CEMENT</b><b>EPOXY</b></div></div>`
+};
+document.getElementById('r').innerHTML=T[k];
+</script></body></html>
