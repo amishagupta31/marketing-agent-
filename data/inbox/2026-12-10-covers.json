@@ -1,0 +1,28 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-11-reel-tiku3",
+  "data": {
+   "cover": {
+    "src": "media/2026-12-11-reel-tiku3_cover_v1.jpg",
+    "version": 1,
+    "status": "ready",
+    "note": "Clean cover: real Tiku frame + one question sticker (doc 23)"
+   }
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "data": {
+   "cover": {
+    "src": "media/2026-12-12-reel-wrapped_cover_v1.jpg",
+    "version": 1,
+    "status": "ready",
+    "note": "Real bags on navy + one question sticker (doc 23)"
+   }
+  }
+ }
+]

@@ -1,0 +1,13 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file:///home/claude/fontlib/fonts.css"><style>
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;font-family:'Familjen Grotesk'}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.v{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,31,51,.0) 40%,rgba(15,31,51,.55) 100%)}
+/* grid shows centre 1080x1440 (y 240-1680) as 3:4: keep everything inside y 360-1560 */
+.q{position:absolute;left:50%;transform:translateX(-50%);top:1180px;background:#fff;color:#1B3352;border-radius:28px;padding:30px 44px;font:700 74px/1.05 'Familjen Grotesk';text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.3);white-space:nowrap}
+.q em{font-style:normal;color:#C96A4E}
+.tag{position:absolute;left:50%;transform:translateX(-50%);top:1090px;font:700 28px 'Space Mono';letter-spacing:.08em;color:#fff;background:#1B3352;padding:10px 22px;border-radius:40px;white-space:nowrap}
+.lg{position:absolute;left:50%;transform:translateX(-50%);top:420px;height:46px;opacity:.95}
+</style></head><body><div id=r></div><script>
+const p=new URLSearchParams(location.search);
+document.getElementById('r').innerHTML=`<div class=bg style="background-image:url(${p.get('bg')})"></div><div class=v></div><img class=lg src=logo_white.png><div class=tag>${p.get('tag')}</div><div class=q>${p.get('q')}</div>`;
+</script></body></html>
