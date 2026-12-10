@@ -157,3 +157,4 @@ The girl's voice said different words from the stickers/subtitles, at different 
 3. **Generate one take with all lines split by [long pause]**, split at the silences, check the count matches the table, then place each line at its sticker time.
 4. **Check before sending:** transcribe the final mix (ElevenLabs transcribe) and compare it line by line with the sticker table. Any mismatch → fix before Sharad sees it.
 5. **Sound human, not AI:** casual Hinglish delivery (ElevenLabs v4, chatty young voice like "Neerja M", tags like [casually]), natural pace, light room feel, never a formal announcer voice.
+6. **Voice on top (Sharad, 10 Dec):** background audio and SFX stay low. Bed at about 0.12, SFX about 0.3, voice compressed and loud, strong ducking. Voice must sit about 10 dB above the bed. Script: `scripts/render/voiceover_mix.py`. Product codes are always said in full: "P10, P40, P100" (write "P ten, P forty, P hundred" in the TTS text so none get dropped).
