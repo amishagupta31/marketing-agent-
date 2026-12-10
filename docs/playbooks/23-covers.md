@@ -30,3 +30,7 @@ Get more Unsplash photos: open the photo's /download?w=1600 link in a browser to
 Template `scripts/render/covers/cover_v4_series.html`, param `sh` = the series shape. Same shape for every episode of a series, a different shape for each series:
 Tiku ji Ka Gyaan = arch · Galti Pakdo = magnifier circle with a brand illustration (scripts/render/covers/ill_*.svg) · Tau Ki Adalat = court portrait frame + "MUKADMA NO. n" plaque · Khokhli = tile grid · Pankha/trends = fan circle · Pure Clean = water drop + sparkles · Kaunsa Adhesive = tilted white card · Wrapped = ticket. New series → pick a new shape and add it here.
 Where a real frame looks raw (grimy scene), draw a clean flat illustration in brand colours instead.
+
+
+## v5 (10 Dec, after Sharad shared 12 reference grids) = CURRENT DEFAULT
+See docs/research/2026-12-10-grid-references.md. Template scripts/render/covers/cover_v5_editorial.html. v4 shapes stay as an alternative.

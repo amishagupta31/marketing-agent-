@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file:///home/claude/fontlib/fonts.css"><style>
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#111}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:var(--f,none)}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,30,.35) 0%,rgba(10,18,30,0) 28%,rgba(10,18,30,0) 45%,rgba(10,18,30,.88) 72%,rgba(10,18,30,.95) 100%)}
+.big{position:absolute;left:0;right:0;top:330px;text-align:center;font:400 300px/0.9 'Dela Gothic One';letter-spacing:-.02em;color:transparent;background:linear-gradient(180deg,#fff 20%,#F2C9B8 60%,#E7947B);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 10px 30px rgba(0,0,0,.35));white-space:nowrap}
+.subj{position:absolute;left:50%;transform:translateX(-50%);bottom:var(--b,0px);filter:drop-shadow(0 30px 50px rgba(0,0,0,.5))}
+.logo{position:absolute;left:50%;top:268px;transform:translateX(-50%);height:38px;z-index:9}
+.txt{position:absolute;left:70px;right:70px;bottom:var(--tb,300px);text-align:center;color:#fff;z-index:8}
+.k{font:700 24px 'Space Mono';letter-spacing:.16em;opacity:.9;margin-bottom:18px}
+.hl{font:600 92px/1.0 'Familjen Grotesk';letter-spacing:-.03em;text-shadow:0 6px 30px rgba(0,0,0,.4)}
+.hl i{font:italic 400 110px 'Instrument Serif';letter-spacing:0;color:#FFD9C9;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.arr{margin-top:22px;font:700 22px 'Space Mono';letter-spacing:.14em;opacity:.85}
+.chip{position:absolute;right:110px;top:1060px;width:230px;background:#fff;padding:14px 14px 18px;box-shadow:0 20px 40px rgba(0,0,0,.35);z-index:7;transform:rotate(4deg)}
+.chip div:first-child{height:150px;background:var(--sw)}.chip b{display:block;font:700 26px 'Familjen Grotesk';color:#1B3352;margin-top:12px}.chip span{font:700 18px 'Space Mono';color:#555}
+</style></head><body><div id=r></div><script>
+const p=new URLSearchParams(location.search);const g=k=>p.get(k)||'';
+const hl=g('h').replace(/\*(.+?)\*/g,'<i>$1</i>');
+let s='';
+if(g('src'))s=`<img class=subj src="${g('src')}" style="height:${g('hh')||1250}px;--b:${g('b')||0}px">`;
+if(g('bags'))s=`<div style="position:absolute;left:0;right:0;bottom:560px;display:flex;justify-content:center;align-items:flex-end;gap:0;z-index:5"><img src=p10.png style="height:520px;transform:rotate(-8deg) translateX(40px);filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))"><img src=p20.png style="height:600px;z-index:2;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))"><img src=p40.png style="height:520px;transform:rotate(8deg) translateX(-40px);filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))"></div>`;
+const chip=g('sw')?`<div class=chip style="--sw:${g('sw')}"><div></div><b>${g('swn')}</b><span>${g('swc')}</span></div>`:'';
+document.getElementById('r').innerHTML=`<img class=bg src="${g('bg')}" style="--f:${g('f')||'none'}"><div class=shade></div>${g('big')?`<div class=big style="font-size:${g('bs')||300}px">${g('big')}</div>`:''}${s}${chip}<img class=logo src=logo_white.png><div class=txt style="--tb:${g('tb')||300}px"><div class=k>${g('k')}</div><div class=hl>${hl}</div><div class=arr>${g('a')||''}</div></div>`;
+document.fonts.ready.then(()=>{const bg=document.querySelector('.big');if(bg){bg.innerHTML='<span style="display:inline-block">'+bg.innerHTML+'</span>';const sp=bg.firstChild;let f=300;bg.style.fontSize=f+'px';while(sp.offsetWidth>1010&&f>80){f-=6;bg.style.fontSize=f+'px'}}});</script></body></html>
