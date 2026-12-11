@@ -1,0 +1,58 @@
+[
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-23-reel-tile-sahi-tareeka",
+  "data": {
+   "date": "2026-12-23",
+   "title": "Tile ab bhi cement se? (our redo of the houmeindia format)",
+   "format": "Reel",
+   "series": "AI presenter",
+   "audience": "Homeowner",
+   "goal": "Comment + share",
+   "status": "ready",
+   "version": 1,
+   "aiLabel": true,
+   "media": {
+    "src": "media/2026-12-23-reel-tile-sahi-tareeka_v1.mp4",
+    "type": "video",
+    "poster": "media/2026-12-23-reel-tile-sahi-tareeka_v1_poster.jpg",
+    "download": [
+     "media/full/2026-12-23-reel-tile-sahi-tareeka_v1.mp4"
+    ]
+   },
+   "cover": {
+    "src": "media/covers/cover_tile_tareeka_v11.jpg",
+    "status": "ready"
+   },
+   "caption": "Tile ab bhi cement se lagwa rahe ho? 🤔\n\n① Cement wala tareeka: khokhli awaaz, gap.\n② Adhesive wala tareeka: pakki grip, fast kaam. (GoMax P40 tile adhesive)\n③ Bathroom se balcony tak: andar bhi, bahar bhi.\n\nAap kaunsa use karte ho, 1 ya 2? Comment karo 👇\nTile adhesive ki puri jaankari chahiye? Comment karo TILE.\n\n#gomax #tileadhesive #tilefitting #homeconstruction #mistri",
+   "why": "Sharad asked to redo houmeindia's reel (12.9K likes): presenter on a half-tiled site, cement (old) vs adhesive (new) vs bathroom-to-balcony. Ours is original: our own AI presenter (Runway, 4 stills, ~16 credits), different look/poses/lines, the REAL P40 bag photo on the floor (bag says interior + exterior use). Neerja voice on the hook = sticker text; rest is text + knock/whoosh SFX + dhol bed. Comment game '1 ya 2' + keyword TILE. Turn ON Instagram's AI label. Add a trending IG song at posting, low.",
+   "virality": {
+    "score": 7,
+    "gate": "pass"
+   },
+   "history": [
+    {
+     "by": "Claude",
+     "what": "v1 made and self-checked (frames, hook voice = sticker, real bag, no dealer/place). Needs your Approve.",
+     "when": "11 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-23-reel-ai-tile-recipe",
+  "data": {
+   "date": "2026-12-27"
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-23-reel-ai-tile-recipe",
+  "what": "Moved to 27 Dec so 23 Dec gets the houmeindia-style redo.",
+  "by": "Claude"
+ }
+]
