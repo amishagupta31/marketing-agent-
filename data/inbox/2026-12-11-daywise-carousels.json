@@ -1,0 +1,496 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-15-reel-gomax-har-jagah",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_harjagah_v11.jpg",
+    "status": "ready",
+    "version": 1
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-15-reel-gomax-har-jagah",
+  "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-17-reel-meet-kanak",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_kanak_v11.jpg",
+    "status": "ready",
+    "version": 1
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-17-reel-meet-kanak",
+  "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-19-reel-epoxy-sampling-site",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_epoxysite_v11.jpg",
+    "status": "ready",
+    "version": 1
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-19-reel-epoxy-sampling-site",
+  "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-20-reel-meet-stage-demo",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_stage_v11.jpg",
+    "status": "ready",
+    "version": 1
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-20-reel-meet-stage-demo",
+  "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-22-reel-meet-green-hall",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_green_v11.jpg",
+    "status": "ready",
+    "version": 1
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-22-reel-meet-green-hall",
+  "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-24-reel-meet-banquet",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_banquet_v11.jpg",
+    "status": "ready",
+    "version": 1
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-24-reel-meet-banquet",
+  "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-26-reel-lucky-draw",
+  "data": {
+   "cover": {
+    "src": "media/covers/cover_lucky_v11.jpg",
+    "status": "ready",
+    "version": 1
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-26-reel-lucky-draw",
+  "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "c6ccefc19ecf4daa861d",
+  "data": {
+   "cover": {
+    "src": "media/dealer_sunday_01_s1.jpg",
+    "status": "ready",
+    "version": 1,
+    "note": "Carousel: slide 1 is the cover"
+   }
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-11-reel-tiku3",
+  "data": {
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-22-reel-meet-green-hall",
+  "data": {
+   "date": "2026-12-12"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-13-reel-sampling",
+  "data": {
+   "date": "2026-12-13"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "c6ccefc19ecf4daa861d",
+  "data": {
+   "date": "2026-12-13"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-14-carousel-rashifal-w1",
+  "data": {
+   "date": "2026-12-14"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-15-reel-gomax-har-jagah",
+  "data": {
+   "date": "2026-12-15"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-17-reel-meet-kanak",
+  "data": {
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-18-reel-bag-code",
+  "data": {
+   "date": "2026-12-17"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-20-reel-meet-stage-demo",
+  "data": {
+   "date": "2026-12-18"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-26-reel-lucky-draw",
+  "data": {
+   "date": "2026-12-19"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-20-carousel-dealer-sunday-02",
+  "data": {
+   "date": "2026-12-20"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-21-carousel-rashifal-w2",
+  "data": {
+   "date": "2026-12-21"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-19-reel-epoxy-sampling-site",
+  "data": {
+   "date": "2026-12-21"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-24-reel-meet-banquet",
+  "data": {
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-22-carousel-grout-shades",
+  "data": {
+   "date": "2026-12-23"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-15-reel-myth-cement",
+  "data": {
+   "date": "2026-12-23"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-17-reel-galti3-balcony",
+  "data": {
+   "date": "2026-12-24"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-24-static-saal-ki-galti",
+  "data": {
+   "date": "2026-12-24"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-23-reel-tiku4",
+  "data": {
+   "date": "2026-12-25"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "data": {
+   "date": "2026-12-31"
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "what": "Moved to 31 Dec (year-end Wrapped fits there). Redesign with Flow clips still pending on the Mac.",
+  "by": "Claude"
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-16-carousel-epoxy-why",
+  "data": {
+   "date": "2026-12-16",
+   "title": "Joint kaala kyun padta hai? (Purepoxy HG 1200)",
+   "format": "Carousel",
+   "series": "Education",
+   "audience": "Homeowner / contractor",
+   "goal": "Save",
+   "status": "ready",
+   "version": 1,
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/carousels/car_epoxy_why/s1.jpg",
+     "media/carousels/car_epoxy_why/s2.jpg",
+     "media/carousels/car_epoxy_why/s3.jpg",
+     "media/carousels/car_epoxy_why/s4.jpg",
+     "media/carousels/car_epoxy_why/s5.jpg"
+    ]
+   },
+   "cover": {
+    "src": "media/carousels/car_epoxy_why/s1.jpg",
+    "status": "ready"
+   },
+   "caption": "Bathroom ka joint kaala kyun padta hai? 🤔\nSaada cement joint paani sokhta hai, saath mein gandagi bhi. Geeli jagah ke liye epoxy grout.\nPurepoxy HG 1200: 22 shades, sab sparkle mein.\n\nSave karo 🔖 Comment karo EPOXY 👇\n\n#gomax #epoxygrout #bathroomtiles #purepoxy #tilejoint",
+   "why": "Education + real bucket and site photos. Claims only from the brand guide (22 shades, sparkle, R2T, 5 kg, super fine).",
+   "history": [
+    {
+     "by": "Claude",
+     "what": "v1 made. Needs your Approve.",
+     "when": "11 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-18-carousel-epoxy-sampling",
+  "data": {
+   "date": "2026-12-18",
+   "title": "Epoxy sampling: 4 step (real site photos)",
+   "format": "Carousel",
+   "series": "Real · Education",
+   "audience": "Contractor / mason",
+   "goal": "Save",
+   "status": "ready",
+   "version": 1,
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/carousels/car_epoxy_sampling/s1.jpg",
+     "media/carousels/car_epoxy_sampling/s2.jpg",
+     "media/carousels/car_epoxy_sampling/s3.jpg",
+     "media/carousels/car_epoxy_sampling/s4.jpg",
+     "media/carousels/car_epoxy_sampling/s5.jpg",
+     "media/carousels/car_epoxy_sampling/s6.jpg"
+    ]
+   },
+   "cover": {
+    "src": "media/carousels/car_epoxy_sampling/s1.jpg",
+    "status": "ready"
+   },
+   "caption": "Epoxy sampling kaise hota hai? 4 step, asli site se 👇\n1 Pack kholo · 2 Mix karo · 3 Joint mein bharo · 4 Upar se saaf\n\nSave karo, site pe kaam aayega 🔖\nAapke ghar ka joint kaisa hai? Comment karo JOINT\n\n#gomax #epoxygrout #tilejoint #mistri #howto",
+   "history": [
+    {
+     "by": "Claude",
+     "what": "v1 made from the real sampling video frames. Needs your Approve.",
+     "when": "11 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-19-carousel-steel-fibre",
+  "data": {
+   "date": "2026-12-19",
+   "title": "Steel fibre kya hai? (concrete floors)",
+   "format": "Carousel",
+   "series": "Education",
+   "audience": "Contractor / architect",
+   "goal": "Save + lead",
+   "status": "ready",
+   "version": 1,
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/carousels/car_steel_fibre/s1.jpg",
+     "media/carousels/car_steel_fibre/s2.jpg",
+     "media/carousels/car_steel_fibre/s3.jpg",
+     "media/carousels/car_steel_fibre/s4.jpg",
+     "media/carousels/car_steel_fibre/s5.jpg",
+     "media/carousels/car_steel_fibre/s6.jpg"
+    ]
+   },
+   "cover": {
+    "src": "media/carousels/car_steel_fibre/s1.jpg",
+    "status": "ready"
+   },
+   "caption": "Steel fibre kya hai? 30 second mein samjho 👉\nChhote steel ke taar, poore concrete mein. Godown, parking, factory floor ke liye.\n\nFloor bana rahe ho? Comment karo FIBRE 👇 Save karo 🔖\n\n#gomax #steelfibre #concretefloor #construction #flooring",
+   "check": "General education only, no GoMax product claims. Sharad: confirm we sell steel fibre and share the product name/specs + a real photo before posting.",
+   "history": [
+    {
+     "by": "Claude",
+     "what": "v1 made (illustration, no claims). Needs your facts check + Approve.",
+     "when": "11 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-23-carousel-mistri-meet",
+  "data": {
+   "date": "2026-12-23",
+   "title": "Mistri meet ki jhalak (real photos)",
+   "format": "Carousel",
+   "series": "Real",
+   "audience": "Mason / contractor",
+   "goal": "Comment",
+   "status": "ready",
+   "version": 1,
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/carousels/car_mistri_meet/s1.jpg",
+     "media/carousels/car_mistri_meet/s2.jpg",
+     "media/carousels/car_mistri_meet/s3.jpg",
+     "media/carousels/car_mistri_meet/s4.jpg",
+     "media/carousels/car_mistri_meet/s5.jpg"
+    ]
+   },
+   "cover": {
+    "src": "media/carousels/car_mistri_meet/s1.jpg",
+    "status": "ready"
+   },
+   "caption": "GoMax mistri meet ki ek jhalak 📸\nLive demo, seedhe jawab, thekedaar aur mistri ek saath.\n\nAapke area mein meet chahiye? Comment karo MEET 👇 Mistri dost ko tag karo.\n\n#gomax #mistrimeet #mistri #tileadhesive #construction",
+   "history": [
+    {
+     "by": "Claude",
+     "what": "v1 made. Needs your Approve.",
+     "when": "11 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-11-story",
+  "data": {
+   "title": "Daily story set (poll · quiz · real · slider · reshare)",
+   "status": "ready",
+   "version": 1,
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/stories/daily/f1.jpg",
+     "media/stories/daily/f2.jpg",
+     "media/stories/daily/f3.jpg",
+     "media/stories/daily/f4.jpg",
+     "media/stories/daily/f5.jpg"
+    ]
+   },
+   "caption": "Story set: 1 poll (P10 / P40), 2 quiz (C2TE 'E' = zyada open time ✅), 3 real site photo, 4 emoji slider, 5 reshare today's reel. Add IG stickers where the dashed boxes are.",
+   "script": "Post 1 frame every 2–3 hours. Dashed boxes = where to drop the Instagram sticker."
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-11-story",
+  "what": "Story set made (5 frames). Needs your Approve.",
+  "by": "Claude"
+ }
+]

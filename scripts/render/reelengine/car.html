@@ -1,0 +1,26 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file:///home/claude/fontlib/fonts.css"><link rel="stylesheet" href="file:///home/claude/covers/u/fonts2.css"><style>
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:'Familjen Grotesk'}
+.cream{background:linear-gradient(180deg,#FBF6EE,#EFE5D5);color:#1B3352}.navy{background:radial-gradient(90% 60% at 50% 35%,#24456b,#0f1e33);color:#FBF6EE}
+.logo{position:absolute;left:60px;top:56px;height:44px}
+.n{position:absolute;right:60px;top:66px;font:600 22px 'Familjen Grotesk';letter-spacing:.22em;opacity:.6}
+.k{font:700 24px 'Familjen Grotesk';letter-spacing:.34em;text-transform:uppercase;color:#C96A4E}
+.navy .k{color:#F2A58C}
+.h{font-weight:700;line-height:1.0;letter-spacing:-.015em;margin-top:14px}
+.s{line-height:1.3;margin-top:22px;opacity:.85}
+.photo{background:#fff;padding:16px 16px 54px;box-shadow:0 30px 60px rgba(0,0,0,.25);position:absolute}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo i{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:italic 400 30px 'Caveat';color:#1B3352;font-style:normal}
+.box{position:absolute;left:70px;right:70px}
+.h2{position:absolute;left:60px;bottom:50px;font:600 22px 'Familjen Grotesk';letter-spacing:.12em;opacity:.55}
+.chip{display:inline-block;border:2px solid currentColor;border-radius:40px;padding:10px 22px;margin:8px 10px 0 0;font:700 28px 'Familjen Grotesk'}
+.big{font-weight:700;font-size:150px;line-height:1}
+.save{position:absolute;right:60px;bottom:110px;text-align:right;font:italic 400 44px 'Instrument Serif';color:#C96A4E}
+</style></head><body><div id=r></div><script>
+const S=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+document.body.className=S.theme||'cream';
+const F=S.fb||'Bodoni',FA=S.fa||'Corm';
+let h=`<img class=logo src=${S.theme=='navy'?'logo_white.png':'logo_navy.png'}><div class=n>${S.n}</div><div class=h2>@_gomax_industries</div>`;
+h+=S.html.replaceAll('$FB',F).replaceAll('$FA',FA);
+document.getElementById('r').innerHTML=h;
+</script></body></html>
