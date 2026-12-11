@@ -884,7 +884,7 @@
   "title": "Dhab Dhab = Dhokha: sikka test (real coin-tap footage, 13 s)",
   "format": "Reel",
   "series": "Khokhli Tile",
-  "status": "planned",
+  "status": "paused",
   "caption": "Sikke se tile bajao. Dhab dhab awaaz aayi? Matlab khokhli tile, peeche khaali jagah.\n\nCement ka masala sookh ke sikudta hai aur tile ke peeche gap chhod deta hai.\nWahi gap baad mein crack aur ukhadti tile banta hai.\nTile adhesive notch trowel se kanghi karke lagao, tile poori pakdi jaati hai.\n\nDhab dhab = dhokha.\n\nUs mistri ko bhejo jo kehta hai koi bhi chalega.\nApni tile bajao aur comment karo: khokhli ya solid?\n\n#tileadhesive #khokhlitile #hollowtiles #tilefixing #gomax",
   "history": [
    {
@@ -911,6 +911,7 @@
   "audience": "Homeowners",
   "language": "Hindi (Haryanvi + Punjabi hook versions)",
   "platforms": "Instagram + Facebook",
+  "changeNote": "Coin-knock clip never shot. Paused until the team films it.",
   "postedDate": "",
   "statusBefore": "planned"
  },
@@ -3941,7 +3942,8 @@
   "title": "WhatsApp ads v1: epoxy, tile, floor, dealer, export (DRAFT, not running)",
   "format": "Ad (Click-to-WhatsApp)",
   "series": "Meta ads",
-  "status": "ready",
+  "status": "paused",
+  "adsOnly": true,
   "history": [
    {
     "by": "Claude",
@@ -3956,7 +3958,8 @@
   ],
   "version": 1,
   "audience": "Contractors / homeowners / dealers / importers",
-  "platforms": "Meta ads (Instagram + Facebook) to WhatsApp Business"
+  "platforms": "Meta ads (Instagram + Facebook) to WhatsApp Business",
+  "changeNote": "Ad drafts only. Not posted on the feed, not run (no ad spend) until Sharad says so."
  },
  "2026-12-10-reel-labtest2": {
   "why": "Lab Test Ep 2: kaala joint vs sparkle joint. Needs factory footage (task m3); Ep 1 was never shot, so if no footage by Wed 9 evening, skip this slot.",
@@ -4121,14 +4124,36 @@
  "2026-12-11-story": {
   "date": "2026-12-11",
   "time": "1:00 pm",
-  "title": "Emoji slider",
+  "media": {
+   "type": "carousel",
+   "slides": [
+    "media/stories/daily/f1.jpg",
+    "media/stories/daily/f2.jpg",
+    "media/stories/daily/f3.jpg",
+    "media/stories/daily/f4.jpg",
+    "media/stories/daily/f5.jpg"
+   ]
+  },
+  "title": "Daily story set (poll · quiz · real · slider · reshare)",
   "format": "Story",
+  "script": "Post 1 frame every 2–3 hours. Dashed boxes = where to drop the Instagram sticker.",
   "series": "Daily stories",
-  "status": "planned",
+  "status": "ready",
+  "caption": "Story set: 1 poll (P10 / P40), 2 quiz (C2TE 'E' = zyada open time ✅), 3 real site photo, 4 emoji slider, 5 reshare today's reel. Add IG stickers where the dashed boxes are.",
   "history": [
    {
     "what": "Planned (3-week viral plan)",
     "when": "21 Nov"
+   },
+   {
+    "by": "Claude",
+    "what": "Story set made (5 frames). Needs your Approve.",
+    "when": "11 Dec, 05:09 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Story set made (5 frames). Needs your Approve.",
+    "when": "11 Dec, 05:12 PM IST"
    }
   ],
   "version": 1,
@@ -4138,7 +4163,7 @@
  },
  "2026-12-12-reel-wrapped": {
   "why": "'Wrapped' is the December trend (brands joined Wrapped, 3-4 Dec). Animated in code, 17 s, 6 scenes with a different layout each: No. 1 galti khokhli tile, No. 1 sawaal kaunsa adhesive (podium with real bags, save sticker), No. 1 awaaz tak tak, villain kaala joint (wanted poster + Purepoxy), end with comment + share/save arrows. Every 'No. 1' is labelled 'GoMax ki list', not a measured ranking. No Spotify name or logo.",
-  "date": "2026-12-12",
+  "date": "2026-12-31",
   "time": "7:30 pm",
   "cover": {
    "src": "media/covers/cover_wrapped_v10.jpg",
@@ -4219,6 +4244,16 @@
     "by": "Claude",
     "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
     "when": "10 Dec, 09:59 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Moved to 31 Dec (year-end Wrapped fits there). Redesign with Flow clips still pending on the Mac.",
+    "when": "11 Dec, 05:09 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Moved to 31 Dec (year-end Wrapped fits there). Redesign with Flow clips still pending on the Mac.",
+    "when": "11 Dec, 05:12 PM IST"
    }
   ],
   "version": 1,
@@ -4228,7 +4263,8 @@
    "gate": "Live December 'Wrapped' trend, no construction brand on it; save + share + comment built in.",
    "score": 7
   },
-  "platforms": "Instagram + Facebook"
+  "platforms": "Instagram + Facebook",
+  "changeNote": "Redesign with Google Flow clips + power audio is with the Mac (VS Code) session; v1 stays as backup. Planned for 31 Dec (year-end)."
  },
  "2026-12-13-reel-epoxysite": {
   "why": "From the 12-min site video Sanidhi added 10 Dec (no AI): contractors test it live, a mistri fills the thin joints on a big marble-look slab wall, sponge wipe, the finished wall. Real site sound. Lines: 'Badi slab tile. Joint bhi premium. / Site pe live test, contractors ke saath. / Epoxy se joint bharo… aur sponge se saaf. / Result khud dekho.' Share 'Apne contractor ko bhejo' + comment game CEMENT / EPOXY. Same lane as the team's epoxy reel (24.8k views, our best). Not a repeat: first real site demo; no claims. PLEASE CONFIRM: is this GoMax epoxy (which product)? Then I add the name.",
@@ -4444,7 +4480,7 @@
  },
  "2026-12-14-reel-factory": {
   "why": "Your new factory clips only (no AI): packet on the belt, bags made ready, stitching, rows of P10/P40/P100, a worker lifting a bag, truck loading, the GoMax logo close-up. Real factory sound. Lines: 'Aapki site tak pahunchne se pehle… Har bag, dhyaan se tayyar. Har bag, pakka sila. Yahin bante hain P10 P40 P100. …phir seedha aapki site tak.' Share moment 'Dealer bhai ko bhejo' + comment game P10/P40/P100 (doc 21). Instagram review: real premium footage is our best lane (team epoxy reel 24.8k views).",
-  "date": "2026-12-14",
+  "date": "2026-12-10",
   "link": "https://www.instagram.com/reel/DgxYZmCT3jO/",
   "time": "7:30 pm",
   "cover": {
@@ -4606,6 +4642,11 @@
   "why": "Made from Sharad's real photos/videos (11 Dec). Voice = sticker text (ElevenLabs 'Neerja M'), thak/applause SFX, real ambient sound. GPS address stamps cropped, dealer shop boards left out. Checked by the reviewer agent and fixed (competitor products, venue sign, weak hooks removed). Add a trending IG song at posting, low under the voice.",
   "date": "2026-12-15",
   "goal": "Share",
+  "cover": {
+   "src": "media/covers/cover_harjagah_v11.jpg",
+   "status": "ready",
+   "version": 1
+  },
   "media": {
    "src": "media/2026-12-15-reel-gomax-har-jagah_v3.mp4",
    "type": "video",
@@ -4639,6 +4680,16 @@
     "by": "Claude",
     "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
     "when": "11 Dec, 01:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+    "when": "11 Dec, 05:08 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+    "when": "11 Dec, 05:11 PM IST"
    }
   ],
   "version": 3,
@@ -4646,7 +4697,7 @@
  },
  "2026-12-15-reel-myth-cement": {
   "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
-  "date": "2026-12-15",
+  "date": "2026-12-30",
   "goal": "Share",
   "title": "Myth vs Fact: Tile cement se bhi chipak jaati hai?",
   "format": "Reel",
@@ -4663,6 +4714,39 @@
   ],
   "version": 0,
   "audience": "Homeowner"
+ },
+ "2026-12-16-carousel-epoxy-why": {
+  "why": "Education + real bucket and site photos. Claims only from the brand guide (22 shades, sparkle, R2T, 5 kg, super fine).",
+  "date": "2026-12-16",
+  "goal": "Save",
+  "cover": {
+   "src": "media/carousels/car_epoxy_why/s1.jpg",
+   "status": "ready"
+  },
+  "media": {
+   "type": "carousel",
+   "slides": [
+    "media/carousels/car_epoxy_why/s1.jpg",
+    "media/carousels/car_epoxy_why/s2.jpg",
+    "media/carousels/car_epoxy_why/s3.jpg",
+    "media/carousels/car_epoxy_why/s4.jpg",
+    "media/carousels/car_epoxy_why/s5.jpg"
+   ]
+  },
+  "title": "Joint kaala kyun padta hai? (Purepoxy HG 1200)",
+  "format": "Carousel",
+  "series": "Education",
+  "status": "ready",
+  "caption": "Bathroom ka joint kaala kyun padta hai? 🤔\nSaada cement joint paani sokhta hai, saath mein gandagi bhi. Geeli jagah ke liye epoxy grout.\nPurepoxy HG 1200: 22 shades, sab sparkle mein.\n\nSave karo 🔖 Comment karo EPOXY 👇\n\n#gomax #epoxygrout #bathroomtiles #purepoxy #tilejoint",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made. Needs your Approve.",
+    "when": "11 Dec"
+   }
+  ],
+  "version": 1,
+  "audience": "Homeowner / contractor"
  },
  "2026-12-16-carousel-kaunsi-deewar": {
   "why": "Your 'Make it' on 'Aap kaunsi deewar ho?'. Name's first letter → seelan wali / crack wali / khokhli tile wali / GoMax wali mazboot deewar, each with one simple fix. Ends with a comment + tag game. General advice only, no product claims.",
@@ -4718,7 +4802,7 @@
  },
  "2026-12-17-reel-galti3-balcony": {
   "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
-  "date": "2026-12-17",
+  "date": "2026-12-24",
   "goal": "Comment",
   "title": "Galti Pakdo Ep 3: Is balcony mein 3 galtiyan kitni pakdi?",
   "format": "Reel",
@@ -4738,8 +4822,13 @@
  },
  "2026-12-17-reel-meet-kanak": {
   "why": "Made from Sharad's real photos/videos (11 Dec). Voice = sticker text (ElevenLabs 'Neerja M'), thak/applause SFX, real ambient sound. GPS address stamps cropped, dealer shop boards left out. Checked by the reviewer agent and fixed (competitor products, venue sign, weak hooks removed). Add a trending IG song at posting, low under the voice.",
-  "date": "2026-12-17",
+  "date": "2026-12-16",
   "goal": "Comment",
+  "cover": {
+   "src": "media/covers/cover_kanak_v11.jpg",
+   "status": "ready",
+   "version": 1
+  },
   "media": {
    "src": "media/2026-12-17-reel-meet-kanak_v3.mp4",
    "type": "video",
@@ -4773,6 +4862,16 @@
     "by": "Claude",
     "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
     "when": "11 Dec, 01:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+    "when": "11 Dec, 05:08 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+    "when": "11 Dec, 05:11 PM IST"
    }
   ],
   "version": 3,
@@ -4803,9 +4902,42 @@
   "version": 0,
   "audience": "Mason / dealer"
  },
+ "2026-12-18-carousel-epoxy-sampling": {
+  "date": "2026-12-18",
+  "goal": "Save",
+  "cover": {
+   "src": "media/carousels/car_epoxy_sampling/s1.jpg",
+   "status": "ready"
+  },
+  "media": {
+   "type": "carousel",
+   "slides": [
+    "media/carousels/car_epoxy_sampling/s1.jpg",
+    "media/carousels/car_epoxy_sampling/s2.jpg",
+    "media/carousels/car_epoxy_sampling/s3.jpg",
+    "media/carousels/car_epoxy_sampling/s4.jpg",
+    "media/carousels/car_epoxy_sampling/s5.jpg",
+    "media/carousels/car_epoxy_sampling/s6.jpg"
+   ]
+  },
+  "title": "Epoxy sampling: 4 step (real site photos)",
+  "format": "Carousel",
+  "series": "Real · Education",
+  "status": "ready",
+  "caption": "Epoxy sampling kaise hota hai? 4 step, asli site se 👇\n1 Pack kholo · 2 Mix karo · 3 Joint mein bharo · 4 Upar se saaf\n\nSave karo, site pe kaam aayega 🔖\nAapke ghar ka joint kaisa hai? Comment karo JOINT\n\n#gomax #epoxygrout #tilejoint #mistri #howto",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made from the real sampling video frames. Needs your Approve.",
+    "when": "11 Dec"
+   }
+  ],
+  "version": 1,
+  "audience": "Contractor / mason"
+ },
  "2026-12-18-reel-bag-code": {
   "why": "Sharad, 10 Dec: 'we need reels more'. Carousel idea turned into a 31 s reel: premium cream, real bag photos, voice says every sticker word for word (doc 13), save moment + comment game.",
-  "date": "2026-12-18",
+  "date": "2026-12-17",
   "goal": "Save",
   "check": "Code meanings are the standard EN 12004 meanings (C cementitious, 1 normal / 2 improved adhesion, T reduced slip, E extended open time). Sharad please confirm before posting.",
   "cover": {
@@ -4854,12 +4986,51 @@
    "gate": "1 Yes: a mistri sends a bag-code card to his helper (save-worthy). 2 Question hook on screen in 1 s: \"Bag pe likha C2TE... matlab kya?\" with the real P40 bag. 3 Yes: GoMax navy, coral, real logo and bag. 4 Yes: Education series, repeatable as BAG KA CODE. 5 Yes: Hinglish voice reads the stickers. Rides the save/decode format (no live trend, so 6 not higher). Sharad can judge.",
    "score": 6
   },
-  "changeNote": "Reviewer: virality missing. Add virality {score, gate} with the 5 gate answers (needs ≥6/10: say which live trend/format it rides, e.g. decode-the-bag/save format) and re-send. Codes P10 C1T, P20 C1TE, P40 C2TE are correct."
+  "changeNote": ""
+ },
+ "2026-12-19-carousel-steel-fibre": {
+  "date": "2026-12-28",
+  "goal": "Save + lead",
+  "check": "General education only, no GoMax product claims. Sharad: confirm we sell steel fibre and share the product name/specs + a real photo before posting.",
+  "cover": {
+   "src": "media/carousels/car_steel_fibre/s1.jpg",
+   "status": "ready"
+  },
+  "media": {
+   "type": "carousel",
+   "slides": [
+    "media/carousels/car_steel_fibre/s1.jpg",
+    "media/carousels/car_steel_fibre/s2.jpg",
+    "media/carousels/car_steel_fibre/s3.jpg",
+    "media/carousels/car_steel_fibre/s4.jpg",
+    "media/carousels/car_steel_fibre/s5.jpg",
+    "media/carousels/car_steel_fibre/s6.jpg"
+   ]
+  },
+  "title": "Steel fibre kya hai? (concrete floors)",
+  "format": "Carousel",
+  "series": "Education",
+  "status": "ready",
+  "caption": "Steel fibre kya hai? 30 second mein samjho 👉\nChhote steel ke taar, poore concrete mein. Godown, parking, factory floor ke liye.\n\nFloor bana rahe ho? Comment karo FIBRE 👇 Save karo 🔖\n\n#gomax #steelfibre #concretefloor #construction #flooring",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made (illustration, no claims). Needs your facts check + Approve.",
+    "when": "11 Dec"
+   }
+  ],
+  "version": 1,
+  "audience": "Contractor / architect"
  },
  "2026-12-19-reel-epoxy-sampling-site": {
   "why": "Made from Sharad's real photos/videos (11 Dec). Voice = sticker text (ElevenLabs 'Neerja M'), thak/applause SFX, real ambient sound. GPS address stamps cropped, dealer shop boards left out. Checked by the reviewer agent and fixed (competitor products, venue sign, weak hooks removed). Add a trending IG song at posting, low under the voice.",
-  "date": "2026-12-19",
+  "date": "2026-12-26",
   "goal": "Save",
+  "cover": {
+   "src": "media/covers/cover_epoxysite_v11.jpg",
+   "status": "ready",
+   "version": 1
+  },
   "media": {
    "src": "media/2026-12-19-reel-epoxy-sampling-site_v3.mp4",
    "type": "video",
@@ -4893,6 +5064,16 @@
     "by": "Claude",
     "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
     "when": "11 Dec, 01:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+    "when": "11 Dec, 05:08 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+    "when": "11 Dec, 05:11 PM IST"
    }
   ],
   "version": 3,
@@ -4920,8 +5101,13 @@
  },
  "2026-12-20-reel-meet-stage-demo": {
   "why": "Made from Sharad's real photos/videos (11 Dec). Voice = sticker text (ElevenLabs 'Neerja M'), thak/applause SFX, real ambient sound. GPS address stamps cropped, dealer shop boards left out. Checked by the reviewer agent and fixed (competitor products, venue sign, weak hooks removed). Add a trending IG song at posting, low under the voice.",
-  "date": "2026-12-20",
+  "date": "2026-12-18",
   "goal": "Share (tag)",
+  "cover": {
+   "src": "media/covers/cover_stage_v11.jpg",
+   "status": "ready",
+   "version": 1
+  },
   "media": {
    "src": "media/2026-12-20-reel-meet-stage-demo_v3.mp4",
    "type": "video",
@@ -4955,6 +5141,16 @@
     "by": "Claude",
     "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
     "when": "11 Dec, 01:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+    "when": "11 Dec, 05:08 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+    "when": "11 Dec, 05:11 PM IST"
    }
   ],
   "version": 3,
@@ -4982,7 +5178,7 @@
  },
  "2026-12-22-carousel-grout-shades": {
   "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
-  "date": "2026-12-22",
+  "date": "2026-12-29",
   "goal": "Save",
   "title": "22 shades, sab sparkle mein: Purepoxy HG 1200",
   "format": "Carousel",
@@ -5002,8 +5198,13 @@
  },
  "2026-12-22-reel-meet-green-hall": {
   "why": "Made from Sharad's real photos/videos (11 Dec). Voice = sticker text (ElevenLabs 'Neerja M'), thak/applause SFX, real ambient sound. GPS address stamps cropped, dealer shop boards left out. Checked by the reviewer agent and fixed (competitor products, venue sign, weak hooks removed). Add a trending IG song at posting, low under the voice.",
-  "date": "2026-12-22",
+  "date": "2026-12-12",
   "goal": "Comment",
+  "cover": {
+   "src": "media/covers/cover_green_v11.jpg",
+   "status": "ready",
+   "version": 1
+  },
   "media": {
    "src": "media/2026-12-22-reel-meet-green-hall_v3.mp4",
    "type": "video",
@@ -5037,14 +5238,56 @@
     "by": "Claude",
     "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
     "when": "11 Dec, 01:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+    "when": "11 Dec, 05:09 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+    "when": "11 Dec, 05:11 PM IST"
    }
   ],
   "version": 3,
   "audience": "Mason / contractor"
  },
+ "2026-12-23-carousel-mistri-meet": {
+  "date": "2026-12-27",
+  "goal": "Comment",
+  "cover": {
+   "src": "media/carousels/car_mistri_meet/s1.jpg",
+   "status": "ready"
+  },
+  "media": {
+   "type": "carousel",
+   "slides": [
+    "media/carousels/car_mistri_meet/s1.jpg",
+    "media/carousels/car_mistri_meet/s2.jpg",
+    "media/carousels/car_mistri_meet/s3.jpg",
+    "media/carousels/car_mistri_meet/s4.jpg",
+    "media/carousels/car_mistri_meet/s5.jpg"
+   ]
+  },
+  "title": "Mistri meet ki jhalak (real photos)",
+  "format": "Carousel",
+  "series": "Real",
+  "status": "ready",
+  "caption": "GoMax mistri meet ki ek jhalak 📸\nLive demo, seedhe jawab, thekedaar aur mistri ek saath.\n\nAapke area mein meet chahiye? Comment karo MEET 👇 Mistri dost ko tag karo.\n\n#gomax #mistrimeet #mistri #tileadhesive #construction",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made. Needs your Approve.",
+    "when": "11 Dec"
+   }
+  ],
+  "version": 1,
+  "audience": "Mason / contractor"
+ },
  "2026-12-23-reel-tiku4": {
   "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "goal": "Follow",
   "title": "Tiku ji Ka Gyaan Ep 4",
   "format": "Reel",
@@ -5064,8 +5307,13 @@
  },
  "2026-12-24-reel-meet-banquet": {
   "why": "Made from Sharad's real photos/videos (11 Dec). Voice = sticker text (ElevenLabs 'Neerja M'), thak/applause SFX, real ambient sound. GPS address stamps cropped, dealer shop boards left out. Checked by the reviewer agent and fixed (competitor products, venue sign, weak hooks removed). Add a trending IG song at posting, low under the voice.",
-  "date": "2026-12-24",
+  "date": "2026-12-22",
   "goal": "Comment",
+  "cover": {
+   "src": "media/covers/cover_banquet_v11.jpg",
+   "status": "ready",
+   "version": 1
+  },
   "media": {
    "src": "media/2026-12-24-reel-meet-banquet_v3.mp4",
    "type": "video",
@@ -5099,6 +5347,16 @@
     "by": "Claude",
     "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
     "when": "11 Dec, 01:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+    "when": "11 Dec, 05:09 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+    "when": "11 Dec, 05:11 PM IST"
    }
   ],
   "version": 3,
@@ -5126,8 +5384,13 @@
  },
  "2026-12-26-reel-lucky-draw": {
   "why": "Found in Sharad's meet video: prize handover on stage. Energy + community proof. Voice = sticker text, dhol bed, impact on 'Lucky draw!', applause.",
-  "date": "2026-12-26",
+  "date": "2026-12-19",
   "goal": "Comment",
+  "cover": {
+   "src": "media/covers/cover_lucky_v11.jpg",
+   "status": "ready",
+   "version": 1
+  },
   "media": {
    "src": "media/2026-12-26-reel-lucky-draw_v2.mp4",
    "type": "video",
@@ -5156,10 +5419,156 @@
     "by": "Claude",
     "what": "v2: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
     "when": "11 Dec, 01:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+    "when": "11 Dec, 05:09 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v1 (grid-readable premium style). Needs your Approve.",
+    "when": "11 Dec, 05:11 PM IST"
    }
   ],
   "version": 2,
   "audience": "Mason / contractor"
+ },
+ "ads-nepal-microsilica-carousel": {
+  "why": "ADS ONLY: run as Meta Click-to-WhatsApp ads in Nepal (importers, dealers, hydro/tunnel contractors). Never post on the GoMax page. Brief, script and open checks: campaigns/nepal-microsilica/README.md.",
+  "date": "2026-12-11",
+  "media": {
+   "type": "carousel",
+   "slides": [
+    "media/ads-nepal/GoMax_Carousel_1.jpg",
+    "media/ads-nepal/GoMax_Carousel_2.jpg",
+    "media/ads-nepal/GoMax_Carousel_3.jpg",
+    "media/ads-nepal/GoMax_Carousel_4.jpg"
+   ]
+  },
+  "title": "Nepal ad · Carousel 4 slides",
+  "format": "Carousel",
+  "series": "Ads · Nepal micro silica",
+  "status": "ready",
+  "adsOnly": true,
+  "caption": "Concrete above M50? Add GoMax Micro Silica.\nSiO₂ above 92% · densified · factory-direct.\nFor tunnels, hydropower and bridges in Nepal.\nTap WhatsApp for rate, TDS & COA. 📲 +91 92158 44406",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made in claude.ai chat (real GoMax logo, number 92158 44406). Ads only, not for the GoMax page.",
+    "when": "11 Dec"
+   }
+  ],
+  "version": 1,
+  "language": "Nepali + English"
+ },
+ "ads-nepal-microsilica-feed": {
+  "why": "ADS ONLY: run as Meta Click-to-WhatsApp ads in Nepal (importers, dealers, hydro/tunnel contractors). Never post on the GoMax page. Brief, script and open checks: campaigns/nepal-microsilica/README.md.",
+  "date": "2026-12-11",
+  "media": {
+   "type": "carousel",
+   "slides": [
+    "media/ads-nepal/GoMax_Feed_Hero_EN.jpg",
+    "media/ads-nepal/GoMax_Feed_Hero_NE.jpg",
+    "media/ads-nepal/GoMax_Feed_Importer_EN.jpg"
+   ]
+  },
+  "title": "Nepal ad · Feed 4:5 (Hero EN, Hero NE, Importers)",
+  "format": "Static",
+  "series": "Ads · Nepal micro silica",
+  "status": "ready",
+  "adsOnly": true,
+  "caption": "Concrete above M50? Add GoMax Micro Silica.\nSiO₂ above 92% · densified · factory-direct.\nFor tunnels, hydropower and bridges in Nepal.\nTap WhatsApp for rate, TDS & COA. 📲 +91 92158 44406\n\nसुरुङ, जलविद्युत, पुल र अग्लो भवनका लागि M50 भन्दा माथिको कंक्रीट? GoMax माइक्रो सिलिका: सिलिका 92% भन्दा बढी, एकदम शुद्ध, फ्याक्ट्रीबाट सिधै। दर, TDS र COA का लागि तलको बटन थिचेर WhatsApp गर्नुहोस्। 📲 +91 92158 44406",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made in claude.ai chat (real GoMax logo, number 92158 44406). Ads only, not for the GoMax page.",
+    "when": "11 Dec"
+   }
+  ],
+  "version": 1,
+  "language": "Nepali + English"
+ },
+ "ads-nepal-microsilica-reel-en": {
+  "why": "ADS ONLY: run as Meta Click-to-WhatsApp ads in Nepal (importers, dealers, hydro/tunnel contractors). Never post on the GoMax page. Brief, script and open checks: campaigns/nepal-microsilica/README.md.",
+  "date": "2026-12-11",
+  "media": {
+   "src": "media/ads-nepal/GoMax_MicroSilica_Nepal_Reel_English.mp4",
+   "type": "video",
+   "poster": "media/ads-nepal/reel_en_poster.jpg",
+   "download": [
+    "media/ads-nepal/GoMax_MicroSilica_Nepal_Reel_English.mp4"
+   ]
+  },
+  "title": "Nepal ad · Reel (English, 16s)",
+  "format": "Reel",
+  "series": "Ads · Nepal micro silica",
+  "status": "ready",
+  "adsOnly": true,
+  "caption": "Concrete above M50? Add GoMax Micro Silica.\nSiO₂ above 92% · densified · factory-direct.\nFor tunnels, hydropower and bridges in Nepal.\nTap WhatsApp for rate, TDS & COA. 📲 +91 92158 44406",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made in claude.ai chat (real GoMax logo, number 92158 44406). Ads only, not for the GoMax page.",
+    "when": "11 Dec"
+   }
+  ],
+  "version": 1,
+  "language": "Nepali + English"
+ },
+ "ads-nepal-microsilica-reel-ne": {
+  "why": "ADS ONLY: run as Meta Click-to-WhatsApp ads in Nepal (importers, dealers, hydro/tunnel contractors). Never post on the GoMax page. Brief, script and open checks: campaigns/nepal-microsilica/README.md.",
+  "date": "2026-12-11",
+  "media": {
+   "src": "media/ads-nepal/GoMax_MicroSilica_Nepal_Reel_Nepali.mp4",
+   "type": "video",
+   "poster": "media/ads-nepal/reel_ne_poster.jpg",
+   "download": [
+    "media/ads-nepal/GoMax_MicroSilica_Nepal_Reel_Nepali.mp4"
+   ]
+  },
+  "title": "Nepal ad · Reel (Nepali, 27s): engineers at tunnel",
+  "format": "Reel",
+  "series": "Ads · Nepal micro silica",
+  "status": "ready",
+  "adsOnly": true,
+  "caption": "सुरुङ, जलविद्युत, पुल र अग्लो भवनका लागि M50 भन्दा माथिको कंक्रीट? GoMax माइक्रो सिलिका: सिलिका 92% भन्दा बढी, एकदम शुद्ध, फ्याक्ट्रीबाट सिधै। दर, TDS र COA का लागि तलको बटन थिचेर WhatsApp गर्नुहोस्। 📲 +91 92158 44406",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made in claude.ai chat (real GoMax logo, number 92158 44406). Ads only, not for the GoMax page.",
+    "when": "11 Dec"
+   }
+  ],
+  "version": 1,
+  "language": "Nepali + English"
+ },
+ "ads-nepal-microsilica-stories": {
+  "why": "ADS ONLY: run as Meta Click-to-WhatsApp ads in Nepal (importers, dealers, hydro/tunnel contractors). Never post on the GoMax page. Brief, script and open checks: campaigns/nepal-microsilica/README.md.",
+  "date": "2026-12-11",
+  "media": {
+   "type": "carousel",
+   "slides": [
+    "media/ads-nepal/GoMax_Story_Hero_EN.jpg",
+    "media/ads-nepal/GoMax_Story_Hero_NE.jpg",
+    "media/ads-nepal/GoMax_Story_Tunnel_EN.jpg"
+   ]
+  },
+  "title": "Nepal ad · Stories 9:16 (Hero EN, Hero NE, Tunnel)",
+  "format": "Story",
+  "series": "Ads · Nepal micro silica",
+  "status": "ready",
+  "adsOnly": true,
+  "caption": "Concrete above M50? Add GoMax Micro Silica.\nSiO₂ above 92% · densified · factory-direct.\nFor tunnels, hydropower and bridges in Nepal.\nTap WhatsApp for rate, TDS & COA. 📲 +91 92158 44406",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made in claude.ai chat (real GoMax logo, number 92158 44406). Ads only, not for the GoMax page.",
+    "when": "11 Dec"
+   }
+  ],
+  "version": 1,
+  "language": "Nepali + English"
  },
  "bafc0b923be340a48f62": {
   "id": "2026-12-12-reel-myth-vs-fact",
@@ -5206,6 +5615,12 @@
   "why": "Goal: dealer leads (DEALER keyword). Real bag photos, no price or scheme. Virality 6 (own series).",
   "date": "2026-12-13",
   "time": "7:30 pm",
+  "cover": {
+   "src": "media/dealer_sunday_01_s1.jpg",
+   "note": "Carousel: slide 1 is the cover",
+   "status": "ready",
+   "version": 1
+  },
   "media": {
    "type": "carousel",
    "slides": [
@@ -5271,13 +5686,14 @@
   "title": "Team reel: mason applying mortar on tile (823K views, pinned)",
   "format": "Reel",
   "series": "Team post",
-  "status": "posted",
+  "status": "archived",
   "history": [
    {
     "by": "Claude",
     "what": "Cover v1 made (Aise Tile lagate ho?). Needs your Approve.",
     "when": "10 Dec"
    }
-  ]
+  ],
+  "changeNote": "This 823K reel is on Manoj's own account, not @_gomax_industries. Cover kept for Manoj if he wants it."
  }
 }

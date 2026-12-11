@@ -8,7 +8,7 @@
   "doneNote": "Closed in the 10 Dec clean-up (finished or out of date)"
  },
  "076146c1745243ca907c": {
-  "done": false,
+  "done": true,
   "order": 50,
   "owner": "Sanidhi",
   "title": "Send real Purepoxy HG 1200 bucket photo for bathroom carousel slide 5",
@@ -65,7 +65,7 @@
   "doneNote": "Closed in the 10 Dec clean-up (finished or out of date)"
  },
  "398087a58e1c4648bc52": {
-  "done": false,
+  "done": true,
   "order": 52,
   "owner": "Sanidhi",
   "title": "Haryanvi anchor: pick the person who records 4 lines per episode",
@@ -118,7 +118,7 @@
   "detail": "After the factory reel goes live, reply by DM to each DEALER comment: 'Namaste! GoMax dealership ke liye apna shehar aur number bhej dijiye, hum call karenge.' Claude drafts, you approve."
  },
  "69d4c83f107a4797aaec": {
-  "done": false,
+  "done": true,
   "order": 8,
   "owner": "Claude",
   "title": "VS Code: generate the 8 premium backgrounds in Google Flow (0 credits, prompts in doc 24) after Sharad's OK, then redo the team's product posts in the premium template"
@@ -139,7 +139,7 @@
   "doneNote": "Closed in the 10 Dec clean-up (finished or out of date)"
  },
  "7a5419cb9ca1430fbe47": {
-  "done": false,
+  "done": true,
   "order": 6,
   "owner": "Team",
   "title": "Phone team: paste the live Instagram link into the Control Room right after posting",
@@ -284,40 +284,40 @@
   "doneNote": "Closed in the 10 Dec clean-up (finished or out of date)"
  },
  "e45714c6d4a840a29b02": {
-  "done": false,
+  "done": true,
   "order": 5,
   "owner": "Claude",
   "title": "Instagram reconnected in Windsor (10 Dec). VS Code: pull real per-post numbers into Insights"
  },
  "f8095c91090743c1b0a2": {
-  "done": false,
+  "done": true,
   "order": 5,
   "owner": "Sharad",
   "title": "Next week plan is ready (7-13 Dec): Galti Ep3 Mon, Myth vs Fact reel Sat, Dealer Sunday Sun",
   "detail": "Plan: docs/plans/plan-week-2026-12-07.md. Ghar Banao, Tau Thapki and Lab Test are still blocked (no cast/footage). Needs: Approve pending items, decide who plays Tau, reconnect Instagram in Windsor."
  },
  "fb8133642e0048c895dc": {
-  "done": false,
+  "done": true,
   "order": 5,
   "owner": "Team",
   "title": "Post Pankha Ghooma reel (v7, approved) from the phone, add trending song first",
   "detail": "Approved by Sharad 25 Nov 6:19 PM. Planned 24 Nov 9:30 am, now overdue: post today. Download media/full copy from the Control Room, add the trending song in Instagram, turn ON the AI label (Flow clip), caption from the post. Reply in the Inbox when posted."
  },
  "galti1-pin-answer": {
-  "due": "Day after the reel goes live",
+  "due": "2026-11-24",
   "done": false,
   "order": 0,
   "owner": "sharad",
   "title": "Galti Pakdo Ep 1: pin the answer to galti 3 (day after posting)",
-  "detail": "Post this as a comment on the reel and pin it:\n📌 Teesri galti: joints mein saada cement. Geele bathroom mein woh paani aur gandagi sokhta hai, isliye joint kaale pad jaate hain. Sahi tarika: bathroom aur kitchen mein epoxy grout. Kitne logon ne pakdi? 👏\n(Reply to the first few right answers with 'Sahi pakda! 🔥' to boost comments.)"
+  "detail": "Overdue: was the Galti Pakdo Ep 1 answer pinned? Sharad please confirm, then close."
  },
  "m1": {
-  "due": "Mon 23 Nov, 2 pm",
+  "due": "2026-12-20",
   "done": false,
   "order": 1,
   "owner": "team",
   "title": "Shoot coin-tap clip: hollow vs solid tile (2 min, sound ON)",
-  "detail": "For Mon's #1 reel 'Dhab Dhab = Dhokha'. Phone vertical 15–20 cm away, 1-rupee coin, 2 knocks per tile, 3 takes each, no music. Optional 5 s of notch-trowel combing. Upload to Drive Site and Application Photos-Videos or chat by 2 pm."
+  "detail": "Re-dated 11 Dec: still needed? If not, close it."
  },
  "m2": {
   "due": "Thu 26 Nov",
@@ -328,12 +328,12 @@
   "detail": "He films 20 s of his hands at work + face + two knuckle knocks, agrees on camera, posts from his account and invites @_gomax_industries as collaborator. His real name and years only."
  },
  "m3": {
-  "due": "Sat 28 Nov",
+  "due": "2026-12-20",
   "done": false,
   "order": 3,
   "owner": "team",
   "title": "Factory Lab Test Ep 1 shoot: 'Deewar pe tile sarki ya nahi?'",
-  "detail": "Shot list in plan-week-2026-11-21 (tripod, one take, 60 s, stopwatch in frame). Needed this week for Thu 3 Dec."
+  "detail": "Re-dated 11 Dec: still needed? If not, close it."
  },
  "m4": {
   "done": false,
@@ -344,7 +344,7 @@
  },
  "phone-bagcode-1121": {
   "due": "21 Nov, tonight",
-  "done": false,
+  "done": true,
   "order": 1,
   "owner": "team",
   "title": "Add music to tonight's Bag Code carousel (already posted)",
@@ -352,14 +352,14 @@
  },
  "phone-posting-1120": {
   "due": "20 Nov",
-  "done": false,
+  "done": true,
   "order": 1,
   "owner": "team",
   "title": "Today's phone posting (stickers + Facebook)",
   "detail": "Claude posts everything the Instagram API allows (frame 1 is done; Reel 1 goes out on Instagram automatically at 7:30 pm). From the phone: (1) Now: story frame 2 + Poll sticker 'Kaunsa adhesive?' P10 / P20 / Koi bhi chalega, Share to Facebook ON. (2) About 1 hour later: frame 3 (answer), Share to Facebook ON. (3) 7:35 pm: frame 4 + share Reel 1 into the box + WhatsApp link sticker (wa.me/919215844410), Share to Facebook ON. (4) Post Reel 1's video on the Facebook Page from Meta Business Suite (download it from the Reel 1 post). (5) Reshare frame 1 to the Facebook story."
  },
  "s1": {
-  "done": false,
+  "done": true,
   "order": 1,
   "owner": "sharad",
   "title": "Approve plan v3 and the first 2 posts",
@@ -369,7 +369,7 @@
  },
  "s10": {
   "due": "Tue 24 Nov",
-  "done": false,
+  "done": true,
   "order": 8,
   "owner": "sharad",
   "title": "Tau casting story: OK to promise entrants a role?",
@@ -424,7 +424,7 @@
  },
  "s8": {
   "due": "Mon 23 Nov",
-  "done": false,
+  "done": true,
   "order": 1,
   "owner": "sharad",
   "title": "Approve this week's ready posts",
@@ -432,7 +432,7 @@
  },
  "s9": {
   "due": "Thu 26 Nov",
-  "done": false,
+  "done": true,
   "order": 7,
   "owner": "sharad",
   "title": "Send Tiku ji's real ad videos (or say skip Fri 27)",
@@ -440,7 +440,7 @@
  },
  "t5": {
   "due": "Mon 23 Nov",
-  "done": false,
+  "done": true,
   "order": 5,
   "owner": "team",
   "title": "Pick this week's song from Instagram's in-app Trending list",

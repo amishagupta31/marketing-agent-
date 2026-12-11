@@ -24,14 +24,14 @@
  },
  "2b6487d2148d4f5e8c11": {
   "line": "\"Har kaam ka apna bag.\" Every thud of the bag swaps the bag and the job: floor > wall > vitrified > big slab > tile-on-tile > pool.",
-  "note": "Trend: fixed-camera outfit transition, 'one repeated move swaps the outfit each cut', audio '3' (Britney Spears), Later, 13 Nov (https://later.com/blog/instagram-reels-trends ; audio https://www.instagram.com/reels/audio/2211343399125043/). Mechanic: camera never moves; the same action (clap, jump, spin) repeats on the beat and on every hit the look changes. Sibling of the Pankha mechanic Sharad liked. GoMax: locked top shot of a floor; a hand slams a bag down on every beat; on each thud the bag AND the tile/surface behind change: P10 (normal floor) > P20 (wall) > P40 (vitrified) > IS100 (big slab) > P100 (tile on tile) > Ultra (pool), class chip pops (C1T…C2TES2), last thud = all bags together + end card. Save-worthy bag code. Audience: masons, dealers, contractors. Effort: low. Make: free in code from real assets (assets/*.png bag cutouts, logo; surfaces from existing photos or Flow stills, 0 credits after Sharad's yes). Add trending song in the app (licensed songs may be blocked for business accounts; check in-app). Virality 7/10.",
+  "note": "Needs team clips (task 52cb6a07ab…).",
   "type": "reel",
   "added": "24 Nov",
   "emoji": "🧱",
   "order": -7,
   "title": "Bag patko, kaam badlo (outfit-transition trend)",
   "source": "Viral Scout",
-  "status": "making",
+  "status": "future",
   "thread": [
    {
     "who": "you",
@@ -159,14 +159,14 @@
  },
  "6edb8831c4ed4f17b722": {
   "line": "\"MISSION: Shaadi se pehle bathroom tile.\" Sasta masala lagaya = WASTED. GoMax lagaya = MISSION PASSED, RESPECT +.",
-  "note": "Trend: GTA VI launched 19 Nov 2026; internet-wide meme wave, even PM Modi used a GTA-style template (2.4M+ views per https://www.newsgram.com/world/2026/11/19/internet-pm-modi-reacts-to-gta-6-release ; launch: https://www.etvbharat.com/en/technology/gta-6-new-launch-date-november-19-2026-rockstar-games-enn25110701747). 'GTA 6' song by AURIX232 is #3 on the Reels chart, 9 days (https://instagram-trending.snaplytics.io/). Mechanic: real-life clip with game HUD on top: mission text, minimap, wanted stars rising, grey slow-mo 'WASTED' on failure, then retry and gold 'MISSION PASSED / RESPECT +'. GoMax: mistri walks onto site (mission title), wanted stars = ghar wale ka gussa; take 1 tile with cement mortar, coin tap 'dhab dhab' = khokhli, screen goes grey, WASTED; 'Retry?' > GoMax P40 bag, solid tap, MISSION PASSED, RESPECT + (bag spins in like a pickup). Audience: young mistris, contractors, gamers. Effort: medium. Make: footage: mistri walking in + hollow tile tap + solid tile tap + bag pickup (2 min, phone); HUD, grey filter and banners free in code. Own HUD in navy/coral, no Rockstar logo, font, characters or game footage. Virality 8/10.",
+  "note": "Not made yet; parked 11 Dec while real-footage reels take priority.",
   "type": "reel",
   "added": "24 Nov",
   "emoji": "🎮",
   "order": -7,
   "title": "GTA 6 edition: Mission Tile Passed",
   "source": "Viral Scout",
-  "status": "making",
+  "status": "idea",
   "thread": [
    {
     "who": "you",
@@ -224,14 +224,14 @@
  },
  "bf730e546043470ca769": {
   "line": "\"Ghar wale: shaadi 10 din mein hai, flooring ho jayegi na?\" Stage 1 'ho jayega ji' > 5 'raat 2 baje bhi tile laga raha'. Stage 6: GoMax, kaam pakka, time pe.",
-  "note": "Trend: '5 stages of being…' (Later, 13 Nov: https://later.com/blog/instagram-reels-trends ; audio https://www.instagram.com/reels/audio/28492404660419811/). Shaadi peg: last muhurat wave 24-26 Nov and 2-6 Dec before Kharmas (our 21 Nov scout notes). Mechanic: 5 numbered clips, same person, mood slides from confident to completely overwhelmed, one beat per stage, text label 'Stage 1…5'. GoMax: same mistri, same corner: 1 Confident ('ho jayega ji'), 2 Calculating (tile count on a cement bag), 3 Sweating (shaadi card arrives), 4 Panic (tau ji ka phone), 5 Broken (sitting on bags at night); twist stage 6: tile solid on first tap, GoMax end card. Audience: masons, contractors, homeowners in shaadi season. Could be an episode of the planned 'Shaadi season' idea. Effort: medium. Make: footage: one mistri acting 5 faces in one spot (2-3 min, phone on a stand); labels free in code. Virality 7/10.",
+  "note": "Waiting for Sharad to pick an option.",
   "type": "reel",
   "added": "24 Nov",
   "emoji": "💍",
   "order": -7,
   "title": "5 stages of mistri: 'bas shaadi se pehle ho jaana chahiye'",
   "source": "Viral Scout",
-  "status": "making",
+  "status": "waiting",
   "thread": [
    {
     "who": "you",
@@ -330,14 +330,14 @@
  },
  "e755aee7abd34258a77c": {
   "line": "Dilruba bag, dilnasheen deewar",
-  "note": "Trend: audio Dilruba Dilnasheen (Rito Riba, Siddhant Kaushal) is #2 on Virlo 7-day chart to 6 Dec 2026 and #5 on Snaplytics. Proof: https://virlo.ai/data/trending-songs-on-instagram and https://instagram-trending.snaplytics.io/ (chart is global, not India-only; popularity not a guarantee). Mechanic: beat-synced cuts of real GoMax bags/site shots, text pops on each beat, same cut style as Sajan Sajan idea. Made free with ffmpeg from real photos/clips; add the song inside Instagram (song must be approved by Sharad). Virality 6/10.",
+  "note": "Not made yet; parked 11 Dec while real-footage reels take priority.",
   "type": "reel",
   "added": "2026-12-07",
   "emoji": "🎵",
   "order": 50,
   "title": "Dilruba Dilnasheen audio: bag + mistri edit",
   "source": "Viral Scout",
-  "status": "making",
+  "status": "idea",
   "thread": [
    {
     "who": "you",
@@ -378,7 +378,7 @@
   "order": 50,
   "title": "GoMax Wrapped 2026: swipeable year-end carousel",
   "source": "Viral Scout",
-  "status": "waiting",
+  "status": "planned",
   "thread": [
    {
     "who": "you",
@@ -397,6 +397,7 @@
    "by": "GoMax / Sharad",
    "action": "make"
   },
+  "plannedFor": "2026-12-31",
   "threadPending": false
  },
  "f7a9bc7ea5dc4532a21c": {
@@ -461,14 +462,14 @@
  },
  "haryanvi-anchor": {
   "line": "A team member or dealer records 4 lines per episode. Free, 100% human.",
-  "note": "Recommended over AI voices.",
+  "note": "Same as Sanidhi task 398087… (closed as duplicate).",
   "type": "human",
   "added": "21 Nov",
   "emoji": "🎙️",
   "order": 21,
   "title": "Our own Haryanvi anchor voice",
   "source": "Claude",
-  "status": "waiting",
+  "status": "future",
   "thread": [
    {
     "who": "you",
@@ -545,7 +546,7 @@
   "order": -2,
   "title": "INTERNAL: Bag Code training reel with Sharad's voice",
   "source": "Sharad",
-  "status": "planned",
+  "status": "future",
   "thread": [
    {
     "who": "you",
@@ -839,7 +840,7 @@
   "title": "Tag all GoMax salesmen in our stories",
   "postId": "2026-12-09-story-tag-salesmen",
   "source": "Sharad",
-  "status": "planned",
+  "status": "future",
   "thread": [
    {
     "who": "you",
@@ -928,14 +929,14 @@
  },
  "tau-sarakti-tile": {
   "line": "Mistri brags to the owner 'koi bhi chalega, cement-ret se laga diya'. Behind him, in the background, a wall tile slowly slides down. Tau sips chai, deadpan: 'Chhore, tile bhi bhaag rahi se tere te.' Ends: 'T likha ho bag pe, tabhi deewar pe tike' (P20 C1TE, T = tile neeche nahi sarakti).",
-  "note": "Background-gag comedy (people rewatch to catch it). Teaches the T code. Not khokhli.",
+  "note": "Waiting for Sharad to pick an option.",
   "type": "human",
   "added": "25 Nov",
   "emoji": "🫖",
   "order": -8,
   "title": "Tau Ki Thapki: Tile bhi bhaag rahi se",
   "source": "Claude",
-  "status": "making",
+  "status": "waiting",
   "thread": [
    {
     "who": "you",

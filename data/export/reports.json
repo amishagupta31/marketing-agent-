@@ -7,7 +7,7 @@
   "business": "gomax"
  },
  "2026-11-20-actions": {
-  "date": "20 Nov",
+  "date": "2026-11-20",
   "type": "daily",
   "order": 3,
   "title": "Your Control Room changes: done (2:10 am)",
@@ -65,7 +65,7 @@
   ]
  },
  "2026-11-20-daily": {
-  "date": "20 Nov",
+  "date": "2026-11-20",
   "type": "daily",
   "order": 2,
   "title": "What Claude did (19-20 Nov) and what needs you",
@@ -152,7 +152,7 @@
   ]
  },
  "2026-11-20-daily-am": {
-  "date": "20 Nov",
+  "date": "2026-11-20",
   "type": "daily",
   "order": 4,
   "title": "Morning run (8:41 am): meme made, today's reel is approved",
@@ -204,7 +204,7 @@
   ]
  },
  "2026-11-20-plan-3weeks": {
-  "date": "20 Nov",
+  "date": "2026-11-20",
   "type": "weekly",
   "order": 100,
   "title": "3-week viral plan: series, catchphrases, challenge, collabs",
@@ -231,7 +231,7 @@
   ]
  },
  "2026-11-20-tracker-pm": {
-  "date": "20 Nov",
+  "date": "2026-11-20",
   "type": "daily",
   "order": 5,
   "title": "Post tracker (10:14 pm)",
@@ -304,7 +304,7 @@
   ]
  },
  "2026-11-20-virality-reel1": {
-  "date": "20 Nov",
+  "date": "2026-11-20",
   "type": "virality",
   "order": 1,
   "title": "Virality check: Reel 1 'Ek adhesive har kaam ke liye?'",
@@ -318,21 +318,7 @@
     "caption": "v3 frames (19.6 s)"
    }
   ],
-  "actions": [
-   {
-    "id": "reel1-v3",
-    "done": true,
-    "label": "Make Reel 1 v3 with these fixes (no AI)",
-    "detail": "Shorter cut + stronger first frame.",
-    "result": "Done 20 Nov 2:08 am: 19.6 s, first frame shows the full question, ends 'Sahi bag, sahi jagah'. No AI voice (per your feedback). It's waiting in Today.",
-    "inProgress": false
-   },
-   {
-    "id": "reel1-v3-ai-hook",
-    "label": "Also write an AI opening shot for Reel 1 (tile popping off a wall)",
-    "detail": "Claude writes the shot and script in AI Reels first. Nothing goes to Higgsfield until you approve that script."
-   }
-  ],
+  "actions": [],
   "summary": "Ran Higgsfield's Virality Predictor on the first 15.5 s (it only takes videos up to 16 s). It used no credits: balance still 1,000. Its dashboard opened in your chat; Claude can't read it yet (blocked domain). Claude's own review is below.",
   "sections": [
    {
@@ -360,7 +346,7 @@
   ]
  },
  "2026-11-21-daily": {
-  "date": "21 Nov",
+  "date": "2026-11-21",
   "type": "daily",
   "order": 20261121,
   "title": "Daily run, 21 Nov: Reel 1 day-1 numbers",
@@ -399,7 +385,7 @@
   ]
  },
  "2026-11-21-redesign": {
-  "date": "21 Nov",
+  "date": "2026-11-21",
   "type": "daily",
   "order": 60,
   "title": "Control Room redesign + Karnal & Germany on everything",
@@ -432,7 +418,7 @@
   ]
  },
  "2026-11-21-tracker-am": {
-  "date": "21 Nov",
+  "date": "2026-11-21",
   "type": "daily",
   "order": 20261121.13,
   "title": "Post tracker (1:13 pm)",
@@ -508,7 +494,7 @@
   ]
  },
  "2026-11-21-tracker-pm": {
-  "date": "21 Nov",
+  "date": "2026-11-21",
   "type": "daily",
   "order": 20261121.22,
   "title": "Post tracker (10:13 pm)",
@@ -582,7 +568,7 @@
   ]
  },
  "2026-11-22-daily": {
-  "date": "22 Nov",
+  "date": "2026-11-22",
   "type": "daily",
   "order": 20261122,
   "title": "Sunday 22 Nov: 2 Approves needed, Instagram numbers offline",
@@ -625,7 +611,7 @@
   ]
  },
  "2026-11-22-tracker-pm": {
-  "date": "22 Nov",
+  "date": "2026-11-22",
   "type": "daily",
   "order": 20261122.22,
   "title": "Post tracker (10:13 pm)",
@@ -670,7 +656,7 @@
   ]
  },
  "2026-11-22-weekly": {
-  "date": "22 Nov",
+  "date": "2026-11-22",
   "type": "weekly",
   "order": 20261122.3,
   "title": "Weekly review + plan for 23–29 Nov",
@@ -720,7 +706,7 @@
   ]
  },
  "2026-11-23-daily": {
-  "date": "23 Nov",
+  "date": "2026-11-23",
   "type": "daily",
   "order": 20261123,
   "title": "Mon 23 Nov: waiting on the coin clip and approvals",
@@ -762,7 +748,7 @@
   ]
  },
  "2026-11-23-tracker-am": {
-  "date": "23 Nov",
+  "date": "2026-11-23",
   "type": "daily",
   "order": 20261123.13,
   "title": "Post tracker (1:13 pm)",
@@ -809,7 +795,7 @@
   "highlights_note": "Facebook numbers are from Windsor's cache (plan has no on-request refresh)."
  },
  "2026-11-24-gomax-pro-style": {
-  "date": "24 Nov",
+  "date": "2026-11-24",
   "type": "weekly",
   "order": 200,
   "title": "New look: GoMax Pro, rolled out (24 Nov)",
@@ -846,7 +832,7 @@
  },
  "2026-11-27-scout": {
   "by": "Viral Scout",
-  "date": "27 Nov",
+  "date": "2026-11-27",
   "type": "scout",
   "title": "Viral Scout (27 Nov): no fresh verified trend today",
   "summary": "Web search found no India construction/tiles/mistri trend or audio from the last 7 days that I could verify. No new ideas added on purpose (virality gate needs a live trend + proof). Seen but skipped: (1) AI Bhagwan-ji-in-car + Just a Boy audio: 2025-early 2026, likely peaked, and deity AI imagery drew backlash (Rinku Singh), off-brand risk. (2) Delhi Metro phone-sticking stunt (Nikhil Kochar, ~138M views claimed, staged, early Sep 2026): over 10 weeks old, DMRC warned creators, unsafe. (3) Mere Mehboob Qayamat Hogi / Teri Galiyon Mein Mohabbat Hogi nostalgic reel trend: Aug 2026, old. (4) Labourer smashing tiles over non-payment: Dec 2025 news clip, negative for tile trade. Next step for Sanidhi/Sharad: open Instagram Trending Audio (India) on the phone and share 2-3 live audios; Scout will turn them into ideas. Existing waiting ideas (Sajan Sajan, GTA 6, No No No, etc.) still need Sharad review."
@@ -854,6 +840,7 @@
  "2026-12-04-why-reels-dont-grow": {
   "by": "Claude",
   "date": "2026-12-04",
+  "type": "daily",
   "title": "Why GoMax reels and followers aren't growing, and the new script framework",
   "summary": "From our own numbers up to 21 Nov: reels lose 84–87% of viewers in the first 3 s (avg watch 5 s of 17 s); 0 saves on every post; 0 comments in a week; followers flat at 860–866; English corporate posts do worst, short Hindi practical posts do best; and since 22 Nov we have no Instagram numbers because Windsor is disconnected. New rule for every brand (doc 20): one goal per reel; HOOK = text hook + verbal hook in 0–1.5 s from the audience's own problem and words; VALUE makes them feel understood; one clear SOLUTION; ONE CTA matched to the goal (follow/comment/save/share/lead). GoMax audience research (5 audiences x 8 lists) is in docs/brands/gomax-audience-research.md. Needed from Sharad: reconnect Instagram in Windsor, or sign in to Instagram once in the cloud browser, so real numbers come back."
  },
@@ -861,6 +848,7 @@
   "by": "Claude",
   "date": "2026-12-10",
   "file": "docs/reports/2026-12-10-instagram-review.md",
+  "type": "review",
   "title": "Instagram, last 30 days (real Windsor data): one premium epoxy reel did 90% of everything",
   "summary": "911 followers (+49 since 14 Nov). 27 posts in 30 days. The team's epoxy finish reel (27 Nov): 24.7k views, 257 saves, 188 shares, 21% skip, 27 new followers that day. Every other post: 102-1,199 views, 0-1 saves. Our reels lose 47-82% of viewers in the first 3 s (epoxy: 21%). Best of ours: Galti Pakdo Ep 2 (1,199), Sikka test (1,012), Tau Ki Adalat (739). Team's English feature-list statics: 100-230 views, 0 saves. Comments: 6 in 30 days, 4 from one account (karuna37921: 'gud quality gud product', 'right good strength of adhesive'), 1 from another brand. Follows came only on the epoxy day and the 20-23 Nov launch days."
  },
@@ -868,6 +856,7 @@
   "by": "Claude",
   "date": "2026-12-10",
   "file": "docs/reports/2026-12-10-instagram-review.md",
+  "type": "review",
   "title": "Instagram review 10 Dec: 911 followers (+45 in 19 days); collab and premium finish reels win",
   "history": [
    {
@@ -882,6 +871,7 @@
   "by": "Claude",
   "date": "2026-12-10",
   "kind": "weekly",
+  "type": "daily",
   "title": "Plan from 11 Dec: real footage, collabs, fewer better reels (no auto-posting)",
   "summary": "What Instagram told us (10 Dec): 911 followers (+45 in 19 days). Our designed reels get 266-1,380 views. The team's real epoxy finish reel got 24.8k. Manoj's real mistri reels got 820k / 365k / 235k on his account. Real people + real footage + premium look win.\n\nPosting: NO auto-posting. Nothing goes out unless a person presses post (phone, or Post now after Approve).\n\nThis week (Claude, free):\n1. 'Made at GoMax' factory reel from the new real clips (filling, stitching, P10/P40/P100 rows, truck loading).\n2. Site video with Sardar ji: best 20-30 s of real talk, captioned with their exact words.\n3. Night CCTV clip: 'Raat ko bhi chalti hai factory' story.\nAll three come here for Approve.\n\nEvery week from now (3-4 reels, not 7):\n- 1 collab reel with Manoj or another real mistri (Collab with @_gomax_industries)\n- 2 premium real-footage reels (factory, finished joints, perfect laying)\n- 1 series episode (Galti Pakdo / Tiku ji / Tau)\n- every reel: save + share + comment moment (doc 21), clean cover (doc 23)\n- stories on other days (polls, quizzes); reply to comments in the first hour\n\nDaily loop: agents make, reviewer checks, Sharad approves here, team posts from the phone and pastes the live link back here, numbers come back to Insights.\n\nWaiting on the team: real photos/specs for floor hardener, PP fibre, steel fibre, micro silica; one Purepoxy bucket photo; Approve on Tiku Ep 3, Wrapped, Pure Clean, Cement vs Adhesive, Galti Ep 2 cover; tell us which approved posts went out (to-do).",
   "business": "gomax"
@@ -889,6 +879,7 @@
  "2026-12-11-ig-progress": {
   "doc": "docs/reports/2026-12-11-ig-progress.md",
   "date": "2026-12-11",
+  "type": "progress",
   "title": "Instagram progress, 11 Dec",
   "summary": "Factory reel = best of ours (2,739 views, 7 saves, 10 shares). Brand statics ~110 views, 0 saves. Do more real footage + matching voice + short comment-game captions.",
   "followers": 918
