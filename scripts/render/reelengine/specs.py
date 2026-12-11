@@ -57,5 +57,23 @@ meet('reel_meet_green_hall',[vid(17,1,3.8),vid(6,8,2.0),img('stack_06.jpg',2.1)]
  [(0,1,dict(a='Hall bhara hua tha…',b='sirf ek baat seekhne ke liye',bs=74),10),(1,2,dict(a='Tile ko pakka',b='kaise lagayein'),11),(2,3,dict(a='Sahi bag,',b='sahi tareeka'),12),(3,5,dict(a='GoMax',b='mistri meet'),13),(5,6,dict(end=1,a='Aapke area mein meet chahiye?',b='Comment karo',cta='MEET 👇'),14)],0)
 meet('reel_meet_banquet',[vid(14,3,3.0),vid(14,45,2.9),vid(18,37,2.5),vid(18,43,3.1),vid(14,54,4.0)],
  [(0,1,dict(a='Kaam ke baad,',b='ek shaam apne liye',bs=96),15),(1,2,dict(a='Baatein, sawaal,',b='aur naya gyaan'),16),(2,3,dict(a='Thekedaar aur mistri,',b='ek saath'),17),(3,4,dict(a='Kyunki achha kaam,',b='achhi team se hota hai',bs=84),18),(4,5,dict(end=1,a='Agli meet mein aana hai?',b='Comment karo',cta='MEET 👇'),4)],0)
+FONTS={'reel_gomax_har_jagah':dict(fb='Gloock',fa='Instrument Serif'),'reel_epoxy_sampling_site':dict(fb='Fraunces',fa='Instrument Serif'),'reel_meet_kanak':dict(fb='Playfair Display',fa='Caveat',fai='0'),'reel_meet_stage_demo':dict(fb='Rozha One',fa='Mukta',fai='0'),'reel_meet_green_hall':dict(fb='Dm Serif Display',fa='Instrument Serif'),'reel_meet_banquet':dict(fb='Bodoni',fa='Corm')}
+AU='/home/claude/gomax_marketing_agent/assets/audio/'
+BED={'reel_gomax_har_jagah':'power_dhol.mp3','reel_epoxy_sampling_site':'power_anthem.mp3','reel_meet_kanak':'power_dhol.mp3','reel_meet_stage_demo':'power_anthem.mp3','reel_meet_green_hall':'power_dhol.mp3','reel_meet_banquet':'power_anthem.mp3'}
+BROLL={'reel_gomax_har_jagah':[img('stack_44.jpg',1.4),img('stack_40.jpg',1.4)],
+ 'reel_epoxy_sampling_site':[vid(15,60,1.6),vid(15,145,1.8)],
+ 'reel_meet_kanak':[vid(1,12,2.0,crop=(0.15,0.38,0.7,0.62)),vid(11,5,2.0,crop=(0.1,0.3,0.8,0.7))],
+ 'reel_meet_stage_demo':[vid(10,50,2.5),vid(9,19,2.0,land=True,lz=1.8)],
+ 'reel_meet_green_hall':[vid(19,5,2.2),vid(12,3,2.2)],
+ 'reel_meet_banquet':[vid(14,20,2.2),vid(18,10,2.2)]}
+for sp in specs:
+  br=BROLL[sp['name']];add=sum(b['dur'] for b in br)
+  endt=sp['stickers'][-1]['t0']
+  sp['shots']=sp['shots'][:-1]+br+sp['shots'][-1:]
+  sp['stickers'][-2]['t1']=round(sp['stickers'][-2]['t1']+add,3)
+  sp['stickers'][-1]['t0']=round(sp['stickers'][-1]['t0']+add,3);sp['stickers'][-1]['t1']=round(sp['stickers'][-1]['t1']+add,3)
+  sp['lines']=[tuple(l) if l[0]<endt else (l[0]+add,)+tuple(l[1:]) for l in sp['lines']]
+  sp['sfx']=[(f,(t+add if t>=endt-1.5 else t),v) for f,t,v in sp['sfx']]+[(AU+'power_impact.mp3',0.0,0.35),(AU+'power_impact.mp3',endt+add,0.3)]
+  sp['font']=FONTS[sp['name']];sp['bed']=AU+BED[sp['name']]
 for s in specs: json.dump(s,open(s['name']+'.json','w'))
 print([s['name'] for s in specs])

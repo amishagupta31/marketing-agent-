@@ -1,0 +1,178 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-15-reel-gomax-har-jagah",
+  "data": {
+   "version": 2,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-15-reel-gomax-har-jagah_v2.mp4",
+    "type": "video",
+    "poster": "media/2026-12-15-reel-gomax-har-jagah_v2_poster.jpg",
+    "download": [
+     "media/full/2026-12-15-reel-gomax-har-jagah_v2.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-15-reel-gomax-har-jagah",
+  "what": "v2 (Sharad, 11 Dec: more power): 18–20 s with 1–2 extra clips, high-energy dhol/anthem bed + impact hits under the voice, own font pair for this reel. Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-17-reel-meet-kanak",
+  "data": {
+   "version": 2,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-17-reel-meet-kanak_v2.mp4",
+    "type": "video",
+    "poster": "media/2026-12-17-reel-meet-kanak_v2_poster.jpg",
+    "download": [
+     "media/full/2026-12-17-reel-meet-kanak_v2.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-17-reel-meet-kanak",
+  "what": "v2 (Sharad, 11 Dec: more power): 18–20 s with 1–2 extra clips, high-energy dhol/anthem bed + impact hits under the voice, own font pair for this reel. Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-19-reel-epoxy-sampling-site",
+  "data": {
+   "version": 2,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-19-reel-epoxy-sampling-site_v2.mp4",
+    "type": "video",
+    "poster": "media/2026-12-19-reel-epoxy-sampling-site_v2_poster.jpg",
+    "download": [
+     "media/full/2026-12-19-reel-epoxy-sampling-site_v2.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-19-reel-epoxy-sampling-site",
+  "what": "v2 (Sharad, 11 Dec: more power): 18–20 s with 1–2 extra clips, high-energy dhol/anthem bed + impact hits under the voice, own font pair for this reel. Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-20-reel-meet-stage-demo",
+  "data": {
+   "version": 2,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-20-reel-meet-stage-demo_v2.mp4",
+    "type": "video",
+    "poster": "media/2026-12-20-reel-meet-stage-demo_v2_poster.jpg",
+    "download": [
+     "media/full/2026-12-20-reel-meet-stage-demo_v2.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-20-reel-meet-stage-demo",
+  "what": "v2 (Sharad, 11 Dec: more power): 18–20 s with 1–2 extra clips, high-energy dhol/anthem bed + impact hits under the voice, own font pair for this reel. Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-22-reel-meet-green-hall",
+  "data": {
+   "version": 2,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-22-reel-meet-green-hall_v2.mp4",
+    "type": "video",
+    "poster": "media/2026-12-22-reel-meet-green-hall_v2_poster.jpg",
+    "download": [
+     "media/full/2026-12-22-reel-meet-green-hall_v2.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-22-reel-meet-green-hall",
+  "what": "v2 (Sharad, 11 Dec: more power): 18–20 s with 1–2 extra clips, high-energy dhol/anthem bed + impact hits under the voice, own font pair for this reel. Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-24-reel-meet-banquet",
+  "data": {
+   "version": 2,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-24-reel-meet-banquet_v2.mp4",
+    "type": "video",
+    "poster": "media/2026-12-24-reel-meet-banquet_v2_poster.jpg",
+    "download": [
+     "media/full/2026-12-24-reel-meet-banquet_v2.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-24-reel-meet-banquet",
+  "what": "v2 (Sharad, 11 Dec: more power): 18–20 s with 1–2 extra clips, high-energy dhol/anthem bed + impact hits under the voice, own font pair for this reel. Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-26-reel-lucky-draw",
+  "data": {
+   "date": "2026-12-26",
+   "title": "Mistri meet: Lucky draw!",
+   "format": "Reel",
+   "series": "Real",
+   "audience": "Mason / contractor",
+   "goal": "Comment",
+   "status": "ready",
+   "version": 1,
+   "media": {
+    "src": "media/2026-12-26-reel-lucky-draw_v1.mp4",
+    "type": "video",
+    "poster": "media/2026-12-26-reel-lucky-draw_v1_poster.jpg",
+    "download": [
+     "media/full/2026-12-26-reel-lucky-draw_v1.mp4"
+    ]
+   },
+   "caption": "Mistri meet ka sabse mazedaar pal… Lucky draw! 🎁\nInaam bhi, izzat bhi.\n\nAgli meet mein aapka number? Comment karo MEET 👇\n\n#gomax #mistrimeet #luckydraw #mistri #tileadhesive",
+   "why": "Found in Sharad's meet video: prize handover on stage. Energy + community proof. Voice = sticker text, dhol bed, impact on 'Lucky draw!', applause.",
+   "history": [
+    {
+     "by": "Claude",
+     "what": "v1 made. Needs your Approve.",
+     "when": "11 Dec"
+    }
+   ]
+  }
+ }
+]

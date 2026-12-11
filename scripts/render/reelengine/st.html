@@ -12,7 +12,7 @@
 </style></head><body><div id=x></div>
 <script>
 const q=new URLSearchParams(location.search);const g=k=>q.get(k)||'';
-const X=document.getElementById('x');
+const X=document.getElementById('x');const st=document.createElement('style');st.textContent=`.a{font-family:${g('fa')||'Corm'}!important;${g('fai')=='0'?'font-style:normal!important;':''}} .b{font-family:${g('fb')||'Bodoni'}!important} .cta{font-family:${g('fc')||'Familjen Grotesk'}!important}`;document.head.appendChild(st);
 if(g('end')){X.className='e';X.innerHTML=`<div class=end></div><img class=logo src=logo_white.png style="top:420px;height:96px"><div class=t><div class=a>${g('a')}</div><div class=b>${g('b')}</div>${g('cta')?`<div class=cta>${g('cta')}</div>`:''}${g('sub')?`<div class=sub>${g('sub')}</div>`:''}</div><div class=h>@_gomax_industries</div>`}
 else{X.innerHTML=`<div class=scrim></div><img class=logo src=logo_white.png>${g('a')||g('b')?`<div class=t><div class=a>${g('a')}</div><div class=b style="${g('bs')?'font-size:'+g('bs')+'px':''}">${g('b')}</div></div>`:''}`}
 </script></body></html>
