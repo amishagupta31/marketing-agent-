@@ -1,0 +1,52 @@
+[
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-23-reel-ai-tile-recipe",
+  "data": {
+   "date": "2026-12-23",
+   "title": "AI chef-mistri: tile ki recipe",
+   "format": "Reel",
+   "series": "AI recipe",
+   "audience": "Homeowner / mason",
+   "goal": "Save + comment",
+   "status": "ready",
+   "version": 1,
+   "aiLabel": true,
+   "media": {
+    "src": "media/2026-12-23-reel-ai-tile-recipe_v1.mp4",
+    "type": "video",
+    "poster": "media/2026-12-23-reel-ai-tile-recipe_v1_poster.jpg",
+    "download": [
+     "media/full/2026-12-23-reel-ai-tile-recipe_v1.mp4"
+    ]
+   },
+   "cover": {
+    "src": "media/covers/cover_ai_recipe_v11.jpg",
+    "status": "ready"
+   },
+   "caption": "Aaj ki recipe: mazboot tile 🧑‍🍳\nIngredients: GoMax P40 tile adhesive, saaf paani, notch trowel.\nCement wali recipe? Tile khokhli. GoMax wali? Tile pakki.\n\nRecipe save karo aur comment karo RECIPE 👇\n\n#gomax #tileadhesive #tilefitting #mistri #construction",
+   "why": "Sharad's idea (11 Dec): an AI 'recipe' reel like houmeindia's, but our own. Original AI chef-mistri (Runway image, 1 still), the REAL P40 bag photo placed on the counter (no AI bag), steps from our earlier AI inserts (trowel, khokhli tile, finished bathroom), Neerja voice on hook + CTA = sticker text, power anthem bed, SFX. 18.6 s. Turn ON Instagram's AI label when posting. Runway free plan blocked more chef poses (high demand) and ElevenLabs credits only covered 2 lines, so the middle steps are text + SFX; v2 can add more poses/voice after a top-up.",
+   "virality": {
+    "score": 7,
+    "gate": "pass"
+   },
+   "history": [
+    {
+     "by": "Claude",
+     "what": "v1 made and self-checked (frames, voice = stickers, bag real, no dealer/place). Needs your Approve.",
+     "when": "11 Dec"
+    }
+   ]
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "ideas",
+  "id": "ai-tile-recipe-reel",
+  "data": {
+   "status": "made",
+   "post": "2026-12-23-reel-ai-tile-recipe"
+  }
+ }
+]
