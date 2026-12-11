@@ -1,0 +1,122 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-11-reel-tiku3",
+  "data": {
+   "version": 3,
+   "status": "ready",
+   "media": {
+    "src": "media/tiku3_v3.mp4",
+    "type": "video",
+    "poster": "media/tiku3_v3_poster.jpg",
+    "download": [
+     "media/full/tiku3_v3.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-11-reel-tiku3",
+  "what": "v3: power music bed added (ElevenLabs dhol/anthem), ducked under the voice (Sharad, 11 Dec: power + josh in every video). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-18-reel-bag-code",
+  "data": {
+   "version": 2,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-18-reel-bag-code_v2.mp4",
+    "type": "video",
+    "poster": "media/2026-12-18-reel-bag-code_v2_poster.jpg",
+    "download": [
+     "media/full/2026-12-18-reel-bag-code_v2.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-18-reel-bag-code",
+  "what": "v2: power music bed added (ElevenLabs dhol/anthem), ducked under the voice (Sharad, 11 Dec: power + josh in every video). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-14-reel-factory",
+  "data": {
+   "version": 7,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-14-reel-factory_v7.mp4",
+    "type": "video",
+    "poster": "media/2026-12-14-reel-factory_v7_poster.jpg",
+    "download": [
+     "media/full/2026-12-14-reel-factory_v7.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-14-reel-factory",
+  "what": "v7: power music bed added (ElevenLabs dhol/anthem), ducked under the voice (Sharad, 11 Dec: power + josh in every video). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-13-reel-sampling",
+  "data": {
+   "version": 6,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-13-reel-sampling_v6.mp4",
+    "type": "video",
+    "poster": "media/2026-12-13-reel-sampling_v6_poster.jpg",
+    "download": [
+     "media/full/2026-12-13-reel-sampling_v6.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-13-reel-sampling",
+  "what": "v6: power music bed added (ElevenLabs dhol/anthem), ducked under the voice (Sharad, 11 Dec: power + josh in every video). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-14-carousel-rashifal-w1",
+  "data": {
+   "version": 4,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-14-reel-rashifal-w1_v3.mp4",
+    "type": "video",
+    "poster": "media/2026-12-14-reel-rashifal-w1_v3_poster.jpg",
+    "download": [
+     "media/full/2026-12-14-reel-rashifal-w1_v3.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-14-carousel-rashifal-w1",
+  "what": "v4: power music bed added (ElevenLabs dhol/anthem), ducked under the voice (Sharad, 11 Dec: power + josh in every video). Needs your Approve.",
+  "by": "Claude"
+ }
+]
