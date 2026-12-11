@@ -1,0 +1,15 @@
+[
+ {
+  "op": "set",
+  "collection": "ideas",
+  "id": "ai-tile-recipe-reel",
+  "data": {
+   "title": "AI reel: 'Mazboot tile ki recipe' (cooking-show style)",
+   "status": "waiting",
+   "by": "Claude",
+   "note": "Sharad, 11 Dec: AI character reel like houmeindia's 'tile lagane ka sahi tarika' (12.9K likes), with the REAL GoMax bag, original character, poses and text (no copy).\nConcept: an original AI 'chef-mistri' (apron over work clothes, site-kitchen set) presents 'Aaj ki recipe: mazboot tile'. Ingredients card: GoMax P40 bag (real bag photo composited, not AI), saaf paani, notch trowel, bucket. Steps as recipe beats: 'Bag kholo… paani mein dheere milao… 5 minute rakho… kanghi chalao… tile dabao.' (Mixing ratio and wait time ONLY from the bag's printed instructions; Sharad to confirm.) Twist ending: 'Cement ki recipe? Woh khokhli banti hai 😄'. CTA: 'Recipe save karo · Comment karo RECIPE'. Voice = sticker text (ElevenLabs), power bed, AI label ON.\nTools + cost: 4 AI clips × 5 s. Runway (Free plan, ~120 credits) is not enough for 4 clips; Google Flow on the Mac (Veo) or Higgsfield (paused, 12.75 credits) are the other routes. ElevenLabs voice ~300–400 credits (only ~130 left). Needs Sharad's choice of tool + top-up before anything is generated.",
+   "cost": "Video: Runway Standard $19/mo (625 credits) or Flow on Mac; Voice: ElevenLabs top-up",
+   "plannedFor": ""
+  }
+ }
+]
