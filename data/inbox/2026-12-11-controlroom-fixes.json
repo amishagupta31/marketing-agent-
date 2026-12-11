@@ -1,0 +1,604 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-12-reel-wrapped",
+  "data": {
+   "changeNote": "Redesign with Google Flow clips + power audio is with the Mac (VS Code) session; v1 stays as backup. Planned for 31 Dec (year-end)."
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-10-ads-whatsapp",
+  "data": {
+   "status": "paused",
+   "adsOnly": true,
+   "changeNote": "Ad drafts only. Not posted on the feed, not run (no ad spend) until Sharad says so."
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "team-reel-823k",
+  "data": {
+   "status": "archived",
+   "changeNote": "This 823K reel is on Manoj's own account, not @_gomax_industries. Cover kept for Manoj if he wants it."
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-11-23-reel-sikka",
+  "data": {
+   "status": "paused",
+   "changeNote": "Coin-knock clip never shot. Paused until the team films it."
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-14-reel-factory",
+  "data": {
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-18-reel-bag-code",
+  "data": {
+   "changeNote": ""
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-19-reel-epoxy-sampling-site",
+  "data": {
+   "date": "2026-12-26"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-23-carousel-mistri-meet",
+  "data": {
+   "date": "2026-12-27"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-19-carousel-steel-fibre",
+  "data": {
+   "date": "2026-12-28"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-22-carousel-grout-shades",
+  "data": {
+   "date": "2026-12-29"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-15-reel-myth-cement",
+  "data": {
+   "date": "2026-12-30"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-20-virality-reel1",
+  "data": {
+   "actions": []
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-20-actions",
+  "data": {
+   "date": "2026-11-20"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-20-daily",
+  "data": {
+   "date": "2026-11-20"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-20-daily-am",
+  "data": {
+   "date": "2026-11-20"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-20-plan-3weeks",
+  "data": {
+   "date": "2026-11-20"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-20-tracker-pm",
+  "data": {
+   "date": "2026-11-20"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-20-virality-reel1",
+  "data": {
+   "date": "2026-11-20"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-21-daily",
+  "data": {
+   "date": "2026-11-21"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-21-redesign",
+  "data": {
+   "date": "2026-11-21"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-21-tracker-am",
+  "data": {
+   "date": "2026-11-21"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-21-tracker-pm",
+  "data": {
+   "date": "2026-11-21"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-22-daily",
+  "data": {
+   "date": "2026-11-22"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-22-tracker-pm",
+  "data": {
+   "date": "2026-11-22"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-22-weekly",
+  "data": {
+   "date": "2026-11-22"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-23-daily",
+  "data": {
+   "date": "2026-11-23"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-23-tracker-am",
+  "data": {
+   "date": "2026-11-23"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-24-gomax-pro-style",
+  "data": {
+   "date": "2026-11-24"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-11-27-scout",
+  "data": {
+   "date": "2026-11-27"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-12-04-why-reels-dont-grow",
+  "data": {
+   "type": "daily"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-12-10-instagram-30-days",
+  "data": {
+   "type": "review"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-12-10-instagram-review",
+  "data": {
+   "type": "review"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-12-10-plan",
+  "data": {
+   "type": "daily"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "reports",
+  "id": "2026-12-11-ig-progress",
+  "data": {
+   "type": "progress"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "growth",
+  "id": "stats",
+  "data": {
+   "followers": [
+    {
+     "n": 862,
+     "date": "2026-11-14"
+    },
+    {
+     "n": 866,
+     "date": "2026-11-21"
+    },
+    {
+     "n": 911,
+     "date": "2026-12-10"
+    },
+    {
+     "n": 918,
+     "date": "2026-12-11"
+    }
+   ],
+   "posts": [
+    {
+     "date": "2026-12-10",
+     "views": 2739,
+     "reach": 2234,
+     "sends": 10,
+     "title": "10 Dec Made at GoMax factory reel"
+    },
+    {
+     "date": "2026-12-05",
+     "views": 1213,
+     "reach": 1103,
+     "sends": 1,
+     "title": "5 Dec Galti Pakdo kitchen"
+    },
+    {
+     "date": "2026-11-28",
+     "views": 1029,
+     "reach": 872,
+     "sends": 0,
+     "title": "28 Nov Khokhli tile"
+    },
+    {
+     "date": "2026-12-03",
+     "views": 750,
+     "reach": 608,
+     "sends": 0,
+     "title": "3 Dec Tau ki Adalat"
+    },
+    {
+     "date": "2026-12-07",
+     "views": 307,
+     "reach": 241,
+     "sends": 10,
+     "title": "7 Dec Pure Clean (team)"
+    },
+    {
+     "date": "2026-12-01",
+     "views": 291,
+     "reach": 226,
+     "sends": 0,
+     "title": "1 Dec Pankha fan trend"
+    },
+    {
+     "date": "2026-12-06",
+     "views": 284,
+     "reach": 208,
+     "sends": 0,
+     "title": "6 Dec Cement ya Adhesive"
+    },
+    {
+     "date": "2026-12-04",
+     "views": 240,
+     "reach": 181,
+     "sends": 0,
+     "title": "4 Dec Tiku Ep 2"
+    },
+    {
+     "date": "2026-11-28",
+     "views": 127,
+     "reach": 71,
+     "sends": 0,
+     "title": "28 Nov P40 static (team)"
+    }
+   ],
+   "postsSource": "Source: Windsor (Instagram connected), pulled 11 Dec 2026.",
+   "followersSource": "Source: Windsor (Instagram connected), 918 on 11 Dec 2026."
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "fb8133642e0048c895dc",
+  "data": {
+   "done": true
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "s9",
+  "data": {
+   "done": true
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "s1",
+  "data": {
+   "done": true
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "s8",
+  "data": {
+   "done": true
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "s10",
+  "data": {
+   "done": true
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "t5",
+  "data": {
+   "done": true
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "phone-posting-1120",
+  "data": {
+   "done": true
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "phone-bagcode-1121",
+  "data": {
+   "done": true
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "f8095c91090743c1b0a2",
+  "data": {
+   "done": true
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "076146c1745243ca907c",
+  "data": {
+   "done": true
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "7a5419cb9ca1430fbe47",
+  "data": {
+   "done": true
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "e45714c6d4a840a29b02",
+  "data": {
+   "done": true
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "69d4c83f107a4797aaec",
+  "data": {
+   "done": true
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "398087a58e1c4648bc52",
+  "data": {
+   "done": true
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "m1",
+  "data": {
+   "due": "2026-12-20",
+   "detail": "Re-dated 11 Dec: still needed? If not, close it."
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "m3",
+  "data": {
+   "due": "2026-12-20",
+   "detail": "Re-dated 11 Dec: still needed? If not, close it."
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "tasks",
+  "id": "galti1-pin-answer",
+  "data": {
+   "due": "2026-11-24",
+   "detail": "Overdue: was the Galti Pakdo Ep 1 answer pinned? Sharad please confirm, then close."
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "ideas",
+  "id": "f34d4efe96e14489b079",
+  "data": {
+   "status": "planned",
+   "plannedFor": "2026-12-31"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "ideas",
+  "id": "bf730e546043470ca769",
+  "data": {
+   "status": "waiting",
+   "note": "Waiting for Sharad to pick an option."
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "ideas",
+  "id": "tau-sarakti-tile",
+  "data": {
+   "status": "waiting",
+   "note": "Waiting for Sharad to pick an option."
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "ideas",
+  "id": "2b6487d2148d4f5e8c11",
+  "data": {
+   "status": "future",
+   "note": "Needs team clips (task 52cb6a07ab…)."
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "ideas",
+  "id": "6edb8831c4ed4f17b722",
+  "data": {
+   "status": "idea",
+   "note": "Not made yet; parked 11 Dec while real-footage reels take priority."
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "ideas",
+  "id": "e755aee7abd34258a77c",
+  "data": {
+   "status": "idea",
+   "note": "Not made yet; parked 11 Dec while real-footage reels take priority."
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "ideas",
+  "id": "tag-salesmen-story",
+  "data": {
+   "status": "future"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "ideas",
+  "id": "internal-bagcode-training",
+  "data": {
+   "status": "future"
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "ideas",
+  "id": "haryanvi-anchor",
+  "data": {
+   "status": "future",
+   "note": "Same as Sanidhi task 398087… (closed as duplicate)."
+  }
+ },
+ {
+  "op": "export",
+  "collection": "posts"
+ },
+ {
+  "op": "export",
+  "collection": "tasks"
+ },
+ {
+  "op": "export",
+  "collection": "ideas"
+ },
+ {
+  "op": "export",
+  "collection": "reports"
+ }
+]

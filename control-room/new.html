@@ -545,7 +545,7 @@ function goTab(t,keep){
 function needsYou(){
   const out=[];
   sortedPosts().filter(p=>effStatus(p)==="ready").forEach(p=>out.push({k:"post",p,ask:"Approve the post"}));
-  vposts().filter(p=>!["archived","posted","paused"].includes(p.status)&&coverState(p)==="ready").forEach(p=>out.push({k:"cover",p,ask:"Approve the cover"}));
+  vposts().filter(p=>!["archived","paused"].includes(p.status)&&coverState(p)==="ready").forEach(p=>out.push({k:"cover",p,ask:"Approve the cover"}));
   state.ai.filter(aiNeeds).forEach(r=>out.push({k:"ai",r,ask:aiStatus(r)==="review"?"Watch the video and approve":"Read the script and approve"}));
   state.ideas.filter(i=>i.status==="waiting").forEach(i=>out.push({k:"idea",i,ask:"Make it, schedule it or leave it for later"}));
   state.reports.forEach(r=>(r.actions||[]).forEach(a=>{if(!state.fixAppr[r.id+"__"+a.id])out.push({k:"fix",r,a,ask:"Go ahead or skip"})}));
@@ -707,7 +707,7 @@ function postBar(p,st){
   if(p.status==="archived")return `<div class="abar"><button class="btn pri" data-a="restore" data-col="posts" data-id="${esc(p.id)}">${ic("undo",16)}Restore</button><span class="grow"></span>${more}</div>`;
   if(st==="ready"||st==="changes")return `<div class="abar">${state.isOwner?`<button class="btn pri" data-a="approve" data-id="${esc(p.id)}">${ic("check",16)}Approve</button>`:""}<button class="btn" data-a="requestChanges">Request changes</button><span class="grow"></span>${more}</div>`;
   if(st==="approved"){const auto=accList().filter(a=>a.connected&&accOf(p).includes(a.id)&&!(p.published&&p.published[a.id]));return `<div class="abar">${state.isOwner?auto.map(a=>`<button class="btn" data-a="igPublish" data-id="${esc(p.id)}" data-acc="${esc(a.id)}">${ic("send",15)}Post now · ${esc(a.handle||a.name)}</button>`).join(""):""}<button class="btn pri" data-a="markPosted" data-id="${esc(p.id)}">${ic("check",16)}Mark as posted</button><span class="grow"></span>${more}</div>`}
-  if(st==="posted")return `<div class="abar">${p.postedUrl?`<a class="btn" href="${esc(p.postedUrl)}" target="_blank" rel="noopener">${ic("ext",16)}Open on Instagram</a>`:`<button class="btn" data-a="dtab" data-v="chat">${ic("chat",16)}Message Claude</button>`}<span class="grow"></span>${more}</div>`;
+  if(st==="posted")return `<div class="abar">${(p.postedUrl||p.link)?`<a class="btn" href="${esc(p.postedUrl||p.link)}" target="_blank" rel="noopener">${ic("ext",16)}Open on Instagram</a>`:`<button class="btn" data-a="dtab" data-v="chat">${ic("chat",16)}Message Claude</button>`}<span class="grow"></span>${more}</div>`;
   return `<div class="abar"><button class="btn" data-a="dtab" data-v="chat">${ic("chat",16)}Message Claude</button><span class="grow"></span>${more}</div>`;
 }
 function aiDetail(r){
@@ -865,7 +865,7 @@ function renderInsights(){
     ${reps.length?reps.map(repCard).join(""):`<div class="card empty">Reports appear here after each agent run.</div>`}</div>`;
 }
 function repCard(r){
-  const T={daily:"Daily",virality:"Virality check",weekly:"Weekly plan"};
+  const T={daily:"Daily",virality:"Virality check",weekly:"Weekly plan",scout:"Viral Scout",progress:"Progress",review:"Review"};
   return `<div class="card rep"><div class="dmeta"><span class="pill t-neutral">${esc(T[r.type]||r.type||"Report")}</span><span class="small muted">${esc(r.date||"")}</span></div>
     <h3>${esc(r.title||"")}</h3>${(r.highlights||[]).length?`<ul>${r.highlights.slice(0,4).map(h=>`<li>${esc(h)}</li>`).join("")}</ul>`:r.summary?`<p style="color:var(--ink2)">${esc(r.summary)}</p>`:""}
     ${(r.images||[]).length||(r.screens||[]).length?`<div class="shots">${(r.images||[]).map(im=>`<img src="${esc(im.src)}" alt="${esc(im.caption||"")}" title="${esc(im.caption||"")}" loading="lazy" data-a="zoom">`).join("")}${(r.screens||[]).map(im=>`<img src="/_blob/${esc(im.id)}" alt="" loading="lazy" data-a="zoom">`).join("")}</div>`:""}
@@ -1007,7 +1007,7 @@ const ACT={
     if(files.length)items.push({label:files.length>1?(isTouch()?`Save all ${files.length} files`:`Download all ${files.length} (ZIP)`):"Download",icon:"download",run:()=>saveMany(p.id+".zip",files)});
     if(p.caption)items.push({label:"Copy caption",icon:"copy",run:()=>copyText(p.caption,"Caption copied")});
     if(p.driveUrl)items.push({label:"Open in Drive",icon:"ext",run:()=>window.open(p.driveUrl,"_blank","noopener")});
-    if(p.postedUrl)items.push({label:"Open on Instagram",icon:"ext",run:()=>window.open(p.postedUrl,"_blank","noopener")});
+    if(p.postedUrl||p.link)items.push({label:"Open on Instagram",icon:"ext",run:()=>window.open(p.postedUrl||p.link,"_blank","noopener")});
     items.push({label:"Message Claude",icon:"chat",run:()=>{state.dtab="chat";renderAll();focusComposer()}});
     if(st==="approved"&&state.isOwner)items.push("-",{label:"Undo approval",icon:"undo",run:()=>run(null,async()=>{await state.db.doc("approvals/"+p.id).delete();await state.db.doc("posts/"+p.id).update({status:"ready",...H(p,"Approval undone")})},"Approval undone")});
     if(!["archived","posted"].includes(p.status))items.push("-",{label:"Archive",icon:"archive",danger:true,run:()=>archive("posts",p)});
