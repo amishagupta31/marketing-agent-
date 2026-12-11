@@ -11,3 +11,5 @@ Sharad's feedback from 10–11 Dec. These apply to every Claude: VS Code, cloud 
 8. **Viral mechanics that worked:** the bag-code reel (people loved it); the pause-at-your-sign rashifal; the thak-thak photo montage; step-by-step how-to (save-worthy); community proof (meets).
 9. **Reviewer agent on every batch.** After making reels, a second agent checks frames, audio levels, rules, dealer leaks and "will people like it", then fix before Sharad sees them.
 10. **Content mix:** Real · Education · Masti (Tiku ji, Tau ki Adalat, Galti Pakdo).
+11. **Mix numbers that work** (`scripts/render/reelengine/reel.py`): music bed 0.10 + sidechain duck (threshold 0.015, ratio 14), voice ×2.6 compressed, thak SFX 0.3, final ×3.2 → limiter 0.84. That puts the voice about 9 dB above the music. Keep the music full until the last 0.6 s (no dead air on the end card).
+12. **Reviewer agent found these in the 1st/2nd pass, so check them yourself first:** competitor products in a montage photo or an end-card background, venue/event signs, text over faces, landscape clips with big blurred bands (zoom them in), shaky clips, two CTAs on one end card.

@@ -1,0 +1,170 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-15-reel-gomax-har-jagah",
+  "data": {
+   "version": 3,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-15-reel-gomax-har-jagah_v3.mp4",
+    "type": "video",
+    "poster": "media/2026-12-15-reel-gomax-har-jagah_v3_poster.jpg",
+    "download": [
+     "media/full/2026-12-15-reel-gomax-har-jagah_v3.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-15-reel-gomax-har-jagah",
+  "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-17-reel-meet-kanak",
+  "data": {
+   "version": 3,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-17-reel-meet-kanak_v3.mp4",
+    "type": "video",
+    "poster": "media/2026-12-17-reel-meet-kanak_v3_poster.jpg",
+    "download": [
+     "media/full/2026-12-17-reel-meet-kanak_v3.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-17-reel-meet-kanak",
+  "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-19-reel-epoxy-sampling-site",
+  "data": {
+   "version": 3,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-19-reel-epoxy-sampling-site_v3.mp4",
+    "type": "video",
+    "poster": "media/2026-12-19-reel-epoxy-sampling-site_v3_poster.jpg",
+    "download": [
+     "media/full/2026-12-19-reel-epoxy-sampling-site_v3.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-19-reel-epoxy-sampling-site",
+  "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-20-reel-meet-stage-demo",
+  "data": {
+   "version": 3,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-20-reel-meet-stage-demo_v3.mp4",
+    "type": "video",
+    "poster": "media/2026-12-20-reel-meet-stage-demo_v3_poster.jpg",
+    "download": [
+     "media/full/2026-12-20-reel-meet-stage-demo_v3.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-20-reel-meet-stage-demo",
+  "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-22-reel-meet-green-hall",
+  "data": {
+   "version": 3,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-22-reel-meet-green-hall_v3.mp4",
+    "type": "video",
+    "poster": "media/2026-12-22-reel-meet-green-hall_v3_poster.jpg",
+    "download": [
+     "media/full/2026-12-22-reel-meet-green-hall_v3.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-22-reel-meet-green-hall",
+  "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-24-reel-meet-banquet",
+  "data": {
+   "version": 3,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-24-reel-meet-banquet_v3.mp4",
+    "type": "video",
+    "poster": "media/2026-12-24-reel-meet-banquet_v3_poster.jpg",
+    "download": [
+     "media/full/2026-12-24-reel-meet-banquet_v3.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-24-reel-meet-banquet",
+  "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-26-reel-lucky-draw",
+  "data": {
+   "version": 2,
+   "status": "ready",
+   "media": {
+    "src": "media/2026-12-26-reel-lucky-draw_v2.mp4",
+    "type": "video",
+    "poster": "media/2026-12-26-reel-lucky-draw_v2_poster.jpg",
+    "download": [
+     "media/full/2026-12-26-reel-lucky-draw_v2.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-26-reel-lucky-draw",
+  "what": "v2: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+  "by": "Claude"
+ }
+]

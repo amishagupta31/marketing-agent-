@@ -42,13 +42,13 @@ def build(spec):
     fc.append(f'[x{j}]atrim={a0}:{b0},asetpts=PTS-STARTPTS,highpass=f=90,acompressor=threshold=0.1:ratio=3:attack=5:release=80,aecho=0.8:0.6:28:0.1,afade=t=out:st={b0-a0-0.08}:d=0.08,adelay={ms}|{ms},volume=2.6[l{j}]');mix.append(f'[l{j}]')
   fc.append(''.join(mix)+f'amix=inputs={len(mix)}:normalize=0[voa]');fc.append('[voa]asplit[vo][vk]')
   sfx=[]
-  for (f,t,v) in [('/home/claude/newcontent/au/thak.mp3',t,0.5) for t in thaks]+spec.get('sfx',[]):
+  for (f,t,v) in [('/home/claude/newcontent/au/thak.mp3',t,0.3) for t in thaks]+spec.get('sfx',[]):
     ins+=['-i',f];ms=int(t*1000);fc.append(f'[{n}:a]adelay={ms}|{ms},volume={v}[f{n}]');sfx.append(f'[f{n}]');n+=1
   if spec.get('bed'):
-    ins+=['-stream_loop','-1','-i',spec['bed']];fc.append(f"[{n}:a]volume={spec.get('bedvol',0.14)},afade=t=in:d=0.3,afade=t=out:st={T-1.2}:d=1.2[mus]");sfx.append('[mus]');n+=1
+    ins+=['-stream_loop','-1','-i',spec['bed']];fc.append(f"[{n}:a]volume={spec.get('bedvol',0.10)},afade=t=in:d=0.3,afade=t=out:st={T-0.6}:d=0.6[mus]");sfx.append('[mus]');n+=1
   fc.append('[0:a]'+''.join(sfx)+f'amix=inputs={len(sfx)+1}:normalize=0:duration=first[bed]')
-  fc.append('[bed][vk]sidechaincompress=threshold=0.02:ratio=9:attack=10:release=300[duck]')
-  fc.append('[duck][vo]amix=inputs=2:normalize=0:duration=first,volume=3.2,alimiter=limit=0.89:level=false,aresample=48000[a]')
+  fc.append('[bed][vk]sidechaincompress=threshold=0.015:ratio=14:attack=8:release=280:makeup=1[duck]')
+  fc.append('[duck][vo]amix=inputs=2:normalize=0:duration=first,volume=3.2,alimiter=limit=0.84:level=false,aresample=48000[a]')
   run(['ffmpeg','-y','-v','error']+ins+['-filter_complex',';'.join(fc),'-map',last,'-map','[a]','-c:v','libx264','-preset','veryfast','-crf','20','-maxrate','5M','-bufsize','10M','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-t',str(T),f'{out}/{name}.mp4'])
   for p in parts: os.remove(p)
   print(name,T)
