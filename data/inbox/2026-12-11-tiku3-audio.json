@@ -1,0 +1,26 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-11-reel-tiku3",
+  "data": {
+   "version": 2,
+   "status": "ready",
+   "media": {
+    "src": "media/tiku3_v2.mp4",
+    "type": "video",
+    "poster": "media/tiku3_v2_poster.jpg",
+    "download": [
+     "media/full/tiku3_v2.mp4"
+    ]
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-11-reel-tiku3",
+  "what": "v2: no more silent parts (Sharad: every reel needs audio). A female narrator reads the on-screen cards word for word (hook, P10/P20/P40 cards, 'koi bhi bag nahi chalega', end question). Tiku ji's own words untouched (real clip, nothing new in his mouth). Cards held a bit longer so the lines fit, now 40 s. Needs your Approve.",
+  "by": "Claude"
+ }
+]
