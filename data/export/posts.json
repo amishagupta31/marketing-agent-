@@ -150,10 +150,10 @@
   "time": "7:30 pm",
   "audio": "v4: real recorded voice (team member, read from the script) + a soft background tune made by Claude (no credits), ducked under the voice. The AI voice is gone. You can still add an Instagram song at low volume, or post with this tune.",
   "cover": {
-   "src": "media/covers/cover_kaunsa_v8.jpg",
-   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
+   "src": "media/covers/cover_kaunsa_v10.jpg",
+   "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll.",
    "status": "ready",
-   "version": 9
+   "version": 10
   },
   "media": {
    "src": "media/reel1_v4_realvoice.mp4",
@@ -179,10 +179,6 @@
   "status": "posted",
   "caption": "Floor, deewar aur badi tile, teeno ke liye ek hi tile adhesive? Yahin se tile girni shuru hoti hai.\n\nNormal floor tile ke liye Pure Tile P10 (C1T). Deewar ke liye Pure Tile P20 (C1TE), jo lagate waqt neeche nahi sarakti. Vitrified aur bade size ke liye Pure Set P40 (C2TE), zyada pakad ke saath.\n\nBag par likha code hi batata hai adhesive kahan lagega.\n\nIs reel ko save karo aur apne mistri ko bhejo.\n\n#tileadhesive #tilefixing #vitrifiedtiles #construction #gomax",
   "history": [
-   {
-    "what": "Re-rendered in HD",
-    "when": "19 Nov"
-   },
    {
     "what": "v3: 19.6 s cut, stronger first frame",
     "when": "20 Nov, 2:08 am"
@@ -273,6 +269,11 @@
     "by": "Claude",
     "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
     "when": "10 Dec, 06:42 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+    "when": "10 Dec, 09:59 PM IST"
    }
   ],
   "version": 4,
@@ -706,10 +707,10 @@
   "time": "7:30 pm",
   "audio": "No music in the file. The characters' own voices and natural sounds only. Add an Instagram song in the app at low volume if you like (confirm the song with Claude before posting).",
   "cover": {
-   "src": "media/covers/cover_khokhli_v8.jpg",
-   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
+   "src": "media/covers/cover_khokhli_v10.jpg",
+   "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll.",
    "status": "ready",
-   "version": 9
+   "version": 10
   },
   "media": {
    "src": "media/khokhli_v10.mp4",
@@ -754,11 +755,6 @@
   ],
   "caption": "Sikke se apni tile baja ke dekho. Dhab dhab awaaz aayi? Matlab tile khokhli hai, peeche khaali jagah.\n\nCement ka masala sookh ke sikudta hai aur tile ke neeche gap chhod deta hai. Wahi gap aage chalkar crack aur ukhadti tile banta hai. GoMax tile adhesive notch trowel se kanghi karke lagao, tile poori pakdi jaati hai.\n\nApni tile bajao aur comment karo: khokhli ya solid?\nRates ke liye DM karo. Architect, mason ya contractor ho? Aapke liye special offers.\n\n#tileadhesive #khokhlitile #hollowtiles #tilefixing #gomax",
   "history": [
-   {
-    "by": "Claude",
-    "what": "v9: all 8 lines in Sharad's ElevenLabs voices (boy, mummy, Tau, new x-ray line, 'Koi bhi chalega? Nahi chalega', boy's end line); rebuilt from the clean original clips; THUK burst + ripple on the coin, slow push-in on every shot, x-ray scan line with 'Masala sookh ke sikuda / Bacha sirf khaali jagah', real P40 bag drops in with a thud, 'Poori pakad' tick, animated end card with P10 + P40 and 'Aapki tile khokhli ya solid?'; tak-tak-thuk knocks, trowel scrape, whooshes. 38.5 s, no music. Needs a new date and your Approve.",
-    "when": "26 Nov, 10:24 PM IST"
-   },
    {
     "by": "Reviewer",
     "what": "Reviewed v9: changes needed (virality missing).",
@@ -853,6 +849,11 @@
     "by": "Claude",
     "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
     "when": "10 Dec, 06:42 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+    "when": "10 Dec, 09:59 PM IST"
    }
   ],
   "version": 10,
@@ -944,10 +945,10 @@
   "time": "7:30 pm",
   "audio": "Knocks (tak-tak), countdown ticks, whoosh + ding on each reveal and a soft beat are in the file. Voice slot ready: if a team member records the Haryanvi 'news anchor' lines, Claude adds them. You can also add a soft Instagram song in the app.",
   "cover": {
-   "src": "media/covers/cover_galti1_v8.jpg",
-   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
+   "src": "media/covers/cover_galti1_v10.jpg",
+   "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll.",
    "status": "ready",
-   "version": 9
+   "version": 10
   },
   "media": {
    "src": "media/galtipakdo_v5.mp4",
@@ -972,11 +973,6 @@
   "status": "posted",
   "caption": "Is bathroom mein 3 galtiyan hain. Asli mistri teeno pakad lega. Tumne kitni pakdi?\n\nGalti 1: floor ka dhalaan nali ki taraf nahi, paani kone mein ruk gaya.\nGalti 2: tile ke neeche khaali jagah reh gayi, tile toot gayi.\nGalti 3: comment mein batao. Kal answer pin karenge.\n\nSahi tarika: nali ki taraf dhalaan, pehle waterproofing, phir tile adhesive.\n\nYe reel apne mistri ko bhejo, dekhte hain woh teeno pakadta hai ya nahi.\n\n#bathroomdesign #waterproofing #tileadhesive #tilefixing #gomax",
   "history": [
-   {
-    "by": "GoMax / Sharad",
-    "what": "Changes requested: why is intially the istri times cming and then the gomax mistri fix it",
-    "when": "23 Nov, 6:45 pm"
-   },
    {
     "by": "Claude (claude.ai chat)",
     "what": "v4: the old 'The Mistri Times' masthead no longer flashes in the first second. Only 'GoMax Mistri Times' shows, from the first frame to the end. Nothing else changed. Needs your Approve.",
@@ -1071,6 +1067,11 @@
     "by": "Claude",
     "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
     "when": "10 Dec, 06:42 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+    "when": "10 Dec, 09:59 PM IST"
    }
   ],
   "version": 5,
@@ -1099,10 +1100,10 @@
   "time": "9:30 am",
   "audio": "Sound effects only in the file (fan hum, whoosh + bass hit on each change, riser into the end card, stamp hit, bag thud). Add a trending song in the Instagram app: music note > Trending; Mix audio: song ~100, original audio ~40. Turn ON Instagram's 'AI info' label (the photos are AI-made in Google Flow).",
   "cover": {
-   "src": "media/covers/cover_pankha_v8.jpg",
-   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
+   "src": "media/covers/cover_pankha_v10.jpg",
+   "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll.",
    "status": "ready",
-   "version": 9
+   "version": 10
   },
   "hooks": [
    "Pankha ghooma… aur mistri badal gaya.",
@@ -1133,11 +1134,6 @@
   "status": "posted",
   "caption": "Pankha ghooma… aur mistri badal gaya 😄 Tum inme se kaun ho?\n\n1️⃣ Mistri: \"Koi bhi chalega?\"\n2️⃣ Thekedaar: \"Jaldi khatam karo!\"\n3️⃣ Architect: \"Ekdum level chahiye.\"\n4️⃣ Ghar wale: \"Tile kabhi na hile.\"\n\nSab ki ek hi demand: sahi tile adhesive.\n\nComment mein apna number likho, aur us dost ko bhejo jo 2 number wala hai 😅\n\n#tileadhesive #mistri #construction #fantrend #gomax",
   "history": [
-   {
-    "by": "Claude (claude.ai chat)",
-    "what": "v5: new fan like the trend reference: dark wood blades very close to the camera, soft focus, round cream light with a gold ring at the top; blades now frame the corners all the time and sweep wide over him on each change. Everything else as v4. Needs your Approve.",
-    "when": "24 Nov, 12:56 AM IST"
-   },
    {
     "by": "GoMax / Sharad",
     "what": "Sharad picked hook 2: Har role ki ek hi demand: tile na hile.",
@@ -1232,6 +1228,11 @@
     "by": "Claude",
     "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
     "when": "10 Dec, 06:42 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+    "when": "10 Dec, 09:59 PM IST"
    }
   ],
   "version": 7,
@@ -2050,6 +2051,12 @@
   "why": "BEST POST OF THE MONTH: 24.7k views, 22.3k reach, 257 saves, 188 shares, only 21% skipped in the first 3 s, 17.8 s average watch. Premium, satisfying epoxy finish shots. Gave 27 new followers on 27 Nov (the best day by far). Make more like this.",
   "date": "2026-11-27",
   "link": "https://www.instagram.com/reel/DgO4Y0cBoLm/",
+  "cover": {
+   "src": "media/covers/cover_teamepoxy_v10.jpg",
+   "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll.",
+   "status": "ready",
+   "version": 10
+  },
   "stats": {
    "reach": 22335,
    "saves": 257,
@@ -2068,6 +2075,11 @@
     "by": "Claude",
     "what": "Found via Windsor (team posted it outside the Control Room).",
     "when": "10 Dec"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+    "when": "10 Dec, 09:59 PM IST"
    }
   ],
   "audience": "Homeowners / contractors",
@@ -2436,10 +2448,10 @@
   "time": "7:30 pm",
   "audio": "Same as Ep 1: knocks, 3-2-1 countdown ticks, whoosh + ding on each reveal, soft beat. Add a soft in-app Instagram song if Sharad wants.",
   "cover": {
-   "src": "media/covers/cover_galti2_v8.jpg",
-   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
+   "src": "media/covers/cover_galti2_v10.jpg",
+   "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll.",
    "status": "ready",
-   "version": 9
+   "version": 10
   },
   "hooks": [
    "Is kitchen mein 3 galtiyan hain. Tum kitni pakdoge? (curiosity)",
@@ -2470,10 +2482,6 @@
   "status": "posted",
   "caption": "Is kitchen mein 3 galtiyan hain. Tumne kitni pakdi? 1, 2 ya 3? Comment karo.\n\n#gomax #galtipakdo #kitchentiles #tileadhesive #epoxygrout",
   "history": [
-   {
-    "what": "Planned (3-week viral plan)",
-    "when": "21 Nov"
-   },
    {
     "by": "Main agent",
     "what": "Main: added caption, 3 hooks, audio, CTA, virality (6/10, own proven format, no live-trend link), follow-up for the pinned answer. Still needs the kitchen reel media (Sanidhi task). Not sent to Sharad.",
@@ -2568,6 +2576,11 @@
     "by": "Claude",
     "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
     "when": "10 Dec, 06:42 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+    "when": "10 Dec, 09:59 PM IST"
    }
   ],
   "version": 3,
@@ -3024,10 +3037,10 @@
   "link": "https://www.instagram.com/reel/DgmjNonh8mR/",
   "time": "7:30 pm",
   "cover": {
-   "src": "media/covers/cover_cement_v8.jpg",
-   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
+   "src": "media/covers/cover_cement_v10.jpg",
+   "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll.",
    "status": "ready",
-   "version": 9
+   "version": 10
   },
   "media": {
    "src": "media/cement_vs_adhesive_v4.mp4",
@@ -3136,6 +3149,11 @@
     "by": "Claude",
     "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
     "when": "10 Dec, 06:42 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+    "when": "10 Dec, 09:59 PM IST"
    }
   ],
   "version": 4,
@@ -3158,10 +3176,10 @@
   "link": "https://www.instagram.com/reel/DgpN690Qnna/",
   "time": "7:30 pm",
   "cover": {
-   "src": "media/covers/cover_pureclean_v8.jpg",
-   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
+   "src": "media/covers/cover_pureclean_v10.jpg",
+   "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll.",
    "status": "ready",
-   "version": 9
+   "version": 10
   },
   "media": {
    "src": "media/pureclean_v4.mp4",
@@ -3270,6 +3288,11 @@
     "by": "Claude",
     "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
     "when": "10 Dec, 06:42 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+    "when": "10 Dec, 09:59 PM IST"
    }
   ],
   "version": 4,
@@ -3924,6 +3947,11 @@
     "by": "Claude",
     "what": "v1 creatives made in code. Needs your Approve + real photos for floor/fibre/micro silica.",
     "when": "10 Dec"
+   },
+   {
+    "by": "Reviewer",
+    "what": "Reviewed v1: Claims (since 2006, ISO 9001:2015, waterproofing, DEALER) match brand guide. Paid ad, organic virality gate not applicable.. Codes/claims checked vs brand guide.",
+    "when": "11 Dec, 01:04 AM IST"
    }
   ],
   "version": 1,
@@ -3990,11 +4018,11 @@
    "version": 8
   },
   "media": {
-   "src": "media/tiku3_v1.mp4",
+   "src": "media/tiku3_v3.mp4",
    "type": "video",
-   "poster": "media/tiku3_v1_poster.jpg",
+   "poster": "media/tiku3_v3_poster.jpg",
    "download": [
-    "media/full/tiku3_v1.mp4"
+    "media/full/tiku3_v3.mp4"
    ]
   },
   "title": "Tiku ji Ka Gyaan Ep 3: kaunsi tile pe kaunsa bag?",
@@ -4063,9 +4091,24 @@
     "by": "Claude",
     "what": "Final cover picked from all versions (one look per series). Needs your Approve.",
     "when": "10 Dec, 06:25 PM IST"
+   },
+   {
+    "by": "Reviewer",
+    "what": "Reviewed v1: OK. Codes/claims checked vs brand guide.",
+    "when": "11 Dec, 01:04 AM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v2: no more silent parts (Sharad: every reel needs audio). A female narrator reads the on-screen cards word for word (hook, P10/P20/P40 cards, 'koi bhi bag nahi chalega', end question). Tiku ji's own words untouched (real clip, nothing new in his mouth). Cards held a bit longer so the lines fit, now 40 s. Needs your Approve.",
+    "when": "11 Dec, 12:24 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: power music bed added (ElevenLabs dhol/anthem), ducked under the voice (Sharad, 11 Dec: power + josh in every video). Needs your Approve.",
+    "when": "11 Dec, 01:25 PM IST"
    }
   ],
-  "version": 1,
+  "version": 3,
   "audience": "Dealers / contractors",
   "language": "Hindi",
   "virality": {
@@ -4098,10 +4141,10 @@
   "date": "2026-12-12",
   "time": "7:30 pm",
   "cover": {
-   "src": "media/covers/cover_wrapped_v8.jpg",
-   "note": "v8 (Sharad, 10 Dec): the v6 look he liked, Tiku ji Ep 1 + Ep 2 in the Tiku ji ka Gyaan polaroid look, Tau changed to the Tau ki Adalat look, bathroom/kitchen highlighted in coral on Galti Pakdo. Grid: media/covers/grid_preview_v8.jpg",
+   "src": "media/covers/cover_wrapped_v10.jpg",
+   "note": "v10 (Sharad, 10 Dec): readable on the phone grid. Same series looks as before, now with a darker photo, big Bodoni headline, big white logo, all inside the grid crop. Grid: media/covers/grid_preview_v10.jpg. Change in app: Reel > ⋯ > Edit > Edit cover > Add from camera roll.",
    "status": "ready",
-   "version": 9
+   "version": 10
   },
   "media": {
    "src": "media/wrapped_v1.mp4",
@@ -4171,6 +4214,11 @@
     "by": "Claude",
     "what": "Cover v8 (v6 look + Tiku Ep1/Ep2 look + new Tau + bathroom/kitchen highlight). Needs your Approve.",
     "when": "10 Dec, 06:42 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v10: readable on the grid (big text + logo, darker photo). Needs your Approve.",
+    "when": "10 Dec, 09:59 PM IST"
    }
   ],
   "version": 1,
@@ -4237,17 +4285,17 @@
   "date": "2026-12-13",
   "time": "7:30 pm",
   "cover": {
-   "src": "media/2026-12-13-reel-sampling_cover_v1.jpg",
-   "note": "Real sampling frame + one question sticker (doc 23)",
+   "src": "media/covers/cover_sampling_v10.jpg",
+   "note": "v3: readable on the phone grid (darker photo, big Bodoni, big white logo, all text inside the 3:4 grid crop)",
    "status": "ready",
-   "version": 1
+   "version": 3
   },
   "media": {
-   "src": "media/2026-12-13-reel-sampling_v1.mp4",
+   "src": "media/2026-12-13-reel-sampling_v6.mp4",
    "type": "video",
-   "poster": "media/2026-12-13-reel-sampling_v1_poster.jpg",
+   "poster": "media/2026-12-13-reel-sampling_v6_poster.jpg",
    "download": [
-    "media/full/2026-12-13-reel-sampling_v1.mp4"
+    "media/full/2026-12-13-reel-sampling_v6.mp4"
    ]
   },
   "title": "Epoxy sampling kaise hota hai? Step by step (real site, 30 s)",
@@ -4270,9 +4318,54 @@
     "by": "Claude",
     "what": "Sharad wants a girl narrating in the background. Script + timings: docs/handover/2026-12-10-sfx-and-wrapped.md. To be made with ElevenLabs on the Mac together with the SFX → v2.",
     "when": "10 Dec, 06:46 PM IST"
+   },
+   {
+    "by": "GoMax / Sharad",
+    "what": "Approved by Sharad (v1)",
+    "when": "10 Dec, 7:07 pm"
+   },
+   {
+    "by": "Claude",
+    "what": "v2: girl narrating every step in the background (ElevenLabs 'Rida M') + ASMR SFX (pack pop, trowel scrape, sponge wipe, shine sparkle, whoosh). 29.7 s, -14 LUFS. Needs your Approve.",
+    "when": "10 Dec, 07:11 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: Sharad found v2's voice too AI. New casual voice-over ('chalo, dikhati hoon…'), ElevenLabs v4 'Neerja M', natural pauses. Same ASMR SFX. Needs your Approve.",
+    "when": "10 Dec, 07:13 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v4: the voice says each step exactly as on screen, starting with its sticker (10 lines incl. the end-card poll). SFX moved onto the right steps. End card held 3.3 s longer (33 s). Needs your Approve.",
+    "when": "10 Dec, 07:23 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v5: girl's voice louder, background + SFX lower (voice ~10–13 dB above the bed). Needs your Approve.",
+    "when": "10 Dec, 07:49 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v2 (premium look). Needs your Approve.",
+    "when": "10 Dec, 08:11 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v3: Sharad said the text and logo weren't visible on the grid. Darker photo, much bigger text and logo, everything inside the grid crop. Change it in the app: Reel > ⋯ > Edit > Edit cover > Add from camera roll.",
+    "when": "10 Dec, 09:46 PM IST"
+   },
+   {
+    "by": "Reviewer",
+    "what": "Reviewed v5: OK. Codes/claims checked vs brand guide.",
+    "when": "11 Dec, 01:04 AM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v6: power music bed added (ElevenLabs dhol/anthem), ducked under the voice (Sharad, 11 Dec: power + josh in every video). Needs your Approve.",
+    "when": "11 Dec, 01:25 PM IST"
    }
   ],
-  "version": 1,
+  "version": 6,
   "accounts": [
    "main",
    "new"
@@ -4287,33 +4380,55 @@
   "platforms": "Instagram + Facebook"
  },
  "2026-12-14-carousel-rashifal-w1": {
-  "why": "Your 'Make it' on the Mistri Rashifal idea. Funny site-life line for each of the 12 rashis, clean GoMax look, one soft lesson at the end ('bag par likha code padh ke hi tile lagao'). Identity hook: people tag friends by rashi. New topic, no repeat. Weekly series if you like it.",
+  "why": "Sharad, 11 Dec: make Rashifal better designed, interactive, built to go viral (10K views). Turned into the 'pause the video at your sign' trend: 12 premium cosmic cards, 1 second each, so people have to pause, rewatch and screenshot (watch time + loops), then comment their rashi and tag friends. Same 12 funny site lines as v1. Add a trending Instagram audio when posting (music only from IG's library).",
   "date": "2026-12-14",
   "time": "10:00 am",
+  "cover": {
+   "src": "media/covers/cover_rashifal_w1.jpg",
+   "status": "ready",
+   "version": 1
+  },
   "media": {
-   "type": "carousel",
-   "slides": [
-    "media/2026-12-mistri-rashifal-w1-s1.jpg",
-    "media/2026-12-mistri-rashifal-w1-s2.jpg",
-    "media/2026-12-mistri-rashifal-w1-s3.jpg",
-    "media/2026-12-mistri-rashifal-w1-s4.jpg",
-    "media/2026-12-mistri-rashifal-w1-s5.jpg",
-    "media/2026-12-mistri-rashifal-w1-s6.jpg"
+   "src": "media/2026-12-14-reel-rashifal-w1_v3.mp4",
+   "type": "video",
+   "poster": "media/2026-12-14-reel-rashifal-w1_v3_poster.jpg",
+   "download": [
+    "media/full/2026-12-14-reel-rashifal-w1_v3.mp4"
    ]
   },
-  "title": "Mistri Rashifal · Week 1 (14–20 Dec), 6 slides",
-  "format": "Carousel",
+  "title": "Mistri Rashifal · 14–20 Dec (pause-the-reel trend)",
+  "format": "Reel",
   "series": "Mistri Rashifal",
   "status": "ready",
-  "caption": "Mistri Rashifal: 14 se 20 Dec 🔮\nSite pe aapka hafta kaisa rahega? Apni rashi dhoondo 👉\n\nRashi wale mistri dost ko tag karo.\nComment karo: aapki rashi ka hafta sach nikla?\n\n#mistrirashifal #mistri #construction #tilefixing #gomax",
+  "caption": "Mistri ho? Apni rashi pe tap karke roko ⏸🔮\nMeen wale, end tak ruko 😏\n\nComment karo: apni rashi + 😂 ya 🎯\nScreenshot lo, story pe daalo, rashi wale mistri dost ko tag karo.\nHar somvaar naya Mistri Rashifal.\n\n#mistrirashifal #rashifal #mistri #construction #gomax",
   "history": [
    {
     "by": "Claude",
     "what": "v1 made from your Make it. Needs your Approve.",
     "when": "10 Dec, 02:56 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v2: redesigned as a 17.8 s reel ('apni rashi pe video roko'): navy-cosmic premium cards, Hindi rashi names, 1 s per sign for pause/rewatch, comment + tag ask. Pick a trending IG audio when posting. Needs your Approve.",
+    "when": "11 Dec, 12:27 AM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3 after researching how zodiac pages go viral (docs/research/2026-12-11-rashifal-how-others-do-it.md): 1.6 s per sign, 'tap karke roko', 'Meen wale end tak ruko', comment rashi + emoji, screenshot to story. 25.6 s. Needs your Approve.",
+    "when": "11 Dec, 12:53 AM IST"
+   },
+   {
+    "by": "Reviewer",
+    "what": "Reviewed v3: OK. Codes/claims checked vs brand guide.",
+    "when": "11 Dec, 01:04 AM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v4: power music bed added (ElevenLabs dhol/anthem), ducked under the voice (Sharad, 11 Dec: power + josh in every video). Needs your Approve.",
+    "when": "11 Dec, 01:25 PM IST"
    }
   ],
-  "version": 1,
+  "version": 4,
   "accounts": [
    "main",
    "new"
@@ -4322,34 +4437,44 @@
   "business": "gomax",
   "language": "Hinglish",
   "virality": {
-   "gate": "Identity + tag-a-friend format (rashifal posts get tagged/shared every week); weekly series builds follows.",
-   "score": 7
+   "gate": "pass: proven pause/screenshot mechanic, identity hook (rashi), tag + comment ask, loops at 17.8 s",
+   "score": 8
   },
   "platforms": "Instagram + Facebook"
  },
  "2026-12-14-reel-factory": {
   "why": "Your new factory clips only (no AI): packet on the belt, bags made ready, stitching, rows of P10/P40/P100, a worker lifting a bag, truck loading, the GoMax logo close-up. Real factory sound. Lines: 'Aapki site tak pahunchne se pehle… Har bag, dhyaan se tayyar. Har bag, pakka sila. Yahin bante hain P10 P40 P100. …phir seedha aapki site tak.' Share moment 'Dealer bhai ko bhejo' + comment game P10/P40/P100 (doc 21). Instagram review: real premium footage is our best lane (team epoxy reel 24.8k views).",
   "date": "2026-12-14",
+  "link": "https://www.instagram.com/reel/DgxYZmCT3jO/",
   "time": "7:30 pm",
   "cover": {
-   "src": "media/2026-12-14-reel-factory_cover_v1.jpg",
-   "note": "Clean cover: real rows of bags + one question sticker (doc 23)",
+   "src": "media/covers/cover_factory_v10.jpg",
+   "note": "v3: readable on the phone grid (darker photo, big Bodoni, big white logo, all text inside the 3:4 grid crop)",
    "status": "ready",
-   "version": 1
+   "version": 3
   },
   "media": {
-   "src": "media/2026-12-14-reel-factory_v2.mp4",
+   "src": "media/2026-12-14-reel-factory_v7.mp4",
    "type": "video",
-   "poster": "media/2026-12-14-reel-factory_v2_poster.jpg",
+   "poster": "media/2026-12-14-reel-factory_v7_poster.jpg",
    "download": [
-    "media/full/2026-12-14-reel-factory_v2.mp4"
+    "media/full/2026-12-14-reel-factory_v7.mp4"
    ]
+  },
+  "stats": {
+   "asOf": "2026-12-11",
+   "likes": 26,
+   "reach": 2234,
+   "saves": 7,
+   "views": 2739,
+   "shares": 10,
+   "comments": 2
   },
   "title": "Made at GoMax: factory reel (real footage, 24 s)",
   "format": "Reel",
   "series": "Premium real footage",
-  "status": "ready",
-  "caption": "Aapki site tak pahunchne se pehle, har GoMax bag yahin tayyar hota hai. 🏭\n\nP10 · P40 · P100: sab ek hi chhat ke neeche.\n\nYe reel us dealer bhai ko bhejo jo poochta hai \"maal kahan se aata hai?\"\nAapki site pe kaunsa bag lagta hai? Comment karo: P10 / P40 / P100\n\n#gomax #tileadhesive #madeinindia #factory #mistri #construction",
+  "status": "posted",
+  "caption": "Kaunsa bag aapki site pe lagta hai? 👇\nComment karo: P10, P40 ya P100\n\nJo dealer bhai GoMax rakhna chahte hain, comment mein \"DEALER\" likho, hum DM karenge.\n\n#gomax #tileadhesive #tilefixing #madeinindia #dealer",
   "history": [
    {
     "by": "Claude",
@@ -4375,9 +4500,84 @@
     "by": "Claude",
     "what": "Sharad wants a girl narrating in the background. Script + timings: docs/handover/2026-12-10-sfx-and-wrapped.md. To be made with ElevenLabs on the Mac together with the SFX → v3.",
     "when": "10 Dec, 06:46 PM IST"
+   },
+   {
+    "by": "GoMax / Sharad",
+    "what": "Approved by Sharad (v2)",
+    "when": "10 Dec, 7:07 pm"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: girl narrating in the background (ElevenLabs Hindi voice 'Rida M') + factory kadak SFX (belt, bag thud, stitching machine, truck, whoosh). End card held 3.6 s longer for the comment line, now 26.3 s. -14 LUFS. Needs your Approve.",
+    "when": "10 Dec, 07:11 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v4: Sharad found v3's voice too AI. New voice-over: casual Hinglish, written like a voice note to a friend, ElevenLabs v4 chatty voice 'Neerja M' with natural pauses, light room feel. Same kadak SFX. Needs your Approve.",
+    "when": "10 Dec, 07:13 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v5: the voice now says exactly what each sticker says, starting when that sticker appears (7 lines incl. the end-card question). Casual human voice (ElevenLabs v4 'Neerja M'), kadak SFX on the cuts. End card held 3.6 s longer. Needs your Approve.",
+    "when": "10 Dec, 07:23 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v6: girl's voice louder, background + SFX lower (voice ~10 dB above the bed). Both P-code lines re-recorded so she clearly says all three: P10, P40, P100. Needs your Approve.",
+    "when": "10 Dec, 07:48 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Caption written (matches the v6 voice + end-card poll). Needs your Approve.",
+    "when": "10 Dec, 08:07 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Caption written (matches the v6 voice + end-card poll). Needs your Approve.",
+    "when": "10 Dec, 08:08 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Caption v2: short comment-karo style (P10/P40/P100 poll + comment DEALER for a DM). Needs your Approve.",
+    "when": "10 Dec, 08:08 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v2 (premium look). Needs your Approve.",
+    "when": "10 Dec, 08:11 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Cover v3: Sharad said the text and logo weren't visible on the grid. Darker photo, much bigger text and logo, everything inside the grid crop. Change it in the app: Reel > ⋯ > Edit > Edit cover > Add from camera roll.",
+    "when": "10 Dec, 09:46 PM IST"
+   },
+   {
+    "by": "GoMax / Sharad",
+    "what": "Approved by Sharad (v6)",
+    "when": "11 Dec at 12:22 AM"
+   },
+   {
+    "by": "GoMax / Sharad",
+    "what": "Marked as posted",
+    "when": "11 Dec at 12:22 AM"
+   },
+   {
+    "by": "Claude",
+    "what": "v7: power music bed added (ElevenLabs dhol/anthem), ducked under the voice (Sharad, 11 Dec: power + josh in every video). Needs your Approve.",
+    "when": "11 Dec, 01:25 PM IST"
+   },
+   {
+    "by": "GoMax / Sharad",
+    "what": "Approved by Sharad (v7)",
+    "when": "11 Dec, 4:45 pm"
+   },
+   {
+    "by": "Claude",
+    "what": "Posted 10 Dec (team). As of 11 Dec: 2,739 views, 7 saves, 10 shares. Our best reel so far.",
+    "when": "11 Dec, 05:04 PM IST"
    }
   ],
-  "version": 2,
+  "version": 7,
   "accounts": [
    "main",
    "new"
@@ -4385,11 +4585,84 @@
   "audience": "Dealers / contractors",
   "business": "gomax",
   "language": "Hinglish",
+  "postedAt": "2026-12-10T18:52:43.188Z",
   "virality": {
    "gate": "Premium real-footage lane (team's real epoxy reel 24.8k views, ~18x our average). Factory 'how it's made' is a steady format. No live trend: team can add a trending audio when posting.",
    "score": 6
   },
-  "platforms": "Instagram + Facebook"
+  "followUps": [
+   {
+    "done": false,
+    "text": "Namaste! GoMax dealership ke liye apna shehar aur number bhej dijiye, hum call karenge.",
+    "what": "Reply to every DEALER comment with a DM (gomax-ig-engage drafts, Sharad approves)",
+    "when": "after posting"
+   }
+  ],
+  "platforms": "Instagram + Facebook",
+  "postedUrl": "",
+  "postedDate": "2026-12-10"
+ },
+ "2026-12-15-reel-gomax-har-jagah": {
+  "why": "Made from Sharad's real photos/videos (11 Dec). Voice = sticker text (ElevenLabs 'Neerja M'), thak/applause SFX, real ambient sound. GPS address stamps cropped, dealer shop boards left out. Checked by the reviewer agent and fixed (competitor products, venue sign, weak hooks removed). Add a trending IG song at posting, low under the voice.",
+  "date": "2026-12-15",
+  "goal": "Share",
+  "media": {
+   "src": "media/2026-12-15-reel-gomax-har-jagah_v3.mp4",
+   "type": "video",
+   "poster": "media/2026-12-15-reel-gomax-har-jagah_v3_poster.jpg",
+   "download": [
+    "media/full/2026-12-15-reel-gomax-har-jagah_v3.mp4"
+   ]
+  },
+  "title": "GoMax har jagah (thak-thak montage)",
+  "format": "Reel",
+  "series": "Real",
+  "status": "ready",
+  "caption": "Aaj kal har godown mein kya dikh raha hai? 👀\nGoMax. Dukaan pe, godown mein, site pe.\n\nComment karo GOMAX 👇\nDealer bhai ko bhejo, save karo.\n\n#gomax #tileadhesive #dealer #construction #mistri",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made + reviewed + fixed. Needs your Approve.",
+    "when": "11 Dec"
+   },
+   {
+    "by": "Claude",
+    "what": "v2 (Sharad, 11 Dec: more power): 18–20 s with 1–2 extra clips, high-energy dhol/anthem bed + impact hits under the voice, own font pair for this reel. Needs your Approve.",
+    "when": "11 Dec, 01:09 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+    "when": "11 Dec, 01:22 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+    "when": "11 Dec, 01:25 PM IST"
+   }
+  ],
+  "version": 3,
+  "audience": "Dealer / mason"
+ },
+ "2026-12-15-reel-myth-cement": {
+  "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+  "date": "2026-12-15",
+  "goal": "Share",
+  "title": "Myth vs Fact: Tile cement se bhi chipak jaati hai?",
+  "format": "Reel",
+  "script": "Stickers (voice says exactly these, doc 13): 1 'Mistri bola: tile cement se bhi chipak jaati hai?' 2 'Chipak toh jaati hai…' 3 '…par neeche khaali jagah reh jaati hai' 4 'Sikka bajao: dhab dhab = khokhli' 5 'Sahi code chuno: Floor P10 · Deewar P20 · Badi tile P40' 6 'Apne mistri ko bhejo'. Real footage from khokhli + factory reels, free.",
+  "series": "Myth vs Fact",
+  "status": "planned",
+  "caption": "Tile cement se bhi chipak jaati hai? Haan, par kab tak? 🤔\n\nKaam ke hisaab se tile adhesive ka code chuno: Floor P10 (C1T), Deewar P20 (C1TE), Badi tile P40 (C2TE).\n\nApne mistri ko bhejo 👇\n\n#gomax #tileadhesive #tilefixing #mythvsfact #homeconstruction",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "Planned in the 2-week plan",
+    "when": "10 Dec"
+   }
+  ],
+  "version": 0,
+  "audience": "Homeowner"
  },
  "2026-12-16-carousel-kaunsi-deewar": {
   "why": "Your 'Make it' on 'Aap kaunsi deewar ho?'. Name's first letter → seelan wali / crack wali / khokhli tile wali / GoMax wali mazboot deewar, each with one simple fix. Ends with a comment + tag game. General advice only, no product claims.",
@@ -4409,13 +4682,23 @@
   "title": "Game: Aap kaunsi deewar ho? (6 slides)",
   "format": "Carousel",
   "series": "Games",
-  "status": "ready",
+  "status": "archived",
   "caption": "Aap kaunsi deewar ho? 🧱\nApne naam ka pehla akshar dekho aur swipe karo 👉\n\nComment karo aap kaunsi deewar nikle.\nUs dost ko tag karo jo \"khokhli\" nikla 😄\n\n#gomax #tile #ghar #construction #mistri #game",
   "history": [
    {
     "by": "Claude",
     "what": "v1 made from your Make it. Needs your Approve.",
     "when": "10 Dec, 02:56 PM IST"
+   },
+   {
+    "by": "Reviewer",
+    "what": "Reviewed v1: OK. Codes/claims checked vs brand guide.",
+    "when": "11 Dec, 01:04 AM IST"
+   },
+   {
+    "by": "GoMax / Sharad",
+    "what": "Archived",
+    "when": "11 Dec, 12:07 pm"
    }
   ],
   "version": 1,
@@ -4430,7 +4713,453 @@
    "gate": "'Which one are you' identity game: comments + tags. Save-worthy fix on each slide.",
    "score": 7
   },
-  "platforms": "Instagram + Facebook"
+  "platforms": "Instagram + Facebook",
+  "archivedFrom": "ready"
+ },
+ "2026-12-17-reel-galti3-balcony": {
+  "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+  "date": "2026-12-17",
+  "goal": "Comment",
+  "title": "Galti Pakdo Ep 3: Is balcony mein 3 galtiyan kitni pakdi?",
+  "format": "Reel",
+  "script": "Same format as Ep 1/2 (bathroom/kitchen). Needs 1 balcony image (Google Flow, 0 credits, on the Mac). Cover: v8 Galti look with 'balcony' in coral.",
+  "series": "Galti Pakdo",
+  "status": "planned",
+  "caption": "Is balcony mein 3 galtiyan hain. Aapne kitni pakdi? 1, 2 ya 3? Comment karo 👇\n\n#gomax #galtipakdo #balcony #tileadhesive #waterproofing",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "Planned in the 2-week plan",
+    "when": "10 Dec"
+   }
+  ],
+  "version": 0,
+  "audience": "Homeowner"
+ },
+ "2026-12-17-reel-meet-kanak": {
+  "why": "Made from Sharad's real photos/videos (11 Dec). Voice = sticker text (ElevenLabs 'Neerja M'), thak/applause SFX, real ambient sound. GPS address stamps cropped, dealer shop boards left out. Checked by the reviewer agent and fixed (competitor products, venue sign, weak hooks removed). Add a trending IG song at posting, low under the voice.",
+  "date": "2026-12-17",
+  "goal": "Comment",
+  "media": {
+   "src": "media/2026-12-17-reel-meet-kanak_v3.mp4",
+   "type": "video",
+   "poster": "media/2026-12-17-reel-meet-kanak_v3_poster.jpg",
+   "download": [
+    "media/full/2026-12-17-reel-meet-kanak_v3.mp4"
+   ]
+  },
+  "title": "Mistri meet: ek hall, saare mistri bhai",
+  "format": "Reel",
+  "series": "Real",
+  "status": "ready",
+  "caption": "Ek hall… aur saare apne mistri bhai. 🙌\nNaye products live dekhe, sawaal pooche, seedhe jawab mile.\n\nAgli meet mein aana hai? Comment karo MEET 👇\n\n#gomax #mistrimeet #mistri #tileadhesive #construction",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made + reviewed + fixed. Needs your Approve.",
+    "when": "11 Dec"
+   },
+   {
+    "by": "Claude",
+    "what": "v2 (Sharad, 11 Dec: more power): 18–20 s with 1–2 extra clips, high-energy dhol/anthem bed + impact hits under the voice, own font pair for this reel. Needs your Approve.",
+    "when": "11 Dec, 01:09 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+    "when": "11 Dec, 01:22 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+    "when": "11 Dec, 01:25 PM IST"
+   }
+  ],
+  "version": 3,
+  "audience": "Mason / contractor"
+ },
+ "2026-12-18-carousel-bag-code": {
+  "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+  "date": "2026-12-18",
+  "goal": "Save",
+  "title": "Bag ka code kaise padhein? C1T · C1TE · C2TE",
+  "format": "Carousel",
+  "script": "6 slides, premium cream (like Dealer Sunday): 1 'Bag pe likha code, matlab kya?' 2 C = cement based 3 1 / 2 = normal / improved pakad 4 T = slip nahi karti 5 E = zyada open time 6 Floor P10 C1T · Deewar P20 C1TE · Badi tile P40 C2TE + 'Save karo'. Definitions: check with Sharad before making (EN 12004 meanings).",
+  "series": "Education",
+  "status": "archived",
+  "caption": "Bag pe likha C1T, C1TE, C2TE: matlab kya? 👀\nSwipe karo, 30 second mein samjho.\n\nSave karo, site pe kaam aayega.\n\n#gomax #tileadhesive #c2te #tilefixing #mistri",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "Planned in the 2-week plan",
+    "when": "10 Dec"
+   },
+   {
+    "by": "Claude",
+    "what": "Replaced by the reel version (2026-12-18-reel-bag-code), Sharad wants more reels.",
+    "when": "10 Dec, 09:31 PM IST"
+   }
+  ],
+  "version": 0,
+  "audience": "Mason / dealer"
+ },
+ "2026-12-18-reel-bag-code": {
+  "why": "Sharad, 10 Dec: 'we need reels more'. Carousel idea turned into a 31 s reel: premium cream, real bag photos, voice says every sticker word for word (doc 13), save moment + comment game.",
+  "date": "2026-12-18",
+  "goal": "Save",
+  "check": "Code meanings are the standard EN 12004 meanings (C cementitious, 1 normal / 2 improved adhesion, T reduced slip, E extended open time). Sharad please confirm before posting.",
+  "cover": {
+   "src": "media/covers/cover_bagcode_v1.jpg",
+   "status": "ready",
+   "version": 1
+  },
+  "media": {
+   "src": "media/2026-12-18-reel-bag-code_v2.mp4",
+   "type": "video",
+   "poster": "media/2026-12-18-reel-bag-code_v2_poster.jpg",
+   "download": [
+    "media/full/2026-12-18-reel-bag-code_v2.mp4"
+   ]
+  },
+  "title": "Bag ka code kaise padhein? C2TE ka matlab (reel)",
+  "format": "Reel",
+  "series": "Education",
+  "status": "ready",
+  "caption": "Bag pe likha C2TE… matlab kya? 👀\n\nC = cement based · 1/2 = pakad · T = tile slip nahi karti · E = lagane ka zyada time.\nFloor: P10 (C1T) · Deewar: P20 (C1TE) · Badi tile: P40 (C2TE)\n\nSave karo, site pe kaam aayega 🔖\nAapki site pe kaunsa code lagta hai? Comment karo 👇\n\n#gomax #tileadhesive #c2te #tilefixing #mistri",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made: 8 scenes, ElevenLabs 'Neerja M' voice = sticker text, whoosh on cuts. Needs your Approve.",
+    "when": "10 Dec"
+   },
+   {
+    "by": "Reviewer",
+    "what": "Reviewed v1: codes OK, but virality score missing → changes.",
+    "when": "11 Dec, 01:04 AM IST"
+   },
+   {
+    "by": "Watcher",
+    "what": "Virality added for the reviewer (score 6/10, 5 gate answers; rides the save/decode format). Still changes: the voice check and frame check need ffmpeg, which this run does not have. Run them before sending as ready.",
+    "when": "11 Dec, 05:05 AM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v2: power music bed added (ElevenLabs dhol/anthem), ducked under the voice (Sharad, 11 Dec: power + josh in every video). Needs your Approve.",
+    "when": "11 Dec, 01:25 PM IST"
+   }
+  ],
+  "version": 2,
+  "audience": "Mason / dealer",
+  "virality": {
+   "gate": "1 Yes: a mistri sends a bag-code card to his helper (save-worthy). 2 Question hook on screen in 1 s: \"Bag pe likha C2TE... matlab kya?\" with the real P40 bag. 3 Yes: GoMax navy, coral, real logo and bag. 4 Yes: Education series, repeatable as BAG KA CODE. 5 Yes: Hinglish voice reads the stickers. Rides the save/decode format (no live trend, so 6 not higher). Sharad can judge.",
+   "score": 6
+  },
+  "changeNote": "Reviewer: virality missing. Add virality {score, gate} with the 5 gate answers (needs ≥6/10: say which live trend/format it rides, e.g. decode-the-bag/save format) and re-send. Codes P10 C1T, P20 C1TE, P40 C2TE are correct."
+ },
+ "2026-12-19-reel-epoxy-sampling-site": {
+  "why": "Made from Sharad's real photos/videos (11 Dec). Voice = sticker text (ElevenLabs 'Neerja M'), thak/applause SFX, real ambient sound. GPS address stamps cropped, dealer shop boards left out. Checked by the reviewer agent and fixed (competitor products, venue sign, weak hooks removed). Add a trending IG song at posting, low under the voice.",
+  "date": "2026-12-19",
+  "goal": "Save",
+  "media": {
+   "src": "media/2026-12-19-reel-epoxy-sampling-site_v3.mp4",
+   "type": "video",
+   "poster": "media/2026-12-19-reel-epoxy-sampling-site_v3_poster.jpg",
+   "download": [
+    "media/full/2026-12-19-reel-epoxy-sampling-site_v3.mp4"
+   ]
+  },
+  "title": "Epoxy sampling, asli site pe (step by step)",
+  "format": "Reel",
+  "series": "Real",
+  "status": "ready",
+  "caption": "Epoxy ka asli sampling, site pe dekho ✨\nPack kholo → mix karo → joint mein bharo → upar se saaf.\n\nSave karo, kaam aayega 🔖\nAapke ghar ka joint kaisa hai? Comment karo 👇\n\n#gomax #epoxygrout #tilejoint #purepoxy #homeimprovement",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made + reviewed + fixed. Needs your Approve.",
+    "when": "11 Dec"
+   },
+   {
+    "by": "Claude",
+    "what": "v2 (Sharad, 11 Dec: more power): 18–20 s with 1–2 extra clips, high-energy dhol/anthem bed + impact hits under the voice, own font pair for this reel. Needs your Approve.",
+    "when": "11 Dec, 01:09 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+    "when": "11 Dec, 01:22 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+    "when": "11 Dec, 01:25 PM IST"
+   }
+  ],
+  "version": 3,
+  "audience": "Contractor / homeowner"
+ },
+ "2026-12-20-carousel-dealer-sunday-02": {
+  "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+  "date": "2026-12-20",
+  "goal": "Lead (DEALER)",
+  "title": "Dealer Sunday 02: Shaadi season, ghar time pe ready",
+  "format": "Carousel",
+  "script": "5 slides: 1 'Shaadi season: customer ko ghar time pe chahiye' 2 sahi bag pehli baar (code dekh ke) 3 tile dobara na ukhde 4 joint saaf, epoxy 22 shades 5 'Dealer ho? Comment DEALER / WhatsApp +91-92158-44410'. No scheme, no price (brand guide).",
+  "series": "Dealer Sunday",
+  "status": "planned",
+  "caption": "Shaadi season mein har customer bolta hai: ghar time pe ready chahiye. 💍\nSahi bag, pehli baar. Swipe karo 👉\n\nDealer ho? Comment karo DEALER ya WhatsApp +91-92158-44410.\n\n#gomax #dealer #tileadhesive #weddingseason #homeconstruction",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "Planned in the 2-week plan",
+    "when": "10 Dec"
+   }
+  ],
+  "version": 0,
+  "audience": "Dealer"
+ },
+ "2026-12-20-reel-meet-stage-demo": {
+  "why": "Made from Sharad's real photos/videos (11 Dec). Voice = sticker text (ElevenLabs 'Neerja M'), thak/applause SFX, real ambient sound. GPS address stamps cropped, dealer shop boards left out. Checked by the reviewer agent and fixed (competitor products, venue sign, weak hooks removed). Add a trending IG song at posting, low under the voice.",
+  "date": "2026-12-20",
+  "goal": "Share (tag)",
+  "media": {
+   "src": "media/2026-12-20-reel-meet-stage-demo_v3.mp4",
+   "type": "video",
+   "poster": "media/2026-12-20-reel-meet-stage-demo_v3_poster.jpg",
+   "download": [
+    "media/full/2026-12-20-reel-meet-stage-demo_v3.mp4"
+   ]
+  },
+  "title": "Mistri meet: stage pe bulaya, haath se dikhaya",
+  "format": "Reel",
+  "series": "Real",
+  "status": "ready",
+  "caption": "Stage pe bulaya… aur haath se karke dikhaya. 💪\nSeekhna, sabke saamne.\n\nApne mistri dost ko tag karo 👇\n\n#gomax #mistrimeet #mistri #tilefixing #skill",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made + reviewed + fixed. Needs your Approve.",
+    "when": "11 Dec"
+   },
+   {
+    "by": "Claude",
+    "what": "v2 (Sharad, 11 Dec: more power): 18–20 s with 1–2 extra clips, high-energy dhol/anthem bed + impact hits under the voice, own font pair for this reel. Needs your Approve.",
+    "when": "11 Dec, 01:09 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+    "when": "11 Dec, 01:22 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+    "when": "11 Dec, 01:25 PM IST"
+   }
+  ],
+  "version": 3,
+  "audience": "Mason"
+ },
+ "2026-12-21-carousel-rashifal-w2": {
+  "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+  "date": "2026-12-21",
+  "goal": "Comment / tag",
+  "title": "Mistri Rashifal · Week 2 (21–27 Dec)",
+  "format": "Carousel",
+  "script": "Same 6-slide format as Week 1, new lines for 21–27 Dec. Fun only, no product claims.",
+  "series": "Mistri Rashifal",
+  "status": "planned",
+  "caption": "Mistri Rashifal: 21 se 27 Dec 🔮\nApni rashi dhoondo 👉\n\nRashi wale mistri dost ko tag karo.\n\n#gomax #mistri #rashifal #construction #tilefixing",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "Planned in the 2-week plan",
+    "when": "10 Dec"
+   }
+  ],
+  "version": 0,
+  "audience": "Mason"
+ },
+ "2026-12-22-carousel-grout-shades": {
+  "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+  "date": "2026-12-22",
+  "goal": "Save",
+  "title": "22 shades, sab sparkle mein: Purepoxy HG 1200",
+  "format": "Carousel",
+  "script": "6 slides: cover 'Joint ka rang bhi design hai' + shade swatches (real shade card photo needed from Drive) + room mock-ups + 'Save karo'. Facts: 22 shades, all available in sparkle (brand guide).",
+  "series": "Product",
+  "status": "planned",
+  "caption": "Tile ke saath joint ka rang bhi design hai. ✨\nPurepoxy HG 1200: 22 shades, sab sparkle mein.\n\nApna favourite shade save karo.\n\n#gomax #epoxygrout #interiordesign #tiles #homedecor",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "Planned in the 2-week plan",
+    "when": "10 Dec"
+   }
+  ],
+  "version": 0,
+  "audience": "Homeowner / designer"
+ },
+ "2026-12-22-reel-meet-green-hall": {
+  "why": "Made from Sharad's real photos/videos (11 Dec). Voice = sticker text (ElevenLabs 'Neerja M'), thak/applause SFX, real ambient sound. GPS address stamps cropped, dealer shop boards left out. Checked by the reviewer agent and fixed (competitor products, venue sign, weak hooks removed). Add a trending IG song at posting, low under the voice.",
+  "date": "2026-12-22",
+  "goal": "Comment",
+  "media": {
+   "src": "media/2026-12-22-reel-meet-green-hall_v3.mp4",
+   "type": "video",
+   "poster": "media/2026-12-22-reel-meet-green-hall_v3_poster.jpg",
+   "download": [
+    "media/full/2026-12-22-reel-meet-green-hall_v3.mp4"
+   ]
+  },
+  "title": "Mistri meet: hall bhara hua tha",
+  "format": "Reel",
+  "series": "Real",
+  "status": "ready",
+  "caption": "Hall bhara hua tha… sirf ek baat seekhne ke liye: tile ko pakka kaise lagayein. 🧱\nSahi bag, sahi tareeka.\n\nAapke area mein meet chahiye? Comment karo MEET 👇\n\n#gomax #mistrimeet #tileadhesive #mistri #construction",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made + reviewed + fixed. Needs your Approve.",
+    "when": "11 Dec"
+   },
+   {
+    "by": "Claude",
+    "what": "v2 (Sharad, 11 Dec: more power): 18–20 s with 1–2 extra clips, high-energy dhol/anthem bed + impact hits under the voice, own font pair for this reel. Needs your Approve.",
+    "when": "11 Dec, 01:09 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+    "when": "11 Dec, 01:22 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+    "when": "11 Dec, 01:25 PM IST"
+   }
+  ],
+  "version": 3,
+  "audience": "Mason / contractor"
+ },
+ "2026-12-23-reel-tiku4": {
+  "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+  "date": "2026-12-23",
+  "goal": "Follow",
+  "title": "Tiku ji Ka Gyaan Ep 4",
+  "format": "Reel",
+  "script": "Only real Tiku ad clips (never AI, no new words). If no unused clip is in Drive, skip this slot and post a story instead.",
+  "series": "Tiku ji Ka Gyaan",
+  "status": "planned",
+  "caption": "",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "Planned in the 2-week plan",
+    "when": "10 Dec"
+   }
+  ],
+  "version": 0,
+  "audience": "All"
+ },
+ "2026-12-24-reel-meet-banquet": {
+  "why": "Made from Sharad's real photos/videos (11 Dec). Voice = sticker text (ElevenLabs 'Neerja M'), thak/applause SFX, real ambient sound. GPS address stamps cropped, dealer shop boards left out. Checked by the reviewer agent and fixed (competitor products, venue sign, weak hooks removed). Add a trending IG song at posting, low under the voice.",
+  "date": "2026-12-24",
+  "goal": "Comment",
+  "media": {
+   "src": "media/2026-12-24-reel-meet-banquet_v3.mp4",
+   "type": "video",
+   "poster": "media/2026-12-24-reel-meet-banquet_v3_poster.jpg",
+   "download": [
+    "media/full/2026-12-24-reel-meet-banquet_v3.mp4"
+   ]
+  },
+  "title": "Mistri meet: kaam ke baad, ek shaam apne liye",
+  "format": "Reel",
+  "series": "Real",
+  "status": "ready",
+  "caption": "Kaam ke baad, ek shaam apne liye. 🌙\nBaatein, sawaal, aur naya gyaan. Thekedaar aur mistri, ek saath.\n\nAgli meet mein aana hai? Comment karo MEET 👇\n\n#gomax #mistrimeet #thekedaar #mistri #tileadhesive",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made + reviewed + fixed. Needs your Approve.",
+    "when": "11 Dec"
+   },
+   {
+    "by": "Claude",
+    "what": "v2 (Sharad, 11 Dec: more power): 18–20 s with 1–2 extra clips, high-energy dhol/anthem bed + impact hits under the voice, own font pair for this reel. Needs your Approve.",
+    "when": "11 Dec, 01:09 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+    "when": "11 Dec, 01:22 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v3: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+    "when": "11 Dec, 01:25 PM IST"
+   }
+  ],
+  "version": 3,
+  "audience": "Mason / contractor"
+ },
+ "2026-12-24-static-saal-ki-galti": {
+  "why": "2-week plan made 10 Dec (docs/plans/plan-2weeks-2026-12-11.md)",
+  "date": "2026-12-24",
+  "goal": "Comment",
+  "title": "Saal ki No. 1 tile galti kaunsi thi?",
+  "format": "Static",
+  "script": "1 premium static (cream + Bodoni): 'Is saal aapki site pe No. 1 tile galti kaunsi thi?' A khokhli tile · B kaala joint · C galat bag · D dhalaan ulta. 'Comment karo A, B, C ya D'.",
+  "series": "Comment game",
+  "status": "planned",
+  "caption": "Is saal aapki site pe No. 1 tile galti kaunsi thi? 🤔\nA) Khokhli tile\nB) Kaala joint\nC) Galat bag\nD) Ulta dhalaan\n\nComment karo A, B, C ya D 👇\n\n#gomax #tilefixing #yearend #construction #tileadhesive",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "Planned in the 2-week plan",
+    "when": "10 Dec"
+   }
+  ],
+  "version": 0,
+  "audience": "All"
+ },
+ "2026-12-26-reel-lucky-draw": {
+  "why": "Found in Sharad's meet video: prize handover on stage. Energy + community proof. Voice = sticker text, dhol bed, impact on 'Lucky draw!', applause.",
+  "date": "2026-12-26",
+  "goal": "Comment",
+  "media": {
+   "src": "media/2026-12-26-reel-lucky-draw_v2.mp4",
+   "type": "video",
+   "poster": "media/2026-12-26-reel-lucky-draw_v2_poster.jpg",
+   "download": [
+    "media/full/2026-12-26-reel-lucky-draw_v2.mp4"
+   ]
+  },
+  "title": "Mistri meet: Lucky draw!",
+  "format": "Reel",
+  "series": "Real",
+  "status": "ready",
+  "caption": "Mistri meet ka sabse mazedaar pal… Lucky draw! 🎁\nInaam bhi, izzat bhi.\n\nAgli meet mein aapka number? Comment karo MEET 👇\n\n#gomax #mistrimeet #luckydraw #mistri #tileadhesive",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "v1 made. Needs your Approve.",
+    "when": "11 Dec"
+   },
+   {
+    "by": "Claude",
+    "what": "v2: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+    "when": "11 Dec, 01:22 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v2: fixes from the reviewer agent's 2nd pass (voice now ~9 dB above the music, music stays full to the end, competitor products removed from the montage, text moved off faces, fuller frames, steadier clips). Needs your Approve.",
+    "when": "11 Dec, 01:25 PM IST"
+   }
+  ],
+  "version": 2,
+  "audience": "Mason / contractor"
  },
  "bafc0b923be340a48f62": {
   "id": "2026-12-12-reel-myth-vs-fact",
@@ -4477,16 +5206,36 @@
   "why": "Goal: dealer leads (DEALER keyword). Real bag photos, no price or scheme. Virality 6 (own series).",
   "date": "2026-12-13",
   "time": "7:30 pm",
+  "media": {
+   "type": "carousel",
+   "slides": [
+    "media/dealer_sunday_01_s1.jpg",
+    "media/dealer_sunday_01_s2.jpg",
+    "media/dealer_sunday_01_s3.jpg",
+    "media/dealer_sunday_01_s4.jpg",
+    "media/dealer_sunday_01_s5.jpg"
+   ]
+  },
   "title": "Dealer Sunday: Customer ke 3 sawaal, aapka jawab ready?",
   "format": "Carousel",
   "series": "Dealer Sunday",
-  "status": "planned",
-  "caption": "Customer puchhe: kaam kaunsa, bag kaunsa, joint kaunsa? Bag par likha code padhkar sahi jawab dein. Dealer ho? DEALER comment karo ya WhatsApp +91-92158-44410. #gomax #tileadhesive #dealer",
+  "status": "ready",
+  "caption": "Customer puchhe 3 sawaal: kaam kaunsa, bag kaunsa, joint kaunsa? 🧱\n\nBag par likha code padho, jawab ready:\nFloor: P10 (C1T)\nDeewar: P20 (C1TE)\nBadi vitrified: P40 (C2TE)\nJoint: Purepoxy HG 1200, 22 shades\n\nDealer ho? Comment karo DEALER ya WhatsApp +91-92158-44410.\nSave karo, counter pe kaam aayega.\n\n#gomax #tileadhesive #dealer #epoxygrout #tilefixing",
   "history": [
    {
     "by": "Claude",
     "what": "Planned by weekly planner (week 7 Dec)",
     "when": "7 Dec"
+   },
+   {
+    "by": "Claude",
+    "what": "v1 made: 5 premium slides (cream, Bodoni, real bags), caption with DEALER ask. Needs your Approve.",
+    "when": "10 Dec, 08:11 PM IST"
+   },
+   {
+    "by": "Reviewer",
+    "what": "Reviewed v1: OK. Codes/claims checked vs brand guide.",
+    "when": "11 Dec, 01:04 AM IST"
    }
   ],
   "version": 1,
@@ -4501,6 +5250,34 @@
    "gate": "own format",
    "score": 6
   },
+  "followUps": [
+   {
+    "done": false,
+    "text": "Namaste! GoMax dealership ke liye apna shehar aur number bhej dijiye, hum call karenge.",
+    "what": "DM every DEALER comment",
+    "when": "after posting"
+   }
+  ],
   "platforms": "Instagram"
+ },
+ "team-reel-823k": {
+  "why": "Team reel seen on Sharad's grid screenshot (10 Dec), 823K views. Not yet synced from Instagram; link to be added.",
+  "cover": {
+   "src": "media/covers/cover_team823_v10.jpg",
+   "note": "'Aise Tile lagate ho?' on the reel's own frame (from Sharad's screenshot, low-res; swap in a full-res frame if the team has the video)",
+   "status": "ready",
+   "version": 1
+  },
+  "title": "Team reel: mason applying mortar on tile (823K views, pinned)",
+  "format": "Reel",
+  "series": "Team post",
+  "status": "posted",
+  "history": [
+   {
+    "by": "Claude",
+    "what": "Cover v1 made (Aise Tile lagate ho?). Needs your Approve.",
+    "when": "10 Dec"
+   }
+  ]
  }
 }

@@ -49,6 +49,11 @@
     "name": "Sharad",
     "text": "Make it",
     "when": "10 Dec, 2:53 pm"
+   },
+   {
+    "who": "claude",
+    "text": "Got it. This one needs real clips, so I can't make it from here. Please shoot 6 clips of 2 s on a fixed phone: a mistri drops a bag each beat (P10 floor, P20 wall, P40 vitrified, slab, tile-on-tile). Send them and I edit the same day. I added a task for the team.",
+    "when": "10 Dec, 11:31 PM IST"
    }
   ],
   "request": {
@@ -56,7 +61,7 @@
    "by": "GoMax / Sharad",
    "action": "make"
   },
-  "threadPending": true
+  "threadPending": false
  },
  "2cd5d2efe0664a52876f": {
   "line": "Bag ki entry, slow-mo, Sajan Sajan beat.",
@@ -298,10 +303,11 @@
   "type": "reel",
   "added": "24 Nov",
   "emoji": "🏠",
+  "moved": "2026-12-10T13:10:01.749Z",
   "order": -7,
   "title": "Haan Shanaya, har ghar site se aaya hai",
   "source": "Viral Scout",
-  "status": "waiting",
+  "status": "dropped",
   "thread": [
    {
     "who": "you",
