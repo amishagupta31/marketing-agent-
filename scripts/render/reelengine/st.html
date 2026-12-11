@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file:///home/claude/fontlib/fonts.css"><link rel="stylesheet" href="file:///home/claude/covers/u/fonts2.css"><style>
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:transparent}
+.scrim{position:absolute;left:0;right:0;top:0;height:1050px;background:linear-gradient(180deg,rgba(10,20,35,.72) 0%,rgba(10,20,35,.5) 45%,rgba(10,20,35,0) 100%)}
+.logo{position:absolute;left:50%;top:150px;transform:translateX(-50%);height:66px}
+.t{position:absolute;left:50px;right:50px;top:300px;text-align:center;color:#fff;text-shadow:0 5px 26px rgba(0,0,0,.65)}
+.a{font:italic 500 80px/1.08 Corm;color:#FBEFE6}.b{font:700 128px/1.0 Bodoni;letter-spacing:-.015em;margin-top:8px}
+.end{position:absolute;inset:0;background:rgba(11,22,38,.78)}
+.e .t{top:640px}.e .b{font-size:120px}
+.cta{margin-top:50px;display:inline-block;border:3px solid #E7947B;border-radius:70px;padding:22px 46px;font:700 54px 'Familjen Grotesk';letter-spacing:.06em;color:#fff;background:rgba(231,148,123,.18)}
+.sub{margin-top:36px;font:600 36px 'Familjen Grotesk';letter-spacing:.12em;color:#F2C2AF}
+.h{position:absolute;left:0;right:0;bottom:120px;text-align:center;font:600 30px 'Familjen Grotesk';letter-spacing:.14em;color:rgba(255,255,255,.75)}
+</style></head><body><div id=x></div>
+<script>
+const q=new URLSearchParams(location.search);const g=k=>q.get(k)||'';
+const X=document.getElementById('x');
+if(g('end')){X.className='e';X.innerHTML=`<div class=end></div><img class=logo src=logo_white.png style="top:420px;height:96px"><div class=t><div class=a>${g('a')}</div><div class=b>${g('b')}</div>${g('cta')?`<div class=cta>${g('cta')}</div>`:''}${g('sub')?`<div class=sub>${g('sub')}</div>`:''}</div><div class=h>@_gomax_industries</div>`}
+else{X.innerHTML=`<div class=scrim></div><img class=logo src=logo_white.png>${g('a')||g('b')?`<div class=t><div class=a>${g('a')}</div><div class=b style="${g('bs')?'font-size:'+g('bs')+'px':''}">${g('b')}</div></div>`:''}`}
+</script></body></html>

@@ -165,3 +165,6 @@ The factory cover's thin serif text sat at the bottom over a bright, busy photo:
 2. Darken the photo (about brightness 0.55 + navy scrim) so white text has strong contrast. The headline is at least 200 px Bodoni bold, the logo at least 90 px tall.
 3. Check it at phone-grid size (390 px wide crop) before sending. If you can't read it in one second, it fails.
 Template: `scripts/render/covers/f10.html`.
+
+## Every reel must have audio (Sharad, 11 Dec)
+No silent reels, no silent gaps (Tiku Ep 3 had a silent stretch). Every reel gets a voice-over (ElevenLabs, voice = sticker text) and/or SFX and real ambient sound, plus a trending IG song added at posting. Also: never show a dealer's identity. Crop GPS-camera stamps (addresses) and leave out dealer shop boards, because competitors would use it. Real photos and videos beat AI. Engine: `scripts/render/reelengine/` (reel.py + st.html, specs from specs.py).
