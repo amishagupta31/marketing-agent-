@@ -507,7 +507,8 @@ async function api(action,body){const sb=window.__sb;const {data}=sb?await sb.au
 const accList=()=>(state.accounts&&state.accounts.list&&state.accounts.list.length?state.accounts.list:DEF_ACCOUNTS).filter(a=>(a.business||"gomax")===state.biz);
 const accOf=p=>Array.isArray(p.accounts)&&p.accounts.length?p.accounts:(bizOf(p)==="gomax"?["main"]:[(accList()[0]||{}).id].filter(Boolean));
 const accName=id=>{const a=accList().find(x=>x.id===id);return a?(a.handle||a.name):id};
-const vposts=()=>state.posts;
+const vposts=()=>state.posts.filter(p=>!p.adsOnly);
+const xposts=()=>state.posts.filter(p=>p.adsOnly);
 const sortedPosts=()=>[...vposts()].sort((a,b)=>(a.date+(a.format==="Story"?"0":"1")+(a.time||"")).localeCompare(b.date+(b.format==="Story"?"0":"1")+(b.time||"")));
 
 /* ---------- shell ---------- */
@@ -607,6 +608,7 @@ function taskRow(t){return `<label class="task ${t.done?"done":""}"><input type=
 /* ---------- CONTENT ---------- */
 function contentItems(){
   const f=state.cf;
+  if(f.view==="extras"){let ex=xposts().map(p=>({k:"p",x:p,t:typeOfPost(p),st:effStatus(p)}));state.typeCount={all:ex.length};ex.forEach(it=>{state.typeCount[it.t]=(state.typeCount[it.t]||0)+1});ex=ex.filter(it=>f.type==="all"||it.t===f.type);return [["Ads only · never post on GoMax",ex]]}
   let all=vposts().map(p=>({k:"p",x:p,t:typeOfPost(p),st:effStatus(p)})).concat(state.ai.map(r=>({k:"a",x:r,t:"ai",st:aiStatus(r)})));
   state.typeCount={all:0};
   const arch=it=>it.k==="p"?["archived","paused"].includes(it.x.status):["dropped","archived","paused","future"].includes(it.st);
@@ -634,7 +636,7 @@ function renderContent(){
     <div class="card lpane"><div class="lfilters">
       <input type="search" id="cq" placeholder="Search" value="${esc(state.cf.q)}" aria-label="Search content">
       <div class="chips">${[["all","All"]].concat(Object.entries(TYPES).map(([k,v])=>[k,v[0]+"s"])).map(([k,n])=>`<button class="chip" data-a="ctype" data-v="${k}" aria-pressed="${state.cf.type===k}">${n} <small>${tc[k]||0}</small></button>`).join("")}</div>
-      <div class="chips"><button class="chip" data-a="cview" data-v="active" aria-pressed="${state.cf.view==="active"}">Active</button><button class="chip" data-a="cview" data-v="archived" aria-pressed="${state.cf.view==="archived"}">${ic("archive",14)}Archived</button></div>
+      <div class="chips"><button class="chip" data-a="cview" data-v="active" aria-pressed="${state.cf.view==="active"}">Active</button><button class="chip" data-a="cview" data-v="archived" aria-pressed="${state.cf.view==="archived"}">${ic("archive",14)}Archived</button><button class="chip" data-a="cview" data-v="extras" aria-pressed="${state.cf.view==="extras"}">Extras · ads</button></div>
     </div><div class="lscroll">${flat.length?groups.filter(g=>g[1].length).map(([t,L])=>{const op=grpOpen("content:"+t,t!=="Posted");return `<div class="lgw ${op?"open":""}"><button class="lg" data-a="grp" data-v="content:${esc(t)}" aria-expanded="${op}"><span class="lgt">${ic("right",13)}${t}</span><span>${L.length}</span></button>${op?L.map(liHTML).join(""):""}</div>`}).join(""):`<div class="empty">Nothing here.</div>`}</div></div>
     <div class="card dpane" id="dpane">${detailHTML()}</div></div>`;
 }
@@ -684,7 +686,7 @@ function postDetail(p){
   else if(state.dtab==="chat") body=chatHTML("posts",p);
   else body=histHTML(p.history);
   return `<div class="dhead"><button class="btn sm quiet back" data-a="back">${ic("left",16)}All content</button>
-      <div class="dmeta">${typeTag(t)}${p.series?`<span class="small muted">· ${esc(p.series)}</span>`:""}${pill(st)}${p.version?`<span class="small muted">v${p.version}</span>`:""}<span class="accpick" role="group" aria-label="Post on">${accList().map(a=>`<button class="chip ${accOf(p).includes(a.id)?"on":""}" data-a="postAcc" data-id="${esc(p.id)}" data-acc="${esc(a.id)}" aria-pressed="${accOf(p).includes(a.id)}">${esc(a.handle||a.name)}</button>`).join("")}</span></div>
+      <div class="dmeta">${typeTag(t)}${p.series?`<span class="small muted">· ${esc(p.series)}</span>`:""}${pill(st)}${p.version?`<span class="small muted">v${p.version}</span>`:""}${p.adsOnly?`<span class="pill t-bad">Ads only · don't post on GoMax</span>`:`<span class="accpick" role="group" aria-label="Post on">${accList().map(a=>`<button class="chip ${accOf(p).includes(a.id)?"on":""}" data-a="postAcc" data-id="${esc(p.id)}" data-acc="${esc(a.id)}" aria-pressed="${accOf(p).includes(a.id)}">${esc(a.handle||a.name)}</button>`).join("")}</span>`}</div>
       <h2>${esc(p.title||"Untitled")}</h2><div class="when">${esc(fmtD(p.date))} · ${esc(p.time||"7:30 pm")}${p.audience?" · "+esc(p.audience):""}${p.platforms?" · "+esc(p.platforms):""}</div></div>
     <div class="dbody"><div>${mediaHTML(p,key)}</div><div>${stateBox(st,p)}${tabsHTML(tabs)}<div class="tabc">${body}</div></div></div>
     ${postBar(p,st)}`;

@@ -26,6 +26,7 @@ At the start of every VS Code session, start the live bridge with the Monitor to
 4e. `docs/rules/21-share-save-comment.md`: every video builds in a save moment, a share moment (arrows to IG's share/save) and a comment game (Sharad, 10 Dec). `docs/rules/22-premium-clean-minimal.md`: Sharad's taste is clean, minimal, premium.
 4f. `docs/rules/24-gomax-premium-design-system.md`: Asian Paints-level premium look for EVERY format (palette, type, layout, templates, Flow background prompts). Sharad, 10 Dec.
 4g. `docs/rules/25-reel-learnings-dec.md`: Sharad's Dec reel learnings (audio with power, 18–22 s, real > AI, hide dealers, typography varies, keyword CTAs, reviewer agent). Read before every reel.
+4h. `docs/rules/26-ads-only-and-flow-tricks.md`: ads-only campaigns (`adsOnly: true` → Control Room Content → Extras · ads, never posted on the page; first one `campaigns/nepal-microsilica/`), the real logo (approve the variant with Sharad, swap AI bag prints with relogo.py), Flow download trick.
 4c. `docs/rules/19-visual-hook.md`: every video opens with a visual hook in 0–1.5 s (Sharad, 27 Nov).
 4b. `docs/rules/18-gomax-pro-style.md`: the visual style for every post and cover (clean, premium; Sharad asked 24 Nov).
 5. `docs/playbooks/12-playbook-formats-audiences-ai-video.md` for formats, audiences, Tiku rules, AI reels.

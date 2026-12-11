@@ -1,0 +1,163 @@
+[
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "ads-nepal-microsilica-reel-ne",
+  "data": {
+   "date": "2026-12-11",
+   "series": "Ads · Nepal micro silica",
+   "status": "ready",
+   "version": 1,
+   "adsOnly": true,
+   "why": "ADS ONLY: run as Meta Click-to-WhatsApp ads in Nepal (importers, dealers, hydro/tunnel contractors). Never post on the GoMax page. Brief, script and open checks: campaigns/nepal-microsilica/README.md.",
+   "language": "Nepali + English",
+   "title": "Nepal ad · Reel (Nepali, 27s): engineers at tunnel",
+   "format": "Reel",
+   "caption": "सुरुङ, जलविद्युत, पुल र अग्लो भवनका लागि M50 भन्दा माथिको कंक्रीट? GoMax माइक्रो सिलिका: सिलिका 92% भन्दा बढी, एकदम शुद्ध, फ्याक्ट्रीबाट सिधै। दर, TDS र COA का लागि तलको बटन थिचेर WhatsApp गर्नुहोस्। 📲 +91 92158 44406",
+   "media": {
+    "type": "video",
+    "src": "media/ads-nepal/GoMax_MicroSilica_Nepal_Reel_Nepali.mp4",
+    "poster": "media/ads-nepal/reel_ne_poster.jpg",
+    "download": [
+     "media/ads-nepal/GoMax_MicroSilica_Nepal_Reel_Nepali.mp4"
+    ]
+   },
+   "history": [
+    {
+     "when": "11 Dec",
+     "what": "v1 made in claude.ai chat (real GoMax logo, number 92158 44406). Ads only, not for the GoMax page.",
+     "by": "Claude"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "ads-nepal-microsilica-reel-en",
+  "data": {
+   "date": "2026-12-11",
+   "series": "Ads · Nepal micro silica",
+   "status": "ready",
+   "version": 1,
+   "adsOnly": true,
+   "why": "ADS ONLY: run as Meta Click-to-WhatsApp ads in Nepal (importers, dealers, hydro/tunnel contractors). Never post on the GoMax page. Brief, script and open checks: campaigns/nepal-microsilica/README.md.",
+   "language": "Nepali + English",
+   "title": "Nepal ad · Reel (English, 16s)",
+   "format": "Reel",
+   "caption": "Concrete above M50? Add GoMax Micro Silica.\nSiO₂ above 92% · densified · factory-direct.\nFor tunnels, hydropower and bridges in Nepal.\nTap WhatsApp for rate, TDS & COA. 📲 +91 92158 44406",
+   "media": {
+    "type": "video",
+    "src": "media/ads-nepal/GoMax_MicroSilica_Nepal_Reel_English.mp4",
+    "poster": "media/ads-nepal/reel_en_poster.jpg",
+    "download": [
+     "media/ads-nepal/GoMax_MicroSilica_Nepal_Reel_English.mp4"
+    ]
+   },
+   "history": [
+    {
+     "when": "11 Dec",
+     "what": "v1 made in claude.ai chat (real GoMax logo, number 92158 44406). Ads only, not for the GoMax page.",
+     "by": "Claude"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "ads-nepal-microsilica-feed",
+  "data": {
+   "date": "2026-12-11",
+   "series": "Ads · Nepal micro silica",
+   "status": "ready",
+   "version": 1,
+   "adsOnly": true,
+   "why": "ADS ONLY: run as Meta Click-to-WhatsApp ads in Nepal (importers, dealers, hydro/tunnel contractors). Never post on the GoMax page. Brief, script and open checks: campaigns/nepal-microsilica/README.md.",
+   "language": "Nepali + English",
+   "title": "Nepal ad · Feed 4:5 (Hero EN, Hero NE, Importers)",
+   "format": "Static",
+   "caption": "Concrete above M50? Add GoMax Micro Silica.\nSiO₂ above 92% · densified · factory-direct.\nFor tunnels, hydropower and bridges in Nepal.\nTap WhatsApp for rate, TDS & COA. 📲 +91 92158 44406\n\nसुरुङ, जलविद्युत, पुल र अग्लो भवनका लागि M50 भन्दा माथिको कंक्रीट? GoMax माइक्रो सिलिका: सिलिका 92% भन्दा बढी, एकदम शुद्ध, फ्याक्ट्रीबाट सिधै। दर, TDS र COA का लागि तलको बटन थिचेर WhatsApp गर्नुहोस्। 📲 +91 92158 44406",
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/ads-nepal/GoMax_Feed_Hero_EN.jpg",
+     "media/ads-nepal/GoMax_Feed_Hero_NE.jpg",
+     "media/ads-nepal/GoMax_Feed_Importer_EN.jpg"
+    ]
+   },
+   "history": [
+    {
+     "when": "11 Dec",
+     "what": "v1 made in claude.ai chat (real GoMax logo, number 92158 44406). Ads only, not for the GoMax page.",
+     "by": "Claude"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "ads-nepal-microsilica-stories",
+  "data": {
+   "date": "2026-12-11",
+   "series": "Ads · Nepal micro silica",
+   "status": "ready",
+   "version": 1,
+   "adsOnly": true,
+   "why": "ADS ONLY: run as Meta Click-to-WhatsApp ads in Nepal (importers, dealers, hydro/tunnel contractors). Never post on the GoMax page. Brief, script and open checks: campaigns/nepal-microsilica/README.md.",
+   "language": "Nepali + English",
+   "title": "Nepal ad · Stories 9:16 (Hero EN, Hero NE, Tunnel)",
+   "format": "Story",
+   "caption": "Concrete above M50? Add GoMax Micro Silica.\nSiO₂ above 92% · densified · factory-direct.\nFor tunnels, hydropower and bridges in Nepal.\nTap WhatsApp for rate, TDS & COA. 📲 +91 92158 44406",
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/ads-nepal/GoMax_Story_Hero_EN.jpg",
+     "media/ads-nepal/GoMax_Story_Hero_NE.jpg",
+     "media/ads-nepal/GoMax_Story_Tunnel_EN.jpg"
+    ]
+   },
+   "history": [
+    {
+     "when": "11 Dec",
+     "what": "v1 made in claude.ai chat (real GoMax logo, number 92158 44406). Ads only, not for the GoMax page.",
+     "by": "Claude"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "ads-nepal-microsilica-carousel",
+  "data": {
+   "date": "2026-12-11",
+   "series": "Ads · Nepal micro silica",
+   "status": "ready",
+   "version": 1,
+   "adsOnly": true,
+   "why": "ADS ONLY: run as Meta Click-to-WhatsApp ads in Nepal (importers, dealers, hydro/tunnel contractors). Never post on the GoMax page. Brief, script and open checks: campaigns/nepal-microsilica/README.md.",
+   "language": "Nepali + English",
+   "title": "Nepal ad · Carousel 4 slides",
+   "format": "Carousel",
+   "caption": "Concrete above M50? Add GoMax Micro Silica.\nSiO₂ above 92% · densified · factory-direct.\nFor tunnels, hydropower and bridges in Nepal.\nTap WhatsApp for rate, TDS & COA. 📲 +91 92158 44406",
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/ads-nepal/GoMax_Carousel_1.jpg",
+     "media/ads-nepal/GoMax_Carousel_2.jpg",
+     "media/ads-nepal/GoMax_Carousel_3.jpg",
+     "media/ads-nepal/GoMax_Carousel_4.jpg"
+    ]
+   },
+   "history": [
+    {
+     "when": "11 Dec",
+     "what": "v1 made in claude.ai chat (real GoMax logo, number 92158 44406). Ads only, not for the GoMax page.",
+     "by": "Claude"
+    }
+   ]
+  }
+ }
+]
