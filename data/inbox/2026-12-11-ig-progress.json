@@ -1,0 +1,56 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-14-reel-factory",
+  "data": {
+   "status": "posted",
+   "postedDate": "2026-12-10",
+   "link": "https://www.instagram.com/reel/DgxYZmCT3jO/",
+   "stats": {
+    "views": 2739,
+    "reach": 2234,
+    "saves": 7,
+    "shares": 10,
+    "likes": 26,
+    "comments": 2,
+    "asOf": "2026-12-11"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-14-reel-factory",
+  "what": "Posted 10 Dec (team). As of 11 Dec: 2,739 views, 7 saves, 10 shares. Our best reel so far.",
+  "by": "Claude"
+ },
+ {
+  "op": "set",
+  "collection": "reports",
+  "id": "2026-12-11-ig-progress",
+  "data": {
+   "title": "Instagram progress, 11 Dec",
+   "date": "2026-12-11",
+   "followers": 918,
+   "summary": "Factory reel = best of ours (2,739 views, 7 saves, 10 shares). Brand statics ~110 views, 0 saves. Do more real footage + matching voice + short comment-game captions.",
+   "doc": "docs/reports/2026-12-11-ig-progress.md"
+  }
+ },
+ {
+  "op": "export",
+  "collection": "posts"
+ },
+ {
+  "op": "export",
+  "collection": "tasks"
+ },
+ {
+  "op": "export",
+  "collection": "ideas"
+ },
+ {
+  "op": "export",
+  "collection": "reports"
+ }
+]
