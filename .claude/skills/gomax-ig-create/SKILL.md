@@ -40,6 +40,9 @@ Cut and crop only from GoMax's real Tiku ad videos in Drive: 9:16 reframe, text 
 ## AI video
 Any Higgsfield video goes through skill `gomax-higgsfield-video` (script FINAL from Sharad before any generation).
 
+## Dec learnings (doc 25)
+Before any reel read `docs/rules/25-reel-learnings-dec.md`: audio with power (beat bed + impacts + voice), 18–22 s, real footage first, hide dealer identity, vary typography per reel, one keyword CTA, then run a reviewer agent and fix before Sharad sees it. Engine: `scripts/render/reelengine/`.
+
 ## Voice-over (any reel with narration)
 Follow doc 13 "Voice-over didn't match the on-screen text": the voice says the sticker text word for word, each line starts when its sticker appears, transcribe the final mix and compare with the sticker table before Sharad sees it. Human, casual voice (ElevenLabs v4), never an announcer.
 

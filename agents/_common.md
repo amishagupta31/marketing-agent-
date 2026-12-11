@@ -38,6 +38,8 @@ Any post that promises something later ("answer kal pin karenge", "part 2 kal", 
 - Main agent, every run: for every post with status `posted` (or approved and past its date), check `followUps`; any not `done` whose `when` has come → make sure its task exists and is in the Inbox, and add history "Follow-up due: <what>".
 - Never post the follow-up yourself: Sharad approves and posts it (same rule as every comment).
 
+- **Read docs/rules/25-reel-learnings-dec.md before any reel** (audio with power, voice = sticker text, 18–22 s, real > AI, never reveal dealers, vary fonts, keyword CTA, reviewer agent).
+
 - **Voice-over = on-screen text, word for word, in sync** (doc 13, 10 Dec). Every reel with narration: sticker table first, one line per sticker at its start time, transcribe and compare before sending.
 
 ## Media edits you CAN do yourself (free, no AI generation)
