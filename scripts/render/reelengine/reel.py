@@ -19,10 +19,11 @@ def build(spec):
       run(['ffmpeg','-y','-v','error','-framerate','30','-loop','1','-t',str(d),'-i',s['src'],'-f','lavfi','-t',str(d),'-i','anullsrc=r=48000:cl=stereo','-vf',vf,'-c:v','libx264','-preset','veryfast','-crf','19','-r','30','-pix_fmt','yuv420p','-c:a','aac','-shortest',o])
       if s.get('thak'): thaks.append(T)
     else:
+      pre=f"crop=iw*{s['crop'][2]}:ih*{s['crop'][3]}:iw*{s['crop'][0]}:ih*{s['crop'][1]}," if s.get('crop') else ''
       if s.get('land'):
-        fc=f"[0:v]split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:5,eq=brightness=-0.15[bg];[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2,format=yuv420p[v]"
+        fc=f"[0:v]{pre}split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:5,eq=brightness=-0.15[bg];[b]scale=1080*{s.get('lz',1)}:-2,crop=1080:min(ih\\,1920)[fg];[bg][fg]overlay=0:(H-h)/2,format=yuv420p[v]"
       else:
-        fc=f"[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,eq=contrast=1.04:saturation=1.05,format=yuv420p[v]"
+        fc=f"[0:v]{pre}scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,eq=contrast=1.04:saturation=1.05,format=yuv420p[v]"
       run(['ffmpeg','-y','-v','error','-ss',str(s['start']),'-t',str(d),'-i',s['src'],'-filter_complex',fc+f';[0:a]volume={s.get("vol",0.14)},aresample=48000,aformat=channel_layouts=stereo[a2]','-map','[v]','-map','[a2]','-c:v','libx264','-preset','veryfast','-crf','19','-r','30','-c:a','aac',o])
     parts.append(o);T+=d
   open(f'{out}/l.txt','w').write(''.join(f"file '{p}'\n" for p in parts))

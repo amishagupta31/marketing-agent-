@@ -25,17 +25,17 @@ segB=[tuple(map(float,l.split()[:2])) for l in """0.00 3.20
 61.67 64.41
 65.41 68.91""".split('\n')]
 def img(n,d,thak=False): return {'kind':'img','src':ST+n,'dur':d,'thak':thak}
-def vid(i,st,d,land=False,vol=0.14): return {'kind':'vid','src':V[i],'start':st,'dur':d,'land':land,'vol':vol}
-stack=[f.split('/')[-1] for f in sorted(glob.glob(ST+'stack_*.jpg')) if not any(x in f for x in ['_13','_65','_37','_28','_47','_69'])]
+def vid(i,st,d,land=False,vol=0.14,crop=None,lz=1): return {'kind':'vid','src':V[i],'start':st,'dur':d,'land':land,'vol':vol,'crop':crop,'lz':lz}
+stack=[f.split('/')[-1] for f in sorted(glob.glob(ST+'stack_*.jpg')) if not any(x in f for x in ['_13','_65','_37','_28','_47','_69','_25','_45'])]
 specs=[]
 # R1 har jagah
-shots=[img('stack_37.jpg',2.6)]+[img(n,0.24,True) for n in stack[:10]]+[img(n,0.32,True) for n in stack[10:21]]+[img('stack_06.jpg',2.7),img('stack_47.jpg',1.9),img('stack_28.jpg',4.3)]
+shots=[img('stack_37.jpg',2.6)]+[img(n,0.24,True) for n in stack[:10]]+[img(n,0.32,True) for n in stack[10:20]]+[img('stack_13.jpg',0.32,True)]+[img('stack_06.jpg',2.7),img('stack_47.jpg',1.9),img('stack_45.jpg',4.3)]
 t1=2.6;t2=t1+2.4;t3=t2+0.32*11;t4=t3+2.7;t5=t4+1.9;T=t5+4.3
 specs.append({'name':'reel_gomax_har_jagah','vo':A,'shots':shots,
  'stickers':[dict(t0=0,t1=t1,a='Aaj kal har godown mein',b='kya dikh raha hai?',bs=104),dict(t0=t1,t1=t2,a='',b='GoMax.',bs=200),dict(t0=t2,t1=t3,a='Dukaan pe. Godown mein.',b='Site pe.'),dict(t0=t3,t1=t4,a='Mistri ka bharosa,',b='har bag mein'),dict(t0=t4,t1=t5,a='Aap abhi bhi',b='soch rahe ho?'),dict(t0=t5,t1=T,end=1,a='Comment karo',b='GOMAX',cta='Dealer bhai ko bhejo ➜')],
  'lines':[(0.15,)+segA[0],(t1+0.1,)+segA[1],(t2+0.1,)+segA[2],(t3+0.1,)+segA[3],(t4+0.1,)+segA[4],(t5+0.2,)+segA[5]],'sfx':[(WH,t5-0.3,0.3)]})
 # Sampling
-sh=[vid(15,2,2.9),vid(15,12,1.8),vid(15,40,2.4),vid(15,124,2.6),vid(15,136,3.0),vid(15,148,4.0)]
+sh=[vid(15,139,2.9,crop=(0.1,0.15,0.8,0.8)),vid(15,12,1.8),vid(15,40,2.4),vid(15,124,2.6),vid(15,136,3.0),img('stack_69.jpg',4.0)]
 c=[0];[c.append(c[-1]+s['dur']) for s in sh]
 specs.append({'name':'reel_epoxy_sampling_site','vo':A,'shots':sh,
  'stickers':[dict(t0=c[0],t1=c[1],a='Epoxy ka asli sampling,',b='site pe dekho',bs=112),dict(t0=c[1],t1=c[2],a='',b='Pack kholo.'),dict(t0=c[2],t1=c[3],a='',b='Achhe se mix karo.',bs=104),dict(t0=c[3],t1=c[4],a='',b='Joint mein bharo.',bs=110),dict(t0=c[4],t1=c[5],a='',b='Upar se saaf karo.',bs=104),dict(t0=c[5],t1=c[6],end=1,a='Aapke ghar ka joint',b='kaisa hai?',cta='Comment karo 👇')],
@@ -48,14 +48,14 @@ def meet(name,sh,stk,lb,extra=[]):
     d=dict(d);d['t0']=c[f];d['t1']=c[t];S.append(d);L.append((c[f]+(0.15 if f==0 else 0.1),)+segB[li])
   specs.append({'name':name,'vo':B,'shots':sh,'stickers':S,'lines':L,'sfx':[(AP,c[-2]-1.2,0.35),(WH,c[-2]-0.3,0.3)]+extra})
 kan=['kanak_08.jpg','kanak_10.jpg','kanak_17.jpg','kanak_46.jpg']
-meet('reel_meet_kanak',[vid(1,1,3.6),vid(16,0.5,2.3,land=True),vid(11,1,2.7)]+[img(n,0.65,True) for n in kan]+[img('kanak_46.jpg',3.8)],
+meet('reel_meet_kanak',[vid(1,1,3.6,crop=(0.15,0.38,0.7,0.62)),vid(16,0.5,2.3,land=True,lz=1.7),vid(11,1,2.7,crop=(0.1,0.3,0.8,0.7))]+[img(n,0.65,True) for n in ['kanak_10.jpg','kanak_17.jpg','kanak_10.jpg','kanak_17.jpg']]+[img('kanak_17.jpg',3.8)],
  [(0,1,dict(a='Ek hall…',b='aur saare apne mistri bhai',bs=78),0),(1,2,dict(a='Naye products,',b='live dekhe'),1),(2,3,dict(a='Sawaal pooche,',b='seedhe jawab mile',bs=104),2),(3,7,dict(a='Yeh hai GoMax ki',b='mistri meet'),3),(7,8,dict(end=1,a='Agli meet mein aana hai?',b='Comment karo',cta='MEET 👇'),4)],0)
 cl=sorted(glob.glob(ST+'cloth_*.jpg'))[:6]
-meet('reel_meet_stage_demo',[vid(9,2,3.4,land=True),vid(9,14,1.9,land=True),vid(10,20,2.9)]+[img(n.split('/')[-1],0.36,True) for n in cl]+[img('trainer_26.jpg',3.6)],
- [(0,1,dict(a='Stage pe bulaya…',b='aur haath se karke dikhaya',bs=78),5),(1,2,dict(a='Mistri ne',b='khud try kiya'),6),(2,3,dict(a='Galti bhi pakdi,',b='sahi tareeka bhi seekha',bs=84),7),(3,9,dict(a='Seekhna,',b='sabke saamne'),8),(9,10,dict(end=1,a='Apne mistri dost ko',b='tag karo',cta=''),9)],0)
-meet('reel_meet_green_hall',[vid(17,1,3.8),vid(6,8,2.0),vid(4,9,2.1)]+[img(n,0.63,True) for n in ['green_11.jpg','green_20.jpg','green_43.jpg']]+[img('green_43.jpg',3.8)],
- [(0,1,dict(a='Hall bhara hua tha…',b='sirf ek baat seekhne ke liye',bs=74),10),(1,2,dict(a='Tile ko pakka',b='kaise lagayein'),11),(2,3,dict(a='Sahi bag,',b='sahi tareeka'),12),(3,6,dict(a='GoMax',b='mistri meet'),13),(6,7,dict(end=1,a='Aapke area mein meet chahiye?',b='Comment karo',cta='MEET 👇'),14)],0)
-meet('reel_meet_banquet',[vid(3,10,3.0),vid(14,10,2.9),vid(18,20,2.5),vid(14,30,3.1),vid(18,40,4.0)],
- [(0,1,dict(a='Kaam ke baad,',b='ek shaam apne liye',bs=96),15),(1,2,dict(a='Baatein, sawaal,',b='aur naya gyaan'),16),(2,3,dict(a='Thekedaar aur mistri,',b='ek saath'),17),(3,4,dict(a='Kyunki achha kaam,',b='achhi team se hota hai',bs=84),18),(4,5,dict(end=1,a='Dealer bhai, agli meet ke liye',b='comment karo',cta='DEALER 👇'),19)],0)
+meet('reel_meet_stage_demo',[vid(9,2,3.4,land=True,lz=1.8),vid(9,14,1.9,land=True,lz=1.8),vid(10,20,2.9)]+[img(n.split('/')[-1],0.36,True) for n in cl]+[img('trainer_26.jpg',3.6)],
+ [(0,1,dict(a='Stage pe bulaya…',b='aur haath se karke dikhaya',bs=78),5),(1,2,dict(a='Mistri ne',b='khud try kiya'),6),(2,3,dict(a='Galti bhi pakdi,',b='sahi tareeka bhi seekha',bs=84),7),(3,9,dict(a='Seekhna,',b='sabke saamne'),8),(9,10,dict(end=1,a='Apne mistri dost ko',b='tag karo',cta='👇'),9)],0)
+meet('reel_meet_green_hall',[vid(17,1,3.8),vid(6,8,2.0),img('stack_06.jpg',2.1)]+[img(n,0.95,True) for n in ['green_20.jpg','green_43.jpg']]+[img('green_43.jpg',3.8)],
+ [(0,1,dict(a='Hall bhara hua tha…',b='sirf ek baat seekhne ke liye',bs=74),10),(1,2,dict(a='Tile ko pakka',b='kaise lagayein'),11),(2,3,dict(a='Sahi bag,',b='sahi tareeka'),12),(3,5,dict(a='GoMax',b='mistri meet'),13),(5,6,dict(end=1,a='Aapke area mein meet chahiye?',b='Comment karo',cta='MEET 👇'),14)],0)
+meet('reel_meet_banquet',[vid(14,3,3.0),vid(14,45,2.9),vid(18,37,2.5),vid(18,43,3.1),vid(14,54,4.0)],
+ [(0,1,dict(a='Kaam ke baad,',b='ek shaam apne liye',bs=96),15),(1,2,dict(a='Baatein, sawaal,',b='aur naya gyaan'),16),(2,3,dict(a='Thekedaar aur mistri,',b='ek saath'),17),(3,4,dict(a='Kyunki achha kaam,',b='achhi team se hota hai',bs=84),18),(4,5,dict(end=1,a='Agli meet mein aana hai?',b='Comment karo',cta='MEET 👇'),4)],0)
 for s in specs: json.dump(s,open(s['name']+'.json','w'))
 print([s['name'] for s in specs])
