@@ -226,7 +226,7 @@ button.kpi{cursor:pointer}button.kpi:hover{border-color:var(--ink3)}
 .platsw button[data-v="yt"][aria-pressed="true"]{background:#c4302b}
 .mlogo .platsw{margin:0;padding:2px}.mlogo .platsw button{padding:5px 10px;font-size:12px}
 .ytf{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:10px;background:var(--surface)}
-.ytf .lbl{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ytf .lbl{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .ytf .cnt{font-size:11.5px;color:var(--ink3,#7a8191);font-weight:500}.ytf .cnt.bad{color:#b42318}
 .ytf .val{white-space:pre-wrap;font-size:14px;line-height:1.5;margin-top:6px;word-break:break-word}
 .ytf .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}.ytf .tags span{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:2px 9px;background:var(--paper,#faf7f1)}
@@ -520,6 +520,7 @@ const accName=id=>{const a=accList().find(x=>x.id===id);return a?(a.handle||a.na
 const vposts=()=>state.posts.filter(p=>!p.adsOnly);
 const isYT=()=>{if(!state.platform){try{state.platform=localStorage.getItem("cr.plat")||"ig"}catch(e){state.platform="ig"}}return state.platform==="yt"};
 const ytOf=p=>p&&p.youtube||null;
+const hashT=t=>"#"+String(t).replace(/[^\p{L}\p{N}]+/gu,"");
 const tabsNow=()=>isYT()?TABS.filter(t=>!["ideas","insights"].includes(t[0])):TABS;
 const ytWhen=y=>y&&y.plan?fmtD(y.plan)+", "+(y.time||"7:30 pm"):"";
 const ytKey=p=>{const y=ytOf(p)||{};return (y.plan||"9999")+(y.time&&/am/.test(y.time)?"0":"1")};
@@ -732,7 +733,7 @@ function ytTab(p){
   const y=ytOf(p);
   if(!y)return `<div class="state t-info">${ic("clock")}<div><b>Claude is writing the YouTube title, description and tags</b><small>Same video as Instagram. It shows up here when it's ready.</small></div></div>`;
   const tags=Array.isArray(y.tags)?y.tags:String(y.tags||"").split(",").map(x=>x.trim()).filter(Boolean),tl=tags.join(",").length,tit=String(y.title||"");
-  const F=(k,lbl,val,cnt,max)=>`<div class="ytf"><span class="lbl"><b class="small">${lbl}${max?` <span class="cnt ${cnt>max?"bad":""}">${cnt}/${max}</span>`:""}</b><button class="btn sm quiet" data-a="copyYt" data-id="${esc(p.id)}" data-k="${k}">${ic("copy",14)}Copy</button></span>${k==="tags"?`<div class="tags">${tags.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:`<div class="val">${esc(val)}</div>`}</div>`;
+  const F=(k,lbl,val,cnt,max)=>`<div class="ytf"><span class="lbl"><b class="small">${lbl}${max?` <span class="cnt ${cnt>max?"bad":""}">${cnt}/${max}</span>`:""}</b>${k==="tags"?`<span style="display:flex;gap:4px"><button class="btn sm quiet" data-a="copyYt" data-id="${esc(p.id)}" data-k="tags">${ic("copy",14)}Copy tags</button><button class="btn sm quiet" data-a="copyYt" data-id="${esc(p.id)}" data-k="hashtags">${ic("copy",14)}Copy #</button></span>`:`<button class="btn sm quiet" data-a="copyYt" data-id="${esc(p.id)}" data-k="${k}">${ic("copy",14)}Copy</button>`}</span>${k==="tags"?`<div class="tags">${tags.map(x=>`<span>${esc(hashT(x))}</span>`).join("")}</div><div class="small muted" style="margin-top:6px">Tags box in Studio (Show more → Tags): use “Copy tags”. “Copy #” gives #tile #adhesive style. #hashtags go in the description; YouTube ignores all of them if there are more than 60.</div>`:`<div class="val">${esc(val)}</div>`}</div>`;
   const st=ytSt(p);
   return `${st==="uploaded"?`<div class="state t-done">${ic("check")}<div><b>On YouTube${y.date?" · "+esc(fmtD(y.date)):""}</b>${y.url?`<small><a href="${esc(y.url)}" target="_blank" rel="noopener">Open on YouTube</a></small>`:""}</div></div>`:`<div class="state t-warn">${ic("send")}<div><b>Upload as a YouTube Short${y.plan?" · "+esc(ytWhen(y)):""}</b><small>Download the video, paste these fields, then tap "Mark as uploaded".${y.aiLabel?" Turn ON “Altered or synthetic content”.":""}</small></div></div>`}
     ${y.thumb||y.thumbWide?`<div class="ytf"><span class="lbl"><b class="small">Thumbnails</b></span><div style="display:grid;grid-template-columns:1fr 2fr;gap:10px;margin-top:8px;align-items:end">${y.thumb?`<div><img src="${esc(y.thumb)}" alt="Short thumbnail" style="width:100%;border-radius:10px;display:block"><button class="btn sm" style="margin-top:6px;width:100%" data-a="dl" data-u="${esc(y.thumb)}">${ic("download",14)}Short (9:16)</button></div>`:"<div></div>"}${y.thumbWide?`<div><img src="${esc(y.thumbWide)}" alt="16:9 thumbnail" style="width:100%;border-radius:10px;display:block"><button class="btn sm" style="margin-top:6px;width:100%" data-a="dl" data-u="${esc(y.thumbWide)}">${ic("download",14)}16:9 (1280×720)</button></div>`:""}</div><div class="small muted" style="margin-top:6px">Studio → Thumbnail → Upload file. Shorts: use the 9:16 one (in the YouTube phone app: Edit → Thumbnail). The 16:9 one is for search, the channel page and long videos.</div></div>`:""}
@@ -1100,7 +1101,7 @@ const ACT={
   copyCap:(b)=>copyText(findP(b.dataset.id).caption,"Caption copied"),
   ytPast:()=>{state.ytPast=!state.ytPast;renderAll()},
   plat:(b)=>{state.platform=b.dataset.v;try{localStorage.setItem("cr.plat",state.platform)}catch(e){}state.sel=null;state.dtabTouched=false;state.dtab=isYT()?"youtube":"details";if(isYT()&&["ideas","insights"].includes(state.tab)){goTab("inbox");return}renderAll()},
-  copyYt:(b)=>{const y=ytOf(findP(b.dataset.id))||{},k=b.dataset.k;const v=k==="tags"?(Array.isArray(y.tags)?y.tags.join(", "):y.tags||""):(y[k]||"");copyText(v,({title:"Title",description:"Description",tags:"Tags",pinned:"Pinned comment"})[k]+" copied")},
+  copyYt:(b)=>{const y=ytOf(findP(b.dataset.id))||{},k=b.dataset.k;const tl=Array.isArray(y.tags)?y.tags:String(y.tags||"").split(",").map(x=>x.trim()).filter(Boolean);const v=k==="tags"?tl.join(", "):k==="hashtags"?tl.map(hashT).join(" "):(y[k]||"");copyText(v,({title:"Title",description:"Description",tags:"Tags",hashtags:"#Hashtags",pinned:"Pinned comment"})[k]+" copied")},
   copyYtAll:(b)=>{const y=ytOf(findP(b.dataset.id))||{};copyText(`TITLE\n${y.title||""}\n\nDESCRIPTION\n${y.description||""}\n\nTAGS\n${Array.isArray(y.tags)?y.tags.join(", "):y.tags||""}${y.pinned?"\n\nPINNED COMMENT\n"+y.pinned:""}`,"All YouTube text copied")},
   ytUploaded:async(b)=>{const p=findP(b.dataset.id);const v=await dialog({title:"Uploaded on YouTube?",text:"Paste the YouTube link so we can track it.",fields:[{name:"url",label:"YouTube link (optional)",type:"url",placeholder:"https://youtube.com/shorts/…"}],ok:"Mark as uploaded"});if(!v)return;
     run(b,()=>state.db.doc("posts/"+p.id).update({youtube:{...(ytOf(p)||{}),status:"uploaded",url:(v.url||"").trim(),date:TODAY},...H(p,"Uploaded on YouTube"+(v.url?": "+v.url.trim():""))}),"Marked as on YouTube")},
