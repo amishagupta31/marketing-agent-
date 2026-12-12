@@ -1,0 +1,2 @@
+[{"op":"merge","collection":"posts","id":"2026-12-23-reel-tile-sahi-tareeka","data":{"version":3,"status":"ready","media":{"src":"media/2026-12-23-reel-tile-sahi-tareeka_v3.mp4","type":"video","poster":"media/2026-12-23-reel-tile-sahi-tareeka_v3_poster.jpg","download":["media/full/2026-12-23-reel-tile-sahi-tareeka_v3.mp4"]}}},
+{"op":"history","collection":"posts","id":"2026-12-23-reel-tile-sahi-tareeka","what":"v3: fixed missing audio (v2's sound stopped after 0.2 s). Presenter's voice, music and sound effects now play for the full 30 s. Needs your Approve.","by":"Claude"}]
