@@ -520,6 +520,9 @@ const accName=id=>{const a=accList().find(x=>x.id===id);return a?(a.handle||a.na
 const vposts=()=>state.posts.filter(p=>!p.adsOnly);
 const isYT=()=>{if(!state.platform){try{state.platform=localStorage.getItem("cr.plat")||"ig"}catch(e){state.platform="ig"}}return state.platform==="yt"};
 const ytOf=p=>p&&p.youtube||null;
+const tabsNow=()=>isYT()?TABS.filter(t=>!["ideas","insights"].includes(t[0])):TABS;
+const ytWhen=y=>y&&y.plan?fmtD(y.plan)+", "+(y.time||"7:30 pm"):"";
+const ytKey=p=>{const y=ytOf(p)||{};return (y.plan||"9999")+(y.time&&/am/.test(y.time)?"0":"1")};
 const ytSt=p=>{const y=ytOf(p);return !y?"none":y.status==="uploaded"?"uploaded":y.status==="changes"?"changes":"ready"};
 const platSw=()=>`<div class="platsw" role="group" aria-label="Platform"><button data-a="plat" data-v="ig" aria-pressed="${!isYT()}">Instagram</button><button data-a="plat" data-v="yt" aria-pressed="${isYT()}">YouTube</button></div>`;
 const xposts=()=>state.posts.filter(p=>p.adsOnly);
@@ -529,9 +532,9 @@ const sortedPosts=()=>[...vposts()].sort((a,b)=>(a.date+(a.format==="Story"?"0":
 const setH=(el,h)=>{if(el&&el._h!==h){el._h=h;el.innerHTML=h}};
 function renderShell(){
   const n=needsYou().length, ni=state.ideas.filter(i=>i.status==="waiting").length;
-  const badge={inbox:n,ideas:ni};
-  setH($("#sideNav"),platSw()+TABS.map(([k,t,i])=>`<button class="nv" data-tab="${k}" ${state.tab===k?'aria-current="page"':""}>${ic(i)}${t}${badge[k]?`<span class="n">${badge[k]}</span>`:""}</button>`).join(""));
-  setH($("#tabbar"),TABS.map(([k,t,i])=>`<button data-tab="${k}" ${state.tab===k?'aria-current="page"':""}>${ic(i,22)}${t}${badge[k]?`<span class="n">${badge[k]}</span>`:""}</button>`).join(""));
+  const badge=isYT()?{}:{inbox:n,ideas:ni};
+  setH($("#sideNav"),platSw()+tabsNow().map(([k,t,i])=>`<button class="nv" data-tab="${k}" ${state.tab===k?'aria-current="page"':""}>${ic(i)}${t}${badge[k]?`<span class="n">${badge[k]}</span>`:""}</button>`).join(""));
+  setH($("#tabbar"),tabsNow().map(([k,t,i])=>`<button data-tab="${k}" ${state.tab===k?'aria-current="page"':""}>${ic(i,22)}${t}${badge[k]?`<span class="n">${badge[k]}</span>`:""}</button>`).join(""));
   const sb=$("#sideSettings");setH(sb,`${ic("settings")}Settings`);sb.toggleAttribute("aria-current",state.tab==="settings");if(state.tab==="settings")sb.setAttribute("aria-current","page");
   setH($("#mSettings"),ic("settings"));
   setH($("#signOutBtn"),`${ic("logout")}Sign out`);
@@ -584,15 +587,17 @@ function inboxTile(x){
 }
 function renderInbox(){
   const el=$('[data-panel="inbox"]');
-  if(isYT()){const v=vposts().filter(p=>typeOfPost(p)==="reel"&&!["archived","paused"].includes(p.status));
-    const rdy=v.filter(p=>["ready","changes"].includes(ytSt(p))).sort((a,b)=>String(a.date).localeCompare(String(b.date))),wait=v.filter(p=>ytSt(p)==="none"),up=v.filter(p=>ytSt(p)==="uploaded");
-    const row=p=>{const th=thumbOf(p),y=ytOf(p)||{};return `<div class="row click" data-open="p:${esc(p.id)}" data-dt="youtube"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic("film")}</span><div class="tx"><span class="tt">${esc(y.title||p.title)}</span><span class="sb">Instagram ${esc(fmtD(p.date))} · ${esc((ST[effStatus(p)]||ST.planned)[0])}${y.url?" · on YouTube":""}</span></div>${ic("right",16)}</div>`};
+  if(isYT()){const v=vposts().filter(p=>(typeOfPost(p)==="reel"||ytOf(p))&&!["archived","paused"].includes(p.status));
+    const rdy=v.filter(p=>["ready","changes"].includes(ytSt(p))).sort((a,b)=>ytKey(a).localeCompare(ytKey(b))),wait=v.filter(p=>ytSt(p)==="none"),up=v.filter(p=>ytSt(p)==="uploaded");
+    const tod=rdy.filter(p=>(ytOf(p).plan||"")<=TODAY),nxt=rdy.filter(p=>(ytOf(p).plan||"9")>TODAY);
+    const row=p=>{const th=thumbOf(p),y=ytOf(p)||{};return `<div class="row click" data-open="p:${esc(p.id)}" data-dt="youtube"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic("film")}</span><div class="tx"><span class="tt">${esc(y.title||p.title)}</span><span class="sb">${y.status==="uploaded"?"On YouTube"+(y.date?" · "+esc(fmtD(y.date)):""):y.plan?"YouTube "+esc(ytWhen(y))+((y.plan<TODAY)?" · missed, upload now":""):"No date yet"}</span></div>${ic("right",16)}</div>`};
     el.innerHTML=`<div class="kpis">
-      <button class="kpi ${rdy.length?"hot":""}" data-tab="content"><span class="k">${ic("send",15)}Ready to upload</span><span class="v">${rdy.length}</span><span class="s">Shorts with title, description and tags</span></button>
+      <button class="kpi ${rdy.length?"hot":""}" data-tab="content"><span class="k">${ic("send",15)}Upload today</span><span class="v">${tod.length}</span><span class="s">${rdy.length} Shorts ready in total</span></button>
       <button class="kpi" data-tab="content"><span class="k">${ic("clock",15)}Text coming</span><span class="v">${wait.length}</span><span class="s">Claude is writing these</span></button>
       <button class="kpi" data-tab="content"><span class="k">${ic("check",15)}On YouTube</span><span class="v">${up.length}</span><span class="s">uploaded so far</span></button></div>
-    <div class="dash"><div><div class="sec"><div class="sech"><h2>Ready for <em>YouTube</em></h2><span class="c">${rdy.length||""}</span></div>
-      ${rdy.length?`<div class="card list">${rdy.map(row).join("")}</div>`:`<div class="card empty">${ic("check",22)}<br>Nothing waiting to upload.</div>`}</div>
+    <div class="dash"><div><div class="sec"><div class="sech"><h2>Upload <em>today</em></h2><span class="c">${tod.length||""}</span></div>
+      ${tod.length?`<div class="card list">${tod.map(row).join("")}</div>`:`<div class="card empty">${ic("check",22)}<br>Nothing to upload today.</div>`}</div>
+      ${nxt.length?`<div class="sec"><div class="sech"><h2>Coming <em>up</em></h2><span class="c">${nxt.length}</span></div><div class="card list">${nxt.slice(0,10).map(row).join("")}</div>${nxt.length>10?`<button class="btn sm quiet" data-tab="calendar">Full schedule ${ic("right",14)}</button>`:""}</div>`:""}
       ${up.length?`<div class="sec"><div class="sech"><h2>On <em>YouTube</em></h2><span class="c">${up.length}</span></div><div class="card list">${up.map(row).join("")}</div></div>`:""}</div>
       <div><div class="card side-card"><div class="hd"><h3>How it <em>works</em></h3></div><div class="small" style="color:var(--ink2);line-height:1.6;padding:4px 2px">Same videos as Instagram, posted as YouTube Shorts.<br>1. Open a video, tap Download video.<br>2. In YouTube Studio, upload it and paste the Title, Description and Tags from here.<br>3. AI visuals: turn on “Altered or synthetic content”. Made for kids: No.<br>4. Use music from YouTube's Audio Library only (Instagram songs don't carry over).<br>5. Tap Mark as uploaded and paste the link.</div></div></div></div>`;
     return}
@@ -635,10 +640,10 @@ function taskRow(t){return `<label class="task ${t.done?"done":""}"><input type=
 function contentItems(){
   const f=state.cf;
   if(f.view==="extras"){let ex=xposts().map(p=>({k:"p",x:p,t:typeOfPost(p),st:effStatus(p)}));state.typeCount={all:ex.length};ex.forEach(it=>{state.typeCount[it.t]=(state.typeCount[it.t]||0)+1});ex=ex.filter(it=>f.type==="all"||it.t===f.type);return [["Ads only · never post on GoMax",ex]]}
-  if(isYT()){let v=vposts().filter(p=>typeOfPost(p)==="reel"&&!["archived","paused"].includes(p.status)).map(p=>({k:"p",x:p,t:"reel",st:effStatus(p)}));
+  if(isYT()){let v=vposts().filter(p=>(typeOfPost(p)==="reel"||ytOf(p))&&!["archived","paused"].includes(p.status)).map(p=>({k:"p",x:p,t:"reel",st:effStatus(p)}));
     if(f.q){const q=f.q.toLowerCase();v=v.filter(it=>(String(it.x.title||"")+" "+String((ytOf(it.x)||{}).title||"")).toLowerCase().includes(q))}
     state.typeCount={all:v.length,reel:v.length};const byD=(a,b)=>String(a.x.date||"9").localeCompare(String(b.x.date||"9"));
-    return [["Ready for YouTube",v.filter(it=>["ready","changes"].includes(ytSt(it.x))).sort(byD)],["YouTube text coming",v.filter(it=>ytSt(it.x)==="none").sort(byD)],["On YouTube",v.filter(it=>ytSt(it.x)==="uploaded").sort((a,b)=>String((ytOf(b.x)||{}).date||"").localeCompare(String((ytOf(a.x)||{}).date||"")))]]}
+    return [["Ready for YouTube",v.filter(it=>["ready","changes"].includes(ytSt(it.x))).sort((a,b)=>ytKey(a.x).localeCompare(ytKey(b.x)))],["YouTube text coming",v.filter(it=>ytSt(it.x)==="none").sort(byD)],["On YouTube",v.filter(it=>ytSt(it.x)==="uploaded").sort((a,b)=>String((ytOf(b.x)||{}).date||"").localeCompare(String((ytOf(a.x)||{}).date||"")))]]}
   let all=vposts().map(p=>({k:"p",x:p,t:typeOfPost(p),st:effStatus(p)})).concat(state.ai.map(r=>({k:"a",x:r,t:"ai",st:aiStatus(r)})));
   state.typeCount={all:0};
   const arch=it=>it.k==="p"?["archived","paused"].includes(it.x.status):["dropped","archived","paused","future"].includes(it.st);
@@ -656,7 +661,7 @@ function contentItems(){
 function liHTML(it){
   const x=it.x,key=(it.k==="p"?"p:":"a:")+x.id,th=it.k==="p"?thumbOf(x):null;
   const st=it.k==="p"&&x.date<TODAY&&["planned","making","working"].includes(it.st)?"missed":it.st;
-  return `<button class="li" data-open="${esc(key)}" aria-current="${state.sel===key}"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic(TYPES[it.t][1])}</span><span class="tx"><b>${esc(x.title)}</b><span class="sb">${dot(st)}${(ST[st]||ST.planned)[0]}${it.k==="p"&&x.date?" · "+esc(fmtD(dayOf(x))):it.k==="a"?" · v"+(x.version||1):""}</span></span></button>`;
+  return `<button class="li" data-open="${esc(key)}" aria-current="${state.sel===key}"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic(TYPES[it.t][1])}</span><span class="tx"><b>${esc(x.title)}</b><span class="sb">${dot(st)}${(ST[st]||ST.planned)[0]}${it.k==="p"&&isYT()&&ytOf(x)?(ytOf(x).status==="uploaded"?" · on YouTube":ytOf(x).plan?" · YouTube "+esc(ytWhen(ytOf(x))):""):it.k==="p"&&x.date?" · "+esc(fmtD(dayOf(x))):it.k==="a"?" · v"+(x.version||1):""}</span></span></button>`;
 }
 function renderContent(){
   const el=$('[data-panel="content"]'),groups=contentItems(),flat=groups.flatMap(g=>g[1]);
@@ -698,8 +703,8 @@ function detailHTML(){
 function tabsHTML(list){return `<div class="seg" role="tablist">${list.map(([k,t,n])=>`<button role="tab" data-a="dtab" data-v="${k}" aria-selected="${state.dtab===k}">${t}${n?`<small>${n}</small>`:""}</button>`).join("")}</div>`}
 function postDetail(p){
   const key="p:"+p.id,st=effStatus(p),t=typeOfPost(p),cs=coverState(p);
-  const tabs=isYT()&&t==="reel"?[["youtube","YouTube"],["details","Details"],["cover","Cover"],["chat","Chat",(p.thread||[]).length||""],["history","History"]]:[["details","Details"],["cover","Cover",cs==="ready"?"1":""],["caption","Caption"],["chat","Chat",(p.thread||[]).length||""],["history","History"]];
-  if(isYT()&&t==="reel"&&state.dtab!=="youtube"&&!state.dtabTouched)state.dtab="youtube";
+  const tabs=isYT()&&(t==="reel"||ytOf(p))?[["youtube","YouTube"],["details","Details"],["chat","Chat",(p.thread||[]).length||""],["history","History"]]:[["details","Details"],["cover","Cover",cs==="ready"?"1":""],["caption","Caption"],["chat","Chat",(p.thread||[]).length||""],["history","History"]];
+  if(isYT()&&(t==="reel"||ytOf(p))&&state.dtab!=="youtube"&&!state.dtabTouched)state.dtab="youtube";
   if(!tabs.find(x=>x[0]===state.dtab))state.dtab="details";
   let body="";
   if(state.dtab==="details"){
@@ -718,10 +723,10 @@ function postDetail(p){
   else if(state.dtab==="chat") body=chatHTML("posts",p);
   else body=histHTML(p.history);
   return `<div class="dhead"><button class="btn sm quiet back" data-a="back">${ic("left",16)}All content</button>
-      <div class="dmeta">${typeTag(t)}${p.series?`<span class="small muted">· ${esc(p.series)}</span>`:""}${pill(st)}${p.version?`<span class="small muted">v${p.version}</span>`:""}${p.adsOnly?`<span class="pill t-bad">Ads only · don't post on GoMax</span>`:`<span class="accpick" role="group" aria-label="Post on">${accList().map(a=>`<button class="chip ${accOf(p).includes(a.id)?"on":""}" data-a="postAcc" data-id="${esc(p.id)}" data-acc="${esc(a.id)}" aria-pressed="${accOf(p).includes(a.id)}">${esc(a.handle||a.name)}</button>`).join("")}</span>`}</div>
-      <h2>${esc(p.title||"Untitled")}</h2><div class="when">${esc(fmtD(p.date))} · ${esc(p.time||"7:30 pm")}${p.audience?" · "+esc(p.audience):""}${p.platforms?" · "+esc(p.platforms):""}</div></div>
-    <div class="dbody"><div>${mediaHTML(p,key)}</div><div>${stateBox(st,p)}${tabsHTML(tabs)}<div class="tabc">${body}</div></div></div>
-    ${postBar(p,st)}`;
+      <div class="dmeta">${isYT()?`<span class="pill" style="background:#c4302b;color:#fff">YouTube Short</span>`:typeTag(t)}${p.series?`<span class="small muted">· ${esc(p.series)}</span>`:""}${pill(st)}${p.version?`<span class="small muted">v${p.version}</span>`:""}${isYT()?"":p.adsOnly?`<span class="pill t-bad">Ads only · don't post on GoMax</span>`:`<span class="accpick" role="group" aria-label="Post on">${accList().map(a=>`<button class="chip ${accOf(p).includes(a.id)?"on":""}" data-a="postAcc" data-id="${esc(p.id)}" data-acc="${esc(a.id)}" aria-pressed="${accOf(p).includes(a.id)}">${esc(a.handle||a.name)}</button>`).join("")}</span>`}</div>
+      <h2>${esc(p.title||"Untitled")}</h2><div class="when">${isYT()&&ytOf(p)&&ytOf(p).plan?"YouTube: "+esc(ytWhen(ytOf(p)))+" · Instagram "+esc(fmtD(p.date)):esc(fmtD(p.date))+" · "+esc(p.time||"7:30 pm")}${isYT()?"":""}${p.audience?" · "+esc(p.audience):""}${p.platforms?" · "+esc(p.platforms):""}</div></div>
+    <div class="dbody"><div>${mediaHTML(p,key)}</div><div>${isYT()&&!["ready","review","changes"].includes(st)?"":stateBox(st,p)}${tabsHTML(tabs)}<div class="tabc">${body}</div></div></div>
+    ${isYT()&&!["ready","review","changes"].includes(st)?"":postBar(p,st)}`;
 }
 function ytTab(p){
   const y=ytOf(p);
@@ -729,7 +734,7 @@ function ytTab(p){
   const tags=Array.isArray(y.tags)?y.tags:String(y.tags||"").split(",").map(x=>x.trim()).filter(Boolean),tl=tags.join(",").length,tit=String(y.title||"");
   const F=(k,lbl,val,cnt,max)=>`<div class="ytf"><span class="lbl"><b class="small">${lbl}${max?` <span class="cnt ${cnt>max?"bad":""}">${cnt}/${max}</span>`:""}</b><button class="btn sm quiet" data-a="copyYt" data-id="${esc(p.id)}" data-k="${k}">${ic("copy",14)}Copy</button></span>${k==="tags"?`<div class="tags">${tags.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:`<div class="val">${esc(val)}</div>`}</div>`;
   const st=ytSt(p);
-  return `${st==="uploaded"?`<div class="state t-done">${ic("check")}<div><b>On YouTube${y.date?" · "+esc(fmtD(y.date)):""}</b>${y.url?`<small><a href="${esc(y.url)}" target="_blank" rel="noopener">Open on YouTube</a></small>`:""}</div></div>`:`<div class="state t-warn">${ic("send")}<div><b>Upload as a YouTube Short</b><small>Download the video, paste these fields, then tap "Mark as uploaded".${y.aiLabel?" Turn ON “Altered or synthetic content”.":""}</small></div></div>`}
+  return `${st==="uploaded"?`<div class="state t-done">${ic("check")}<div><b>On YouTube${y.date?" · "+esc(fmtD(y.date)):""}</b>${y.url?`<small><a href="${esc(y.url)}" target="_blank" rel="noopener">Open on YouTube</a></small>`:""}</div></div>`:`<div class="state t-warn">${ic("send")}<div><b>Upload as a YouTube Short${y.plan?" · "+esc(ytWhen(y)):""}</b><small>Download the video, paste these fields, then tap "Mark as uploaded".${y.aiLabel?" Turn ON “Altered or synthetic content”.":""}</small></div></div>`}
     ${F("title","Title",tit,tit.length,100)}
     ${F("description","Description",y.description||"",String(y.description||"").length,5000)}
     ${F("tags","Tags (RapidTags)",tags.join(", "),tl,500)}
@@ -742,7 +747,7 @@ function ytTab(p){
       ["AI use / altered content",y.aiLabel?"YES: this video has AI-made people or scenes":"No"],
       ["Category",y.category||"Howto & Style"],
       ["Video language","Hindi"],
-      ["Visibility",y.when?"Schedule: "+y.when:"Public"],
+      ["Post on",y.plan?ytWhen(y)+" (Public, or schedule it in Studio)":"Public"],
       ["Music","Keep the sound already in the video. Don't add Instagram songs"],
       ["Comments","On. Post and pin the pinned comment above"]].map(([a,b])=>`<div style="display:flex;gap:8px;padding:4px 0;border-bottom:1px dashed var(--line)"><b style="min-width:150px">${a}</b><span>${esc(b)}</span></div>`).join("")}</div></div>
     ${y.notes?`<div class="kv"><span class="lbl">Upload notes</span><p>${esc(y.notes)}</p></div>`:""}
@@ -864,6 +869,12 @@ const istDay=iso=>{try{return new Date(new Date(iso).getTime()+330*60000).toISOS
 const dayOf=p=>p.status==="posted"?(String(p.postedDate||"").slice(0,10)||p.postedOn||(p.postedAt?istDay(p.postedAt):"")||p.date):p.date;
 function renderCalendar(){
   const el=$('[data-panel="calendar"]');
+  if(isYT()){const v=vposts().filter(p=>(typeOfPost(p)==="reel"||ytOf(p))&&ytOf(p)&&(ytOf(p).plan||ytOf(p).date)&&!["archived","paused"].includes(p.status));
+    const day=p=>{const y=ytOf(p);return y.status==="uploaded"&&y.date?y.date:y.plan};const by={};v.forEach(p=>{(by[day(p)]=by[day(p)]||[]).push(p)});
+    const days=Object.keys(by).sort();const show=state.ytPast?days:days.filter(d=>d>=TODAY);
+    el.innerHTML=`<div class="calbar"><b style="font-size:15px">YouTube Shorts schedule</b><span style="flex:1"></span><button class="btn sm" data-a="ytPast">${state.ytPast?"Hide past days":"Show past days"}</button></div>
+    ${show.length?show.map(d=>`<div class="sec"><div class="sech"><h2>${esc(fmtD(d))}${d===TODAY?` <em>today</em>`:""}</h2><span class="c">${by[d].length}</span></div><div class="card list">${by[d].sort((a,b)=>ytKey(a).localeCompare(ytKey(b))).map(p=>{const y=ytOf(p),th=thumbOf(p),up=y.status==="uploaded";return `<div class="row click" data-open="p:${esc(p.id)}" data-dt="youtube"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic("film")}</span><div class="tx"><span class="tt">${esc(y.title||p.title)}</span><span class="sb">${esc(y.time||"7:30 pm")} · ${up?"On YouTube":d<TODAY?"Missed: upload now":"Ready to upload"}</span></div>${up?pill("posted"):ic("right",16)}</div>`}).join("")}</div></div>`).join(""):`<div class="card empty">Nothing scheduled.</div>`}`;
+    return}
   const d=new Date(TODAY+"T00:00:00"),dow=(d.getDay()+6)%7,start=addDays(TODAY,-dow+state.calOff*7);
   const series=[...new Set(vposts().map(p=>p.series).filter(Boolean))].sort();
   const by={};vposts().filter(p=>p.status!=="archived"&&(!state.serF||p.series===state.serF)).forEach(p=>{const k=dayOf(p);(by[k]=by[k]||[]).push(p)});
@@ -1086,7 +1097,8 @@ const ACT={
   saveAccounts:(b)=>{const list=accList().map(a=>({...a,postedBy:(($(`[data-accby="${a.id}"]`)||{}).value)||a.postedBy||"team",handle:(($(`[data-acchandle="${a.id}"]`)||{}).value||"").trim()}));run(b,()=>state.db.doc("meta/accounts").set({list}),"Accounts saved")},
   hook:(b)=>{const p=findP(b.dataset.id),i=+b.dataset.i;run(b,()=>state.db.doc("posts/"+p.id).update({picked:i,...H(p,"Sharad picked hook "+(i+1)+": "+p.hooks[i])}),"Hook picked")},
   copyCap:(b)=>copyText(findP(b.dataset.id).caption,"Caption copied"),
-  plat:(b)=>{state.platform=b.dataset.v;try{localStorage.setItem("cr.plat",state.platform)}catch(e){}state.sel=null;state.dtabTouched=false;state.dtab=isYT()?"youtube":"details";renderAll()},
+  ytPast:()=>{state.ytPast=!state.ytPast;renderAll()},
+  plat:(b)=>{state.platform=b.dataset.v;try{localStorage.setItem("cr.plat",state.platform)}catch(e){}state.sel=null;state.dtabTouched=false;state.dtab=isYT()?"youtube":"details";if(isYT()&&["ideas","insights"].includes(state.tab)){goTab("inbox");return}renderAll()},
   copyYt:(b)=>{const y=ytOf(findP(b.dataset.id))||{},k=b.dataset.k;const v=k==="tags"?(Array.isArray(y.tags)?y.tags.join(", "):y.tags||""):(y[k]||"");copyText(v,({title:"Title",description:"Description",tags:"Tags",pinned:"Pinned comment"})[k]+" copied")},
   copyYtAll:(b)=>{const y=ytOf(findP(b.dataset.id))||{};copyText(`TITLE\n${y.title||""}\n\nDESCRIPTION\n${y.description||""}\n\nTAGS\n${Array.isArray(y.tags)?y.tags.join(", "):y.tags||""}${y.pinned?"\n\nPINNED COMMENT\n"+y.pinned:""}`,"All YouTube text copied")},
   ytUploaded:async(b)=>{const p=findP(b.dataset.id);const v=await dialog({title:"Uploaded on YouTube?",text:"Paste the YouTube link so we can track it.",fields:[{name:"url",label:"YouTube link (optional)",type:"url",placeholder:"https://youtube.com/shorts/…"}],ok:"Mark as uploaded"});if(!v)return;

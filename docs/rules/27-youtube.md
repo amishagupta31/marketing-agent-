@@ -12,7 +12,14 @@ Channel: https://www.youtube.com/@gomaxindustries. We post the **same videos** a
 | `playlist` | One of: Tile Adhesive kaise lagaye · Epoxy Grout / Tile Joint · Mistri Meets & Tips · Tiku ji ka Gyaan · Mistri Masti · Tile & Stone Cleaning · GoMax Factory & Quality. |
 | `category` | Howto & Style. |
 | `aiLabel` | true when the video has realistic AI-made people or scenes. Studio → "Altered or synthetic content" = Yes. Not needed for AI scripts/captions only. |
+| `plan`, `time` | YouTube posting day (YYYY-MM-DD) and time ("8:30 am" / "7:30 pm"). The Control Room's YouTube Calendar and "Upload today" are built from these. |
 | `status` | `ready` → `uploaded` (the team taps "Mark as uploaded" and pastes the link; saves `url`, `date`). |
+
+## Schedule (Sharad, 12 Dec)
+- Started 12 Dec with the factory reel. Then every reel already posted on Instagram, oldest first, then new reels.
+- Catch-up: 2 Shorts a day (8:30 am and 7:30 pm IST). Once caught up: 1 a day, always the day after it goes on Instagram.
+- ⚠️ Inbox `merge` is shallow: it replaces the whole `youtube` object. Always write the full object (title, description, tags, pinned, playlist, category, aiLabel, status, plan, time).
+- The YouTube view hides Ideas and Insights (Instagram-only).
 
 ## Upload rules (the Control Room shows these on every video)
 - Upload the clean file from the Control Room (`media/full/…`), never a video saved from Instagram.

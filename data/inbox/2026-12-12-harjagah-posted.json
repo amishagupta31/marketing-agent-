@@ -1,0 +1,19 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-15-reel-gomax-har-jagah",
+  "data": {
+   "status": "posted",
+   "date": "2026-12-11",
+   "postedNote": "Went live on Instagram on 11 Dec (caption matched in Windsor: 413 views, 1 save, 2 shares on 12 Dec). Marked posted by Claude so the 15 Dec slot is free."
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-15-reel-gomax-har-jagah",
+  "what": "Found live on Instagram since 11 Dec (Windsor). Marked posted; 15 Dec slot is free now.",
+  "by": "Claude"
+ }
+]
