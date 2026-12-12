@@ -885,9 +885,16 @@ function renderCalendar(){
   const el=$('[data-panel="calendar"]');
   if(isYT()){const v=vposts().filter(p=>(typeOfPost(p)==="reel"||ytOf(p))&&ytOf(p)&&(ytOf(p).plan||ytOf(p).date)&&!["archived","paused"].includes(p.status));
     const day=p=>{const y=ytOf(p);return ytSt(p)==="uploaded"&&y.date?y.date:y.plan};const by={};v.forEach(p=>{(by[day(p)]=by[day(p)]||[]).push(p)});
-    const days=Object.keys(by).sort();const show=state.ytPast?days:days.filter(d=>d>=TODAY);
-    el.innerHTML=`<div class="calbar"><b style="font-size:15px">${PL().sched}</b><span style="flex:1"></span><button class="btn sm" data-a="ytPast">${state.ytPast?"Hide past days":"Show past days"}</button></div>
-    ${show.length?show.map(d=>`<div class="sec"><div class="sech"><h2>${esc(fmtD(d))}${d===TODAY?` <em>today</em>`:""}</h2><span class="c">${by[d].length}</span></div><div class="card list">${by[d].sort((a,b)=>ytKey(a).localeCompare(ytKey(b))).map(p=>{const y=ytOf(p),th=thumbOf(p),up=y.status==="uploaded";return `<div class="row click" data-open="p:${esc(p.id)}" data-dt="${PL().tab}"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic("film")}</span><div class="tx"><span class="tt">${esc(ttl(p))}</span><span class="sb">${esc(y.time||"7:30 pm")} · ${up?PL().onit:d<TODAY?"Missed: do it now":"Ready"}</span></div>${up?pill("posted"):ic("right",16)}</div>`}).join("")}</div></div>`).join(""):`<div class="card empty">Nothing scheduled.</div>`}`;
+    const keys=Object.keys(by).sort(),d0=new Date(TODAY+"T00:00:00"),mon=addDays(TODAY,-((d0.getDay()+6)%7));
+    const from=state.ytPast?(keys[0]||TODAY):mon,to=keys[keys.length-1]||TODAY;let days=[];for(let d=from;d<=to;d=addDays(d,1))days.push(d);
+    const isSun=d=>new Date(d+"T00:00:00").getDay()===0;
+    const row=p=>{const y=ytOf(p),th=thumbOf(p),up=ytSt(p)==="uploaded",d=day(p);return `<div class="row click" data-open="p:${esc(p.id)}" data-dt="${PL().tab}"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic("film")}</span><div class="tx"><span class="tt">${esc(ttl(p))}</span><span class="sb">${esc(y.time||"7:30 pm")}${up?"":d<TODAY?" · missed, do it now":""}</span></div>${up?`<span class="pill t-good">${ic("check",13)} ${isWA()?"Sent":"Posted"}${y.date?" · "+esc(fmtD(y.date).replace(/^\w+, /,"")):""}</span>`:`<button class="btn sm ${d<=TODAY?"pri":""}" data-a="calMark" data-id="${esc(p.id)}">${ic("check",14)}${isWA()?"Mark sent":"Mark posted"}</button>`}</div>`};
+    const sent=v.filter(p=>ytSt(p)==="uploaded").length;
+    el.innerHTML=`<div class="calbar"><b style="font-size:15px">${PL().sched}</b><span class="small muted" style="margin-left:10px">${sent} ${isWA()?"sent":"posted"} · ${v.length-sent} to go${isWA()?" · Sundays off":""}</span><span style="flex:1"></span><button class="btn sm" data-a="ytPast">${state.ytPast?"From this week":"Show all past days"}</button></div>
+    ${days.map(d=>{const L=(by[d]||[]).sort((a,b)=>ytKey(a).localeCompare(ytKey(b)));
+      if(!L.length){if(isWA()&&isSun(d))return `<div class="sec"><div class="sech"><h2 style="opacity:.55">${esc(fmtD(d))}</h2></div><div class="card empty small" style="padding:10px">Sunday · off</div></div>`;return ""}
+      const allUp=L.every(p=>ytSt(p)==="uploaded");
+      return `<div class="sec"><div class="sech"><h2>${esc(fmtD(d))}${d===TODAY?` <em>today</em>`:""}</h2><span class="c">${allUp?`<span class="pill t-good">${ic("check",12)} done</span>`:L.length}</span></div><div class="card list">${L.map(row).join("")}</div></div>`}).join("")||`<div class="card empty">Nothing scheduled.</div>`}`;
     return}
   const d=new Date(TODAY+"T00:00:00"),dow=(d.getDay()+6)%7,start=addDays(TODAY,-dow+state.calOff*7);
   const series=[...new Set(vposts().map(p=>p.series).filter(Boolean))].sort();
@@ -1112,6 +1119,7 @@ const ACT={
   hook:(b)=>{const p=findP(b.dataset.id),i=+b.dataset.i;run(b,()=>state.db.doc("posts/"+p.id).update({picked:i,...H(p,"Sharad picked hook "+(i+1)+": "+p.hooks[i])}),"Hook picked")},
   copyCap:(b)=>copyText(findP(b.dataset.id).caption,"Caption copied"),
   ytPast:()=>{state.ytPast=!state.ytPast;renderAll()},
+  calMark:(b)=>{if(isWA())return ACT.waSent(b);return ACT.ytUploaded(b)},
   copyWa:(b)=>copyText((findP(b.dataset.id).whatsapp||{}).text||"","WhatsApp message copied"),
   waSent:(b)=>{const p=findP(b.dataset.id);run(b,()=>state.db.doc("posts/"+p.id).update({whatsapp:{...(p.whatsapp||{}),state:"sent",date:TODAY},...H(p,"Posted in the WhatsApp Community (Announcements)")}),"Marked as sent on WhatsApp")},
   plat:(b)=>{state.platform=b.dataset.v;try{localStorage.setItem("cr.plat",state.platform)}catch(e){}state.sel=null;state.dtabTouched=false;state.dtab=isYT()?PL().tab:"details";if(isYT()&&["ideas","insights"].includes(state.tab)){goTab("inbox");return}renderAll()},

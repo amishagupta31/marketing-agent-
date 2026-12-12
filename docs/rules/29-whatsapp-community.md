@@ -14,4 +14,6 @@ Control Room: the platform switch at the top left has three logos: **Instagram �
 - ⚠️ Inbox `merge` is shallow: always write the full `whatsapp` object.
 
 ## Schedule
-1 post a day at 7:00 pm, in the same order as YouTube: the factory video first (12 Dec), then the older Instagram reels oldest first, then new reels.
+1 post a day at 7:00 pm, **Sundays off** (Sharad, 12 Dec), in the same order as YouTube: the factory video first (12 Dec), then the older Instagram reels oldest first, then new reels.
+
+Calendar: each day shows ✓ Sent (with the date) or a **Mark sent** button right on the row; Sundays show as "off".
