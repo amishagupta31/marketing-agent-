@@ -44,3 +44,6 @@ On the Desktop as **GoMax Links.html** (double-click; regenerate with `python3 s
 | Status | docs/00-START-HERE.md |
 | Mistakes never again | docs/rules/13-mistakes-never-again.md |
 | This week's plan | docs/plans/ (newest plan-week file) |
+
+- YouTube channel: https://www.youtube.com/@gomaxindustries
+- RapidTags (YouTube tags, 5 free runs/day): https://rapidtags.io/generator

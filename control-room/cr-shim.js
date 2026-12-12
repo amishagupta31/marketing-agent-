@@ -5,6 +5,7 @@
 (function () {
   const SB_URL = "https://dmpyizhgwuogusqoftxr.supabase.co";
   const SB_KEY = "sb_publishable_kR31LcsysarL7ShO21_eLw_GenC6jNx"; // publishable: safe in the browser, access is enforced by row-level security
+  let RECOVERY = /type=recovery/.test(location.hash) || new URLSearchParams(location.search).has("reset");
   const sb = window.supabase.createClient(SB_URL, SB_KEY, { auth: { persistSession: true, detectSessionInUrl: true, flowType: "implicit" } });
   window.__sb = sb;
 
@@ -30,8 +31,10 @@
       <form id="crLogin"><input id="crEmail" type="email" required autocomplete="email" placeholder="Email" ${inp}>
       <input id="crPass" type="password" required minlength="6" autocomplete="${first ? "new-password" : "current-password"}" placeholder="${first ? "Choose a password" : "Password"}" ${inp}>
       <button style="margin-top:12px;width:100%;padding:12px;border:0;border-radius:10px;background:#1B3352;color:#fff;font-weight:600;font-size:15px">${first ? "Create my login" : "Sign in"}</button></form>
-      <button id="crSwap" style="margin-top:12px;width:100%;padding:8px;border:0;background:none;color:var(--coral-ink,#b5573b);font-size:14px">${first ? "Already have a password? Sign in" : "First time here? Set your password"}</button>`);
+      <button id="crSwap" style="margin-top:12px;width:100%;padding:8px;border:0;background:none;color:var(--coral-ink,#b5573b);font-size:14px">${first ? "Already have a password? Sign in" : "First time here? Set your password"}</button>
+      ${first ? "" : `<button id="crForgot" style="width:100%;padding:8px;border:0;background:none;color:var(--ink2,#4a5263);font-size:14px;text-decoration:underline">Forgot password?</button>`}`);
     g.querySelector("#crSwap").onclick = () => loginForm("", !first);
+    const fg = g.querySelector("#crForgot"); if (fg) fg.onclick = () => forgotForm(g.querySelector("#crEmail").value.trim());
     g.querySelector("#crLogin").onsubmit = async e => {
       e.preventDefault();
       const email = g.querySelector("#crEmail").value.trim().toLowerCase(), password = g.querySelector("#crPass").value;
@@ -50,6 +53,42 @@
     };
   }
 
+  function forgotForm(prefill, msg) {
+    const g = gate(`<div style="color:var(--ink2,#4a5263);font-size:14px;margin-bottom:6px">${msg || "Enter your email. We'll send you a link to set a new password."}</div>
+      <form id="crForgotF"><input id="crFEmail" type="email" required autocomplete="email" placeholder="Email" value="${(prefill || "").replace(/"/g, "")}" ${inp}>
+      <button style="margin-top:12px;width:100%;padding:12px;border:0;border-radius:10px;background:#1B3352;color:#fff;font-weight:600;font-size:15px">Send reset link</button></form>
+      <button id="crBack" style="margin-top:12px;width:100%;padding:8px;border:0;background:none;color:var(--coral-ink,#b5573b);font-size:14px">Back to sign in</button>`);
+    g.querySelector("#crBack").onclick = () => loginForm();
+    g.querySelector("#crForgotF").onsubmit = async e => {
+      e.preventDefault();
+      const email = g.querySelector("#crFEmail").value.trim().toLowerCase();
+      const btn = g.querySelector("#crForgotF button"); btn.disabled = true; btn.textContent = "Sending…";
+      const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname + "?reset=1" });
+      if (error) forgotForm(email, `<span style="color:#b42318">${/rate|seconds|limit/i.test(error.message) ? "Too many tries. Wait a few minutes and try again." : error.message}</span>`);
+      else gate(`<div style="color:var(--ink,#141a26);font-size:15px;line-height:1.5">Check <b>${email}</b> (and Spam). Open the email and tap the link. It brings you back here to choose a new password.</div>
+        <button id="crBack2" style="margin-top:14px;width:100%;padding:8px;border:0;background:none;color:var(--coral-ink,#b5573b);font-size:14px">Back to sign in</button>`).querySelector("#crBack2").onclick = () => loginForm();
+    };
+  }
+  function newPassForm(msg) {
+    return new Promise(done => {
+      const g = gate(`<div style="color:var(--ink2,#4a5263);font-size:14px;margin-bottom:6px">${msg || "Choose a new password (6+ characters)."}</div>
+        <form id="crNewP"><input id="crP1" type="password" required minlength="6" autocomplete="new-password" placeholder="New password" ${inp}>
+        <input id="crP2" type="password" required minlength="6" autocomplete="new-password" placeholder="Type it again" ${inp}>
+        <button style="margin-top:12px;width:100%;padding:12px;border:0;border-radius:10px;background:#1B3352;color:#fff;font-weight:600;font-size:15px">Save new password</button></form>`);
+      g.querySelector("#crNewP").onsubmit = async e => {
+        e.preventDefault();
+        const a = g.querySelector("#crP1").value, b = g.querySelector("#crP2").value;
+        if (a !== b) return done(newPassForm(`<span style="color:#b42318">The two passwords don't match.</span>`));
+        const btn = g.querySelector("#crNewP button"); btn.disabled = true; btn.textContent = "Saving…";
+        const { error } = await sb.auth.updateUser({ password: a });
+        if (error) return done(newPassForm(`<span style="color:#b42318">${error.message}</span>`));
+        history.replaceState(null, "", location.pathname);
+        g.remove(); done();
+      };
+    });
+  }
+  sb.auth.onAuthStateChange(ev => { if (ev === "PASSWORD_RECOVERY") RECOVERY = true; });
+
   let me = null; // {id,email,isOwner}
   const ready = (async () => {
     let { data: { session } } = await sb.auth.getSession();
@@ -59,6 +98,7 @@
         sb.auth.onAuthStateChange((_e, s) => { if (s) res(s); });
       });
     }
+    if (RECOVERY) { await newPassForm(); RECOVERY = false; }
     const email = session.user.email;
     const { data: row } = await sb.from("members").select("role,name").eq("email", email.toLowerCase()).maybeSingle();
     if (!row) {
