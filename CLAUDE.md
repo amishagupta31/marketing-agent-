@@ -28,6 +28,7 @@ At the start of every VS Code session, start the live bridge with the Monitor to
 4g. `docs/rules/25-reel-learnings-dec.md`: Sharad's Dec reel learnings (audio with power, 18–22 s, real > AI, hide dealers, typography varies, keyword CTAs, reviewer agent). Read before every reel.
 4h. `docs/rules/26-ads-only-and-flow-tricks.md`: ads-only campaigns (`adsOnly: true` → Control Room Content → Extras · ads, never posted on the page; first one `campaigns/nepal-microsilica/`), the real logo (approve the variant with Sharad, swap AI bag prints with relogo.py), Flow download trick.
 4i. `docs/rules/27-youtube.md` + `agents/youtube.md`: every finished reel also goes to YouTube (@gomaxindustries) as a Short. Write `posts/<id>.youtube` {title, description, tags from RapidTags, pinned, playlist, aiLabel}; the Control Room's YouTube switch shows the team everything needed to upload (Sharad, 12 Dec).
+4j. `docs/rules/29-whatsapp-community.md`: the same videos go to the GoMax WhatsApp Community (Announcements) with a WhatsApp message in `posts/<id>.whatsapp`. Control Room switch order: Instagram · YouTube · WhatsApp (logos).
 4c. `docs/rules/19-visual-hook.md`: every video opens with a visual hook in 0–1.5 s (Sharad, 27 Nov).
 4b. `docs/rules/18-gomax-pro-style.md`: the visual style for every post and cover (clean, premium; Sharad asked 24 Nov).
 5. `docs/playbooks/12-playbook-formats-audiences-ai-video.md` for formats, audiences, Tiku rules, AI reels.
