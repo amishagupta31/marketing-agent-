@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file:///home/claude/fontlib/fonts.css"><link rel="stylesheet" href="fonts2.css"><style>
+*{margin:0;box-sizing:border-box}html,body{width:1280px;height:720px;overflow:hidden;background:#0d1a2b}
+.bg{position:absolute;inset:-40px;background-size:cover;background-position:50% 40%;filter:blur(26px) brightness(.45) saturate(.9)}
+.sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,26,43,.96) 0%,rgba(13,26,43,.88) 48%,rgba(13,26,43,.35) 75%,rgba(13,26,43,.2))}
+.logo{position:absolute;left:70px;top:58px;height:54px}
+.t{position:absolute;left:70px;width:720px;top:50%;transform:translateY(-46%);color:#fff}
+.a{font:italic 500 58px/1.05 Corm;color:#F2C2AF}
+.b{font:700 112px/.98 Bodoni;letter-spacing:-.02em;margin:14px 0 0;text-shadow:0 6px 24px rgba(0,0,0,.45)}
+.r{width:110px;height:6px;background:#E7947B;margin:30px 0 0}
+.k{margin-top:22px;font:700 24px 'Familjen Grotesk';letter-spacing:.28em;text-transform:uppercase;color:#F2C2AF}
+.card{position:absolute;right:74px;top:40px;width:360px;height:640px;border-radius:26px;background-size:cover;background-position:50% 50%;box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 0 6px rgba(255,255,255,.92);transform:rotate(3deg)}
+.short{position:absolute;right:58px;bottom:34px;background:#c4302b;color:#fff;font:700 22px 'Familjen Grotesk';letter-spacing:.12em;padding:8px 16px;border-radius:8px;transform:rotate(3deg);text-transform:uppercase}
+</style></head><body><div class=bg id=bg></div><div class=sh></div><img class=logo src=logo_white.png><div class=t id=t></div><div class=card id=card></div>
+<script>
+const q=new URLSearchParams(location.search);const g=k=>q.get(k)||'';
+document.getElementById('bg').style.backgroundImage=`url(${g('img')})`;document.getElementById('card').style.backgroundImage=`url(${g('img')})`;
+document.getElementById('t').innerHTML=`<div class=a>${g('a')}</div><div class=b style="${g('bsz')?'font-size:'+g('bsz')+'px':''}">${g('b')}</div><div class=r></div><div class=k>${g('k')||'GoMax · The Adhesive Makers'}</div>`;
+</script></body></html>

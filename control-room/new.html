@@ -661,7 +661,7 @@ function contentItems(){
 function liHTML(it){
   const x=it.x,key=(it.k==="p"?"p:":"a:")+x.id,th=it.k==="p"?thumbOf(x):null;
   const st=it.k==="p"&&x.date<TODAY&&["planned","making","working"].includes(it.st)?"missed":it.st;
-  return `<button class="li" data-open="${esc(key)}" aria-current="${state.sel===key}"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic(TYPES[it.t][1])}</span><span class="tx"><b>${esc(x.title)}</b><span class="sb">${dot(st)}${(ST[st]||ST.planned)[0]}${it.k==="p"&&isYT()&&ytOf(x)?(ytOf(x).status==="uploaded"?" · on YouTube":ytOf(x).plan?" · YouTube "+esc(ytWhen(ytOf(x))):""):it.k==="p"&&x.date?" · "+esc(fmtD(dayOf(x))):it.k==="a"?" · v"+(x.version||1):""}</span></span></button>`;
+  return `<button class="li" data-open="${esc(key)}" aria-current="${state.sel===key}"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic(TYPES[it.t][1])}</span><span class="tx"><b>${esc(isYT()&&ytOf(x)&&ytOf(x).title?ytOf(x).title:x.title)}</b><span class="sb">${dot(st)}${(ST[st]||ST.planned)[0]}${it.k==="p"&&isYT()&&ytOf(x)?(ytOf(x).status==="uploaded"?" · on YouTube":ytOf(x).plan?" · YouTube "+esc(ytWhen(ytOf(x))):""):it.k==="p"&&x.date?" · "+esc(fmtD(dayOf(x))):it.k==="a"?" · v"+(x.version||1):""}</span></span></button>`;
 }
 function renderContent(){
   const el=$('[data-panel="content"]'),groups=contentItems(),flat=groups.flatMap(g=>g[1]);
@@ -724,7 +724,7 @@ function postDetail(p){
   else body=histHTML(p.history);
   return `<div class="dhead"><button class="btn sm quiet back" data-a="back">${ic("left",16)}All content</button>
       <div class="dmeta">${isYT()?`<span class="pill" style="background:#c4302b;color:#fff">YouTube Short</span>`:typeTag(t)}${p.series?`<span class="small muted">· ${esc(p.series)}</span>`:""}${pill(st)}${p.version?`<span class="small muted">v${p.version}</span>`:""}${isYT()?"":p.adsOnly?`<span class="pill t-bad">Ads only · don't post on GoMax</span>`:`<span class="accpick" role="group" aria-label="Post on">${accList().map(a=>`<button class="chip ${accOf(p).includes(a.id)?"on":""}" data-a="postAcc" data-id="${esc(p.id)}" data-acc="${esc(a.id)}" aria-pressed="${accOf(p).includes(a.id)}">${esc(a.handle||a.name)}</button>`).join("")}</span>`}</div>
-      <h2>${esc(p.title||"Untitled")}</h2><div class="when">${isYT()&&ytOf(p)&&ytOf(p).plan?"YouTube: "+esc(ytWhen(ytOf(p)))+" · Instagram "+esc(fmtD(p.date)):esc(fmtD(p.date))+" · "+esc(p.time||"7:30 pm")}${isYT()?"":""}${p.audience?" · "+esc(p.audience):""}${p.platforms?" · "+esc(p.platforms):""}</div></div>
+      <h2>${esc(isYT()&&ytOf(p)&&ytOf(p).title?ytOf(p).title:(p.title||"Untitled"))}</h2><div class="when">${isYT()&&ytOf(p)&&ytOf(p).plan?"YouTube: "+esc(ytWhen(ytOf(p)))+" · Instagram "+esc(fmtD(p.date)):esc(fmtD(p.date))+" · "+esc(p.time||"7:30 pm")}${isYT()?"":""}${p.audience?" · "+esc(p.audience):""}${p.platforms?" · "+esc(p.platforms):""}</div></div>
     <div class="dbody"><div>${mediaHTML(p,key)}</div><div>${isYT()&&!["ready","review","changes"].includes(st)?"":stateBox(st,p)}${tabsHTML(tabs)}<div class="tabc">${body}</div></div></div>
     ${isYT()&&!["ready","review","changes"].includes(st)?"":postBar(p,st)}`;
 }
@@ -735,13 +735,14 @@ function ytTab(p){
   const F=(k,lbl,val,cnt,max)=>`<div class="ytf"><span class="lbl"><b class="small">${lbl}${max?` <span class="cnt ${cnt>max?"bad":""}">${cnt}/${max}</span>`:""}</b><button class="btn sm quiet" data-a="copyYt" data-id="${esc(p.id)}" data-k="${k}">${ic("copy",14)}Copy</button></span>${k==="tags"?`<div class="tags">${tags.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:`<div class="val">${esc(val)}</div>`}</div>`;
   const st=ytSt(p);
   return `${st==="uploaded"?`<div class="state t-done">${ic("check")}<div><b>On YouTube${y.date?" · "+esc(fmtD(y.date)):""}</b>${y.url?`<small><a href="${esc(y.url)}" target="_blank" rel="noopener">Open on YouTube</a></small>`:""}</div></div>`:`<div class="state t-warn">${ic("send")}<div><b>Upload as a YouTube Short${y.plan?" · "+esc(ytWhen(y)):""}</b><small>Download the video, paste these fields, then tap "Mark as uploaded".${y.aiLabel?" Turn ON “Altered or synthetic content”.":""}</small></div></div>`}
+    ${y.thumb||y.thumbWide?`<div class="ytf"><span class="lbl"><b class="small">Thumbnails</b></span><div style="display:grid;grid-template-columns:1fr 2fr;gap:10px;margin-top:8px;align-items:end">${y.thumb?`<div><img src="${esc(y.thumb)}" alt="Short thumbnail" style="width:100%;border-radius:10px;display:block"><button class="btn sm" style="margin-top:6px;width:100%" data-a="dl" data-u="${esc(y.thumb)}">${ic("download",14)}Short (9:16)</button></div>`:"<div></div>"}${y.thumbWide?`<div><img src="${esc(y.thumbWide)}" alt="16:9 thumbnail" style="width:100%;border-radius:10px;display:block"><button class="btn sm" style="margin-top:6px;width:100%" data-a="dl" data-u="${esc(y.thumbWide)}">${ic("download",14)}16:9 (1280×720)</button></div>`:""}</div><div class="small muted" style="margin-top:6px">Studio → Thumbnail → Upload file. Shorts: use the 9:16 one (in the YouTube phone app: Edit → Thumbnail). The 16:9 one is for search, the channel page and long videos.</div></div>`:""}
     ${F("title","Title",tit,tit.length,100)}
     ${F("description","Description",y.description||"",String(y.description||"").length,5000)}
     ${F("tags","Tags (RapidTags)",tags.join(", "),tl,500)}
     ${y.pinned?F("pinned","Pinned comment (post it, then pin it)",y.pinned,0,0):""}
     <div class="ytf"><span class="lbl"><b class="small">Upload settings in YouTube Studio</b></span><div class="val small">${[
       ["Video file","Download video (button below) · upload the clean file, not one saved from Instagram"],
-      ["Thumbnail",(p.cover||{}).src?"Download cover (button below). Shorts: pick the best frame on the phone app":"Pick the best frame"],
+      ["Thumbnail",y.thumb?"Use the thumbnail above (9:16 for the Short)":(p.cover||{}).src?"Download cover (button below)":"Pick the best frame"],
       ["Playlist",y.playlist||"—"],
       ["Audience","No, it's not made for kids"],
       ["AI use / altered content",y.aiLabel?"YES: this video has AI-made people or scenes":"No"],
@@ -751,7 +752,7 @@ function ytTab(p){
       ["Music","Keep the sound already in the video. Don't add Instagram songs"],
       ["Comments","On. Post and pin the pinned comment above"]].map(([a,b])=>`<div style="display:flex;gap:8px;padding:4px 0;border-bottom:1px dashed var(--line)"><b style="min-width:150px">${a}</b><span>${esc(b)}</span></div>`).join("")}</div></div>
     ${y.notes?`<div class="kv"><span class="lbl">Upload notes</span><p>${esc(y.notes)}</p></div>`:""}
-    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px"><button class="btn" data-a="copyYtAll" data-id="${esc(p.id)}">${ic("copy",16)}Copy all</button>${(p.media||{}).src?`<button class="btn" data-a="dl" data-u="${esc(((p.media.download||[])[0])||p.media.src)}">${ic("download",16)}Download video</button>`:""}${(p.cover||{}).src?`<button class="btn" data-a="dl" data-u="${esc(p.cover.src)}">${ic("image",16)}Download cover</button>`:""}${st!=="uploaded"?`<button class="btn pri" data-a="ytUploaded" data-id="${esc(p.id)}">${ic("check",16)}Mark as uploaded</button>`:""}</div>`;
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px"><button class="btn" data-a="copyYtAll" data-id="${esc(p.id)}">${ic("copy",16)}Copy all</button>${(p.media||{}).src?`<button class="btn" data-a="dl" data-u="${esc(((p.media.download||[])[0])||p.media.src)}">${ic("download",16)}Download video</button>`:""}${!y.thumb&&(p.cover||{}).src?`<button class="btn" data-a="dl" data-u="${esc(p.cover.src)}">${ic("image",16)}Download cover</button>`:""}${st!=="uploaded"?`<button class="btn pri" data-a="ytUploaded" data-id="${esc(p.id)}">${ic("check",16)}Mark as uploaded</button>`:""}</div>`;
 }
 function coverTab(p,cs){
   const others=sortedPosts().filter(x=>x.id!==p.id&&["posted","approved"].includes(effStatus(x))&&typeOfPost(x)!=="story").reverse().slice(0,8).map(thumbOf);

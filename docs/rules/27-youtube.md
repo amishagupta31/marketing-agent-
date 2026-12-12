@@ -12,6 +12,7 @@ Channel: https://www.youtube.com/@gomaxindustries. We post the **same videos** a
 | `playlist` | One of: Tile Adhesive kaise lagaye · Epoxy Grout / Tile Joint · Mistri Meets & Tips · Tiku ji ka Gyaan · Mistri Masti · Tile & Stone Cleaning · GoMax Factory & Quality. |
 | `category` | Howto & Style. |
 | `aiLabel` | true when the video has realistic AI-made people or scenes. Studio → "Altered or synthetic content" = Yes. Not needed for AI scripts/captions only. |
+| `thumb`, `thumbWide` | Thumbnails. `thumb` = the reel's 9:16 cover (grid-readable cover template). `thumbWide` = 1280×720 made with `scripts/render/covers/ytw.html` (big Bodoni line left, the cover as a tilted card right, white logo). Files in `control-room/media/yt/`. |
 | `plan`, `time` | YouTube posting day (YYYY-MM-DD) and time ("8:30 am" / "7:30 pm"). The Control Room's YouTube Calendar and "Upload today" are built from these. |
 | `status` | `ready` → `uploaded` (the team taps "Mark as uploaded" and pastes the link; saves `url`, `date`). |
 
