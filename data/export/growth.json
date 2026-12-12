@@ -278,11 +278,95 @@
    }
   ],
   "updated": "28 Nov",
-  "scoutNote": "29 Nov: no verified India trend in last 7 days (search weak). Wedding season Nov-Feb is the live moment. Check Instagram trending audio on phone.",
-  "scoutNote25Nov": "Map: Social Ketchup 20 Nov roundup (Shanaya village, GTA 6, Sajan Sajan Batman edits, Your life must be cool right, Pattinson Bond jobs). Analyse: meme/chaos formats fit mistri humour best; no tile-specific viral reel found this week; web search could not see Instagram directly."
+  "scoutNote": "7 Dec: live = 2026 Wrapped recap format, Dilruba Dilnasheen audio, construction-quality pencil test. Tile-specific viral reels not confirmed this week.",
+  "analyseNote": "12 Dec: search tools gave no dated trends from last 7 days; need manual check of IG audio tab. Pencil-in-wall (Noida) already an idea.",
+  "scoutNote25Nov": "Map: Social Ketchup 20 Nov roundup (Shanaya village, GTA 6, Sajan Sajan Batman edits, Your life must be cool right, Pattinson Bond jobs). Analyse: meme/chaos formats fit mistri humour best; no tile-specific viral reel found this week; web search could not see Instagram directly.",
+  "analyseNote_2026-12-10": "Scout: India feeds gave no fresh verified trend; global year-end formats (Wrapped, one clip per month, wishlist) are the best fit this week."
  },
  "stats": {
   "posts": [
+   {
+    "date": "2026-12-10",
+    "reach": 2563,
+    "saves": 10,
+    "sends": 11,
+    "title": "10 Dec Made at GoMax factory reel",
+    "views": 3189
+   },
+   {
+    "date": "2026-12-11",
+    "reach": 314,
+    "saves": 1,
+    "sends": 2,
+    "title": "11 Dec GoMax har jagah (thak-thak montage)",
+    "views": 413
+   },
+   {
+    "date": "2026-12-05",
+    "reach": 1112,
+    "saves": 1,
+    "sends": 1,
+    "title": "5 Dec Galti Pakdo kitchen",
+    "views": 1221
+   },
+   {
+    "date": "2026-11-28",
+    "reach": 878,
+    "saves": 1,
+    "sends": 0,
+    "title": "28 Nov Khokhli tile",
+    "views": 1039
+   },
+   {
+    "date": "2026-12-03",
+    "reach": 615,
+    "saves": 0,
+    "sends": 0,
+    "title": "3 Dec Tau ki Adalat",
+    "views": 759
+   },
+   {
+    "date": "2026-12-07",
+    "reach": 250,
+    "saves": 0,
+    "sends": 10,
+    "title": "7 Dec Pure Clean (team)",
+    "views": 317
+   },
+   {
+    "date": "2026-12-01",
+    "reach": 234,
+    "saves": 1,
+    "sends": 0,
+    "title": "1 Dec Pankha fan trend",
+    "views": 299
+   },
+   {
+    "date": "2026-12-06",
+    "reach": 214,
+    "saves": 0,
+    "sends": 0,
+    "title": "6 Dec Cement ya Adhesive",
+    "views": 289
+   },
+   {
+    "date": "2026-12-04",
+    "reach": 188,
+    "saves": 0,
+    "sends": 0,
+    "title": "4 Dec Tiku Ep 2",
+    "views": 246
+   },
+   {
+    "date": "2026-12-04",
+    "reach": 56,
+    "saves": 0,
+    "sends": 0,
+    "title": "4 Dec P40 khoobsurat tiles static (team)",
+    "views": 113
+   }
+  ],
+  "postsOld": [
    {
     "date": "2026-11-14",
     "reach": 85,
@@ -326,15 +410,113 @@
     "date": "2026-11-14"
    },
    {
-    "n": 862,
-    "date": "2026-11-20"
-   },
-   {
     "n": 866,
     "date": "2026-11-21"
+   },
+   {
+    "n": 911,
+    "date": "2026-12-10"
+   },
+   {
+    "n": 918,
+    "date": "2026-12-11"
+   },
+   {
+    "n": 919,
+    "date": "2026-12-12"
    }
   ],
-  "postsSource": "Source: Windsor, pulled 21 Nov 10:13 pm (docs/plans/plan-week-2026-11-23.md).",
-  "followersSource": "Source: Post Tracker (Windsor), last pulled 21 Nov 10:13 pm. Instagram is disconnected in Windsor since then."
+  "postsSource": "Source: Windsor (Instagram connected), pulled 12 Dec 2026.",
+  "followersSource": "Source: Windsor (Instagram connected), 919 on 12 Dec 2026.",
+  "newFollowersDaily": [
+   [
+    "11-20",
+    6
+   ],
+   [
+    "11-21",
+    5
+   ],
+   [
+    "11-22",
+    3
+   ],
+   [
+    "11-23",
+    8
+   ],
+   [
+    "11-24",
+    3
+   ],
+   [
+    "11-25",
+    3
+   ],
+   [
+    "11-26",
+    2
+   ],
+   [
+    "11-27",
+    27
+   ],
+   [
+    "11-28",
+    2
+   ],
+   [
+    "11-29",
+    1
+   ],
+   [
+    "11-30",
+    0
+   ],
+   [
+    "12-01",
+    1
+   ],
+   [
+    "12-02",
+    2
+   ],
+   [
+    "12-03",
+    2
+   ],
+   [
+    "12-04",
+    2
+   ],
+   [
+    "12-05",
+    1
+   ],
+   [
+    "12-06",
+    0
+   ],
+   [
+    "12-07",
+    0
+   ],
+   [
+    "12-08",
+    1
+   ],
+   [
+    "12-09",
+    1
+   ],
+   [
+    "12-10",
+    6
+   ],
+   [
+    "12-11",
+    0
+   ]
+  ]
  }
 }
