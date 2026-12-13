@@ -1,0 +1,55 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-17-reel-galti3-balcony",
+  "data": {
+   "status": "ready",
+   "version": 1,
+   "aiLabel": true,
+   "caption": "Is balcony mein 3 galtiyan hain. Asli mistri teeno pakad lega. Tumne kitni pakdi? 👀\n\nGalti 1: tile utth gayi. Bahar dhoop-baarish mein tile phailti-sikudti hai.\nGalti 2: joint mein daraar aur kaai. Saada cement grout paani pakadta hai.\nGalti 3: paani ruka hai. Drain ki taraf dhalaan nahi di.\n\nSahi tarika: balcony aur bahar ki tile ke liye flexible tile adhesive, GoMax Pure Flex P100 (C2TES1). Joint ke liye Purecrete 400 + Grout Admix. Dhalaan hamesha drain ki taraf.\n\nComment karo 1, 2 ya 3. Apne mistri ko bhejo, dekhte hain woh teeno pakadta hai ya nahi.\n\n#tileadhesive #balcony #tilefixing #mistri #gomax",
+   "audio": "Our own beat, countdown ticks, reveal sounds and end chime are in the file. No voice-over yet: Runway and ElevenLabs need a paid plan for speech. A Veo voice or recorded voice can go in as v2.",
+   "why": "Same 'GoMax Mistri Times' look as Ep 1 and 2, now outdoors (balcony). 24 s. Scene is a free Google Flow image (AI label on). Real P100 bag photo on the card.",
+   "virality": {
+    "score": 7,
+    "gate": "series format that already worked, comment game 1/2/3, send-to-mistri share line"
+   },
+   "media": {
+    "src": "media/galti3_v1.mp4",
+    "type": "video",
+    "poster": "media/galti3_v1_poster.jpg",
+    "download": [
+     "media/full/galti3_v1.mp4"
+    ]
+   },
+   "format": "Reel",
+   "series": "Galti Pakdo",
+   "audience": "Homeowners",
+   "language": "Hindi",
+   "title": "Galti Pakdo Ep 3: Is balcony mein 3 galtiyan kitni pakdi?"
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-17-reel-galti3-balcony",
+  "what": "v1 made by Claude: 24 s, free Google Flow balcony image, 3 galtiyan (tile utth gayi, joint mein kaai, paani ruka) + real P100 bag card + 1/2/3 comment game. Music and sound effects in the file, no voice yet. Needs your Approve.",
+  "by": "Claude"
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-21-reel-galti3",
+  "data": {
+   "status": "archived",
+   "title": "(duplicate, made by mistake) Galti Pakdo Ep 3"
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-21-reel-galti3",
+  "what": "Duplicate made by Claude by mistake; the reel is in the planned post 2026-12-17-reel-galti3-balcony (24 Dec). Archived.",
+  "by": "Claude"
+ }
+]
