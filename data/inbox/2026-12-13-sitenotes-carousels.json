@@ -1,0 +1,296 @@
+[
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-26-carousel-sitenotes-c1",
+  "data": {
+   "date": "2026-12-26",
+   "time": "7:30 pm",
+   "format": "Carousel",
+   "series": "Site Notes (educational)",
+   "title": "Badi tile, poori pakad: 2x4 tile khokhli kyun bajti hai?",
+   "audience": "Mistri / contractor",
+   "status": "ready",
+   "version": 1,
+   "platforms": "Instagram",
+   "language": "Hinglish",
+   "accounts": [
+    "main",
+    "new"
+   ],
+   "aiLabel": false,
+   "caption": "Badi vitrified tile khokhli bajti hai? 5 steps jo har tile mistri ko pata hone chahiye.\n\nBase seedhi. Dono taraf masala (back-buttering). Trowel lines ek disha mein. Ek tile utha ke coverage check. Lambi tile mein 33% shift.\n\nSave karo, site pe kaam aayega.\n\n#gomax #tileadhesive #vitrifiedtile #tilemistri #largeformattile",
+   "why": "Educational carousel, goal: saves. Every fact checked in 2-3 independent sources (standards bodies + major adhesive makers' technical sheets); sources table and dropped facts in docs/research/edu-carousels-2026-12-13.md. Product claims only from the brand guide. Design: premium 'Site Notes' look (dark concrete cover + CTA like the approved Nepal ads, warm paper inner slides, line diagrams, real bag photos; no AI images). Dates are placeholders after the current plan; move as you like.",
+   "virality": {
+    "score": 6,
+    "gate": "Educational save/share format with one save CTA; no live trend"
+   },
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/edu/c1_s01.jpg",
+     "media/edu/c1_s02.jpg",
+     "media/edu/c1_s03.jpg",
+     "media/edu/c1_s04.jpg",
+     "media/edu/c1_s05.jpg",
+     "media/edu/c1_s06.jpg",
+     "media/edu/c1_s07.jpg",
+     "media/edu/c1_s08.jpg",
+     "media/edu/c1_s09.jpg"
+    ]
+   },
+   "history": [
+    {
+     "when": "13 Dec",
+     "what": "v1 made by Claude: research agent (6 topics, 2-3 sources per fact) + design. Needs your Approve.",
+     "by": "Claude"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-27-carousel-sitenotes-c2",
+  "data": {
+   "date": "2026-12-27",
+   "time": "7:30 pm",
+   "format": "Carousel",
+   "series": "Site Notes (educational)",
+   "title": "Tile se pehle yeh 6 kaam: bathroom waterproofing ka sahi order",
+   "audience": "Homeowner",
+   "status": "ready",
+   "version": 1,
+   "platforms": "Instagram",
+   "language": "Hinglish",
+   "accounts": [
+    "main",
+    "new"
+   ],
+   "aiLabel": false,
+   "caption": "Bathroom mein seelan? Tile lagne se pehle yeh 6 kaam, isi order mein.\n\nSafai aur drain ki taraf slope. Kone aur pipe pehle seal. Do coat, deewar par 1 foot, shower mein 6 foot. 24 ghante paani bhar ke test. Phir tile.\n\nUs dost ko bhejo jiska ghar ban raha hai.\n\n#gomax #bathroomwaterproofing #waterproofing #gharbanao #bathroomtiles",
+   "why": "Educational carousel, goal: shares. Every fact checked in 2-3 independent sources (standards bodies + major adhesive makers' technical sheets); sources table and dropped facts in docs/research/edu-carousels-2026-12-13.md. Product claims only from the brand guide. Design: premium 'Site Notes' look (dark concrete cover + CTA like the approved Nepal ads, warm paper inner slides, line diagrams, real bag photos; no AI images). Dates are placeholders after the current plan; move as you like.",
+   "virality": {
+    "score": 6,
+    "gate": "Educational save/share format with one share CTA; no live trend"
+   },
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/edu/c2_s01.jpg",
+     "media/edu/c2_s02.jpg",
+     "media/edu/c2_s03.jpg",
+     "media/edu/c2_s04.jpg",
+     "media/edu/c2_s05.jpg",
+     "media/edu/c2_s06.jpg",
+     "media/edu/c2_s07.jpg",
+     "media/edu/c2_s08.jpg",
+     "media/edu/c2_s09.jpg"
+    ]
+   },
+   "history": [
+    {
+     "when": "13 Dec",
+     "what": "v1 made by Claude: research agent (6 topics, 2-3 sources per fact) + design. Needs your Approve.",
+     "by": "Claude"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-28-carousel-sitenotes-c3",
+  "data": {
+   "date": "2026-12-28",
+   "time": "7:30 pm",
+   "format": "Carousel",
+   "series": "Site Notes (educational)",
+   "title": "Garmi mein tile kyun uth jaati? Terrace aur balcony",
+   "audience": "Homeowner + contractor",
+   "status": "ready",
+   "version": 1,
+   "platforms": "Instagram",
+   "language": "Hinglish",
+   "accounts": [
+    "main",
+    "new"
+   ],
+   "aiLabel": false,
+   "caption": "Garmi mein terrace ki tile uth gayi? Yeh tile ki galti nahi, lagane ki galti hai.\n\nTile dhoop mein phailti hai. Joint chhodo, har 2.4-3.6 m par movement joint (sealant se), 95% masala, aur flexible S1 adhesive.\n\nAapki tile kabhi uthi? HAAN ya NAHI, comment karo.\n\n#gomax #terracetiles #tileadhesive #balconytiles #tilemistri",
+   "why": "Educational carousel, goal: comments. Every fact checked in 2-3 independent sources (standards bodies + major adhesive makers' technical sheets); sources table and dropped facts in docs/research/edu-carousels-2026-12-13.md. Product claims only from the brand guide. Design: premium 'Site Notes' look (dark concrete cover + CTA like the approved Nepal ads, warm paper inner slides, line diagrams, real bag photos; no AI images). Dates are placeholders after the current plan; move as you like.",
+   "virality": {
+    "score": 6,
+    "gate": "Educational save/share format with one comment CTA; no live trend"
+   },
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/edu/c3_s01.jpg",
+     "media/edu/c3_s02.jpg",
+     "media/edu/c3_s03.jpg",
+     "media/edu/c3_s04.jpg",
+     "media/edu/c3_s05.jpg",
+     "media/edu/c3_s06.jpg",
+     "media/edu/c3_s07.jpg",
+     "media/edu/c3_s08.jpg",
+     "media/edu/c3_s09.jpg"
+    ]
+   },
+   "history": [
+    {
+     "when": "13 Dec",
+     "what": "v1 made by Claude: research agent (6 topics, 2-3 sources per fact) + design. Needs your Approve.",
+     "by": "Claude"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-29-carousel-sitenotes-c4",
+  "data": {
+   "date": "2026-12-29",
+   "time": "7:30 pm",
+   "format": "Carousel",
+   "series": "Site Notes (educational)",
+   "title": "Tile joint: kitni jagah chhodein?",
+   "audience": "Mistri",
+   "status": "ready",
+   "version": 1,
+   "platforms": "Instagram",
+   "language": "Hinglish",
+   "accounts": [
+    "main",
+    "new"
+   ],
+   "aiLabel": false,
+   "caption": "Tile joint kitna chauda ho? 1 mm ka farak bhi mehenga padta hai.\n\nButt joint nahi. Kam se kam 2 mm. Size ke farak ka 3 guna. Joint 2/3 gehra saaf. Grout 24 ghante baad. Kone mein sealant.\n\nAap kitna joint chhodte ho? 1 / 2 / 3 mm+\n\n#gomax #tilegrout #tilemistri #tilejoint #tileadhesive",
+   "why": "Educational carousel, goal: comments. Every fact checked in 2-3 independent sources (standards bodies + major adhesive makers' technical sheets); sources table and dropped facts in docs/research/edu-carousels-2026-12-13.md. Product claims only from the brand guide. Design: premium 'Site Notes' look (dark concrete cover + CTA like the approved Nepal ads, warm paper inner slides, line diagrams, real bag photos; no AI images). Dates are placeholders after the current plan; move as you like.",
+   "virality": {
+    "score": 6,
+    "gate": "Educational save/share format with one comment CTA; no live trend"
+   },
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/edu/c4_s01.jpg",
+     "media/edu/c4_s02.jpg",
+     "media/edu/c4_s03.jpg",
+     "media/edu/c4_s04.jpg",
+     "media/edu/c4_s05.jpg",
+     "media/edu/c4_s06.jpg",
+     "media/edu/c4_s07.jpg",
+     "media/edu/c4_s08.jpg",
+     "media/edu/c4_s09.jpg"
+    ]
+   },
+   "history": [
+    {
+     "when": "13 Dec",
+     "what": "v1 made by Claude: research agent (6 topics, 2-3 sources per fact) + design. Needs your Approve.",
+     "by": "Claude"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-30-carousel-sitenotes-c5",
+  "data": {
+   "date": "2026-12-30",
+   "time": "7:30 pm",
+   "format": "Carousel",
+   "series": "Site Notes (educational)",
+   "title": "Har tile ek jaisi nahi hoti: ceramic vs vitrified",
+   "audience": "Homeowner + architect",
+   "status": "ready",
+   "version": 1,
+   "platforms": "Instagram",
+   "language": "Hinglish",
+   "accounts": [
+    "main",
+    "new"
+   ],
+   "aiLabel": false,
+   "caption": "Vitrified tile cement se kyun chhod deti hai? Farak tile ke andar hai, design mein nahi.\n\nPorous ceramic 10% se zyada paani soakti hai. Vitrified 0.5% ya kam. Isliye vitrified ko polymer wala C2 adhesive chahiye.\n\nTile kharid rahe dost ko bhejo.\n\n#gomax #vitrifiedtile #tileadhesive #gharbanao #interiordesign",
+   "why": "Educational carousel, goal: shares. Every fact checked in 2-3 independent sources (standards bodies + major adhesive makers' technical sheets); sources table and dropped facts in docs/research/edu-carousels-2026-12-13.md. Product claims only from the brand guide. Design: premium 'Site Notes' look (dark concrete cover + CTA like the approved Nepal ads, warm paper inner slides, line diagrams, real bag photos; no AI images). Dates are placeholders after the current plan; move as you like.",
+   "virality": {
+    "score": 6,
+    "gate": "Educational save/share format with one share CTA; no live trend"
+   },
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/edu/c5_s01.jpg",
+     "media/edu/c5_s02.jpg",
+     "media/edu/c5_s03.jpg",
+     "media/edu/c5_s04.jpg",
+     "media/edu/c5_s05.jpg",
+     "media/edu/c5_s06.jpg",
+     "media/edu/c5_s07.jpg",
+     "media/edu/c5_s08.jpg",
+     "media/edu/c5_s09.jpg"
+    ]
+   },
+   "history": [
+    {
+     "when": "13 Dec",
+     "what": "v1 made by Claude: research agent (6 topics, 2-3 sources per fact) + design. Needs your Approve.",
+     "by": "Claude"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-31-carousel-sitenotes-c6",
+  "data": {
+   "date": "2026-12-31",
+   "time": "7:30 pm",
+   "format": "Carousel",
+   "series": "Site Notes (educational)",
+   "title": "Baad mein paani daala? Masala kamzor! Adhesive gholne ke 5 niyam",
+   "audience": "Mistri",
+   "status": "ready",
+   "version": 1,
+   "platforms": "Instagram",
+   "language": "Hinglish",
+   "accounts": [
+    "main",
+    "new"
+   ],
+   "aiLabel": false,
+   "caption": "Tile adhesive gaadha ho gaya toh paani daal dete ho? Yahi galti pakad kamzor karti hai.\n\nPehle paani, phir powder. Dheemi speed. Kuch minute ruko, phir milao. Baad mein paani kabhi nahi. Ungli test se open time check karo.\n\nSave karo, site pe kaam aayega.\n\n#gomax #tileadhesive #tilemistri #tilekaiselagaye #construction",
+   "why": "Educational carousel, goal: saves. Every fact checked in 2-3 independent sources (standards bodies + major adhesive makers' technical sheets); sources table and dropped facts in docs/research/edu-carousels-2026-12-13.md. Product claims only from the brand guide. Design: premium 'Site Notes' look (dark concrete cover + CTA like the approved Nepal ads, warm paper inner slides, line diagrams, real bag photos; no AI images). Dates are placeholders after the current plan; move as you like.",
+   "virality": {
+    "score": 6,
+    "gate": "Educational save/share format with one save CTA; no live trend"
+   },
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/edu/c6_s01.jpg",
+     "media/edu/c6_s02.jpg",
+     "media/edu/c6_s03.jpg",
+     "media/edu/c6_s04.jpg",
+     "media/edu/c6_s05.jpg",
+     "media/edu/c6_s06.jpg",
+     "media/edu/c6_s07.jpg",
+     "media/edu/c6_s08.jpg",
+     "media/edu/c6_s09.jpg"
+    ]
+   },
+   "history": [
+    {
+     "when": "13 Dec",
+     "what": "v1 made by Claude: research agent (6 topics, 2-3 sources per fact) + design. Needs your Approve.",
+     "by": "Claude"
+    }
+   ]
+  }
+ }
+]
