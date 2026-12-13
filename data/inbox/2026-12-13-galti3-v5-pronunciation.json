@@ -1,0 +1,2 @@
+[{"op":"merge","collection":"posts","id":"2026-12-17-reel-galti3-balcony","data":{"version":5,"status":"ready","media":{"src":"media/galti3_v5.mp4","type":"video","poster":"media/galti3_v5_poster.jpg","download":["media/full/galti3_v5.mp4"]}}},
+{"op":"history","collection":"posts","id":"2026-12-17-reel-galti3-balcony","what":"v5: pronunciation fixed. 'Balcony' now says baal-ka-ni (v4 said 'baalak-ni'), 'flexible' and 'adhesive' said the English way. Every word's sound checked before rendering. Needs your Approve.","by":"Claude"}]
