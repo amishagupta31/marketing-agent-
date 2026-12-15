@@ -1,0 +1,385 @@
+{
+ "gomax-story-abstract": {
+  "why": "Script v8 told through conversations (Sharad 3 Dec): dhokha scene, Bauji and Chhotu in the godown, Chhotu's GoMax board, Bade Bhaiya's office, face to face at the gate. Ending is Option C: the chamcha's whisper, then a freeze on Bade Bhaiya stunned. Hook P1: shock face. Hook P2: wipe into the busy team. Higgsfield Seedance lip sync, ElevenLabs voices, real bags. Voice check and word check pass; an independent checker reviewed it twice. Turn on the AI label when posting.",
+  "cost": "Higgsfield v2 ~251 credits (frames 34, lip-sync shots 217). ElevenLabs free tier.",
+  "date": "Started 27 Nov (Sharad)",
+  "tone": "Fun, cute, STRONG, team first. Never pity. Tells our rise without a brand narrating its own story.",
+  "media": {
+   "src": "media/brandstory_part1_v2.mp4",
+   "type": "video",
+   "poster": "media/brandstory_part1_v2_poster.jpg",
+   "download": [
+    "media/full/brandstory_part1_v2.mp4",
+    "media/full/brandstory_part2_v2.mp4"
+   ]
+  },
+  "model": "Google Flow (Veo) 8 s shots + Flow images for characters (0 credits); real logo and bags added by Claude",
+  "part2": {
+   "src": "media/brandstory_part2_v2.mp4",
+   "type": "video",
+   "poster": "media/brandstory_part2_v2_poster.jpg"
+  },
+  "title": "GoMax की कहानी · Part 1 + Part 2 (conversation cut)",
+  "motive": "Sharad, 21 Nov 2:53 pm: the main motive is to show that GoMax is now ahead in everything: knowledge, technical knowledge, awareness, branding, design, team, hausla (courage), team spirit. Tagline / category: \"हौसला ईंधन बदला\" (Sharad's words, kept exactly). Script to be reworked around this when Sharad comes back.",
+  "script": "PART 1: 'Shuruaat' (about 30 s)\nShot 1: a dusty empty godown at dawn. KARNI BABA hops in on his handle, CHHOTU bounces beside him.\nNARRATOR (Sharad's line): \"कुछ लोग जब जिंदगी में सब कुछ खो देते हैं, तो हार मान लेते हैं।\"\nShot 2: Karni Baba taps an old mixer; it coughs, then roars.\nNARRATOR: \"लेकिन कुछ लोग उसी जगह से अपनी सबसे बड़ी कहानी लिखना शुरू करते हैं।\"\nShot 3: a GoMax label flies and slaps onto Chhotu (real logo).\nNARRATOR: \"इस बार उनके पास न पुराना नाम था, न पुरानी पहचान, न कोई तैयार बाजार। उनके पास था तो सिर्फ अनुभव, मेहनत और एक नाम — GoMax.\"\nShot 4, FUNNY: SETH CEMENT on a forklift throne with two brick chamche (Sharad's dialogue, word for word):\n\"क्या नाम रखा है? GoMax? पहले Go तो कर लें, Max बाद में देखेंगे!\" / BRICK: \"सर, ये लोग फिर से बिजनेस करेंगे?\" / SETH CEMENT: \"अरे, बिजनेस करना इतना आसान होता तो हर कोई फैक्टरी खोल लेता!\"\nShot 5: Chhotu looks at Karni Baba, rolls up his corners. Text: 'Part 2: Aaj ka GoMax'.\n\nPART 2: 'Aaj ka GoMax' (about 30 s)\nChhotu is now the captain of a big, strong TEAM of tools marching into town: a spirit level, notch trowels, a tile spacer gang, a mixing paddle, a bucket.\nEach one does its thing with a big word card:\n• ज्ञान: the spirit level checks a wall, perfect.\n• तकनीक: Chhotu shows his bag code (C1TE) like a badge.\n• जागरूकता: the trowels teach young tiles how to comb adhesive.\n• ब्रांडिंग और डिज़ाइन: the GoMax bag family lines up in a sharp row.\n• टीम: they lift a giant tile onto a wall together. It holds. Tak-tak: solid.\n• हौसला: Karni Baba watches proudly from the gate.\nSeth Cement, from his throne, sees the wall, nods: \"Hmm… chipakta toh hai.\" (respect, funny)\nEnd card, big: \"हौसला ईंधन बदला\" (Sharad's tagline, exactly) · GoMax — The Adhesive Makers · Karnal & Germany.\n\nMade by us (Sharad, 21 Nov): not on Higgsfield. Claude can storyboard the characters when it's time.",
+  "status": "changes",
+  "credits": "Not quoted yet (nothing generated). I'll quote exactly before any generation, and use stills plus motion wherever possible to save credits.",
+  "emotion": "Cute grit → comedy (Seth Cement) → suspense (wall test) → cheer → respect",
+  "history": [
+   {
+    "what": "Script v1 written by Claude from Sharad's Scene 1 + Scene 2",
+    "when": "21 Nov, 2:45 pm"
+   },
+   {
+    "what": "v2: renamed GoMax Brand Story; Part 2 = Chhotu leads a strong team of tools, ahead in everything; tagline हौसला ईंधन बदला; FUTURE; no Higgsfield",
+    "when": "21 Nov, 3:30 pm"
+   },
+   {
+    "by": "Claude",
+    "what": "v3 script (docs/plans/brand-story-2part-v3.md): Part 1 adds the dhokha beat (Seth Cement, the elder son, takes the keys and old signboard), then the empty godown, GoMax name, Seth Cement's jokes; Part 2 Chhotu leads the team, ends on हौसला ईंधन बदला. Waiting for Sharad's OK on the dhokha line, then character images and shots in Flow.",
+    "when": "27 Nov, 09:36 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v4 script after a second-check review: Sharad's lines restored word for word (no 'dhokha' line), no pity beat (Chhotu grins, Seth Cement trips), Part 2 covers every motive word incl. design and team spirit, each word card has its own action, Part 2 hook changed to a before→after wipe. Waiting for Sharad's OK and tool choice (Higgsfield or Flow).",
+    "when": "28 Nov, 12:49 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v6 ending per Sharad: Chhotu has become bigger than Bade Bhaiya. Callback to the Part 1 joke: Chhotu says Go to kar liya, ab Max dekho; chamcha: chhotu to aapse bhi bada ho gaya; Bade Bhaiya nods with respect. Human cast (v5).",
+    "when": "28 Nov, 01:20 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Ending tweak per Sharad: Bade Bhaiya is very happy: big laugh, hugs Chhotu, \"वाह छोटे! तूने तो सच में Max कर दिया!\", Bauji smiles at both sons.",
+    "when": "28 Nov, 01:22 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Ending tweak per Sharad: Bade Bhaiya is very happy: big laugh, hugs Chhotu, \"वाह छोटे! तूने तो सच में Max कर दिया!\", Bauji smiles at both sons.",
+    "when": "28 Nov, 01:23 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "Ending per Sharad: Bade Bhaiya is hairan (stunned): sunglasses slide down, mouth open, looks up at the factory: \"ये… छोटू ने बनाया?\"",
+    "when": "28 Nov, 01:23 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v7 FINAL script (Sharad: add the upgrades): flash-forward hook, faster 30 s parts, beat drop + silence before Chhotu line, Part 1 cliffhanger with comment question, word-card montage, Bade Bhaiya laugh echo, old-keys loop ending. Human cast. Waiting for tool choice to make videos.",
+    "when": "03 Dec, 11:13 AM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v8: both parts made as AI-human videos (47.8 s + 39.8 s), ElevenLabs voices lip-matched, automatic voice check passed. Needs your Approve.",
+    "when": "03 Dec, 12:05 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v9: rebuilt as real conversations (62 s + 32 s). 13 new lip-sync shots, re-made shots for face consistency, free fixes for repeats. Known small issues: Chhotu's face in 'ये धोखा है' and Bade Bhaiya's sunglasses jumping between the last two shots. Needs your Approve.",
+    "when": "03 Dec, 01:25 PM IST"
+   },
+   {
+    "by": "Claude",
+    "what": "v9: rebuilt as real conversations (62 s + 32 s). 13 new lip-sync shots, re-made shots for face consistency, free fixes for repeats. Known small issues: Chhotu's face in 'ये धोखा है' and Bade Bhaiya's sunglasses jumping between the last two shots. Needs your Approve.",
+    "when": "03 Dec, 01:26 PM IST"
+   },
+   {
+    "by": "Reviewer",
+    "what": "Reviewed v9: needs fix, virality score and gate missing.",
+    "when": "04 Dec, 10:40 AM IST"
+   },
+   {
+    "by": "Watcher",
+    "what": "Virality added for the reviewer (score 6/10, 5 gate answers, for this brand story). Still changes: the Higgsfield-made shots were already paid for; no new generation here. Sharad decides whether it goes out.",
+    "when": "11 Dec, 05:05 AM IST"
+   }
+  ],
+  "logline": "In a world where building materials talk: Karni Baba (an old trowel) and Chhotu (a new GoMax bag) start in an empty godown, Seth Cement laughs at the name, and today Chhotu leads a whole strong team of tools that is ahead in everything.",
+  "version": 9,
+  "audience": "Everyone (brand story) + masons",
+  "duration": "2 reels, about 35 s each · 9:16 · cute 3D construction-world style (like the viral talking fruit/vegetable dramas)",
+  "virality": {
+   "gate": "1 Borderline: a team-and-rise story that masons may tag each other in (Karni Baba, Chhotu), not a must-send. 2 Yes: P1 shock face at 0-1.5 s. 3 Yes: real GoMax label slaps onto Chhotu, real logo, bags. 4 Yes: Part 1 + Part 2 with the same characters, so people come back for Part 2. 5 Yes: ElevenLabs voices and characters carry it. Borderline 6, Sharad decides. Not the Seth Cement format.",
+   "score": 6
+  },
+  "questions": "For later: 1) Narrator voice: a warm male voice, or Tau's? 2) Keep Seth Cement as a cement sack (it also tells the cement-vs-adhesive truth)? 3) Confirm the tagline wording \"हौसला ईंधन बदला\".",
+  "changeNote": "Reviewer: virality is a text note with no score and no 5 gate answers (and it describes the Seth Cement format, not this brand story). Add virality {score>=6, gate:[5 answers]} for this reel, and name the visual hook in why (P1 shock face is stated). Voice and word checks already reported as passed.",
+  "characters": "KARNI BABA: old steel trowel, scratched, round specs, calm and wise (the father's spirit). CHHOTU: small brand-new GoMax bag with big eyes, eager (the younger son). SETH CEMENT: big fat cement sack on a forklift throne in a shiny godown, gold chain (the elder brother, funny, not evil). CHAMCHE: two bricks who laugh at everything. TILES: shopkeepers and townsfolk."
+ },
+ "gomax-story-human": {
+  "date": "Later: after the virality phase (Sharad, 21 Nov)",
+  "tone": "STRONG, RISING, TEAM FIRST. No pity, no tears, no 'bechaare'. Part 1 = the start (your words). Part 2 = how far the team has risen. Ends on the tagline.",
+  "model": "To decide after approval (realistic AI humans; voices from real people, not AI).",
+  "title": "GoMax Brand Story (A, people) · 2 parts · FUTURE",
+  "motive": "Sharad, 21 Nov 2:53 pm: the main motive is to show that GoMax is now ahead in everything: knowledge, technical knowledge, awareness, branding, design, team, hausla (courage), team spirit. Tagline / category: \"हौसला ईंधन बदला\" (Sharad's words, kept exactly). Script to be reworked around this when Sharad comes back.",
+  "script": "PART 1: 'Shuruaat' (about 30 s) · AI or a small real shoot\n\nShot 1 (0-5 s), empty factory, dawn: shutter rolls up, sunbeams, 2 old machines. FATHER and YOUNGER SON walk in, sleeves rolled up, measuring the place with their eyes.\nVO (Sharad's line): \"कुछ लोग जब जिंदगी में सब कुछ खो देते हैं, तो हार मान लेते हैं।\"\nShot 2 (5-10 s): the father presses the switch; the machine coughs, then roars.\nVO: \"लेकिन कुछ लोग उसी जगह से अपनी सबसे बड़ी कहानी लिखना शुरू करते हैं।\"\nShot 3 (10-16 s): the son fixes the GoMax board on the gate (real logo).\nVO: \"इस बार उनके पास न पुराना नाम था, न पुरानी पहचान, न कोई तैयार बाजार। उनके पास था तो सिर्फ अनुभव, मेहनत और एक नाम — GoMax.\"\nShot 4 (16-27 s), FUNNY, glass office: ELDER BROTHER laughs with two colleagues (Sharad's dialogue, word for word):\n\"क्या नाम रखा है? GoMax? पहले Go तो कर लें, Max बाद में देखेंगे!\" / COLLEAGUE: \"सर, ये लोग फिर से बिजनेस करेंगे?\" / BROTHER: \"अरे, बिजनेस करना इतना आसान होता तो हर कोई फैक्टरी खोल लेता!\"\nShot 5 (27-30 s): back at the factory, the first GoMax bag is stamped. Text: 'Part 2: Aaj ka GoMax'.\n\nPART 2: 'Aaj ka GoMax' (about 30 s) · REAL TEAM FOOTAGE (strongest, and the team is the hero)\nFast, confident montage on a strong beat. Each shot gets one big word card:\n• ज्ञान (Knowledge): the lab, a tile pressed on a wall that stays.\n• तकनीक (Technical know-how): testing machines, a hand checking a bag code (IS 15477, ISO 9001:2015).\n• जागरूकता (Awareness): masons gathered, someone showing the notch trowel; a phone playing a GoMax reel.\n• ब्रांडिंग और डिज़ाइन (Branding and design): the bag range lined up, Tiku ji's real pack photo, the Control Room on a laptop.\n• टीम (Team): the whole team walking out of the factory gate together, in slow motion.\n• हौसला (Courage): the father, the son and the team in one frame at the gate where it started.\nShot (callback, 3 s): the elder brother passes a site full of GoMax bags, a small smile and a nod (respect, never revenge).\nEnd card, big: \"हौसला ईंधन बदला\" (Sharad's tagline, exactly) · GoMax — The Adhesive Makers · Karnal & Germany.\n\nVOICES: real people (team / voice artist). Nothing on Higgsfield (Sharad, 21 Nov: 'we'll make it ourselves').",
+  "status": "future",
+  "credits": "Not quoted yet (nothing generated). Rough size: 2 reels × about 35 s; Higgsfield only for acted shots once you say go. I'll give an exact quote before any generation.",
+  "emotion": "Grit (not pity) → fun (brother's joke) → quiet confidence → hustle → pride and respect",
+  "history": [
+   {
+    "what": "Script v1 written by Claude from Sharad's Scene 1 + Scene 2",
+    "when": "21 Nov, 2:45 pm"
+   },
+   {
+    "what": "v2: renamed GoMax Brand Story (not 'founder reel'); Part 2 rebuilt around 'GoMax is ahead in everything, the team is strong'; tagline हौसला ईंधन बदला; FUTURE, not now; no Higgsfield",
+    "when": "21 Nov, 3:30 pm"
+   }
+  ],
+  "logline": "Not a 'founder reel' and never a sad story: GoMax started from an empty factory, people laughed at the name, and today GoMax is ahead in everything: knowledge, technical know-how, awareness, branding, design, team, hausla and team spirit. The team is the hero.",
+  "version": 2,
+  "audience": "Everyone (brand story)",
+  "duration": "2 reels, about 35 s each · 9:16",
+  "virality": "Underdog + a joke everyone remembers + a proud team montage that staff, dealers and masons will share as 'this is us'. The team being the hero makes every employee an advocate.",
+  "questions": "For later, when we pick this up: 1) Part 2 uses your real team: who should be in it, and can we shoot one day at the factory? 2) Is your elder brother OK appearing (even as an actor)? If not, use version B. 3) Confirm the tagline wording \"हौसला ईंधन बदला\" is final."
+ },
+ "khokhli-sikka-test": {
+  "date": "2026-11-23",
+  "clips": [
+   {
+    "src": "media/khokhli_v5_final.mp4",
+    "label": "FINAL v5 cut (34 s). Review it in Calendar → 23 Nov.",
+    "poster": "media/khokhli_v5_final.jpg"
+   }
+  ],
+  "model": "Seedance 2.5 (omni_reference, a reference image for each person), native audio so characters speak their own lines. Straight at 720p, no draft step. Higgsfield is used ONLY for the 4 speaking shots; everything else is done by Claude.",
+  "shots": [
+   {
+    "why": "A child's voice and face in the first second stops the scroll.",
+    "idea": "HOOK. The boy on his stomach drops a coin: hollow thuk. He taps again, looks up and shouts his line.",
+    "lens": "35mm, shallow focus",
+    "time": "0-5s",
+    "angle": "Floor level, at his eye level",
+    "light": "Warm evening lamp light",
+    "model": "Seedance 2.5 · omni_reference (boy reference) · 720p · 5 s · native audio + speech",
+    "prompt": "A 6-year-old North Indian boy in a t-shirt lies on his stomach on a shiny new beige vitrified floor at home in the evening, warm lamp light, playing with a five-rupee coin. The coin drops on the tile with a dull hollow knock. He taps it again, surprised, then looks up toward someone off-screen and shouts excitedly, half laughing, in Hindi: \"Mummy, yeh tile toh khokhli bolti hai!\" Natural child voice and lip sync, real expressions. Camera at floor level, 35mm, shallow depth of field, documentary realism, no text, no logos.",
+    "effects": "None",
+    "emotion": "Curiosity, a little alarm",
+    "movement": "Static, then a tiny push as he looks up",
+    "composition": "Face on the right third, coin in the foreground"
+   },
+   {
+    "why": "Real worry about family savings.",
+    "idea": "The mother kneels, taps three tiles: tak, tak... thuk. Her face falls; she says her line quietly.",
+    "lens": "85mm",
+    "time": "5-10s",
+    "angle": "Slightly high angle",
+    "light": "Warm evening lamp light",
+    "model": "Seedance 2.5 · omni_reference (mother reference) · 720p · 5 s · native audio + speech",
+    "prompt": "The woman from the reference image (mid-40s, maroon salwar suit, cream dupatta, glass bangles) kneels on a shiny new tiled floor at home in the evening and taps three tiles with a coin: two sound solid, the third sounds hollow. Her face falls into quiet worry and she says softly in plain Hindi: \"Abhi chhe mahine pehle hi toh lagwayi thi...\" Natural lip sync, soft real voice, no over-acting. Warm lamp light, slow push-in, 85mm, shallow depth of field, realistic, no text, no logos.",
+    "effects": "None",
+    "emotion": "Worry",
+    "movement": "Slow push-in",
+    "composition": "Face on the right third"
+   },
+   {
+    "why": "A trusted elder explains the problem simply.",
+    "idea": "Tau crouches beside her, taps with his knuckle, listens, explains and points down.",
+    "lens": "50mm",
+    "time": "10-16s",
+    "angle": "Eye level, both crouched",
+    "light": "Warm evening lamp light",
+    "model": "Seedance 2.5 · omni_reference (Tau + mother references) · 720p · 6 s · native audio + speech",
+    "prompt": "An experienced North Indian village elder mistri, about 60 ('Tau' type: white kurta, towel on his shoulder, grey moustache, kind weathered face), crouches next to the woman from the reference image on a new tiled floor at home in the evening. He taps the tile with his knuckle, listens, nods, points down and explains calmly in plain Hindi: \"Behenji, neeche masala poora nahi laga. Khaali jagah reh gayi... yahin se tile tootegi.\" She listens, worried. Natural lip sync, calm warm older voice. Warm lamp light, gentle handheld, 50mm, realistic, no text, no logos.",
+    "effects": "None",
+    "emotion": "Trust",
+    "movement": "Gentle handheld",
+    "composition": "Tau foreground left, mother right"
+   },
+   {
+    "idea": "X-ray cutaway under the tile.",
+    "time": "16-20s",
+    "model": "REUSED from v1 (no credits)",
+    "emotion": "Understanding"
+   },
+   {
+    "why": "GoMax is named by the person we trust; the real bag (not an AI one) makes the brand stick.",
+    "idea": "Tau kneels by the floor, a GoMax bag beside him (Claude places the REAL bag photo in the edit), picks up the notched trowel and says his GoMax line to the mother.",
+    "lens": "50mm",
+    "time": "20-25s",
+    "angle": "Low three-quarter, empty space on the left for the real bag",
+    "light": "Warm evening lamp light",
+    "model": "Seedance 2.5 · omni_reference (Tau reference) · 720p · 5 s · native audio + speech",
+    "prompt": "The same Tau mistri from the reference image kneels on a floor being re-tiled at home in the evening, a bucket of grey tile adhesive in front of him and an empty clear patch of floor to his right side of frame. He holds up a notched trowel, looks at the woman off-screen and says calmly in plain Hindi: \"GoMax Tile Adhesive. Kanghi karke lagao... poori pakad, koi khaali jagah nahi.\" Natural lip sync, calm warm older voice. Warm lamp light, static camera, 50mm, realistic, no text, no logos, no bags or packaging in the frame.",
+    "effects": "None",
+    "emotion": "Confidence (the solution)",
+    "movement": "Static (so the real bag photo sits cleanly)",
+    "composition": "Clear floor space left third for the bag, Tau right"
+   },
+   {
+    "idea": "Trowel combing close-up.",
+    "time": "25-28s",
+    "model": "REUSED from v1 (no credits)",
+    "emotion": "Satisfaction"
+   },
+   {
+    "idea": "Mother taps the new floor and smiles; text 'Ab solid! ✅'.",
+    "time": "28-31s",
+    "model": "REUSED from v1 (no credits)",
+    "emotion": "Relief and joy"
+   }
+  ],
+  "story": "An evening in a new house. A 6-year-old boy is playing with a ₹5 coin on the shiny floor. The coin drops and makes a strange hollow 'thuk'. He taps again and shouts, half laughing: \"Mummy, yeh tile toh khokhli bolti hai!\"\n\nHis mother kneels and taps three tiles: tak, tak... thuk. Her face falls. \"Abhi chhe mahine pehle hi toh lagwayi thi...\"\n\nTau, the family's trusted old mistri, crouches down, taps with his knuckle, listens and explains calmly: \"Behenji, neeche masala poora nahi laga. Khaali jagah reh gayi... yahin se tile tootegi.\"\n\nThe X-ray cutaway shows the lumps of mortar and empty gaps under the tile.\n\nTau kneels with a GoMax bag beside him and the notched trowel in hand: \"GoMax Tile Adhesive. Kanghi karke lagao... poori pakad, koi khaali jagah nahi.\" The trowel combs the adhesive.\n\nLast shot: the mother taps the new floor and smiles. 'Ab solid! ✅'\n\nEnd card: real GoMax bag photos, 'Aapki tile khokhli ya solid? Comment karo', 'GoMax — The Adhesive Makers'.",
+  "title": "Khokhli Tile: 'Mummy, yeh tile khokhli bolti hai!' · v5 (Claude does more, Higgsfield less)",
+  "script": "SPOKEN LINES (characters speak inside the shot, plain everyday Hindi, no narrator):\n\nShot 1  BOY (6, excited, half laughing):  \"Mummy, yeh tile toh khokhli bolti hai!\"\nShot 2  MOTHER (worried, soft):  \"Abhi chhe mahine pehle hi toh lagwayi thi...\"\nShot 3  TAU MISTRI (about 60, calm, kind):  \"Behenji, neeche masala poora nahi laga. Khaali jagah reh gayi... yahin se tile tootegi.\"\nShot 4  (no words) X-ray cutaway: REUSED from v1\nShot 5a TAU with the GoMax bag beside him:  \"GoMax Tile Adhesive. Kanghi karke lagao... poori pakad, koi khaali jagah nahi.\"\nShot 5b (no words) trowel combing close-up: REUSED from v1\nShot 6  (no words) mother taps, smiles: REUSED from v1, with on-screen 'Ab solid! ✅'\n\nWHO DOES WHAT\n  Higgsfield: only shots 1, 2, 3, 5a (the 4 speaking shots).\n  Claude: reuses the 3 v1 clips, cuts and colour-matches everything, places the REAL GoMax bag photo in shot 5a and the end card (no AI-made packaging), adds all on-screen text and the end card.\n\nON-SCREEN TEXT (added by Claude, big and readable, an extra layer on top of voice + reaction):\n  0-2s  'Mummy, yeh tile KHOKHLI bolti hai! 😮'  (HOOK = voice + reaction + text together)\n  5s    'Sirf 6 mahine purani tile...'\n  10s   'Neeche khaali jagah = tootegi tile'\n  20s   'GoMax Tile Adhesive + notch trowel = poori pakad'\n  25s   'Ab solid! ✅'\n  End   real GoMax bags · 'Aapki tile khokhli ya solid? 👇 Comment karo' · GoMax — The Adhesive Makers\n\nSOUND: the characters' own voices and natural sounds (coin knock, trowel scrape). A very soft background tune inside the video only if the cut needs it (about 3 credits). No Instagram song is put in the file; you add music in the app if you want.",
+  "status": "paused",
+  "credits": "Higgsfield: shot 1 (5 s) 35 + shot 2 (5 s) 35 + shot 3 (6 s) about 42 + shot 5a (5 s) 35 = about 147 credits. Optional soft tune inside the video about 3 credits. Total about 150 (exact quote before generating). Reused v1 clips, text, real GoMax bag, end card and edit cost nothing.",
+  "emotion": "Curiosity (kid) → worry (mother) → trust (mistri) → 'aha' (cutaway) → confidence (right method) → relief and joy (family)",
+  "history": [
+   {
+    "what": "Script v1 approved; video made (140 credits) but missed the concept. Claude's mistake.",
+    "when": "20 Nov, 2:05 am"
+   },
+   {
+    "what": "v3 full rewrite: story told by the characters",
+    "when": "20 Nov, 2:25 am"
+   },
+   {
+    "what": "Sharad: the mistri should say 'GoMax Tile Adhesive'; show him bringing a GoMax bag, or bags behind him",
+    "when": "20 Nov, 2:26 am"
+   },
+   {
+    "what": "v4: GoMax line + real GoMax bag in shots 5 and 6",
+    "when": "20 Nov, 2:40 am"
+   },
+   {
+    "what": "Script approved by Sharad (v4)",
+    "when": "20 Nov, 2:33 am"
+   },
+   {
+    "what": "v5 per Sharad: Tau mistri, 'Behenji' OK, plain Hindi; Higgsfield only for 4 speaking shots (about 147 credits, down from 190); Claude reuses 3 v1 clips and does text, real bag, end card, edit; soft tune about 3 credits only if needed; no Instagram music in the file. Needs your Approve script again.",
+    "when": "20 Nov"
+   },
+   {
+    "what": "Script approved by Sharad (v5)",
+    "when": "20 Nov, 2:37 am"
+   }
+  ],
+  "logline": "A little boy plays with a coin and discovers his family's new floor sounds hollow. His mother's worry, an experienced mistri's simple explanation, and the right way to fix it, all told by the characters themselves.",
+  "version": 5,
+  "audience": "Homeowners",
+  "duration": "about 30 sec · 9:16",
+  "virality": "The hook is a child's line, cute and alarming at once, so people stop scrolling. Every homeowner will tap their own floor after watching, comment 'khokhli' or 'solid', and send it to family. It works on mute because faces and actions tell the story, and with sound because the characters talk like real people.",
+  "questions": "None open. Your answers are in: Tau-type mistri, 'Behenji' OK, plain Hindi (not more Haryanvi).",
+  "situation": "A new house in Karnal, 6 months old. A festive evening (warm lamp light, so it matches the 3 clips we reuse from v1). The boy is playing on the floor, his mother nearby. The family spent their savings on this house.",
+  "videoNote": "PAUSED by Sharad (21 Nov): the Higgsfield video didn't come out properly. On hold.",
+  "changeNote": "",
+  "changeAttachments": []
+ },
+ "raat-2-baje-tadak": {
+  "date": "2026-11-26",
+  "clips": [
+   {
+    "src": "media/raat_final_voices.mp4",
+    "label": "FINAL VOICES: best of v1 + v2 + v3, every line checked with speech-to-text. Listen with sound.",
+    "poster": "media/raat_final_voices.jpg"
+   }
+  ],
+  "model": "Seedance 2.5 (omni_reference: a set image for each room + a reference image for each person; start_image chaining where the room is the same), native audio so characters speak their own lines. Straight at 720p. Higgsfield only for the 4 acted takes; the explainer graphic, real GoMax bag, text, transitions and end card are done by Claude for free.",
+  "shots": [
+   {
+    "why": "Dead silence then a sudden bang is the strongest scroll-stopper; the three faces sell the scare.",
+    "idea": "Take 1 (one continuous take). Dark bedroom, blue moonlight, fan turning, clock showing 2:00. Silence, then a loud crack. Bunty jolts up; Dadi sits up clutching her mala and says her line; Bunty whispers 'bhoot'; Papa in the next bed fumbles and switches on a torch, the beam swings toward the door.",
+    "lens": "28mm, deep focus so all three are readable",
+    "time": "0-9s",
+    "angle": "Low angle from the foot of Bunty's bed, both beds in frame",
+    "light": "Low-key blue moonlight from the window, then a hard white torch beam",
+    "model": "Seedance 2.5 · omni_reference (bedroom storyboard frame + Bunty + Dadi + Papa) + approved audio as audio reference · 720p · 9 s",
+    "prompt": "Night, 2 am, inside a simple North Indian bedroom (exactly the room in the set reference image), lit only by cold blue moonlight from a barred window. A ceiling fan turns slowly; a wall clock shows 2:00. An 8-year-old boy (reference: Bunty, striped pyjama) sleeps in one bed, his grandmother (reference: Dadi, about 70, white suit, shawl, tulsi mala) in the bed beside him, the father (reference: Papa, about 40, white kurta-pyjama) in a bed on the left. Total silence, then a sudden very loud sharp cracking sound from outside the door. The boy jolts up, eyes wide. The grandmother sits up clutching her mala and says, frightened, in Hindi: \"हे राम... कौन है?\" The boy whispers, scared: \"दादी... भूत!\" The father fumbles and switches on a torch; the beam swings toward the door. Lip sync to the reference audio, real fear, a little comic. Low angle from the foot of the bed, static then slow push-in, 28mm, low-key moonlight, realistic, no text, no logos, no music.",
+    "effects": "Camera shake on TADAK (one frame), torch flare",
+    "emotion": "Silence → jump-scare → fear",
+    "movement": "Static, then a tiny jolt (camera shake) on TADAK, slow push toward Bunty's face",
+    "composition": "Bunty centre, Dadi right, Papa left in shadow; the door at the back where the beam goes"
+   },
+   {
+    "why": "Belan-wielding Dadi is the laugh; the ridge of tiles in the beam is the 'what is that?!' reveal.",
+    "idea": "Take 2. The dark hallway. Papa leads with the torch, Bunty clutching his kurta, Dadi behind with a belan raised. Another TADAK: the beam drops to the floor, a row of tiles lifted into a ridge with a crack. All three jump back. Dadi says her line.",
+    "lens": "24mm",
+    "time": "9-17s",
+    "angle": "Low, at floor level, looking up the hallway toward them",
+    "light": "Only the torch: hard beam, deep shadows, faces lit from below",
+    "model": "Seedance 2.5 · omni_reference (hallway storyboard frame + Bunty + Dadi + Papa) + approved audio as audio reference · 720p · 8 s",
+    "prompt": "Night, a dark hallway of a new North Indian house (exactly the hallway in the set reference image, beige vitrified floor tiles), lit only by a hand torch. The father (reference: Papa) creeps forward holding the torch, the boy (reference: Bunty) clutching his kurta, the grandmother (reference: Dadi) behind them holding a wooden rolling pin raised like a weapon. Another loud sharp crack. The torch beam drops to the floor: a row of floor tiles has lifted up into a tent-shaped ridge with a crack along it. All three jump back. The grandmother says, shocked, in Hindi: \"भूत ने टाइल उठा दी!\" Lip sync to the reference audio, real fear with a comic edge, no over-acting. Floor-level camera in front of the ridge, slow backward dolly, 24mm, hard torchlight, dust in the beam, realistic, no text, no logos, no music.",
+    "effects": "Torch flare, dust in the beam",
+    "emotion": "Nervous comedy → shock",
+    "movement": "Slow backward dolly as they creep forward; the beam whips down to the tiles on the second TADAK",
+    "composition": "The lifted tile ridge in the foreground, the family in the beam behind it"
+   },
+   {
+    "why": "Fear turns into a laugh in one beat: Tau's calm line, the knock, the echo, and Bunty's cheeky copy.",
+    "idea": "Take 3 (7 s), beat by beat (Sharad, 20 Nov): 0-2.3 s Tau laughs softly and says 'Bhoot-woot kuch nahi, amma ji' → a short pause → 2.5-3.3 s he raps the lifted tile twice with his knuckle (tak-tak) → 3.3-3.8 s a small TADAK echo (Claude's sound) → 3.8-4.6 s Bunty copies it, giggling, 'TADAK!' with a popping gesture of his hands → 4.6-7 s Dadi and Tau laugh, Tau looks down at the tile and the camera pushes in toward it (into the graphic and Tau's voice-over).",
+    "lens": "35mm",
+    "time": "17-24s",
+    "angle": "Eye level with Tau, family in a half circle",
+    "light": "Warm morning sun through the door, soft and hopeful",
+    "model": "Seedance 2.5 · omni_reference (morning storyboard frame + Tau + Dadi + Bunty) + approved audio (Tau line, Bunty's tadak) as audio reference · 720p · 7 s",
+    "prompt": "Morning, the same hallway as the set reference image, in warm sunlight through the door. A row of floor tiles is still lifted into a ridge with a crack. The old mistri (reference: Tau, about 60, white kurta, red checked towel on shoulder, grey moustache) crouches beside it; the grandmother (reference: Dadi) and the boy (reference: Bunty) stand close. Beat by beat: Tau laughs softly and says calmly in Hindi: \"भूत-वूत कुछ नहीं, अम्मा जी।\" He pauses, then raps the lifted tile twice with his knuckle. A moment later the boy copies the cracking sound with a giggle, saying \"तड़क!\" and making a popping gesture with both hands. The grandmother and Tau laugh; Tau looks down at the lifted tile as the camera slowly pushes in toward it. Lip sync to the reference audio, warm and natural, no over-acting. Eye level, gentle handheld, 35mm, soft morning light, realistic, no text, no logos, no bags or packaging, no music.",
+    "effects": "Claude adds the tak-tak knock and a small TADAK echo in the edit",
+    "emotion": "Relief → 'aha' → laugh",
+    "movement": "Gentle handheld, slow push-in toward the lifted tile at the end",
+    "composition": "Tau left with the ridge in front, Dadi and Bunty right, clear floor space right of Tau for the real bag"
+   },
+   {
+    "why": "Callback to the opening scare, flipped into the laugh people rewatch and send.",
+    "idea": "Take 4. Next night, same bedroom (start_image = the bedroom storyboard frame). Bunty lies awake, listening; silence, clock ticks; then a huge snore from Dadi. Bunty turns to camera, deadpan, and says his line.",
+    "lens": "50mm",
+    "time": "24-30s",
+    "angle": "Close on Bunty in bed, Dadi soft in the background",
+    "light": "The same blue moonlight as Take 1",
+    "model": "Seedance 2.5 · omni_reference + start_image (Take 4 storyboard frame + Bunty + Dadi) + approved audio as audio reference · 720p · 6 s",
+    "prompt": "Night, the same bedroom and the same blue moonlight as the start image. The boy (reference: Bunty) lies awake in bed, eyes open, listening nervously. Silence, only the clock ticking. Then the grandmother (reference: Dadi) in the bed beside him lets out a huge loud snore. The boy turns his head to the camera with a deadpan face and says in Hindi: \"अब भूत नहीं... दादी है।\" Lip sync to the reference audio, comic timing. Static then slow push-in, 50mm, moonlight, realistic, no text, no logos, no music.",
+    "effects": "None",
+    "emotion": "Suspense → big laugh",
+    "movement": "Static, a slow push-in during the silence",
+    "composition": "Bunty's face right third, Dadi asleep left background"
+   }
+  ],
+  "story": "2:00 AM. A dark bedroom in blue moonlight. The ceiling fan turns, the wall clock ticks. Silence. Then a loud TADAK! like a gunshot. Bunty shoots up in bed, eyes wide. Dadi sits up, clutching her mala: \"हे राम... कौन है?\" Bunty whispers: \"दादी... भूत!\" Papa wakes and switches on a torch.\n\nThe torch beam swings to the door, and we follow it into the dark hallway. Papa leads, Bunty clutches his kurta, Dadi follows with a belan raised like a weapon. TADAK! again. The beam drops to the floor: a row of tiles has lifted into a ridge, cracked down the middle. All three jump. Dadi: \"भूत ने टाइल उठा दी!\"\n\nOn the lifted tiles, torchlight melts into morning sunlight, a rooster crows. Next morning, same spot: Tau crouches by the ridge, the family around him. He laughs softly: \"भूत-वूत कुछ नहीं, अम्मा जी।\" He taps the tile: \"दिन में गर्मी, रात में ठंड। टाइल फैलती है, सिकुड़ती है। जकड़ के लगाई, बीच में जगह नहीं छोड़ी... तो रात को तड़क!\" Bunty copies him, giggling: \"तड़क!\"\n\nA short clean graphic (Claude): tiles packed tight on rigid cement swell and pop up; then tiles on a flexible adhesive layer with a small gap move and stay flat.\n\nTau, with the real GoMax flexible adhesive bag beside him: \"लचीला एडहेसिव लगाओ, और हर टाइल के बीच थोड़ी जगह। फिर कोई भूत नहीं आएगा।\"\n\nNext night, 2:00 AM, same bedroom. Bunty lies awake, listening... silence... the clock ticks... then a huge KHARRR: Dadi snoring. Bunty, deadpan to camera: \"अब भूत नहीं... दादी है।\"\n\nEnd card: real GoMax flexible adhesive bag · 'Raat ko aapke ghar mein bhi TADAK hua hai? 👇' · GoMax — The Adhesive Makers.",
+  "title": "Raat ke 2 baje... TADAK! (horror-comedy) · v2 (word-safe)",
+  "script": "WORD-SAFE PLAN (v2, after Sharad's concern about words like 'lachila' and 'tadak')\n1. VOICE FIRST: every line is generated as audio first (about 0.5 credit each), checked syllable by syllable, and sent to Sharad to hear. No video until he approves the voices.\n2. Risky words never need lip-sync:\n   • TADAK the sound = Claude's sound effect, not a spoken word.\n   • Tau's explanation and the fix are a VOICE-OVER in Tau's own voice (cloned from the Khokhli clip) over the tile close-up and the graphic, so no mouth is on screen and every word is ours.\n   • 'Lachila' is replaced by the everyday word 'flexible'.\n3. Lines that ARE lip-synced are short and simple (bhoot, Dadi, He Ram, kaun hai, amma ji). Bunty's one-word 'tadak!' is kept only if the voice test is clean; otherwise he just copies the sound with his hands and giggles.\n4. If any word still comes out wrong in a take, it's replaced in the edit with the approved audio (as done for masala and bolti), never a new video.\n\nSPOKEN LINES\nTake 1 · Bedroom, 2 am (9 s, lip-sync)\n  DADI: \"हे राम... कौन है?\"  (He Ram... kaun hai?)\n  BUNTY (whisper): \"दादी... भूत!\"  (Dadi... bhoot!)\nTake 2 · Hallway, torchlight (8 s, lip-sync)\n  DADI: \"भूत ने टाइल उठा दी!\"  (Bhoot ne tile utha di!)\nTake 3 · Same hallway, morning (7 s, lip-sync)\n  TAU (laughing softly): \"भूत-वूत कुछ नहीं, अम्मा जी।\"  (Bhoot-woot kuch nahi, amma ji.)\n  BUNTY (copying, giggling): \"तड़क!\"  (only if the voice test is clean)\nVoice-over (Tau's own voice, over the tile close-up + Claude's graphic, no lip-sync):\n  (v3, rewritten per Sharad to be more explanatory) \"देखो अम्मा जी, दिन की धूप में टाइल थोड़ी फैलती है, रात की ठंड में सिकुड़ती है। टाइलें सख़्त सीमेंट पर, बिना जगह छोड़े, एकदम सटा के लगा दीं, तो फैलने की जगह ही नहीं मिली। एक-दूसरे को धक्का दिया, और रात को... तड़क! इलाज सीधा है। Flexible adhesive लगाओ, जो टाइल के साथ थोड़ा हिल-डुल जाता है, और हर टाइल के बीच थोड़ी जगह छोड़ो। फिर ना टाइल उठेगी, ना कोई भूत आएगा।\"\nTake 4 · Bedroom, next night (6 s, lip-sync)\n  (silence, clock, Dadi's huge snore)\n  BUNTY (deadpan): \"अब भूत नहीं... दादी है।\"  (Ab bhoot nahi... Dadi hai.)\n\nCONTINUITY PLAN\n  • One house: bedroom and hallway set images made first (same tiles, doors, walls); every take uses its room's set image + each person's reference (Bunty, Dadi, Papa, the same Tau as Khokhli).\n  • Same night wardrobe throughout; Take 4 starts from a frame of Take 1.\n  • Storyboard stills of every take and transition shown here before any video.\nTRANSITIONS\n  1→2 follow Papa's torch beam into the hallway · 2→3 torchlight on the lifted tiles melts into morning sun, rooster crow first · 3→voice-over: push into the lifted tile, graphic opens from it, out to Tau with the real bag · → 4: morning fades to night-blue, 'Agli raat, 2 baje' · 4→end card: gentle slide.\n\nON-SCREEN TEXT (clean, premium)\n  0-2s black, '2:00 AM', TADAK! → 'Raat ke 2 baje... TADAK! 😱' · captions for every line · graphic labels · end: 'Raat ko aapke ghar mein bhi TADAK hua hai? 👇' · GoMax — The Adhesive Makers\nSOUND: TADAK cracks, clock, fan, crickets, rooster, snore by Claude. No music.\nPRODUCT: real GoMax flexible adhesive bag (Pure Flex P100 or Pure Set IS100, C2TES1), composited by Claude; claim = flexible / deformable as on the bag.",
+  "status": "archived",
+  "credits": "Higgsfield 720p with audio, about 7 credits a second: Take 1 bedroom 9 s ≈ 63 · Take 2 hallway 8 s ≈ 56 · Take 3 morning 7 s ≈ 49 · Take 4 bedroom 7 s ≈ 49 (1 s longer so Bunty's deadpan pause fits after the snore) = about 217 credits. Voice tests so far about 7 credits. I stop and ask before any retake.",
+  "emotion": "Silence and suspense → jump-scare (TADAK) → nervous comedy (Dadi with a belan) → shock (lifted tiles) → relief and 'aha' (Tau) → confidence (the fix) → big laugh (Dadi's snore)",
+  "history": [
+   {
+    "what": "v1 written by Claude after Sharad picked the 'Raat ke 2 baje' idea",
+    "when": "20 Nov, 4:05 am"
+   },
+   {
+    "what": "v2 word-safe plan; about 210 credits",
+    "when": "20 Nov, 4:20 am"
+   },
+   {
+    "what": "Script approved by Sharad (v2)",
+    "when": "20 Nov, 4:24 am"
+   },
+   {
+    "what": "Take 3 beats set per Sharad",
+    "when": "20 Nov, 10:55 am"
+   },
+   {
+    "what": "Voice test v2 (too many pauses; audit showed v1 better)",
+    "when": "20 Nov, 11:00 am"
+   },
+   {
+    "what": "Tau's voice-over rewritten; final voice track compiled from v1 + v2 + v3",
+    "when": "20 Nov, 1:05 pm"
+   },
+   {
+    "what": "On hold per Sharad: voices to come from another source, Higgsfield only for video",
+    "when": "20 Nov, 4:05 pm"
+   }
+  ],
+  "logline": "At 2 am a loud TADAK wakes a family. Dadi is sure it's a bhoot. By torchlight they find the hallway tiles lifted into a ridge. Next morning Tau explains: no bhoot, the tiles had no room to breathe. The fix: flexible adhesive and a gap between tiles. Next night at 2 am... the only scary sound left is Dadi's snore.",
+  "version": 2,
+  "audience": "Homeowners",
+  "duration": "about 35 sec · 9:16 · 4 scenes, joined smoothly",
+  "virality": "The first second is a black screen, a 2:00 clock and a loud TADAK: a sound that stops every scroll. Horror-comedy with a Haryanvi Dadi is a format people share with family. Many North Indian homes have heard tiles crack or seen them pop up, so they tag family ('hamare ghar mein bhi hua tha!'). The snore ending is the laugh people rewatch and send. Tau is the same trusted mistri as in the Khokhli reel, so he becomes a recurring character (series value). Different topic from Khokhli: this is about tile movement and gaps, not empty masala.",
+  "questions": "Before I spend credits, please answer and re-approve: (A) Exact Higgsfield quote is 210 credits for the 4 takes (63+56+49+42), over the 200-credit limit. OK to spend 210? (B) Did the voice test sound right to you (every line)? I make Take 4 first only after you OK the voices. (C) The 3 earlier questions: 1) new family + the same Tau OK? 2) Which bag for Tau's fix: Pure Flex P100 or Pure Set IS100? 3) Post on 26 Nov OK?",
+  "situation": "A new pakka house in Karnal, winter. Hot sunny days, cold nights. The hallway tiles were laid tight, without gaps, on a rigid cement bed. It's 2 am, the family is asleep: Bunty (8) shares the room with Dadi (about 70, sharp Haryanvi lady with a mala); Papa (about 40) sleeps nearby.",
+  "videoNote": "ARCHIVED (Dadi reel). Dropped by Sharad on 20 Nov: nobody liked it. Never make it.",
+  "changeNote": "",
+  "changeAttachments": []
+ }
+}

@@ -1,4 +1,15 @@
 {
+ "0456e2bcff7f47a2aa9f": {
+  "line": "Sardi mein bhi site band nahi hoti.",
+  "note": "TREND: Sheet Lehar winter reel (pull off quilt, shawl on, pose with chai); AI version tutorial 8 Dec (source: https://www.aitechwala.com/sheet-lehar-ai-video-trend-december-2026-prompt/, aggregator, treat as indicative). MECHANIC: quilt pulled off, then outfit swap. Copy: mistri pulls quilt off, then helmet, gloves and a GoMax bag on shoulder. HOW MADE: 2-min phone footage with a real mistri, free, no AI (so no AI label). Real people only, no Tiku. Virality 6/10 (seasonal, mechanic similar to the dropped outfit-transition idea, so check with Sharad).",
+  "type": "reel",
+  "added": "2026-12-15",
+  "emoji": "❄️",
+  "order": 50,
+  "title": "Sheet Lehar winter reel: mistri edition (quilt off, kaam shuru)",
+  "source": "Viral Scout",
+  "status": "waiting"
+ },
  "09812a058cd748a39945": {
   "line": "Aapka 2026 Wrapped: 1 saal, kitne bag, kitni deewarein",
   "note": "Trend: 2026 Wrapped year-end recap format (Gen Z graphics, slide per stat); even PM Modi posted one on 6 Dec 2026 so it is live this week. Proof: https://www.indiatvnews.com/news/india/the-constant-track-india-first-pm-modi-joins-2026-wrapped-trend-highlights-country-s-key-achievements-2026-12-06-1061205 . Mechanic: slide 1 = \"Your 2026 Wrapped\" title, each slide one big stat/title card (Top adhesive, Top mistri mistake, Most asked question), last slide recap + one CTA. GoMax version: ONLY real facts (bag codes, our own posts, real questions from comments); no invented numbers. Made free in code (Pillow, GoMax Pro style), no AI, no cost. Virality 7/10 (live trend, clean fit, but must use real data; trend peaks before end of Dec so post within ~week).",
@@ -9,6 +20,28 @@
   "title": "GoMax 2026 Wrapped: mistri ka saal",
   "source": "Viral Scout",
   "status": "made"
+ },
+ "0daec6292d0f4888bb2b": {
+  "line": "Mistri ke tools ka galat use? Hamare bag ka sahi use: ek hi baar mein pakka.",
+  "note": "TREND: viral clip of a man using a tile polishing machine on a friend teeth, comments call it Mistri Dental Service (Free Press Journal, undated, age unverified). MECHANIC: absurd misuse of site tool, comment joke. Copy: safe version, a caption-only meme of \"mistri services\" menu (Dental, Barber...) ending with \"Tile chipkana: GoMax\". Do NOT recreate unsafe stunts or use their footage. HOW MADE: free, text meme in code. Virality 5/10 (below 6, send only if Sharad likes it). Source: https://www.freepressjournal.in/viral/viral-video-man-sharpens-friends-teeth-using-tile-polishing-machine-netizens-call-it-mistri-dental-service",
+  "type": "meme",
+  "added": "2026-12-12",
+  "emoji": "😂",
+  "order": 51,
+  "title": "\"Suresh mistri dental service\" meme: tool-humour reel",
+  "source": "Viral Scout",
+  "status": "waiting"
+ },
+ "1d2befa62fde495e97c5": {
+  "line": "Dil toot gaya? Tension nahi... GoMax joint bhar denge.",
+  "note": "TREND: tile worker Naseem Alvi's routine grout-repair clip, catchphrase \"grout bhar denge\" reused as a joke on breakups, money problems, cracked heels, weddings (~3 weeks old, still spreading; source: https://www.newsminimalist.com/articles/tile-repairmans-grout-bhar-denge-becomes-viral-fix-it-meme-f69e9046, unverified view counts, page not fetched). MECHANIC: on-screen problem text, then the catchphrase audio drops, then a fix shot. Copy: 3 site problems (khokhli tile, kaala joint, dheela kona), each answered by the audio plus a real GoMax bag/joint filler shot. HOW MADE: free, real phone footage (trowel, joint filling), audio added in Instagram, no AI. Use only claims in doc 02. Check the audio is licensed for business accounts. Virality 7/10 (live, fits tile, but ~3 weeks old).",
+  "type": "reel",
+  "added": "2026-12-15",
+  "emoji": "🔥",
+  "order": 50,
+  "title": "\"Grout bhar denge\" audio: mistri fix-it meme",
+  "source": "Viral Scout",
+  "status": "waiting"
  },
  "1d9f808a85f64da5990e": {
   "line": "Ek deewar, do bag. Aap kaunsa chunoge?",
@@ -21,6 +54,56 @@
   "title": "This or That: mistri edition (P10 ya P20? comment karo)",
   "source": "Viral Scout",
   "status": "dropped"
+ },
+ "2026-12-15-idea-1": {
+  "by": "Claude",
+  "why": "Ek real epoxy finish har hafte. Hook: 'Grey tile pe kaunsa joint? Yeh dekho.' CTA: SHADE likho (shade card DM). Needs team phone footage of a real finished joint.",
+  "line": "Ek real epoxy finish har hafte. Hook: 'Grey tile pe kaunsa joint? Yeh dekho.' CTA: SHADE likho (shade card DM). Needs team phone footage of a real finished joint.",
+  "type": "post",
+  "added": "15 Dec",
+  "title": "Shade of the Week",
+  "source": "docs/reports/2026-12-15-new-page-ideas.md",
+  "status": "waiting"
+ },
+ "2026-12-15-idea-2": {
+  "by": "Claude",
+  "why": "Monthly real mistri spotlight; nominations by comment. Share goal. Needs team footage + Sharad's call on any gift/certificate.",
+  "line": "Monthly real mistri spotlight; nominations by comment. Share goal. Needs team footage + Sharad's call on any gift/certificate.",
+  "type": "post",
+  "added": "15 Dec",
+  "title": "Hunar Ka Samman · Mistri of the Month",
+  "source": "docs/reports/2026-12-15-new-page-ideas.md",
+  "status": "waiting"
+ },
+ "2026-12-15-idea-3": {
+  "by": "Claude",
+  "why": "Time-lapse of a real bathroom job (waterproofing → tile → epoxy). Save goal. Team shoots 3-5 s every few hours.",
+  "line": "Time-lapse of a real bathroom job (waterproofing → tile → epoxy). Save goal. Team shoots 3-5 s every few hours.",
+  "type": "post",
+  "added": "15 Dec",
+  "title": "Ek bathroom. 3 din. 20 second.",
+  "source": "docs/reports/2026-12-15-new-page-ideas.md",
+  "status": "waiting"
+ },
+ "2026-12-15-idea-4": {
+  "by": "Claude",
+  "why": "Back of failed tiles on renovation sites: why they went khokhli. Save/share. Team footage.",
+  "line": "Back of failed tiles on renovation sites: why they went khokhli. Save/share. Team footage.",
+  "type": "post",
+  "added": "15 Dec",
+  "title": "Tile Ka Postmortem",
+  "source": "docs/reports/2026-12-15-new-page-ideas.md",
+  "status": "waiting"
+ },
+ "2026-12-15-idea-5": {
+  "by": "Claude",
+  "why": "Festival card made in code, free. Share goal.",
+  "line": "Festival card made in code, free. Share goal.",
+  "type": "post",
+  "added": "15 Dec",
+  "title": "Lohri post (13 Jan 2027, confirm date)",
+  "source": "docs/reports/2026-12-15-new-page-ideas.md",
+  "status": "waiting"
  },
  "2b6487d2148d4f5e8c11": {
   "line": "\"Har kaam ka apna bag.\" Every thud of the bag swaps the bag and the job: floor > wall > vitrified > big slab > tile-on-tile > pool.",
@@ -178,6 +261,11 @@
     "who": "claude",
     "text": "Making it (free): game-style text on real tile footage. 'MISSION: shaadi se pehle bathroom'. Wrong way = WASTED, GoMax way = MISSION PASSED. No GTA logo or Rockstar art (copyright), only the meme style.",
     "when": "10 Dec, 02:53 PM IST"
+   },
+   {
+    "who": "claude",
+    "text": "Abhi tak ban nahi paya: 10 Dec ka 'Making it now' poora nahi hua, koi post nahi bana. Free hai (real tile footage + text), Claude agli Mac session mein banayega, phir Content mein Approve ke liye aayega.",
+    "when": "14 Dec, 03:48 AM IST"
    }
   ],
   "request": {
@@ -221,6 +309,15 @@
   "title": "Dealer & mason advocate army (Cipla-style)",
   "source": "Claude",
   "status": "idea"
+ },
+ "ai-tile-recipe-reel": {
+  "by": "Claude",
+  "cost": "Video: Runway Standard $19/mo (625 credits) or Flow on Mac; Voice: ElevenLabs top-up",
+  "note": "Sharad, 11 Dec: AI character reel like houmeindia's 'tile lagane ka sahi tarika' (12.9K likes), with the REAL GoMax bag, original character, poses and text (no copy).\nConcept: an original AI 'chef-mistri' (apron over work clothes, site-kitchen set) presents 'Aaj ki recipe: mazboot tile'. Ingredients card: GoMax P40 bag (real bag photo composited, not AI), saaf paani, notch trowel, bucket. Steps as recipe beats: 'Bag kholo… paani mein dheere milao… 5 minute rakho… kanghi chalao… tile dabao.' (Mixing ratio and wait time ONLY from the bag's printed instructions; Sharad to confirm.) Twist ending: 'Cement ki recipe? Woh khokhli banti hai 😄'. CTA: 'Recipe save karo · Comment karo RECIPE'. Voice = sticker text (ElevenLabs), power bed, AI label ON.\nTools + cost: 4 AI clips × 5 s. Runway (Free plan, ~120 credits) is not enough for 4 clips; Google Flow on the Mac (Veo) or Higgsfield (paused, 12.75 credits) are the other routes. ElevenLabs voice ~300–400 credits (only ~130 left). Needs Sharad's choice of tool + top-up before anything is generated.",
+  "post": "2026-12-23-reel-ai-tile-recipe",
+  "title": "AI reel: 'Mazboot tile ki recipe' (cooking-show style)",
+  "status": "made",
+  "plannedFor": ""
  },
  "bf730e546043470ca769": {
   "line": "\"Ghar wale: shaadi 10 din mein hai, flooring ho jayegi na?\" Stage 1 'ho jayega ji' > 5 'raat 2 baje bhi tile laga raha'. Stage 6: GoMax, kaam pakka, time pe.",
@@ -297,6 +394,17 @@
   "source": "Sharad",
   "status": "made"
  },
+ "d0b6dc5598a74849bc84": {
+  "line": "Thekedaar ne 10 baar bola: pehle primer, phir adhesive. Mistri: ek kaan se suna, dusre se nikaal.",
+  "note": "TREND: Instagram audio \"Pehle mein ek kaan se sunkar dusre se nikaal\" (Free Press Journal, undated, ~45.6K reels; age unverified, check audio tab before making). MECHANIC: person hears advice, audio line plays, reaction shot. Copy: mistri ignores correct-method advice, then tile hollow (sikka test) = payoff, GoMax right way. HOW MADE: free, 2-min phone footage of 2 people + our existing sikka clip; no AI. Virality 6/10 (audio age unverified). Source: https://www.freepressjournal.in/viral/new-instagram-trend-pehle-mein-ek-kaan-se-sunkar-dusre-se-nikaal-thi-inspire-reels-singer-aoora-tries-it-in-viral-video",
+  "type": "reel",
+  "added": "2026-12-12",
+  "emoji": "🔥",
+  "order": 50,
+  "title": "\"Ek kaan se suna, dusre se nikaal\" audio: mistri edition",
+  "source": "Viral Scout",
+  "status": "waiting"
+ },
  "d2b144ff262f416da60e": {
   "line": "\"Ew, tum toh site wale lagte ho.\" / \"Haan Shanaya… tumhare ghar ka har tile bhi kisi site wale ne lagaya hai.\" Snobby homeowner vs proud mistri, end on GoMax bag + end card.",
   "note": "Trend: 'Everybody's from the village, Shanaya' (Divyanshi Chauhan, @divivocal; Shanaya Kapoor reacted 19-20 Nov: https://telanganatoday.com/shanaya-kapoor-laughs-off-viral-everybodys-from-the-village-trend , https://www.siasat.com/watch-shanaya-kapoor-finally-reacts-to-viral-shanaya-meme-3581716/). No view counts published. Mechanic: one snobby line in a posh accent looking down on someone, cut, the same face/second person answers in flat sarcastic voice with 'Yes Shanaya, everybody is from the village'. GoMax: 3 beats, 8-10 s: (1) dressed-up girl in a new flat, nose up: 'Ew, you look like you're from site'; (2) mistri, cement on hands, deadpan: 'Haan Shanaya… tumhare 2BHK ka har tile bhi site wale ne lagaya hai'; (3) taps the floor, solid 'thak', GoMax P40 bag + end card. Audience: masons, contractors (pride), homeowners. Effort: low. Make: footage: 2 people, 2 lines, phone on a stand in any finished room + cement-dusty mistri (2 min). Own voices, no actress likeness. Move fast: trend is about a week old. Virality 8/10.",
@@ -349,6 +457,11 @@
     "who": "claude",
     "text": "Making it now (free): beat cuts from the real factory + site footage (bags, stitching, slab wall), one word pops on each beat. The team adds the Dilruba Dilnasheen audio inside Instagram when posting (licensed music only works there). Will be in Content for Approve.",
     "when": "10 Dec, 02:53 PM IST"
+   },
+   {
+    "who": "claude",
+    "text": "Abhi tak ban nahi paya: 10 Dec ka 'Making it now' poora nahi hua, koi post nahi bana. Free hai (real factory/site footage), Claude agli Mac session mein banayega. Audio team Instagram mein add karega.",
+    "when": "14 Dec, 03:48 AM IST"
    }
   ],
   "request": {

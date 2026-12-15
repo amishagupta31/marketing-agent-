@@ -1,0 +1,62 @@
+{
+ "main": {
+  "job": "Makes the day's posts, fixes your change requests, runs the checks, puts them in Today.",
+  "icon": "🎨",
+  "name": "Main agent",
+  "masla": "L",
+  "order": 1,
+  "lastRun": "15 Dec, 12:31 AM IST",
+  "lastNote": "15 Dec: no changes. 'changes' posts need a trend proof link or real/AI media (not invented); no approved posts awaiting tasks.",
+  "schedule": "Daily · 8:41 am"
+ },
+ "planner": {
+  "job": "Ranks ideas by demand × ease and plans next week with only the best.",
+  "icon": "🗓",
+  "name": "Weekly planner",
+  "masla": "S",
+  "order": 5,
+  "lastRun": "14 Dec, 09:55 AM IST",
+  "lastNote": "Wrote plan-week-2026-12-21, added Dealer Sunday 03 + Sharad task",
+  "schedule": "Sundays · 6:47 pm"
+ },
+ "reviewer": {
+  "job": "Checks every claim, product code and number against the brand guide.",
+  "icon": "🛡",
+  "name": "Reviewer",
+  "masla": "L",
+  "order": 6,
+  "lastRun": "14 Dec, 12:31 AM IST",
+  "lastNote": "Reviewed 7 ready posts, all OK (galti3 v5 + 6 Site Notes carousels)",
+  "schedule": "Daily · 9:41 am"
+ },
+ "scout": {
+  "job": "Maps our profile and competitors, finds what went viral this week and why.",
+  "icon": "🔭",
+  "name": "Viral Scout",
+  "masla": "M + A",
+  "order": 4,
+  "lastRun": "15 Dec, 05:07 AM IST",
+  "lastNote": "Added 2 ideas (Grout bhar denge, Sheet Lehar) + report",
+  "schedule": "Saturdays · 11:23 am"
+ },
+ "tracker": {
+  "job": "Pulls views, skips, saves, shares and comments; compares hooks; tells you what worked.",
+  "icon": "📈",
+  "name": "Post tracker",
+  "masla": "A/B",
+  "order": 3,
+  "lastRun": "23 Nov, 1:13 pm",
+  "lastNote": "Instagram still not connected in Windsor; Facebook only. Old team posts got 1 share each. No A/B result yet.",
+  "schedule": "Paused until Windsor reconnect"
+ },
+ "watcher": {
+  "job": "Chat answers come instantly from Claude in the Control Room. The watcher does the media work (new versions, covers, 'Make one like this') the moment it's asked, with an hourly backup check and a full check of ideas and to-dos 3 times a day.",
+  "icon": "👀",
+  "name": "Control Room watcher",
+  "masla": "L",
+  "order": 2,
+  "lastRun": "15 Dec, 08:13 AM IST",
+  "lastNote": "No chats pending. 14 reviewer send-backs (virality gate/visual hook, steel fibre facts, Nepal ad claims) and task f306c9 (2 Make-it ideas) left for the Mac session: no ffmpeg on the cloud runner, no trend proof invented.",
+  "schedule": "Instant (woken by the Control Room) + hourly backup"
+ }
+}

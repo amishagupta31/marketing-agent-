@@ -1,0 +1,50 @@
+{
+ "accounts": {
+  "list": [
+   {
+    "id": "main",
+    "name": "GoMax old account",
+    "handle": "@_gomax_industries",
+    "business": "gomax",
+    "postedBy": "team"
+   },
+   {
+    "id": "new",
+    "name": "GoMax new account",
+    "handle": "@gomaxindustries",
+    "business": "gomax",
+    "postedBy": "claude"
+   },
+   {
+    "id": "mehshafa",
+    "name": "Mehshafa",
+    "handle": "",
+    "business": "mehshafa",
+    "postedBy": "claude"
+   }
+  ],
+  "note": "Sanidhi Garg's dashboard runs clients: GoMax (old: team posts; new @gomaxindustries: system posts) and Mehshafa (system posts)."
+ },
+ "agent": {
+  "since": "2026-11-21T15:37:34Z",
+  "working": [],
+  "lastNote": "Watcher cloud run: no chats or idea presses pending; 14 reviewer send-backs and 2 Make-it tasks need a Mac session (no ffmpeg here); nothing changed",
+  "lastCheck": "15 Dec, 08:13 AM IST"
+ },
+ "business": {
+  "name": "GoMax Industries",
+  "sell": "Tile adhesives, tile grouts and epoxy grout for floors and walls: home bathrooms, kitchens, large vitrified tiles, outdoor and heavy stone.",
+  "never": "No invented numbers, tests, customers or claims; no AI content of Tiku Talsania (real clips only); real GoMax bag photos only (no AI packaging); no place name unless needed (then Karnal & Germany); AI label on AI visuals",
+  "voice": "Hinglish, warm and funny like a mistri friend; short lines; series and characters (Galti Pakdo, Tau Ki Adalat, Tiku ji Ka Gyaan); catchphrase: Koi bhi chalega? Nahi chalega!",
+  "formats": "Trend reels (virality first), episode series, explainer carousels that people save, daily story games, memes, dealer posts on Sunday",
+  "audience": "Masons (mistri), contractors (thekedaar), dealers, architects and homeowners in North India",
+  "products": "Pure Tile P10 (C1T) · Pure Tile P20 (C1TE) · Pure Set P40 (C2TE) · IS100 · Pure Flex P100 (C2TES1) · Ultra · Purepoxy HG 1200 epoxy grout (22 shades) · Pure Clean",
+  "different": "German chemistry; Tiku Talsania trusts GoMax (printed on the pack); one brand with the full range for dealers; codes printed clearly on every bag"
+ },
+ "goal": {
+  "target": 20000,
+  "updated": "23 Nov, 1:13 pm (Instagram not connected; last known 866)",
+  "followers": 866,
+  "deadlineLabel": "19 Dec"
+ }
+}

@@ -26,6 +26,13 @@
   "owner": "Sharad",
   "title": "Send real photos + specs: floor hardener, PP fibre, steel fibre, micro silica (for the WhatsApp ads)"
  },
+ "219248efa84b475db936": {
+  "done": false,
+  "order": 50,
+  "owner": "Sharad",
+  "title": "Next week's plan is ready (21–27 Dec): see docs/plans/plan-week-2026-12-21.md",
+  "detail": "Week: Rashifal W2 (Mon), Grout shades (Tue), Tile sahi tareeka reel (Wed, ready), Galti static (Thu), Tiku Ep 4 (Fri, real clips only), Site Notes C1 (Sat), NEW Dealer Sunday 03 (Sun). 0 AI generation. Please confirm Tau actor and the 22 vs 29 Dec grout date."
+ },
  "2dbb488cc1cc464485c2": {
   "done": true,
   "order": 50,
@@ -288,6 +295,20 @@
   "order": 5,
   "owner": "Claude",
   "title": "Instagram reconnected in Windsor (10 Dec). VS Code: pull real per-post numbers into Insights"
+ },
+ "f306c9ad35334aaaa3d6": {
+  "done": false,
+  "order": 40,
+  "owner": "Claude",
+  "title": "Make the 2 Make-it ideas (requested 10 Dec, not made yet): GTA 6 Mission Tile Passed, Dilruba Dilnasheen beat edit",
+  "detail": "Both were acknowledged on 10 Dec but no post was created and the idea status is still idea. Free (real footage, ffmpeg/Pillow). Make each as a new post (status ready, ideaId), set idea status made + postId, reply in thread. Use no GTA logo or Rockstar art; music is added in Instagram only."
+ },
+ "f36d9067ce2b43159587": {
+  "done": false,
+  "order": 50,
+  "owner": "Sanidhi",
+  "title": "Add virality score + named visual hook to 10 posts sent back by Reviewer",
+  "detail": "Mistri-meet reels (kanak, epoxy-sampling-site, stage-demo, green-hall, banquet, lucky-draw), daily story set, and carousels epoxy-why, epoxy-sampling, mistri-meet. Needs a Mac session: look at first 1.5 s of each, pick a live Viral Scout trend with proof link, set virality {score>=6, gate}. Steel-fibre carousel also needs Sharad to confirm the claims for the brand guide. Wrapped 2026 reel still waits for the Flow redesign on the Mac."
  },
  "f8095c91090743c1b0a2": {
   "done": true,
