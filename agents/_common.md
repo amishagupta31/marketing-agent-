@@ -40,6 +40,8 @@ Any post that promises something later ("answer kal pin karenge", "part 2 kal", 
 
 - **Read docs/rules/25-reel-learnings-dec.md before any reel** (audio with power, voice = sticker text, 18–22 s, real > AI, never reveal dealers, vary fonts, keyword CTA, reviewer agent).
 
+- **Audience data rules (docs/rules/31-audience-learnings.md, 15 Dec):** second 1 = real moving shot; real footage before AI; 18–24 s; one goal per post; comment CTA = benefit keyword (DEALER/MEET), never a guessing game; judge by skip, saves and shares per 1k.
+
 - **Voice = human-sounding FEMALE voice, every time** (docs/rules/30-voice.md, Sharad 13 Dec): `scripts/voice/say.py`, check the printed phonemes (balcony, adhesive, flexible) before rendering.
 
 - **Voice-over = on-screen text, word for word, in sync** (doc 13, 10 Dec). Every reel with narration: sticker table first, one line per sticker at its start time, transcribe and compare before sending.

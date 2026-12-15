@@ -30,6 +30,7 @@ At the start of every VS Code session, start the live bridge with the Monitor to
 4i. `docs/rules/27-youtube.md` + `agents/youtube.md`: every finished reel also goes to YouTube (@gomaxindustries) as a Short. Write `posts/<id>.youtube` {title, description, tags from RapidTags, pinned, playlist, aiLabel}; the Control Room's YouTube switch shows the team everything needed to upload (Sharad, 12 Dec).
 4j. `docs/rules/29-whatsapp-community.md`: the same videos go to the GoMax WhatsApp Community (Announcements) with a WhatsApp message in `posts/<id>.whatsapp`. Control Room switch order: Instagram · YouTube · WhatsApp (logos).
 4k. `docs/rules/30-voice.md`: EVERY generated voice-over is a human-sounding female voice; check pronunciation of every word before rendering (Sharad, 13 Dec).
+4l. `docs/rules/31-audience-learnings.md`: what GoMax's audience actually does (Instagram data, 15 Dec): real moving shot in second 1, real footage before AI, 18–24 s, one goal per post, keyword CTAs not guessing games. Read before planning any post.
 4c. `docs/rules/19-visual-hook.md`: every video opens with a visual hook in 0–1.5 s (Sharad, 27 Nov).
 4b. `docs/rules/18-gomax-pro-style.md`: the visual style for every post and cover (clean, premium; Sharad asked 24 Nov).
 5. `docs/playbooks/12-playbook-formats-audiences-ai-video.md` for formats, audiences, Tiku rules, AI reels.
