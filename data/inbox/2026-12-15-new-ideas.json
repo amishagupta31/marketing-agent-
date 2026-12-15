@@ -1,0 +1,62 @@
+[
+ {
+  "op": "set",
+  "collection": "ideas",
+  "id": "2026-12-15-idea-1",
+  "data": {
+   "title": "Shade of the Week",
+   "why": "Ek real epoxy finish har hafte. Hook: 'Grey tile pe kaunsa joint? Yeh dekho.' CTA: SHADE likho (shade card DM). Needs team phone footage of a real finished joint.",
+   "status": "waiting",
+   "by": "Claude",
+   "source": "docs/reports/2026-12-15-new-page-ideas.md"
+  }
+ },
+ {
+  "op": "set",
+  "collection": "ideas",
+  "id": "2026-12-15-idea-2",
+  "data": {
+   "title": "Hunar Ka Samman · Mistri of the Month",
+   "why": "Monthly real mistri spotlight; nominations by comment. Share goal. Needs team footage + Sharad's call on any gift/certificate.",
+   "status": "waiting",
+   "by": "Claude",
+   "source": "docs/reports/2026-12-15-new-page-ideas.md"
+  }
+ },
+ {
+  "op": "set",
+  "collection": "ideas",
+  "id": "2026-12-15-idea-3",
+  "data": {
+   "title": "Ek bathroom. 3 din. 20 second.",
+   "why": "Time-lapse of a real bathroom job (waterproofing → tile → epoxy). Save goal. Team shoots 3-5 s every few hours.",
+   "status": "waiting",
+   "by": "Claude",
+   "source": "docs/reports/2026-12-15-new-page-ideas.md"
+  }
+ },
+ {
+  "op": "set",
+  "collection": "ideas",
+  "id": "2026-12-15-idea-4",
+  "data": {
+   "title": "Tile Ka Postmortem",
+   "why": "Back of failed tiles on renovation sites: why they went khokhli. Save/share. Team footage.",
+   "status": "waiting",
+   "by": "Claude",
+   "source": "docs/reports/2026-12-15-new-page-ideas.md"
+  }
+ },
+ {
+  "op": "set",
+  "collection": "ideas",
+  "id": "2026-12-15-idea-5",
+  "data": {
+   "title": "Lohri post (13 Jan 2027, confirm date)",
+   "why": "Festival card made in code, free. Share goal.",
+   "status": "waiting",
+   "by": "Claude",
+   "source": "docs/reports/2026-12-15-new-page-ideas.md"
+  }
+ }
+]
