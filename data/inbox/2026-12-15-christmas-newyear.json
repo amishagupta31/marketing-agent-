@@ -1,0 +1,124 @@
+[
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2026-12-25-static-christmas",
+  "data": {
+   "date": "2026-12-25",
+   "time": "10:00 am",
+   "format": "Static + story",
+   "series": "Festivals",
+   "title": "Merry Christmas: khushiyaan tile ki tarah pakki",
+   "audience": "Everyone",
+   "status": "ready",
+   "version": 1,
+   "platforms": "Instagram",
+   "language": "Hinglish",
+   "accounts": [
+    "main",
+    "new"
+   ],
+   "aiLabel": false,
+   "caption": "Merry Christmas 🎄\nKhushiyaan har ghar mein tile ki tarah pakki rahein.\n\nHar mistri, har dealer, har ghar ko GoMax parivaar ki taraf se Christmas ki shubhkaamnayein.\n\n#merrychristmas #gomax #tileadhesive #christmas2026 #ghar",
+   "why": "Festival greeting (the Gurpurab greeting was one of our best share-rate posts). Christmas tree built from tiles with gold joints, premium dark look, made in code, free. Post + matching story.",
+   "virality": {
+    "score": 6,
+    "gate": "Festival greeting: share format that worked (Gurpurab)"
+   },
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/fest/xmas_post.jpg",
+     "media/fest/xmas_story.jpg"
+    ],
+    "download": [
+     "media/full/fest/xmas_post.jpg",
+     "media/full/fest/xmas_story.jpg"
+    ]
+   },
+   "whatsapp": {
+    "text": "*Merry Christmas* 🎄\nKhushiyaan har ghar mein tile ki tarah pakki rahein.\n\n_GoMax — The Adhesive Makers_",
+    "where": "Announcements",
+    "state": "ready",
+    "date": "2026-12-25",
+    "time": "9:00 am"
+   },
+   "history": [
+    {
+     "when": "15 Dec",
+     "what": "v1 made by Claude (code, free): post 1080x1350 + story 1080x1920. Needs your Approve.",
+     "by": "Claude"
+    }
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "collection": "posts",
+  "id": "2027-01-01-reel-newyear",
+  "data": {
+   "date": "2027-01-01",
+   "time": "10:00 am",
+   "format": "Reel",
+   "series": "Festivals",
+   "title": "Naya saal mubarak: 2026 → 2027 tile flip",
+   "audience": "Everyone",
+   "status": "ready",
+   "version": 1,
+   "platforms": "Instagram",
+   "language": "Hinglish",
+   "accounts": [
+    "main",
+    "new"
+   ],
+   "aiLabel": false,
+   "caption": "Naya saal mubarak! 🎉 Is saal ka har kaam, pakka.\n\nShukriya har mistri, har dealer, har ghar ka. 2027 mein bhi, pakki jodi.\n\nApne mistri aur dealer dost ko bhejo 👇\n\n#happynewyear2027 #gomax #tileadhesive #newyear #mistri",
+   "why": "12.6 s New Year reel made in code (free): four tiles show 2026, the last tile flips to 7; thank-you to mistris, dealers, homes. Female voice (rule 30), every word checked; moving tiles in second 1 (rule 31); share CTA.",
+   "virality": {
+    "score": 6,
+    "gate": "Festival greeting, share CTA; moving first second"
+   },
+   "audio": "Female Hindi voice (Kokoro hf_beta, Apache 2.0): 'Naya saal mubarak! Is saal ka har kaam, pakka.' / 'Shukriya, har mistri, har dealer, har ghar ka.' / '2027 mein bhi, pakki jodi. GoMax.' Our beat + sparkle.",
+   "media": {
+    "src": "media/fest/newyear_2027_v1.mp4",
+    "type": "video",
+    "poster": "media/fest/newyear_2027_v1_poster.jpg",
+    "download": [
+     "media/full/fest/newyear_2027_v1.mp4"
+    ]
+   },
+   "youtube": {
+    "title": "Naya Saal Mubarak 2027 | GoMax",
+    "description": "Naya saal mubarak! Is saal ka har kaam, pakka. Shukriya har mistri, har dealer, har ghar ka. 2027 mein bhi, pakki jodi.\n\n#Shorts #happynewyear2027 #gomax",
+    "tags": [
+     "happy new year 2027",
+     "gomax",
+     "tile adhesive",
+     "new year wishes",
+     "mistri"
+    ],
+    "pinned": "Aapka 2027 ka pehla kaam kya hai? Comment karo.",
+    "playlist": "GoMax",
+    "category": "People & Blogs",
+    "aiLabel": false,
+    "status": "ready",
+    "date": "2027-01-01",
+    "time": "10:00 am"
+   },
+   "whatsapp": {
+    "text": "*Naya saal mubarak!* 🎉\nIs saal ka har kaam, pakka.\nShukriya har mistri, har dealer, har ghar ka.\n\n_GoMax — The Adhesive Makers_",
+    "where": "Announcements",
+    "state": "ready",
+    "date": "2027-01-01",
+    "time": "9:00 am"
+   },
+   "history": [
+    {
+     "when": "15 Dec",
+     "what": "v1 made by Claude (code, free). Needs your Approve.",
+     "by": "Claude"
+    }
+   ]
+  }
+ }
+]
