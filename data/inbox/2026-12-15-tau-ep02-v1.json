@@ -1,0 +1,60 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-20-reel-tau-adalat-ep02",
+  "data": {
+   "version": 1,
+   "status": "ready",
+   "aiLabel": true,
+   "caption": "Tau Ki Adalat, Mukadma No. 2: Sarakti Tile vs Saada Masala 😄\n\nDeewar pe tile ka wazan neeche khinchta hai. Isliye deewar ki tile ke liye bag pe T dekho: C1TE tile adhesive, tile neeche nahi sarakti. GoMax Pure Tile P20 (C1TE).\n\nKoi bhi chalega? Nahi chalega. Apne mistri ko bhejo 👇\n\n#tileadhesive #walltiles #tilefixing #mistri #gomax",
+   "youtube": {
+    "title": "Tau Ki Adalat Mukadma 02: Sarakti Tile vs Saada Masala | GoMax",
+    "description": "Deewar ki tile neeche kyun sarakti hai? Tau ki adalat mein faisla: deewar pe tile ka wazan neeche khinchta hai, isliye bag pe T dekho, C1TE tile adhesive. GoMax Pure Tile P20 (C1TE) deewar ke liye.\n\nKoi bhi chalega? Nahi chalega.\n\n#Shorts #tileadhesive #gomax",
+    "tags": [
+     "tile adhesive",
+     "wall tile fixing",
+     "c1te tile adhesive",
+     "tile sliding wall",
+     "gomax",
+     "tile mistri",
+     "tau ki adalat"
+    ],
+    "pinned": "Aapke ghar mein kabhi deewar ki tile sarki? Comment karo.",
+    "playlist": "Tau Ki Adalat",
+    "category": "Howto & Style",
+    "aiLabel": true,
+    "status": "ready",
+    "date": "2026-12-20",
+    "time": "7:30 pm"
+   },
+   "whatsapp": {
+    "text": "*Tau Ki Adalat · Mukadma 02* ⚖️\nSarakti Tile vs Saada Masala 😄\n\nDeewar pe tile ka wazan neeche khinchta hai. Deewar ki tile ke liye bag pe *T* dekho: *C1TE*. GoMax Pure Tile P20.\n\nKoi bhi chalega? Nahi chalega. Apne mistri ko bhejo.",
+    "where": "Announcements",
+    "state": "ready",
+    "date": "2026-12-20",
+    "time": "7:00 pm"
+   },
+   "audio": "Voices: Tile = human-sounding female voice; Tau and Masala = male character voices (Kokoro hi voices, Apache 2.0). Our own beat, gavel, thud, applause. Every word's pronunciation checked.",
+   "media": {
+    "src": "media/tau_ep02_v1.mp4",
+    "type": "video",
+    "poster": "media/tau_ep02_v1_poster.jpg",
+    "download": [
+     "media/full/tau_ep02_v1.mp4"
+    ]
+   },
+   "virality": {
+    "score": 6,
+    "gate": "Series format (Mukadma 01 reached ~1k views), share CTA 'mistri ko bhejo'; humour series get few saves (31-audience-learnings), so judge by shares"
+   }
+  }
+ },
+ {
+  "op": "history",
+  "collection": "posts",
+  "id": "2026-12-20-reel-tau-adalat-ep02",
+  "what": "v1 made by Claude: 25 s. Same Tau/court/characters as Mukadma 01 (its clips reused for court, Masala and verdict), 2 new scenes (tile sliding down the wall, Tau's lathi on the slipped tile; Runway images, 8 credits), real P20 bag card, share CTA. Needs your Approve.",
+  "by": "Claude"
+ }
+]
