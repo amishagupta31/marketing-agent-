@@ -884,9 +884,9 @@ const dayOf=p=>p.status==="posted"?(String(p.postedDate||"").slice(0,10)||p.post
 function renderCalendar(){
   const el=$('[data-panel="calendar"]');
   if(isYT()){const v=vposts().filter(p=>(typeOfPost(p)==="reel"||ytOf(p))&&ytOf(p)&&(ytOf(p).plan||ytOf(p).date)&&!["archived","paused"].includes(p.status));
-    const day=p=>{const y=ytOf(p);return ytSt(p)==="uploaded"&&y.date?y.date:y.plan};const by={};v.forEach(p=>{(by[day(p)]=by[day(p)]||[]).push(p)});
-    const keys=Object.keys(by).sort(),d0=new Date(TODAY+"T00:00:00"),mon=addDays(TODAY,-((d0.getDay()+6)%7));
-    const from=state.ytPast?(keys[0]||TODAY):mon,to=keys[keys.length-1]||TODAY;let days=[];for(let d=from;d<=to;d=addDays(d,1))days.push(d);
+    const day=p=>{const y=ytOf(p);return ytSt(p)==="uploaded"&&y.date?y.date:(y.plan||y.date)};const by={};v.forEach(p=>{(by[day(p)]=by[day(p)]||[]).push(p)});
+    const keys=Object.keys(by).filter(k=>/^\d{4}-\d\d-\d\d$/.test(k)).sort(),d0=new Date(TODAY+"T00:00:00"),mon=addDays(TODAY,-((d0.getDay()+6)%7));
+    const from=state.ytPast?(keys[0]||TODAY):mon,to=keys[keys.length-1]||TODAY;let days=[];for(let d=from,n=0;d<=to&&n<800;d=addDays(d,1),n++)days.push(d);
     const isSun=d=>new Date(d+"T00:00:00").getDay()===0;
     const row=p=>{const y=ytOf(p),th=thumbOf(p),up=ytSt(p)==="uploaded",d=day(p);return `<div class="row click" data-open="p:${esc(p.id)}" data-dt="${PL().tab}"><span class="thumb" style="${th?`background-image:url('${esc(th)}')`:""}">${th?"":ic("film")}</span><div class="tx"><span class="tt">${esc(ttl(p))}</span><span class="sb">${esc(y.time||"7:30 pm")}${up?"":d<TODAY?" · missed, do it now":""}</span></div>${up?`<span class="pill t-good">${ic("check",13)} ${isWA()?"Sent":"Posted"}${y.date?" · "+esc(fmtD(y.date).replace(/^\w+, /,"")):""}</span>`:`<button class="btn sm ${d<=TODAY?"pri":""}" data-a="calMark" data-id="${esc(p.id)}">${ic("check",14)}${isWA()?"Mark sent":"Mark posted"}</button>`}</div>`};
     const sent=v.filter(p=>ytSt(p)==="uploaded").length;

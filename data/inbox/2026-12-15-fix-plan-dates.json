@@ -1,0 +1,116 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-17-reel-galti3-balcony",
+  "data": {
+   "youtube": {
+    "tags": [
+     "balcony tile",
+     "tile adhesive",
+     "outdoor tile fixing",
+     "flexible tile adhesive",
+     "tile popping",
+     "gomax",
+     "tile mistri"
+    ],
+    "time": "7:30 pm",
+    "title": "Is balcony mein 3 galtiyan hain | Galti Pakdo Ep 3 | GoMax",
+    "pinned": "Aapke ghar mein kaunsi galti dikhi? Apne mistri ko bhejo.",
+    "status": "ready",
+    "aiLabel": true,
+    "category": "Howto & Style",
+    "playlist": "Galti Pakdo",
+    "description": "Balcony ki tile kyun uthti hai? 3 galtiyan: tile utth gayi (dhoop mein phailti hai), joint mein daraar aur kaai, paani ruka (drain ki taraf dhalaan nahi). Bahar ki tile ke liye flexible tile adhesive: GoMax Pure Flex P100 (C2TES1).\n\n#Shorts #tileadhesive #gomax",
+    "plan": "2026-12-24"
+   },
+   "whatsapp": {
+    "text": "*Galti Pakdo · Ep 3* 🔍\nIs balcony mein 3 galtiyan hain:\n1. Tile utth gayi (dhoop mein phailti hai)\n2. Joint mein daraar aur kaai\n3. Paani ruka, drain ki taraf dhalaan nahi\n\nBahar ki tile ke liye flexible adhesive: *GoMax Pure Flex P100*.\nApne mistri ko bhejo 👇",
+    "time": "7:00 pm",
+    "state": "ready",
+    "where": "Announcements",
+    "plan": "2026-12-24"
+   }
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-20-reel-tau-adalat-ep02",
+  "data": {
+   "youtube": {
+    "tags": [
+     "tile adhesive",
+     "wall tile fixing",
+     "c1te tile adhesive",
+     "tile sliding wall",
+     "gomax",
+     "tile mistri",
+     "tau ki adalat"
+    ],
+    "time": "7:30 pm",
+    "title": "Tau Ki Adalat Mukadma 02: Sarakti Tile vs Saada Masala | GoMax",
+    "pinned": "Aapke ghar mein kabhi deewar ki tile sarki? Comment karo.",
+    "status": "ready",
+    "aiLabel": true,
+    "category": "Howto & Style",
+    "playlist": "Tau Ki Adalat",
+    "description": "Deewar ki tile neeche kyun sarakti hai? Tau ki adalat mein faisla: deewar pe tile ka wazan neeche khinchta hai, isliye bag pe T dekho, C1TE tile adhesive. GoMax Pure Tile P20 (C1TE) deewar ke liye.\n\nKoi bhi chalega? Nahi chalega.\n\n#Shorts #tileadhesive #gomax",
+    "plan": "2026-12-20"
+   },
+   "whatsapp": {
+    "text": "*Tau Ki Adalat · Mukadma 02* ⚖️\nSarakti Tile vs Saada Masala 😄\n\nDeewar pe tile ka wazan neeche khinchta hai. Deewar ki tile ke liye bag pe *T* dekho: *C1TE*. GoMax Pure Tile P20.\n\nKoi bhi chalega? Nahi chalega. Apne mistri ko bhejo.",
+    "time": "7:00 pm",
+    "state": "ready",
+    "where": "Announcements",
+    "plan": "2026-12-20"
+   }
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-25-static-christmas",
+  "data": {
+   "whatsapp": {
+    "text": "*Merry Christmas* 🎄\nKhushiyaan har ghar mein tile ki tarah pakki rahein.\n\n_GoMax — The Adhesive Makers_",
+    "time": "9:00 am",
+    "state": "ready",
+    "where": "Announcements",
+    "plan": "2026-12-25"
+   }
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2027-01-01-reel-newyear",
+  "data": {
+   "youtube": {
+    "tags": [
+     "happy new year 2027",
+     "gomax",
+     "tile adhesive",
+     "new year wishes",
+     "mistri"
+    ],
+    "time": "10:00 am",
+    "title": "Naya Saal Mubarak 2027 | GoMax",
+    "pinned": "Aapka 2027 ka pehla kaam kya hai? Comment karo.",
+    "status": "ready",
+    "aiLabel": false,
+    "category": "People & Blogs",
+    "playlist": "GoMax",
+    "description": "Naya saal mubarak! Is saal ka har kaam, pakka. Shukriya har mistri, har dealer, har ghar ka. 2027 mein bhi, pakki jodi.\n\n#Shorts #happynewyear2027 #gomax",
+    "plan": "2027-01-01"
+   },
+   "whatsapp": {
+    "text": "*Naya saal mubarak!* 🎉\nIs saal ka har kaam, pakka.\nShukriya har mistri, har dealer, har ghar ka.\n\n_GoMax — The Adhesive Makers_",
+    "time": "9:00 am",
+    "state": "ready",
+    "where": "Announcements",
+    "plan": "2027-01-01"
+   }
+  }
+ }
+]
