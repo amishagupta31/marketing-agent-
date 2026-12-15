@@ -1,0 +1,194 @@
+[
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-26-carousel-sitenotes-c1",
+  "data": {
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/edu/c1_s01.jpg",
+     "media/edu/c1_s02.jpg",
+     "media/edu/c1_s03.jpg",
+     "media/edu/c1_s04.jpg",
+     "media/edu/c1_s05.jpg",
+     "media/edu/c1_s06.jpg",
+     "media/edu/c1_s07.jpg",
+     "media/edu/c1_s08.jpg",
+     "media/edu/c1_s09.jpg"
+    ],
+    "download": [
+     "media/full/edu/c1_s01.jpg",
+     "media/full/edu/c1_s02.jpg",
+     "media/full/edu/c1_s03.jpg",
+     "media/full/edu/c1_s04.jpg",
+     "media/full/edu/c1_s05.jpg",
+     "media/full/edu/c1_s06.jpg",
+     "media/full/edu/c1_s07.jpg",
+     "media/full/edu/c1_s08.jpg",
+     "media/full/edu/c1_s09.jpg"
+    ]
+   }
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-27-carousel-sitenotes-c2",
+  "data": {
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/edu/c2_s01.jpg",
+     "media/edu/c2_s02.jpg",
+     "media/edu/c2_s03.jpg",
+     "media/edu/c2_s04.jpg",
+     "media/edu/c2_s05.jpg",
+     "media/edu/c2_s06.jpg",
+     "media/edu/c2_s07.jpg",
+     "media/edu/c2_s08.jpg",
+     "media/edu/c2_s09.jpg"
+    ],
+    "download": [
+     "media/full/edu/c2_s01.jpg",
+     "media/full/edu/c2_s02.jpg",
+     "media/full/edu/c2_s03.jpg",
+     "media/full/edu/c2_s04.jpg",
+     "media/full/edu/c2_s05.jpg",
+     "media/full/edu/c2_s06.jpg",
+     "media/full/edu/c2_s07.jpg",
+     "media/full/edu/c2_s08.jpg",
+     "media/full/edu/c2_s09.jpg"
+    ]
+   }
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-28-carousel-sitenotes-c3",
+  "data": {
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/edu/c3_s01.jpg",
+     "media/edu/c3_s02.jpg",
+     "media/edu/c3_s03.jpg",
+     "media/edu/c3_s04.jpg",
+     "media/edu/c3_s05.jpg",
+     "media/edu/c3_s06.jpg",
+     "media/edu/c3_s07.jpg",
+     "media/edu/c3_s08.jpg",
+     "media/edu/c3_s09.jpg"
+    ],
+    "download": [
+     "media/full/edu/c3_s01.jpg",
+     "media/full/edu/c3_s02.jpg",
+     "media/full/edu/c3_s03.jpg",
+     "media/full/edu/c3_s04.jpg",
+     "media/full/edu/c3_s05.jpg",
+     "media/full/edu/c3_s06.jpg",
+     "media/full/edu/c3_s07.jpg",
+     "media/full/edu/c3_s08.jpg",
+     "media/full/edu/c3_s09.jpg"
+    ]
+   }
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-29-carousel-sitenotes-c4",
+  "data": {
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/edu/c4_s01.jpg",
+     "media/edu/c4_s02.jpg",
+     "media/edu/c4_s03.jpg",
+     "media/edu/c4_s04.jpg",
+     "media/edu/c4_s05.jpg",
+     "media/edu/c4_s06.jpg",
+     "media/edu/c4_s07.jpg",
+     "media/edu/c4_s08.jpg",
+     "media/edu/c4_s09.jpg"
+    ],
+    "download": [
+     "media/full/edu/c4_s01.jpg",
+     "media/full/edu/c4_s02.jpg",
+     "media/full/edu/c4_s03.jpg",
+     "media/full/edu/c4_s04.jpg",
+     "media/full/edu/c4_s05.jpg",
+     "media/full/edu/c4_s06.jpg",
+     "media/full/edu/c4_s07.jpg",
+     "media/full/edu/c4_s08.jpg",
+     "media/full/edu/c4_s09.jpg"
+    ]
+   }
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-30-carousel-sitenotes-c5",
+  "data": {
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/edu/c5_s01.jpg",
+     "media/edu/c5_s02.jpg",
+     "media/edu/c5_s03.jpg",
+     "media/edu/c5_s04.jpg",
+     "media/edu/c5_s05.jpg",
+     "media/edu/c5_s06.jpg",
+     "media/edu/c5_s07.jpg",
+     "media/edu/c5_s08.jpg",
+     "media/edu/c5_s09.jpg"
+    ],
+    "download": [
+     "media/full/edu/c5_s01.jpg",
+     "media/full/edu/c5_s02.jpg",
+     "media/full/edu/c5_s03.jpg",
+     "media/full/edu/c5_s04.jpg",
+     "media/full/edu/c5_s05.jpg",
+     "media/full/edu/c5_s06.jpg",
+     "media/full/edu/c5_s07.jpg",
+     "media/full/edu/c5_s08.jpg",
+     "media/full/edu/c5_s09.jpg"
+    ]
+   }
+  }
+ },
+ {
+  "op": "merge",
+  "collection": "posts",
+  "id": "2026-12-31-carousel-sitenotes-c6",
+  "data": {
+   "media": {
+    "type": "carousel",
+    "slides": [
+     "media/edu/c6_s01.jpg",
+     "media/edu/c6_s02.jpg",
+     "media/edu/c6_s03.jpg",
+     "media/edu/c6_s04.jpg",
+     "media/edu/c6_s05.jpg",
+     "media/edu/c6_s06.jpg",
+     "media/edu/c6_s07.jpg",
+     "media/edu/c6_s08.jpg",
+     "media/edu/c6_s09.jpg"
+    ],
+    "download": [
+     "media/full/edu/c6_s01.jpg",
+     "media/full/edu/c6_s02.jpg",
+     "media/full/edu/c6_s03.jpg",
+     "media/full/edu/c6_s04.jpg",
+     "media/full/edu/c6_s05.jpg",
+     "media/full/edu/c6_s06.jpg",
+     "media/full/edu/c6_s07.jpg",
+     "media/full/edu/c6_s08.jpg",
+     "media/full/edu/c6_s09.jpg"
+    ]
+   }
+  }
+ }
+]
