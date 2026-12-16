@@ -566,8 +566,8 @@ function goTab(t,keep){
 /* ---------- INBOX ---------- */
 function needsYou(){
   const out=[];
+  sortedPosts().filter(p=>effStatus(p)==="input").forEach(p=>out.push({k:"input",p,ask:"Claude needs your input"}));
   sortedPosts().filter(p=>effStatus(p)==="ready").forEach(p=>out.push({k:"post",p,ask:"Approve the post"}));
-  sortedPosts().filter(p=>effStatus(p)==="input").forEach(p=>out.push({k:"post",p,ask:"Claude needs your input"}));
   vposts().filter(p=>!["archived","paused"].includes(p.status)&&coverState(p)==="ready").forEach(p=>out.push({k:"cover",p,ask:"Approve the cover"}));
   state.ai.filter(aiNeeds).forEach(r=>out.push({k:"ai",r,ask:aiStatus(r)==="review"?"Watch the video and approve":"Read the script and approve"}));
   state.ideas.filter(i=>i.status==="waiting").forEach(i=>out.push({k:"idea",i,ask:"Make it, schedule it or leave it for later"}));
@@ -581,6 +581,9 @@ function inboxTile(x){
   if(x.k==="post"||x.k==="cover"){const p=x.p,cov=x.k==="cover",t=typeOfPost(p),open=`p:${esc(p.id)}" data-dt="${cov?"cover":"details"}`;
     return tile(cov?p.cover.src:thumbOf(p),cov?["Cover","image"]:TYPES[t],cov?"Approve cover":"Approve post",p.title,`${esc(fmtD(p.date))} · ${esc(p.time||"7:30 pm")}`,
       `${isOwn?`<button class="btn pri" data-a="${cov?"approveCover":"approve"}" data-id="${esc(p.id)}">${ic("check",15)}Approve</button>`:""}<button class="btn" data-open="${open}">Open</button>`,open)}
+  if(x.k==="input"){const p=x.p,open=`p:${esc(p.id)}" data-dt="chat`;
+    return tile(thumbOf(p),TYPES[typeOfPost(p)],"Answer Claude",p.title,`<b>Claude asks:</b> ${esc(p.needsInput)}`,
+      `<button class="btn pri" data-open="${open}">${ic("chat",15)}Answer</button>`,open)}
   if(x.k==="ai"){const r=x.r,rv=aiStatus(r)==="review";
     return tile((r.clips||[])[0]&&r.clips[0].poster,TYPES.ai,rv?"Watch & approve":"Approve script",r.title,`Script v${r.version||1}`,
       `${isOwn&&!rv?`<button class="btn pri" data-a="aiApprove" data-id="${esc(r.id)}">${ic("check",15)}Approve</button>`:""}<button class="btn" data-open="a:${esc(r.id)}">Open</button>`,`a:${esc(r.id)}`)}
@@ -784,7 +787,7 @@ function coverTab(p,cs){
 function postBar(p,st){
   const more=`<button class="btn icon" data-a="menu" data-id="${esc(p.id)}" aria-label="More actions">${ic("more")}</button>`;
   if(p.status==="archived")return `<div class="abar"><button class="btn pri" data-a="restore" data-col="posts" data-id="${esc(p.id)}">${ic("undo",16)}Restore</button><span class="grow"></span>${more}</div>`;
-  if(st==="ready"||st==="changes")return `<div class="abar">${state.isOwner?`<button class="btn pri" data-a="approve" data-id="${esc(p.id)}">${ic("check",16)}Approve</button>`:""}<button class="btn" data-a="requestChanges">Request changes</button><span class="grow"></span>${more}</div>`;
+  if(st==="ready"||st==="changes"||st==="input")return `<div class="abar">${state.isOwner?`<button class="btn pri" data-a="approve" data-id="${esc(p.id)}">${ic("check",16)}Approve</button>`:""}<button class="btn" data-a="requestChanges">Request changes</button><span class="grow"></span>${more}</div>`;
   if(st==="approved"){const auto=accList().filter(a=>a.connected&&accOf(p).includes(a.id)&&!(p.published&&p.published[a.id]));return `<div class="abar">${state.isOwner?auto.map(a=>`<button class="btn" data-a="igPublish" data-id="${esc(p.id)}" data-acc="${esc(a.id)}">${ic("send",15)}Post now · ${esc(a.handle||a.name)}</button>`).join(""):""}<button class="btn pri" data-a="markPosted" data-id="${esc(p.id)}">${ic("check",16)}Mark as posted</button><span class="grow"></span>${more}</div>`}
   if(st==="posted")return `<div class="abar">${(p.postedUrl||p.link)?`<a class="btn" href="${esc(p.postedUrl||p.link)}" target="_blank" rel="noopener">${ic("ext",16)}Open on Instagram</a>`:`<button class="btn" data-a="dtab" data-v="chat">${ic("chat",16)}Message Claude</button>`}<span class="grow"></span>${more}</div>`;
   return `<div class="abar"><button class="btn" data-a="dtab" data-v="chat">${ic("chat",16)}Message Claude</button><span class="grow"></span>${more}</div>`;
