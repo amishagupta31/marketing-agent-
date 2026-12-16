@@ -471,7 +471,7 @@ const errMsg=err=>err&&err.code==="invalid_argument"?"You don't have permission 
 
 /* ---------- vocabulary ---------- */
 const TABS=[["inbox","Inbox","inbox"],["calendar","Calendar","calendar"],["content","Content","grid"],["ideas","Ideas","bulb"],["insights","Insights","chart"]];
-const ST={planned:["Planned","t-neutral"],making:["Being made","t-info"],working:["Claude is working","t-info"],ready:["Needs review","t-warn"],changes:["Claude is fixing","t-info"],approved:["Approved","t-good"],posted:["Posted","t-done"],paused:["Paused","t-neutral"],archived:["Archived","t-neutral"],missed:["Date passed","t-bad"],
+const ST={planned:["Planned","t-neutral"],making:["Being made","t-info"],working:["Claude is working","t-info"],ready:["Needs review","t-warn"],changes:["Claude is fixing","t-info"],input:["Needs your input","t-warn"],approved:["Approved","t-good"],posted:["Posted","t-done"],paused:["Paused","t-neutral"],archived:["Archived","t-neutral"],missed:["Date passed","t-bad"],
   draft:["Script draft","t-info"],review:["Video to review","t-warn"],generating:["Generating","t-info"],done:["Done","t-done"],future:["Later","t-neutral"],dropped:["Archived","t-neutral"]};
 const pill=k=>{const [t,c]=ST[k]||ST.planned;return `<span class="pill ${c}">${t}</span>`};
 const dot=k=>`<i class="dot ${(ST[k]||ST.planned)[1]}"></i>`;
@@ -489,6 +489,7 @@ const state={posts:[],tasks:[],agents:[],ideas:[],ai:[],reports:[],approvals:{},
 
 /* ---------- status ---------- */
 function effStatus(p){
+  if(p.status==="changes"&&p.needsInput)return"input";
   if(["posted","archived","paused","changes","making","working"].includes(p.status))return p.status;
   const a=state.approvals[p.id];
   if(a&&a.decision==="yes"&&a.version===(p.version||1))return"approved";
@@ -566,6 +567,7 @@ function goTab(t,keep){
 function needsYou(){
   const out=[];
   sortedPosts().filter(p=>effStatus(p)==="ready").forEach(p=>out.push({k:"post",p,ask:"Approve the post"}));
+  sortedPosts().filter(p=>effStatus(p)==="input").forEach(p=>out.push({k:"post",p,ask:"Claude needs your input"}));
   vposts().filter(p=>!["archived","paused"].includes(p.status)&&coverState(p)==="ready").forEach(p=>out.push({k:"cover",p,ask:"Approve the cover"}));
   state.ai.filter(aiNeeds).forEach(r=>out.push({k:"ai",r,ask:aiStatus(r)==="review"?"Watch the video and approve":"Read the script and approve"}));
   state.ideas.filter(i=>i.status==="waiting").forEach(i=>out.push({k:"idea",i,ask:"Make it, schedule it or leave it for later"}));
@@ -657,7 +659,7 @@ function contentItems(){
   all.forEach(it=>{state.typeCount.all++;state.typeCount[it.t]=(state.typeCount[it.t]||0)+1});
   all=all.filter(it=>f.type==="all"||it.t===f.type);
   if(f.view==="archived")return [["Archived",all]];
-  const need=all.filter(it=>it.k==="p"?["ready","changes"].includes(it.st):["ready","review","changes","draft"].includes(it.st));
+  const need=all.filter(it=>it.k==="p"?["ready","changes","input"].includes(it.st):["ready","review","changes","draft"].includes(it.st));
   const posted=all.filter(it=>!need.includes(it)&&["posted","done"].includes(it.st)).sort((a,b)=>String(b.x.date||"").localeCompare(String(a.x.date||"")));
   const up=all.filter(it=>!need.includes(it)&&!posted.includes(it)).sort((a,b)=>String(a.x.date||"9").localeCompare(String(b.x.date||"9")));
   return [["Needs review",need],["Coming up",up],["Posted",posted]];
@@ -693,6 +695,7 @@ function stateBox(st,p){
   const S=(cls,icn,b,s)=>`<div class="state ${cls}">${ic(icn)}<div><b>${b}</b>${s?`<small>${s}</small>`:""}</div></div>`;
   if(st==="ready")return S("t-warn","check","Your move: approve or request changes",state.isOwner?"":"Only Sharad can approve.");
   if(st==="review")return S("t-warn","film","Your move: watch the video","Approve it or ask for changes in the chat.");
+  if(st==="input")return S("t-warn","chat","Claude needs your input",esc(p&&p.needsInput||"")+" Answer in the chat or send a change request.");
   if(st==="changes")return S("t-info","clock","Claude is fixing it",p&&p.changeNote?"You asked: "+esc(p.changeNote):"Nothing for you right now.");
   if(st==="approved")return S("t-good","check","Approved"+(p&&p.date?` · goes live ${esc(fmtD(p.date))}, ${esc(p.time||"7:30 pm")}`:""),"Post it, then mark it as posted.");
   if(st==="posted"||st==="done")return S("t-done","check","Live","Numbers show up in Insights.");
@@ -1079,7 +1082,7 @@ const H=(x,what)=>({history:[...(x.history||[]),{when:nowTxt(),what,by:state.me|
 const findP=id=>state.posts.find(p=>p.id===id),findA=id=>state.ai.find(r=>r.id===id),findI=id=>state.ideas.find(i=>i.id===id);
 async function run(btn,fn,ok){if(!need())return;if(btn)btn.disabled=true;try{await fn();if(ok)toast(ok)}catch(err){toast(errMsg(err))}finally{if(btn&&document.body.contains(btn))btn.disabled=false}}
 const msgOf=(text,extra)=>({who:"you",name:state.isOwner?"Sharad":(state.me||"Team"),text,when:nowTxt(),...extra});
-async function threadSend(col,x,text,extra,patch){await state.db.doc(col+"/"+x.id).update({thread:[...(x.thread||[]),msgOf(text,extra)].slice(-60),threadPending:true,...(patch||{})})}
+async function threadSend(col,x,text,extra,patch){await state.db.doc(col+"/"+x.id).update({thread:[...(x.thread||[]),msgOf(text,extra)].slice(-60),threadPending:true,...(x.needsInput?{needsInput:null}:{}),...(patch||{})})}
 
 const ACT={
   approve:(b)=>{const p=findP(b.dataset.id);run(b,async()=>{await state.db.doc("approvals/"+p.id).set({decision:"yes",version:p.version||1,by:state.me,at:new Date().toISOString()});await state.db.doc("posts/"+p.id).update({status:"approved",...H(p,"Approved by Sharad (v"+(p.version||1)+")")})},"Approved")},
@@ -1186,7 +1189,7 @@ async function sendComposer(b){
     } else if(state.mode[key]==="changes"){
       const apprCol=col==="posts"?"approvals":"aiApprovals",appr=col==="posts"?state.approvals[x.id]:state.aiAppr[x.id];
       if(appr&&state.isOwner)await state.db.doc(apprCol+"/"+x.id).delete();
-      await state.db.doc(col+"/"+x.id).update({status:"changes",changeNote:text,changeAttachments:clean,thread:[...(x.thread||[]),msgOf(text,{kind:"change",attachments:clean})].slice(-60),...H(x,"Changes requested: "+(text||"(see attached)")+(clean.length?` [+${clean.length} file]`:""))});
+      await state.db.doc(col+"/"+x.id).update({status:"changes",needsInput:null,changeNote:text,changeAttachments:clean,thread:[...(x.thread||[]),msgOf(text,{kind:"change",attachments:clean})].slice(-60),...H(x,"Changes requested: "+(text||"(see attached)")+(clean.length?` [+${clean.length} file]`:""))});
       toast("Change request sent to Claude");
     } else {
       await threadSend(col,x,text,{attachments:clean});toast("Sent. Claude replies here in a few minutes");
