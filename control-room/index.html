@@ -396,6 +396,31 @@ details.more>summary::-webkit-details-marker{display:none}
 @media (max-width:860px){.toast{bottom:calc(var(--tabbar) + 76px + env(safe-area-inset-bottom,0px))}}
 .zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:55;display:grid;place-items:center;padding:20px}
 .zoom img{max-width:100%;max-height:100%}
+
+/* ---- admin panel ---- */
+.adm-hero{background:linear-gradient(135deg,var(--side) 0%,#2a5280 100%);border-radius:var(--r);padding:28px 28px 24px;margin-bottom:24px;color:#fff;position:relative;overflow:hidden}
+.adm-hero::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");pointer-events:none}
+.adm-hero h2{font:400 38px/1 var(--display);color:#fff;margin-bottom:6px}
+.adm-hero p{font-size:13.5px;color:rgba(255,255,255,.65);margin:0}
+.adm-hero .adm-pills{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.adm-hero .adm-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:4px 12px;font-size:12.5px;font-weight:600;backdrop-filter:blur(4px)}
+.adm-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+@media(max-width:1050px){.adm-layout{grid-template-columns:1fr}}
+.adm-rule{display:flex;gap:12px;align-items:flex-start;padding:10px 14px;border-top:1px solid var(--line2);font-size:13.5px;color:var(--ink2)}
+.adm-rule:first-child{border-top:0}
+.adm-ri{flex:none;width:22px;height:22px;border-radius:99px;background:var(--navy);color:var(--on-navy);font-size:11.5px;font-weight:700;display:grid;place-items:center;opacity:.7}
+.adm-stat{display:flex;justify-content:space-between;align-items:center;padding:9px 14px;border-top:1px solid var(--line2);font-size:13.5px}
+.adm-stat:first-child{border-top:0}
+.adm-stat .ak{color:var(--ink2)}
+.adm-stat .av{font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+.ws-bar{height:3px;background:linear-gradient(90deg,var(--navy),var(--accent));border-radius:0 0 0 0;margin:0 -1px}
+.adm-ws{padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.adm-ws .wn{font-weight:700;font-size:14.5px}
+.adm-ws .wm{font-size:12.5px;color:var(--ink3);display:flex;gap:10px;flex-wrap:wrap;margin-top:2px}
+.adm-ws .wm span{display:flex;align-items:center;gap:4px}
+.adm-ws .wa{display:flex;gap:6px;margin-top:10px}
+.agent-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.adm-seg{margin-top:-8px;margin-bottom:20px}
 </style>
 </head>
 <body>
@@ -418,6 +443,7 @@ details.more>summary::-webkit-details-marker{display:none}
     <section data-panel="ideas" hidden></section>
     <section data-panel="insights" hidden></section>
     <section data-panel="settings" hidden></section>
+    <section data-panel="admin" hidden></section>
   </div>
 </div>
 <nav class="tabbar" id="tabbar" aria-label="Main"></nav>
@@ -524,7 +550,7 @@ const isYT=()=>pfm()!=="ig";const isWA=()=>pfm()==="wa";
 const PL=()=>isWA()?{name:"WhatsApp",tab:"whatsapp",today:"Send today",done:"Sent",onit:"On WhatsApp",ready:"Ready for WhatsApp",coming:"WhatsApp text coming",sched:"WhatsApp Community schedule",item:"WhatsApp post",color:"#1f9d55"}:{name:"YouTube",tab:"youtube",today:"Upload today",done:"Uploaded",onit:"On YouTube",ready:"Ready for YouTube",coming:"YouTube text coming",sched:"YouTube Shorts schedule",item:"YouTube Short",color:"#c4302b"};
 const ytOf=p=>p&&(isWA()?p.whatsapp:p.youtube)||null;
 const hashT=t=>"#"+String(t).replace(/[^\p{L}\p{N}]+/gu,"");
-const tabsNow=()=>isYT()?TABS.filter(t=>!["ideas","insights"].includes(t[0])):TABS;
+const tabsNow=()=>{const t=isYT()?TABS.filter(t=>!["ideas","insights"].includes(t[0])):TABS;return state.isOwner?[...t,["admin","Admin","settings"]]:t};
 const ttl=p=>{const t=(ytOf(p)&&ytOf(p).title)||(p.youtube&&p.youtube.title)||p.title||"Untitled";return isWA()?String(t).split(" | ")[0]:t};
 const ytWhen=y=>y&&y.plan?fmtD(y.plan)+", "+(y.time||"7:30 pm"):"";
 const ytKey=p=>{const y=ytOf(p)||{};return (y.plan||"9999")+(y.time&&/am/.test(y.time)?"0":"1")};
@@ -552,8 +578,8 @@ function renderShell(){
   const cb=curBiz();setH($("#logoBox"),`<div class="agency"><small>Control Room</small><b>Sanidhi Garg</b></div>`);setH($("#mlogo"),platSw());
   setH($("#hstat"),accSel+beat+(isGoMax()?goal:"")); setH($("#mstat"),accSel+`<span class="beat"><i class="${busy?"busy":b?"ok":""}"></i><span>${busy?"Claude is working":"Claude ready"}</span></span>`);
   const hr=new Date().getHours(),gr=hr<12?"Good morning":hr<17?"Good afternoon":"Good evening";
-  const T={inbox:`${esc(curBiz().name)} <em>inbox</em>`,calendar:"The <em>plan</em>",content:"All <em>content</em>",ideas:"Idea <em>board</em>",insights:"Growth <em>insights</em>",settings:"Settings"};
-  const S={inbox:new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"}),calendar:"Two weeks at a glance. Tap any post to open it.",content:"Every reel, carousel, story and AI reel in one place.",ideas:"Say yes with Make it, pick a date with Schedule, or keep it for later.",insights:"Followers, reach and what the agents found.",settings:"Account, agents, rules and data."};
+  const T={inbox:`${esc(curBiz().name)} <em>inbox</em>`,calendar:"The <em>plan</em>",content:"All <em>content</em>",ideas:"Idea <em>board</em>",insights:"Growth <em>insights</em>",settings:"Settings",admin:"Platform <em>admin</em>"};
+  const S={inbox:new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"}),calendar:"Two weeks at a glance. Tap any post to open it.",content:"Every reel, carousel, story and AI reel in one place.",ideas:"Say yes with Make it, pick a date with Schedule, or keep it for later.",insights:"Followers, reach and what the agents found.",settings:"Account, agents, rules and data.",admin:"Workspaces, agents, rules and platform settings."};
   setH($("#ptitle"),`${T[state.tab]}<div class="sub">${esc(S[state.tab])}</div>`);
 }
 function goTab(t,keep){
@@ -999,13 +1025,124 @@ function renderSettings(){
 /* ---------- render all ---------- */
 function grpOpen(k,def){state.grp=state.grp||{};return k in state.grp?state.grp[k]:def}
 function applyCollapse(){const t=state.tab;document.querySelectorAll('[data-panel="'+t+'"] .sec').forEach(sec=>{const h=sec.querySelector(":scope > .sech");if(!h)return;const h2=h.querySelector("h2");const k=t+":"+(h2?h2.textContent.trim():"");const op=grpOpen(k,true);sec.classList.toggle("shut",!op);h.dataset.sk=k;h.setAttribute("role","button");h.setAttribute("aria-expanded",String(op));if(!h.querySelector(".sechev")){const c=document.createElement("span");c.className="sechev";c.innerHTML=ic("right",14);h.prepend(c)}})}
+/* ---------- ADMIN ---------- */
+function renderAdmin(){
+  const el=$('[data-panel="admin"]');if(!el)return;
+  if(!state.isOwner){
+    el.innerHTML=`<div class="state t-warn" style="max-width:420px;margin:40px auto">${ic("lock",18)}<div><b>Owner access only</b><small>Sign in with the owner account to view the admin panel.</small></div></div>`;
+    return;
+  }
+  const ws=bizList();
+  const allPosts=state.raw.posts||[];
+  const allIdeas=state.raw.ideas||[];
+  const allTasks=state.raw.tasks||[];
+  const agents=state.raw.agents||[];
+  const totalPosts=allPosts.length;
+  const activePosts=allPosts.filter(p=>!["archived","paused"].includes(p.status)).length;
+  const totalIdeas=allIdeas.length;
+  const liveIdeas=allIdeas.filter(i=>!["dropped"].includes(i.status)).length;
+  const b=state.beat,busy=b&&(b.working||[]).length;
+
+  // hero
+  const hero=`<div class="adm-hero">
+    <h2>Platform admin</h2>
+    <p>Control Room · ${ws.length} workspace${ws.length!==1?"s":""} · ${new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"})}</p>
+    <div class="adm-pills">
+      <span class="adm-pill">${ic("grid",13)} ${ws.length} Workspace${ws.length!==1?"s":""}</span>
+      <span class="adm-pill">${ic("film",13)} ${activePosts} Active posts</span>
+      <span class="adm-pill">${ic("bulb",13)} ${liveIdeas} Ideas</span>
+      <span class="adm-pill"><i style="width:8px;height:8px;border-radius:9px;background:${busy?"#fdb022":b?"#47cd89":"var(--ink3)"};display:inline-block;margin-right:2px"></i>${busy?"Claude working":"Claude ready"}</span>
+    </div>
+  </div>`;
+
+  // KPIs
+  const kpis=`<div class="kpis" style="margin-bottom:24px">
+    <div class="kpi"><div class="k">${ic("grid",13)} Workspaces</div><div class="v">${ws.length}</div><div class="s">all active</div></div>
+    <div class="kpi hot"><div class="k">${ic("film",13)} Content</div><div class="v">${activePosts}<small>/${totalPosts}</small></div><div class="s">active / total posts</div></div>
+    <div class="kpi"><div class="k">${ic("bulb",13)} Ideas</div><div class="v">${liveIdeas}<small>/${totalIdeas}</small></div><div class="s">live / total</div></div>
+    <div class="kpi"><div class="k">${ic("bot",13)} Agents</div><div class="v">${agents.length}</div><div class="s">${busy?"working now":"standing by"}</div></div>
+  </div>`;
+
+  // workspace cards
+  const wsCards=ws.map(w=>{
+    const wPosts=allPosts.filter(p=>bizOf(p)===w.id);
+    const wActive=wPosts.filter(p=>!["archived","paused"].includes(p.status)).length;
+    const wIdeas=allIdeas.filter(i=>bizOf(i)===w.id).length;
+    const wTasks=allTasks.filter(t=>bizOf(t)===w.id&&!t.done).length;
+    const isActive=state.biz===w.id;
+    return `<div class="card" style="overflow:hidden">
+      <div class="ws-bar"></div>
+      <div class="adm-ws">
+        <div style="display:flex;align-items:center;gap:10px">
+          <div style="width:38px;height:38px;border-radius:9px;background:${w.logo?"var(--sunk)":"var(--navy)"};display:grid;place-items:center;overflow:hidden;flex:none">
+            ${w.logo?`<img src="${esc(w.logo)}" style="width:100%;height:100%;object-fit:contain">`:`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${P.grid}</svg>`}
+          </div>
+          <div style="flex:1;min-width:0">
+            <div class="wn">${esc(w.name)}</div>
+            <div style="font-size:12px;color:var(--ink3)">${esc(w.id)}</div>
+          </div>
+          ${isActive?`<span class="pill t-good" style="font-size:11.5px">Current</span>`:""}
+        </div>
+        <div class="wm">
+          <span>${ic("film",12)} ${wActive} active posts</span>
+          <span>${ic("bulb",12)} ${wIdeas} ideas</span>
+          ${wTasks?`<span>${ic("check",12)} ${wTasks} open tasks</span>`:""}
+        </div>
+        <div class="wa">
+          <button class="btn sm" data-a="adminSwitch" data-id="${esc(w.id)}">${ic("grid",13)} View workspace</button>
+        </div>
+      </div>
+    </div>`;
+  }).join("");
+
+  // agent status table
+  const agentRows=agents.length?agents.map(ag=>`<div class="adm-stat">
+    <div class="ak" style="display:flex;align-items:center;gap:8px">${ic("bot",14)} ${esc(ag.id||ag.name||"Agent")}</div>
+    <div style="display:flex;align-items:center;gap:8px">
+      <span class="pill ${ag.lastRun?"t-good":"t-neutral"}">${ag.lastRun?ag.lastRun:"Never run"}</span>
+    </div>
+  </div>`).join(""):
+    `<div class="adm-stat"><div class="ak" style="color:var(--ink3);font-style:italic">No agent runs recorded yet.</div></div>`;
+
+  // rules
+  const rulesHtml=RULES.map((r,i)=>`<div class="adm-rule"><span class="adm-ri">${i+1}</span>${esc(r)}</div>`).join("");
+
+  // platform stats side panel
+  const statsPanel=`<div style="display:flex;flex-direction:column;gap:14px">
+    <div class="sec">
+      <div class="sech"><h2>Content</h2></div>
+      <div class="card">
+        ${["planned","making","ready","approved","posted","archived"].map(st=>{
+          const n=allPosts.filter(p=>effStatus(p)===st).length;
+          if(!n)return"";
+          const [label,cls]=ST[st]||[st,"t-neutral"];
+          return `<div class="adm-stat"><div class="ak">${label}</div><div class="av">${n}</div></div>`;
+        }).filter(Boolean).join("")||`<div class="adm-stat"><div class="ak" style="color:var(--ink3);font-style:italic">No posts yet.</div></div>`}
+      </div>
+    </div>
+    <div class="sec">
+      <div class="sech"><h2>Agents</h2></div>
+      <div class="card"><div class="list">${agentRows}</div></div>
+    </div>
+    <div class="sec">
+      <div class="sech"><h2>Brand rules</h2><span class="c">${RULES.length}</span></div>
+      <div class="card"><div>${rulesHtml}</div></div>
+    </div>
+  </div>`;
+
+  el.innerHTML=hero+kpis+`<div class="adm-layout"><div>
+    <div class="sec"><div class="sech"><h2>Workspaces</h2><span class="c">${ws.length} total</span></div>
+    <div style="display:flex;flex-direction:column;gap:12px">${wsCards}</div></div>
+  </div>${statsPanel}</div>`;
+}
+
 function renderAll(){
   const ls=$(".lscroll"),lsTop=ls?ls.scrollTop:0,wy=window.scrollY,ov=$("#dpane video"),vs=ov&&[ov.getAttribute("src"),ov.currentTime];
   renderShell();
   const t=state.tab;
   if(t==="inbox")renderInbox();else if(t==="calendar")renderCalendar();else if(t==="content")renderContent();
   else if(t==="ideas"){if(!document.activeElement||!document.activeElement.closest||!document.activeElement.closest("#addIdea,#copyVid"))renderIdeas()}
-  else if(t==="insights")renderInsights();else if(t==="settings")renderSettings();
+  else if(t==="insights")renderInsights();else if(t==="settings")renderSettings();else if(t==="admin")renderAdmin();
   applyCollapse();
   const ls2=$(".lscroll");if(ls2&&lsTop)ls2.scrollTop=lsTop;
   const nv=$("#dpane video");if(vs&&vs[1]>0&&nv&&nv.getAttribute("src")===vs[0]){try{nv.currentTime=vs[1]}catch{}}
@@ -1170,6 +1307,7 @@ const ACT={
   rmatt:(b)=>{(pending[b.dataset.k]||[]).splice(+b.dataset.i,1);refreshAtts(b.dataset.k)},
   zoom:(b)=>{const z=document.createElement("div");z.className="zoom";z.innerHTML=`<img src="${esc(b.src)}" alt="">`;z.onclick=()=>z.remove();document.body.appendChild(z)},
   export:()=>exportAll(),
+  adminSwitch:(b)=>{const id=b.dataset.id;if(!id)return;state.biz=id;try{localStorage.setItem("cr_biz",id)}catch{};state.sel=null;applyBiz();goTab("inbox");toast("Now showing "+((bizList().find(w=>w.id===id)||{}).name||id))},
   signout:()=>{const s=$("#signOutBtn");if(s&&s.onclick)s.onclick();else location.reload()}
 };
 function focusComposer(){const t0=$("#dpane .fb textarea");if(t0){try{t0.focus({preventScroll:true})}catch{}}setTimeout(()=>{const t=$("#dpane .fb textarea");if(t){if(document.activeElement!==t)t.focus();t.scrollIntoView({block:"center",behavior:"smooth"})}},50)}
