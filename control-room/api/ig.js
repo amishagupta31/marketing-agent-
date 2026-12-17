@@ -197,7 +197,7 @@ module.exports = async (req, res) => {
       const me = igs.find(x => (x.username || "").toLowerCase() === want) || igs[0];
       me.user_id = me.id; me.account_type = "BUSINESS";
       await fetch(`${SB_URL}/rest/v1/ig_connections`, { method: "POST", headers: { ...svc(), Prefer: "resolution=merge-duplicates" },
-        body: JSON.stringify({ account_id: acc, ig_user_id: String(me.user_id), username: me.username || "", account_type: me.account_type || "", token, created_at: new Date().toISOString(), refreshed_at: new Date().toISOString() }) });
+        body: JSON.stringify({ account_id: acc, ig_user_id: String(me.user_id), username: me.username || "", account_type: me.account_type || "", token, workspace_id: "gomax", created_at: new Date().toISOString(), refreshed_at: new Date().toISOString() }) });
       const accts = (await getDoc("meta", "accounts")) || { list: [] };
       const others = igs.filter(x => x.id !== me.id).map(x => "@" + x.username);
       const list = (accts.list || []).map(a => a.id === acc ? { ...a, handle: me.username ? "@" + me.username : a.handle, connected: true, connectedAt: now(), alsoShared: others } : a);

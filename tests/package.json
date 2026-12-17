@@ -1,0 +1,9 @@
+{
+  "name": "gomax-control-room-tests",
+  "private": true,
+  "type": "module",
+  "description": "Regression and restore tests for the GoMax Control Room. See tests/README.md.",
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.3"
+  }
+}
