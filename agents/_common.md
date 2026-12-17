@@ -61,6 +61,20 @@ Requests like "add X to the fan video", "make this carousel a video", "change th
 - New to-do: `python3 scripts/cr.py add tasks '{"title":"…","owner":"Sanidhi|Sharad|Team|Claude","done":false,"order":50,"detail":"…"}'`
 - Keep text short, Hinglish where the content is for Instagram, plain English for notes.
 
+## Stuck? Ask, never leave it "fixing" (16 Dec)
+A post in `changes` shows "Claude is fixing it" to Sharad. If you can't make the change this run because it needs a person (a fact to confirm, footage, a paid generation yes, a choice only Sharad can make):
+- Run `python3 scripts/cr.py ask posts <id> "<one clear question or what you need>" --by "<agent name>"`. The post shows **"Needs your input"** in the Inbox and Sharad gets a task. Never write "not changed" and move on.
+- Posts with `needsInput` set are waiting for a person: skip them. When Sharad answers (new change request or chat message), the page clears `needsInput` and you get the post again.
+- When you do make a change, also clear it: merge `{"needsInput": null}`.
+- Missing virality alone is **not** a reason to ask. Fill it yourself (see "Virality score" below).
+
+## Virality score: how to fill it (16 Dec)
+`virality: {score, gate, trend, proof}`. Proof can be:
+- a Viral Scout idea in `cr.py list ideas` (use its source link), or
+- a proven format from `docs/playbooks/06-what-works.md` / doc 31 (poll/quiz stories, keyword CTAs, real footage in second 1), or
+- a GoMax post that already performed (name it).
+Score it honestly against the 5 doc-13 gate questions. Name the visual hook (first 1.5 s / first frame) in `why`. Under 6: say what would raise it, change the hook if it's a text change, otherwise `cr.py ask`.
+
 ## Control Room fields the website reads (keep these shapes)
 - Post cover: `cover: {src, version, status: "ready"|"changes"|"approved", note}`. Approved = `approvals/<post-id>__cover` (Sharad only).
 - Idea status: `idea` (new) · `waiting` (needs Sharad) · `making` (Make it pressed) · `planned` · `made` · `future` (later) · `dropped`. Requests from buttons: `request: {action: "make"|"schedule", date?}`; replies go in `thread` via `cr.py reply ideas <id> "..."`.

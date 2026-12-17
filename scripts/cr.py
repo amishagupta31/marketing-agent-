@@ -11,6 +11,7 @@ Needs SUPABASE_SECRET_KEY in the environment (cloud agents) or in .env.local (Ma
   python3 scripts/cr.py history posts <id> "what happened" [--by "Main agent"]   # append to a doc's history
   python3 scripts/cr.py thread posts <id>                # show the 💬 Talk to Claude thread
   python3 scripts/cr.py reply posts <id> "message"       # Claude's reply in the thread (clears "Claude is on it")
+  python3 scripts/cr.py ask posts <id> "one question"    # Claude can't go on without a person: shows "Needs your input", adds a Sharad task
   python3 scripts/cr.py waiting                          # one number: how many things wait for Claude (quick watcher)
   python3 scripts/cr.py pending                          # every post / AI reel / idea waiting for a thread reply
   python3 scripts/cr.py waiting [--agent watcher|watcher-full|reviewer|main]   # number of items that need that agent (0 = skip Claude)
@@ -122,7 +123,7 @@ def main():
         for col in ("posts", "aiReels", "ideas"):
             n += len(call("GET", f"/docs?collection=eq.{col}&select=id&data->>threadPending=eq.true"))
         for col in ("posts", "aiReels"):
-            n += len(call("GET", f"/docs?collection=eq.{col}&select=id&data->>status=eq.changes&data->>claimedBy=is.null"))
+            n += len(call("GET", f"/docs?collection=eq.{col}&select=id&data->>status=eq.changes&data->>claimedBy=is.null&data->>needsInput=is.null"))
         n += len(call("GET", "/docs?collection=eq.posts&select=id&data->cover->>status=eq.changes"))
         n += len(call("GET", "/docs?collection=eq.ideas&select=id&data->>status=eq.making&data->>threadPending=eq.true"))
         agent = opt(a, "--agent", "watcher")
@@ -140,9 +141,20 @@ def main():
             today = date.today(); soon = (today + timedelta(days=3)).isoformat()
             for r in call("GET", "/docs?collection=eq.posts&select=id,data"):
                 d = r["data"]; st = d.get("status")
-                if st == "changes" and not d.get("claimedBy"): n += 1
+                if st == "changes" and not d.get("claimedBy") and not d.get("needsInput"): n += 1
                 elif st == "planned" and today.isoformat() <= str(d.get("date", "")) <= soon and not (d.get("caption") and d.get("virality")): n += 1
         print(n)
+    elif cmd == "ask":
+        col, i, q = a[0], a[1], a[2]
+        d = get(col, i) or sys.exit(f"No doc {col}/{i}")
+        h = (d.get("history") or []) + [{"when": now_ist(), "what": "Needs your input: " + q, "by": opt(a, "--by", "Claude")}]
+        merge(col, i, {"needsInput": q, "history": h[-20:]})
+        title = d.get("title") or i
+        dup = [r for r in call("GET", "/docs?collection=eq.tasks&select=id,data") if r["data"].get("postId") == i and not r["data"].get("done") and r["data"].get("kind") == "input"]
+        if not dup:
+            setdoc("tasks", "input-" + i[:80], {"title": f"Claude needs your input: {title}"[:200], "detail": q, "owner": "Sharad", "done": False,
+                                               "order": 10, "postId": i, "kind": "input", "added": now_ist()})
+        print("ok")
     elif cmd == "agent":
         merge("agents", a[0], {"lastRun": now_ist(), "lastNote": a[1]}); print("ok")
     elif cmd == "beat":

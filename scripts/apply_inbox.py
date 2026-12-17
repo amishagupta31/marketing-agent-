@@ -6,6 +6,7 @@ Each file in data/inbox/ is JSON: one change or a list of changes.
   {"op": "merge",   "collection": "posts", "id": "2026-11-24-reel-pankha", "data": {"version": 4, "status": "ready"}}
   {"op": "history", "collection": "posts", "id": "...", "what": "v4: ...", "by": "Claude (claude.ai chat)"}
   {"op": "add",     "collection": "ideas", "data": {...}}
+  {"op": "ask",     "collection": "posts", "id": "...", "question": "Confirm: ...?", "by": "Claude"}  -> "Needs your input" + Sharad task
   {"op": "set",     "collection": "reports", "id": "...", "data": {...}}
   {"op": "export",  "collection": "posts"}   -> writes the whole collection to data/export/posts.json (full JSON, read-only; lets keyless Claudes read the Control Room)
 Applied files move to data/inbox/applied/. Sharad's decisions (approvals, aiApprovals, fixApprovals, meta/goal) are refused.
@@ -27,6 +28,7 @@ def apply(c):
     if op == "set":     return run("set", col, c["id"], json.dumps(c["data"], ensure_ascii=False))
     if op == "add":     return run("add", col, json.dumps(c["data"], ensure_ascii=False))
     if op == "history": return run("history", col, c["id"], c["what"], "--by", c.get("by") or "Claude")
+    if op == "ask":     return run("ask", col, c["id"], c["question"], "--by", c.get("by") or "Claude")
     if op == "export":
         out = run("dump", col)
         d = os.path.join(HERE, "..", "data", "export"); os.makedirs(d, exist_ok=True)
