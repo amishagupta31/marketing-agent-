@@ -2,7 +2,7 @@
 import { useStore } from "@/lib/store";
 import { Icon } from "@/lib/icons";
 import { TABS } from "@/lib/vocab";
-import { supabase } from "@/lib/supabase";
+import { api, clearToken } from "@/lib/api";
 import type { TabId } from "@/lib/store";
 
 export function Sidebar() {
@@ -24,7 +24,8 @@ export function Sidebar() {
   const pct = latestFollowers ? Math.min(100, (100 * latestFollowers) / target) : 0;
 
   const handleSignOut = async () => {
-    await supabase.auth.signOut();
+    await api.logout().catch(() => {});
+    clearToken();
     location.reload();
   };
 

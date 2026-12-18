@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { supabase } from "@/lib/supabase";
+import { api, clearToken, saveToken } from "@/lib/api";
 import { useStore } from "@/lib/store";
 import { dbGet } from "@/lib/store";
 import { AuthGate } from "./AuthGate";
@@ -23,15 +23,21 @@ export function AppShell() {
   const [authed, setAuthed] = useState(false);
   const [banner, setBanner] = useState("");
 
-  /* ---- Boot: check existing session ---- */
+  /* ---- Boot: check existing token ---- */
   useEffect(() => {
-    supabase.auth.getSession().then(({ data }) => {
-      if (data?.session) bootData();
-    });
-    supabase.auth.onAuthStateChange((_event, session) => {
-      if (session) bootData();
-    });
-    // Handle hash-based tab navigation
+    const token = typeof window !== "undefined" ? localStorage.getItem("cr_token") : null;
+    if (token) {
+      api.me().then((res) => {
+        if (res?.email) {
+          setAuth(res.email, res.member?.name ?? res.email, res.member?.role === "owner");
+          setAuthed(true);
+          bootData();
+        }
+      }).catch(() => {
+        clearToken();
+      });
+    }
+
     const hash = location.hash.slice(1) as TabId;
     if (["inbox","calendar","content","ideas","insights","settings","admin"].includes(hash)) {
       setTab(hash);
@@ -42,36 +48,17 @@ export function AppShell() {
     });
   }, []);
 
-  async function bootData() {
+  function handleAuth(_token: string, email: string, member: { role: string; name: string }) {
+    setAuth(email, member.name ?? email, member.role === "owner");
     setAuthed(true);
+    bootData();
+  }
 
-    // Get current user
-    const { data: { user } } = await supabase.auth.getUser();
-    if (!user) return;
-
-    const { data: member } = await supabase.from("members").select("role,name").eq("email", user.email!.toLowerCase()).single();
-    if (member) {
-      setAuth(user.email!, member.name ?? user.email!, member.role === "owner");
-    }
-
-    // Set up Realtime subscriptions
-    const channel = supabase
-      .channel("docs-live")
-      .on("postgres_changes", { event: "*", schema: "public", table: "docs" }, () => {
-        refreshCollections();
-      })
-      .subscribe((status) => {
-        if (status === "CHANNEL_ERROR") setBanner("Live updates stopped. Reload to reconnect.");
-        if (status === "SUBSCRIBED") setBanner("");
-      });
-
-    // Initial load
+  async function bootData() {
     const timer = setTimeout(() => setBanner("Still connecting… data can't be reached yet."), 10000);
     await refreshCollections();
     clearTimeout(timer);
     setBanner("");
-
-    return () => { supabase.removeChannel(channel); };
   }
 
   async function refreshCollections() {
@@ -92,7 +79,6 @@ export function AppShell() {
       setRaw("agents", agents as never);
       patch({ loaded: true, agents });
 
-      // Approvals
       const [approvals, aiAppr, fixAppr] = await Promise.all([
         dbGet("approvals"),
         dbGet("aiApprovals"),
@@ -104,31 +90,30 @@ export function AppShell() {
       setApprovals("aiAppr", toMap(aiAppr as never));
       setApprovals("fixAppr", toMap(fixAppr as never));
 
-      // Meta
-      const [growth, beat, businesses, bizMeta, accounts, goal] = await Promise.all([
+      const [growth, beatRes, businesses, bizMetaRes, accountsRes, goalRes] = await Promise.all([
         dbGet("growth"),
-        supabase.from("docs").select("data").eq("collection","meta").eq("id","agent").single(),
+        api.getMeta("agent"),
         dbGet<Business>("businesses"),
-        supabase.from("docs").select("data").eq("collection","meta").eq("id","business").single(),
-        supabase.from("docs").select("data").eq("collection","meta").eq("id","accounts").single(),
-        supabase.from("docs").select("data").eq("collection","meta").eq("id","goal").single(),
+        api.getMeta("business"),
+        api.getMeta("accounts"),
+        api.getMeta("goal"),
       ]);
       const maslaDoc = (growth as { id: string; [k: string]: unknown }[]).find((d) => d.id === "masla");
       const statsDoc = (growth as { id: string; [k: string]: unknown }[]).find((d) => d.id === "stats");
       setMeta("masla", maslaDoc ?? null);
       setMeta("stats", statsDoc ?? null);
-      setMeta("beat", beat.data?.data ?? null);
+      setMeta("beat", (beatRes as { data: unknown })?.data ?? null);
       setMeta("businesses", businesses);
-      setMeta("business", bizMeta.data?.data ?? null);
-      setMeta("accounts", accounts.data?.data ?? null);
-      setMeta("goal", goal.data?.data ?? null);
+      setMeta("business", (bizMetaRes as { data: unknown })?.data ?? null);
+      setMeta("accounts", (accountsRes as { data: unknown })?.data ?? null);
+      setMeta("goal", (goalRes as { data: unknown })?.data ?? null);
     } catch {
       setBanner("Couldn't load data. Check your connection.");
     }
   }
 
   if (!authed) {
-    return <AuthGate onAuth={() => { setAuthed(true); bootData(); }} />;
+    return <AuthGate onAuth={handleAuth} />;
   }
 
   const bizList = businesses.length ? businesses : [{ id: "gomax", name: "GoMax Industries", logo: "/media/logo.png" }, { id: "mehshafa", name: "Mehshafa" }];
@@ -148,7 +133,6 @@ export function AppShell() {
     <div className="app">
       <Sidebar />
       <div className="main">
-        {/* Mobile top bar */}
         <div className="mtop">
           <span style={{ font: "400 18px var(--display)" }}>Control Room</span>
           <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
@@ -163,7 +147,6 @@ export function AppShell() {
           </div>
         </div>
 
-        {/* Page header */}
         <div className="pagehead">
           <h1>
             {isEmphTitle
@@ -193,7 +176,6 @@ export function AppShell() {
 
         {banner && <div className="banner">{banner}</div>}
 
-        {/* Panels */}
         {tab === "inbox" && <section><InboxPanel /></section>}
         {tab === "calendar" && <section><CalendarPanel /></section>}
         {tab === "content" && <section><ContentPanel /></section>}

@@ -3,11 +3,6 @@
   "buildCommand": "npm run build",
   "outputDirectory": ".next",
   "installCommand": "npm install",
-  "env": {
-    "NEXT_PUBLIC_SUPABASE_URL": "@gomax_supabase_url",
-    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "@gomax_supabase_anon_key",
-    "BACKEND_URL": "@gomax_backend_url"
-  },
   "headers": [
     {
       "source": "/(.*)",

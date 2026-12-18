@@ -5,7 +5,7 @@ import os
 
 load_dotenv()
 
-from routers import reply, nudge, ig, admin
+from routers import reply, nudge, ig, admin, auth, data
 
 app = FastAPI(title="GoMax Marketing Agent API", version="1.0.0")
 
@@ -23,6 +23,8 @@ app.include_router(reply.router)
 app.include_router(nudge.router)
 app.include_router(ig.router)
 app.include_router(admin.router)
+app.include_router(auth.router)
+app.include_router(data.router)
 
 
 @app.get("/health")

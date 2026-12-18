@@ -1,9 +1,9 @@
 "use client";
 import { useState, FormEvent } from "react";
-import { supabase } from "@/lib/supabase";
+import { api, saveToken } from "@/lib/api";
 
 interface AuthGateProps {
-  onAuth: () => void;
+  onAuth: (token: string, email: string, member: { role: string; name: string }) => void;
 }
 
 export function AuthGate({ onAuth }: AuthGateProps) {
@@ -20,31 +20,13 @@ export function AuthGate({ onAuth }: AuthGateProps) {
     setLoading(true);
     try {
       if (mode === "reset") {
-        const { error: e } = await supabase.auth.resetPasswordForEmail(email, {
-          redirectTo: location.origin + "?reset=1",
-        });
-        if (e) throw e;
+        await api.reset(email);
         setResetSent(true);
-        setLoading(false);
         return;
       }
-
-      const { data, error: e } = await supabase.auth.signInWithPassword({ email, password });
-      if (e) throw e;
-
-      // Check team membership
-      const { data: row, error: me } = await supabase
-        .from("members")
-        .select("role,name")
-        .eq("email", email.toLowerCase())
-        .single();
-
-      if (me || !row) {
-        await supabase.auth.signOut();
-        throw new Error("You're not on the team list. Contact the owner.");
-      }
-
-      onAuth();
+      const res = await api.login(email, password);
+      saveToken(res.access_token);
+      onAuth(res.access_token, res.user.email, res.member);
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : "Sign in failed");
     } finally {

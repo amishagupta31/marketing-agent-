@@ -3,7 +3,7 @@ import type {
   Post, Task, Idea, Agent, AiReel, Report, Business,
   BeatState, GoalState, StatsState, AccountsMeta, Approval, Platform,
 } from "./types";
-import { supabase } from "./supabase";
+import { api } from "./api";
 import { TODAY } from "./utils";
 
 export type TabId = "inbox" | "calendar" | "content" | "ideas" | "insights" | "settings" | "admin";
@@ -186,29 +186,21 @@ export const useStore = create<AppState>((set, get) => ({
   patch: (partial) => set(partial as Partial<AppState>),
 }));
 
-/* ---------- Supabase DB helpers ---------- */
+/* ---------- DB helpers (all go through backend) ---------- */
 export async function dbGet<T>(collection: string): Promise<T[]> {
-  const { data, error } = await supabase
-    .from("docs")
-    .select("id,data")
-    .eq("collection", collection);
-  if (error) throw error;
-  return (data ?? []).map((row) => ({ id: row.id, ...(row.data as Record<string, unknown>) })) as T[];
+  return api.getCollection<T>(collection);
 }
 
 export async function dbSet(collection: string, id: string, data: Record<string, unknown>): Promise<void> {
-  const { error } = await supabase.from("docs").upsert({ collection, id, data });
-  if (error) throw error;
+  await api.upsertDoc(collection, id, data);
 }
 
 export async function dbUpdate(collection: string, id: string, patch: Record<string, unknown>): Promise<void> {
-  const { error } = await supabase.rpc("doc_merge", { c: collection, i: id, patch });
-  if (error) throw error;
+  await api.mergeDoc(collection, id, patch);
 }
 
 export async function dbDelete(collection: string, id: string): Promise<void> {
-  const { error } = await supabase.from("docs").delete().eq("collection", collection).eq("id", id);
-  if (error) throw error;
+  await api.deleteDoc(collection, id);
 }
 
 export async function dbAdd(collection: string, data: Record<string, unknown>): Promise<string> {
@@ -226,17 +218,7 @@ export function historyEntry(what: string, by?: string | null) {
   };
 }
 
-/* ---------- API call helper (proxied through Next.js to backend) ---------- */
+/* ---------- API call helper ---------- */
 export async function callApi(action: string, body?: Record<string, unknown>) {
-  const { data } = await supabase.auth.getSession();
-  const token = data?.session?.access_token;
-  if (!token) throw new Error("Sign in first");
-  const r = await fetch("/api/ig?action=" + action, {
-    method: "POST",
-    headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
-    body: JSON.stringify(body ?? {}),
-  });
-  const j = await r.json().catch(() => ({}));
-  if (!j.ok) throw new Error(j.why ?? "Didn't work");
-  return j;
+  return api.callAction(action, body ?? {});
 }
