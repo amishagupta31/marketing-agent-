@@ -15,9 +15,15 @@ function typeOfPost(p: Post): string {
   return "meme";
 }
 
+const CR_BASE = "https://gomax-control-room.vercel.app";
+function resolveMedia(src: string | null | undefined): string | null {
+  if (!src) return null;
+  return src.startsWith("http") ? src : CR_BASE + "/" + src.replace(/^\//, "");
+}
 function thumbOf(p: Post): string | null {
   const m = p.media ?? {};
-  return p.cover?.src ?? m.poster ?? m.slides?.[0] ?? (m.type === "image" ? m.src : null) ?? null;
+  const raw = p.cover?.src ?? m.poster ?? m.slides?.[0] ?? (m.type === "image" ? m.src : null) ?? null;
+  return resolveMedia(raw);
 }
 
 export function CalendarPanel() {
