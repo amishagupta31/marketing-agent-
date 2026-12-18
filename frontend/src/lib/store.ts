@@ -4,7 +4,6 @@ import type {
   BeatState, GoalState, StatsState, AccountsMeta, Approval, Platform,
 } from "./types";
 import { api } from "./api";
-import { TODAY } from "./utils";
 
 export type TabId = "inbox" | "calendar" | "content" | "ideas" | "insights" | "settings" | "admin";
 

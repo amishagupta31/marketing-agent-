@@ -86,9 +86,9 @@ export function AppShell() {
       ]);
       const toMap = (arr: { id: string; [k: string]: unknown }[]) =>
         Object.fromEntries(arr.map((d) => [d.id, d]));
-      setApprovals("approvals", toMap(approvals as never));
-      setApprovals("aiAppr", toMap(aiAppr as never));
-      setApprovals("fixAppr", toMap(fixAppr as never));
+      setApprovals("approvals", toMap(approvals as never) as never);
+      setApprovals("aiAppr", toMap(aiAppr as never) as never);
+      setApprovals("fixAppr", toMap(fixAppr as never) as never);
 
       const [growth, beatRes, businesses, bizMetaRes, accountsRes, goalRes] = await Promise.all([
         dbGet("growth"),
@@ -118,8 +118,6 @@ export function AppShell() {
 
   const bizList = businesses.length ? businesses : [{ id: "gomax", name: "GoMax Industries", logo: "/media/logo.png" }, { id: "mehshafa", name: "Mehshafa" }];
   const curBiz = bizList.find((b) => b.id === biz) ?? bizList[0];
-  const h = new Date().getHours();
-  const greeting = h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
   const busy = beat?.working?.length;
 
   const titleMap: Record<string, string> = {
