@@ -20,7 +20,12 @@ function resolveMedia(src: string | null | undefined): string | null {
 }
 function thumbOf(p: Post): string | null {
   const m = p.media ?? {};
-  const raw = p.cover?.src ?? m.poster ?? m.slides?.[0] ?? (m.type === "image" ? m.src : null) ?? null;
+  const raw =
+    p.cover?.src ??
+    m.poster ??
+    m.slides?.[0] ??
+    (m.src && (m.type === "image" || /\.(jpe?g|png|webp|gif)$/i.test(m.src)) ? m.src : null) ??
+    null;
   return resolveMedia(raw);
 }
 

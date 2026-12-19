@@ -15,7 +15,7 @@ export function InsightsPanel() {
   return (
     <div>
       {/* KPIs */}
-      <div className="kpis">
+      <div className="kpis" style={{ gridTemplateColumns: "repeat(3, minmax(0,1fr))" }}>
         <div className="kpi hot">
           <div className="k"><Icon name="user" size={13} /> Followers</div>
           <div className="v">{latestF?.toLocaleString("en-IN") ?? "–"}</div>
@@ -55,8 +55,10 @@ export function InsightsPanel() {
           <div className="sech"><h2>Follower history</h2></div>
           <div className="card" style={{ padding: "14px 16px" }}>
             <div className="bars" style={{ display: "flex", flexDirection: "column", gap: 9 }}>
-              {[...followers].reverse().slice(0, 8).map((f, i) => {
-                const barPct = target ? Math.min(100, (100 * f.n) / target) : 50;
+              {(() => {
+                const maxN = Math.max(...followers.map(f => f.n), 1);
+                return [...followers].reverse().slice(0, 8).map((f, i) => {
+                const barPct = Math.min(100, (100 * f.n) / maxN);
                 return (
                   <div key={i} className="bar">
                     <div className="nm" style={{ gridColumn: "1/-1", display: "flex", justifyContent: "space-between", gap: 8, color: "var(--ink2)" }}>
@@ -68,7 +70,8 @@ export function InsightsPanel() {
                     </div>
                   </div>
                 );
-              })}
+              });
+              })()}
             </div>
           </div>
         </div>
