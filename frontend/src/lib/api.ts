@@ -1,15 +1,23 @@
 const BASE = process.env.NEXT_PUBLIC_BACKEND_URL ?? "";
 
-function getToken(): string | null {
-  try { return localStorage.getItem("cr_token"); } catch { return null; }
+export function getToken(): string | null {
+  try { return localStorage.getItem("cr_token") ?? sessionStorage.getItem("cr_token"); } catch { return null; }
 }
 
-export function saveToken(token: string) {
-  try { localStorage.setItem("cr_token", token); } catch {}
+export function saveToken(token: string, remember: boolean = true) {
+  try {
+    if (remember) {
+      sessionStorage.removeItem("cr_token");
+      localStorage.setItem("cr_token", token);
+    } else {
+      localStorage.removeItem("cr_token");
+      sessionStorage.setItem("cr_token", token);
+    }
+  } catch {}
 }
 
 export function clearToken() {
-  try { localStorage.removeItem("cr_token"); } catch {}
+  try { localStorage.removeItem("cr_token"); sessionStorage.removeItem("cr_token"); } catch {}
 }
 
 async function req<T>(path: string, init: RequestInit = {}): Promise<T> {

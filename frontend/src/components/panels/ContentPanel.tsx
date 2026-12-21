@@ -114,7 +114,7 @@ export function ContentPanel() {
                     <span>{fmtD(p.date)}</span>
                   </div>
                   <div className="ac">
-                    <button className="btn" style={{ minHeight: 34, padding: "0 8px", fontSize: 13, gridColumn: "1/-1" }}>
+                    <button className="btn" style={{ minHeight: 34, padding: "0 8px", fontSize: 13, gridColumn: "1/-1" }} onClick={() => window.open(`${CR_BASE}/#${p.id}`, "_blank")}>
                       Open
                     </button>
                   </div>

@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { api, clearToken, saveToken } from "@/lib/api";
+import { api, clearToken, getToken } from "@/lib/api";
 import { useStore } from "@/lib/store";
 import { dbGet } from "@/lib/store";
 import { AuthGate } from "./AuthGate";
@@ -25,7 +25,7 @@ export function AppShell() {
 
   /* ---- Boot: check existing token ---- */
   useEffect(() => {
-    const token = typeof window !== "undefined" ? localStorage.getItem("cr_token") : null;
+    const token = typeof window !== "undefined" ? getToken() : null;
     if (token) {
       api.me().then((res) => {
         if (res?.email) {

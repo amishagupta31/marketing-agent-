@@ -34,8 +34,20 @@ function thumbOf(p: Post): string | null {
 }
 
 export function InboxPanel() {
-  const { posts, ideas, approvals, isOwner, beat } = useStore();
+  const { posts, ideas, approvals, isOwner, beat, setApprovals } = useStore();
   const [page, setPage] = useState(0);
+
+  async function handleApprove(postId: string, version: number) {
+    const updated = { ...approvals, [postId]: { decision: "yes" as const, version } };
+    setApprovals("approvals", updated);
+    try {
+      const { api } = await import("@/lib/api");
+      await api.mergeDoc("approvals", postId, { decision: "yes", version });
+    } catch {
+      // revert on failure
+      setApprovals("approvals", approvals);
+    }
+  }
 
   const needsYou: { type: string; label: string; id: string; post?: Post; idea?: Idea; reel?: AiReel; report?: Report }[] = [];
 
@@ -135,11 +147,11 @@ export function InboxPanel() {
                   <div style={{ fontSize: 10.5, color: "var(--ink3)" }}>{fmtD(p.date)} · {p.time ?? "7:30 pm"}</div>
                   <div style={{ display: "flex", gap: 5, marginTop: 4 }}>
                     {isOwner && x.type === "post" && (
-                      <button className="btn pri" style={{ flex: 1, minHeight: 28, padding: "0 6px", fontSize: 11 }}>
+                      <button className="btn pri" style={{ flex: 1, minHeight: 28, padding: "0 6px", fontSize: 11 }} onClick={() => handleApprove(p.id, p.version ?? 1)}>
                         <Icon name="check" size={12} />Approve
                       </button>
                     )}
-                    <button className="btn" style={{ flex: isOwner ? 0 : 1, minHeight: 28, padding: "0 10px", fontSize: 11 }}>Open</button>
+                    <button className="btn" style={{ flex: isOwner ? 0 : 1, minHeight: 28, padding: "0 10px", fontSize: 11 }} onClick={() => window.open(`${CR_BASE}/#${p.id}`, "_blank")}>Open</button>
                   </div>
                 </div>
               </div>
