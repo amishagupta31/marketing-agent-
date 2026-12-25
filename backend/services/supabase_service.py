@@ -1,24 +1,50 @@
+"""Supabase clients and the small set of database helpers shared by routers.
+
+Two clients, on purpose:
+  * the service client — bypasses RLS, used for reads and writes the backend
+    has already authorized itself (dependencies/auth.py). Never reachable
+    without passing that authorization.
+  * the auth client — the publishable/anon key, used for the user-facing auth
+    calls (sign in, refresh, recovery e-mail) so that Supabase applies its own
+    rate limits and the service key is never used to mint user sessions.
+"""
+from __future__ import annotations
+
 import os
-from supabase import create_client, Client
 from functools import lru_cache
+from typing import Any
+
+from supabase import Client, create_client
+
+from core import config
 
 
 @lru_cache(maxsize=1)
 def get_service_client() -> Client:
-    url = os.environ["SUPABASE_URL"]
-    key = os.environ["SUPABASE_SERVICE_KEY"]
+    url = config.SUPABASE_URL or os.environ["SUPABASE_URL"]
+    key = config.SUPABASE_SERVICE_KEY or os.environ["SUPABASE_SERVICE_KEY"]
     return create_client(url, key)
 
 
-async def get_collection(collection: str) -> list[dict]:
+@lru_cache(maxsize=1)
+def get_auth_client() -> Client:
+    """Client for user authentication. Falls back to the service key only if
+    no anon key is configured (older deployments), never for data access."""
+    url = config.SUPABASE_URL or os.environ["SUPABASE_URL"]
+    key = config.SUPABASE_ANON_KEY or config.SUPABASE_SERVICE_KEY or os.environ["SUPABASE_SERVICE_KEY"]
+    return create_client(url, key)
+
+
+# --- document helpers (service role; callers must authorize first) --------
+async def get_collection(collection: str) -> list[dict[str, Any]]:
     sb = get_service_client()
-    res = sb.from_("docs").select("id,data").eq("collection", collection).execute()
-    return [{"id": r["id"], **r["data"]} for r in (res.data or [])]
+    res = sb.table("docs").select("id,data").eq("collection", collection).execute()
+    return [{"id": r["id"], **(r.get("data") or {})} for r in (res.data or [])]
 
 
 async def upsert_doc(collection: str, doc_id: str, data: dict) -> None:
     sb = get_service_client()
-    sb.from_("docs").upsert({"collection": collection, "id": doc_id, "data": data}).execute()
+    sb.table("docs").upsert({"collection": collection, "id": doc_id, "data": data}).execute()
 
 
 async def merge_doc(collection: str, doc_id: str, patch: dict) -> None:
@@ -26,22 +52,8 @@ async def merge_doc(collection: str, doc_id: str, patch: dict) -> None:
     sb.rpc("doc_merge", {"c": collection, "i": doc_id, "patch": patch}).execute()
 
 
-async def get_members() -> list[dict]:
+async def get_doc(collection: str, doc_id: str) -> dict[str, Any] | None:
     sb = get_service_client()
-    res = sb.from_("members").select("*").execute()
-    return res.data or []
-
-
-async def add_member(email: str, role: str, name: str) -> None:
-    sb = get_service_client()
-    sb.from_("members").insert({"email": email.lower(), "role": role, "name": name}).execute()
-
-
-async def verify_token(token: str) -> dict | None:
-    """Verify a Supabase JWT and return the user payload."""
-    sb = get_service_client()
-    try:
-        res = sb.auth.get_user(token)
-        return {"id": res.user.id, "email": res.user.email} if res.user else None
-    except Exception:
-        return None
+    res = sb.table("docs").select("data").eq("collection", collection).eq("id", doc_id).limit(1).execute()
+    rows = res.data or []
+    return (rows[0].get("data") or {}) if rows else None

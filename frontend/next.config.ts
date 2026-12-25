@@ -2,6 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  /* The browser talks to this app's own origin and Next proxies to the
+     backend, which is what keeps the session cookies first-party and
+     HttpOnly. Do not point the browser at the backend directly. */
   async rewrites() {
     return [
       {

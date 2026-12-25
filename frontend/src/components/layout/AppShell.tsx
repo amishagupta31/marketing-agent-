@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
-import { api, clearToken, getToken } from "@/lib/api";
+import { api } from "@/lib/api";
+import { useAuth } from "@/lib/auth";
 import { useStore } from "@/lib/store";
 import { dbGet } from "@/lib/store";
 import { AuthGate } from "./AuthGate";
@@ -19,25 +20,16 @@ import type { TabId } from "@/lib/store";
 import type { Post, Task, Idea, Report, AiReel, Agent, Business } from "@/lib/types";
 
 export function AppShell() {
-  const { tab, setTab, setAuth, setRaw, setApprovals, setMeta, patch, loaded, biz, applyBiz, businesses, beat } = useStore();
-  const [authed, setAuthed] = useState(false);
+  const { tab, setTab, setRaw, setApprovals, setMeta, patch, loaded, biz, applyBiz, businesses, beat } = useStore();
+  const { status } = useAuth();
   const [banner, setBanner] = useState("");
 
-  /* ---- Boot: check existing token ---- */
+  /* The session is the AuthProvider's; this only loads data once it exists. */
   useEffect(() => {
-    const token = typeof window !== "undefined" ? getToken() : null;
-    if (token) {
-      api.me().then((res) => {
-        if (res?.email) {
-          setAuth(res.email, res.member?.name ?? res.email, res.member?.role === "owner");
-          setAuthed(true);
-          bootData();
-        }
-      }).catch(() => {
-        clearToken();
-      });
-    }
+    if (status === "signed-in") bootData();
+  }, [status]);
 
+  useEffect(() => {
     const hash = location.hash.slice(1) as TabId;
     if (["inbox","calendar","content","ideas","insights","settings","admin"].includes(hash)) {
       setTab(hash);
@@ -47,12 +39,6 @@ export function AppShell() {
       if (["inbox","calendar","content","ideas","insights","settings","admin"].includes(h)) setTab(h);
     });
   }, []);
-
-  function handleAuth(_token: string, email: string, member: { role: string; name: string }) {
-    setAuth(email, member.name ?? email, member.role === "owner");
-    setAuthed(true);
-    bootData();
-  }
 
   async function bootData() {
     const timer = setTimeout(() => setBanner("Still connecting… data can't be reached yet."), 10000);
@@ -112,8 +98,19 @@ export function AppShell() {
     }
   }
 
-  if (!authed) {
-    return <AuthGate onAuth={handleAuth} />;
+  if (status === "loading") {
+    return (
+      <div className="gate">
+        <div className="gate-box">
+          <div className="gate-logo"><img src="/logo.png" alt="" height={26} /><b>Control Room</b></div>
+          <div className="card gate-done"><p className="muted">Checking your session…</p></div>
+        </div>
+      </div>
+    );
+  }
+
+  if (status !== "signed-in") {
+    return <AuthGate />;
   }
 
   const bizList = businesses.length ? businesses : [{ id: "gomax", name: "GoMax Industries", logo: "/media/logo.png" }, { id: "mehshafa", name: "Mehshafa" }];

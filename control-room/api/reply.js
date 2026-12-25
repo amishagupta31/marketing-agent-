@@ -31,6 +31,9 @@ module.exports = async (req, res) => {
   if (req.method !== "POST") return res.status(405).json({ ok: false });
   const auth = req.headers.authorization || "";
   if (!auth.startsWith("Bearer ")) return res.status(401).json({ ok: false, why: "sign in" });
+  // Verify the caller before the answer can say anything about this deployment.
+  const who = await fetch(SB_URL + "/auth/v1/user", { headers: { apikey: SB_KEY, Authorization: auth } }).catch(() => null);
+  if (!who || !who.ok) return res.status(401).json({ ok: false, why: "sign in" });
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key) return res.status(200).json({ ok: false, why: "ANTHROPIC_API_KEY not set" });
   let body = req.body; if (typeof body === "string") { try { body = JSON.parse(body); } catch { body = {}; } }

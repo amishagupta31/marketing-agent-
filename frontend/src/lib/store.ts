@@ -17,9 +17,12 @@ interface RawCollections {
 }
 
 interface AppState {
-  /* Auth */
+  /* Auth — a copy of the session held by lib/auth.tsx, for convenience in
+     components. The backend is what actually enforces any of it. */
   email: string;
   me: string | null;
+  role: string | null;
+  permissions: string[];
   isOwner: boolean;
   loaded: boolean;
 
@@ -72,7 +75,8 @@ interface AppState {
   setTab: (tab: TabId) => void;
   setSel: (key: string | null, dtab?: string) => void;
   setLoaded: (v: boolean) => void;
-  setAuth: (email: string, me: string, isOwner: boolean) => void;
+  setAuth: (email: string, me: string, role: string | null, permissions: string[]) => void;
+  can: (permission: string) => boolean;
   applyBiz: () => void;
   setRaw: (key: keyof RawCollections, docs: Post[] & Task[] & Idea[] & Report[] & AiReel[] & Agent[]) => void;
   setApprovals: (k: "approvals" | "aiAppr" | "fixAppr", v: Record<string, Approval>) => void;
@@ -98,6 +102,8 @@ const getStoredPlatform = (): Platform => {
 export const useStore = create<AppState>((set, get) => ({
   email: "",
   me: null,
+  role: null,
+  permissions: [],
   isOwner: false,
   loaded: false,
 
@@ -154,7 +160,10 @@ export const useStore = create<AppState>((set, get) => ({
 
   setLoaded: (v) => set({ loaded: v }),
 
-  setAuth: (email, me, isOwner) => set({ email, me, isOwner }),
+  setAuth: (email, me, role, permissions) =>
+    set({ email, me, role, permissions, isOwner: role === "owner" }),
+
+  can: (permission) => get().permissions.includes(permission),
 
   applyBiz: () => {
     const { raw, biz } = get();
@@ -217,7 +226,15 @@ export function historyEntry(what: string, by?: string | null) {
   };
 }
 
-/* ---------- API call helper ---------- */
-export async function callApi(action: string, body?: Record<string, unknown>) {
-  return api.callAction(action, body ?? {});
+/* ---------- Instagram helpers (each one its own endpoint) ---------- */
+export async function igConnect(account: string) {
+  return api.igConnect(account);
+}
+
+export async function igStatus(account: string) {
+  return api.igStatus(account);
+}
+
+export async function igPublish(postId: string, account: string) {
+  return api.igPublish(postId, account);
 }

@@ -1,12 +1,14 @@
 "use client";
 import { useStore } from "@/lib/store";
+import { useAuth } from "@/lib/auth";
 import { Icon } from "@/lib/icons";
 import { Pill } from "@/components/ui/Pill";
 import { ST, RULES, DEF_BIZ } from "@/lib/vocab";
 import type { Business } from "@/lib/types";
 
 export function AdminPanel() {
-  const { isOwner, businesses, raw, biz: currentBiz, setBiz, setTab, beat, agents } = useStore();
+  const { businesses, raw, biz: currentBiz, setBiz, setTab, beat, agents } = useStore();
+  const { isOwner } = useAuth();
 
   if (!isOwner) {
     return (

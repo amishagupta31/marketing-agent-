@@ -29,6 +29,11 @@ const REDIRECT = `${SITE}/api/ig?action=callback`;
 const env = k => process.env[k] || "";
 const svc = () => ({ apikey: env("SUPABASE_SECRET_KEY"), Authorization: "Bearer " + env("SUPABASE_SECRET_KEY"), "Content-Type": "application/json" });
 const sign = s => crypto.createHmac("sha256", env("META_APP_SECRET")).update(s).digest("hex").slice(0, 32);
+// Constant-time comparison for anything secret (OAuth state signature, cron secret).
+const sameSecret = (a, b) => {
+  const x = Buffer.from(String(a == null ? "" : a), "utf8"), y = Buffer.from(String(b == null ? "" : b), "utf8");
+  return x.length > 0 && x.length === y.length && crypto.timingSafeEqual(x, y);
+};
 const now = () => new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
 const abs = u => !u ? "" : /^https?:/.test(u) ? u : `${SITE}/${String(u).replace(/^\/+/, "").replace(/^m\//, "media/")}`;
 
@@ -178,7 +183,7 @@ module.exports = async (req, res) => {
     }
     if (action === "callback" && req.method === "GET") {
       const [acc, exp, sig] = String(req.query.state || "").split(".");
-      if (!acc || sign(acc + "." + exp) !== sig || +exp < Date.now()) return res.redirect(302, `${SITE}/#settings`);
+      if (!acc || !sameSecret(sign(acc + "." + exp), sig) || +exp < Date.now()) return res.redirect(302, `${SITE}/#settings`);
       if (req.query.error || !req.query.code) return res.redirect(302, `${SITE}/?ig=cancelled#settings`);
       const tk = await fetch(`${G}/oauth/access_token?${new URLSearchParams({ client_id: APP_ID, client_secret: env("META_APP_SECRET"), redirect_uri: REDIRECT, code: String(req.query.code) })}`).then(r => r.json());
       if (!tk.access_token) throw new Error((tk.error && tk.error.message) || "Meta sign-in failed");
@@ -196,8 +201,10 @@ module.exports = async (req, res) => {
       const want = String(((accts0.list || []).find(a => a.id === acc) || {}).handle || "").replace(/^@/, "").toLowerCase();
       const me = igs.find(x => (x.username || "").toLowerCase() === want) || igs[0];
       me.user_id = me.id; me.account_type = "BUSINESS";
-      await fetch(`${SB_URL}/rest/v1/ig_connections`, { method: "POST", headers: { ...svc(), Prefer: "resolution=merge-duplicates" },
+      const saved = await fetch(`${SB_URL}/rest/v1/ig_connections`, { method: "POST", headers: { ...svc(), Prefer: "resolution=merge-duplicates" },
         body: JSON.stringify({ account_id: acc, ig_user_id: String(me.user_id), username: me.username || "", account_type: me.account_type || "", token, workspace_id: "gomax", created_at: new Date().toISOString(), refreshed_at: new Date().toISOString() }) });
+      // Never report a connection we did not store: without this the account is marked connected with no token.
+      if (!saved.ok) throw new Error("db write " + saved.status + " (token not saved)");
       const accts = (await getDoc("meta", "accounts")) || { list: [] };
       const others = igs.filter(x => x.id !== me.id).map(x => "@" + x.username);
       const list = (accts.list || []).map(a => a.id === acc ? { ...a, handle: me.username ? "@" + me.username : a.handle, connected: true, connectedAt: now(), alsoShared: others } : a);
@@ -205,14 +212,14 @@ module.exports = async (req, res) => {
       return res.redirect(302, `${SITE}/?ig=connected#settings`);
     }
     if (action === "publish" && req.method === "POST") {
-      const cron = env("CRON_SECRET") && req.headers["x-cron-secret"] === env("CRON_SECRET");
+      const cron = !!env("CRON_SECRET") && sameSecret(req.headers["x-cron-secret"], env("CRON_SECRET"));
       const owner = cron ? null : await ownerFrom(req);
       if (!cron && !owner) return res.status(403).json({ ok: false, why: "Only the owner can publish" });
       const rec = await publishPost(String(body.postId || ""), String(body.account || ""), cron ? "Claude (scheduled)" : "Sharad (Post now)");
       return res.status(200).json({ ok: true, ...rec });
     }
     if (action === "due" && req.method === "POST") {
-      if (!env("CRON_SECRET") || req.headers["x-cron-secret"] !== env("CRON_SECRET")) return res.status(403).json({ ok: false });
+      if (!env("CRON_SECRET") || !sameSecret(req.headers["x-cron-secret"], env("CRON_SECRET"))) return res.status(403).json({ ok: false });
       const accts = ((await getDoc("meta", "accounts")) || {}).list || [];
       const auto = accts.filter(a => a.postedBy === "claude" && a.connected).map(a => a.id);
       const rows = await sbGet("docs?collection=eq.posts&select=id,data");

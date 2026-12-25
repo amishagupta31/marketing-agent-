@@ -101,7 +101,7 @@ def main():
         by = opt(a, "--by"); col, i, what = a[0], a[1], a[2]
         d = get(col, i) or sys.exit(f"No doc {col}/{i}")
         h = (d.get("history") or []) + [{"when": now_ist(), "what": what, "by": by}]
-        merge(col, i, {"history": h[-20:]}); print("ok")
+        merge(col, i, {"history": h[-30:]}); print("ok")
     elif cmd == "thread":
         d = get(a[0], a[1]) or sys.exit("No such doc")
         for m in d.get("thread") or []:
@@ -148,7 +148,7 @@ def main():
         col, i, q = a[0], a[1], a[2]
         d = get(col, i) or sys.exit(f"No doc {col}/{i}")
         h = (d.get("history") or []) + [{"when": now_ist(), "what": "Needs your input: " + q, "by": opt(a, "--by", "Claude")}]
-        merge(col, i, {"needsInput": q, "history": h[-20:]})
+        merge(col, i, {"needsInput": q, "history": h[-30:]})
         title = d.get("title") or i
         dup = [r for r in call("GET", "/docs?collection=eq.tasks&select=id,data") if r["data"].get("postId") == i and not r["data"].get("done") and r["data"].get("kind") == "input"]
         if not dup:

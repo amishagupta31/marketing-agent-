@@ -1,0 +1,3 @@
+# Tests only. Not installed in the Railway image (see Dockerfile).
+-r requirements.txt
+pytest

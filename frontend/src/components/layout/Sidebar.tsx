@@ -2,11 +2,12 @@
 import { useStore } from "@/lib/store";
 import { Icon } from "@/lib/icons";
 import { TABS } from "@/lib/vocab";
-import { api, clearToken } from "@/lib/api";
+import { useAuth } from "@/lib/auth";
 import type { TabId } from "@/lib/store";
 
 export function Sidebar() {
-  const { tab, setTab, isOwner, email, businesses, biz, setBiz, beat, goal, platform, setPlatform } = useStore();
+  const { tab, setTab, businesses, biz, setBiz, beat, goal, platform, setPlatform } = useStore();
+  const { isOwner, email, signOut } = useAuth();
 
   const bizList = businesses.length ? businesses : [
     { id: "gomax", name: "GoMax Industries", logo: "/media/logo.png" },
@@ -24,8 +25,7 @@ export function Sidebar() {
   const pct = latestFollowers ? Math.min(100, (100 * latestFollowers) / target) : 0;
 
   const handleSignOut = async () => {
-    await api.logout().catch(() => {});
-    clearToken();
+    await signOut();
     location.reload();
   };
 

@@ -1,10 +1,12 @@
 "use client";
 import { useStore } from "@/lib/store";
+import { useAuth } from "@/lib/auth";
 import { Icon } from "@/lib/icons";
 import { RULES } from "@/lib/vocab";
 
 export function SettingsPanel() {
-  const { agents, email, isOwner, businesses, biz } = useStore();
+  const { agents, businesses, biz } = useStore();
+  const { email, isOwner, role } = useAuth();
 
   const bizList = businesses.length ? businesses : [{ id: "gomax", name: "GoMax Industries" }];
   const curBiz = bizList.find((b) => b.id === biz) ?? bizList[0];
@@ -21,7 +23,7 @@ export function SettingsPanel() {
           </div>
           <div className="kv" style={{ marginTop: 10 }}>
             <span className="lbl">Role</span>
-            <p>{isOwner ? "Owner · can approve" : "Team member"}</p>
+            <p>{isOwner ? "Owner · can approve" : role === "team" ? "Team member" : "No role"}</p>
           </div>
           <div className="kv" style={{ marginTop: 10 }}>
             <span className="lbl">Current workspace</span>

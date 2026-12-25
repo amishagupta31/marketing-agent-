@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { useStore } from "@/lib/store";
+import { useAuth } from "@/lib/auth";
 import { Icon } from "@/lib/icons";
 import { TYPES } from "@/lib/vocab";
 import { fmtD } from "@/lib/utils";
@@ -34,7 +35,8 @@ function thumbOf(p: Post): string | null {
 }
 
 export function InboxPanel() {
-  const { posts, ideas, approvals, isOwner, beat, setApprovals } = useStore();
+  const { posts, ideas, approvals, beat, setApprovals } = useStore();
+  const { isOwner } = useAuth();
   const [page, setPage] = useState(0);
 
   async function handleApprove(postId: string, version: number) {

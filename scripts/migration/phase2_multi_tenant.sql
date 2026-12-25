@@ -7,12 +7,19 @@
 -- Window B requires a brief maintenance window (trigger replacement).
 --
 -- Prerequisites:
---   1. Phase 1 staging validated (validate_staging.py and auth_test.py passing)
---   2. pre-flight query returns 0 rows (see below)
---   3. ig.js workspace_id update deployed to staging
---   4. Explicit approval received
+--   1. A fresh, verified backup: scripts/backup/backup_supabase.py, then
+--      tests/restore/run_restore_test.py on its folder (must print "all counts and checksums match")
+--   2. scripts/migration/window_a_preflight.sql returns PASS on every row
+--   3. Window A rehearsed on that backup: tests/migration/run_m07_test.py (29/29)
+--   4. Explicit approval received -- see docs/auth/CUTOVER_PREFLIGHT.md for the open gates
 --
--- Rollback: reverse order, one window at a time (rollback SQL at end of file)
+-- NOTE on ig.js: do NOT deploy an ig.js that sends workspace_id before this migration.
+-- api/ig.js:205 already does, which is why Instagram connect is broken in production today
+-- (PGRST204, the column does not exist). M-07 comes first; no application deploy is required
+-- by this migration at all, because workspace_id carries `default 'gomax'`.
+--
+-- Rollback: scripts/migration/window_a_rollback.sql, or reverse order one window at a time
+-- Verify afterwards: scripts/migration/window_a_postflight.sql
 
 -- =============================================================================
 -- PRE-FLIGHT: Run this first. STOP if any rows are returned.
@@ -87,7 +94,7 @@ create policy workspaces_member_read on public.workspaces
   for select to authenticated
   using (exists (
     select 1 from public.workspace_members wm
-    where wm.workspace_id = id
+    where wm.workspace_id = workspaces.id
       and wm.user_id = auth.uid()
       and wm.suspended_at is null
   ));
@@ -159,12 +166,25 @@ left join auth.users u on lower(u.email) = lower(m.email)
 left join public.workspace_members wm on wm.user_id = u.id and wm.workspace_id = 'gomax';
 -- All rows must have has_auth_account = true and migrated_to_workspace_members = true
 
--- M-04: Add workspace_id to docs (nullable) + update insert policy -----------
+-- M-04: Add workspace_id to docs (defaulted) + update insert policy ----------
+-- The DEFAULT is what makes this window safe. Five writers create documents and none of them
+-- sends workspace_id: cr-shim.js:181 (.set(), the Approve button), scripts/cr.py setdoc,
+-- api/ig.js mergeDoc, backend/routers/data.py:88 and backend/services/supabase_service.py:47.
+-- PostgREST turns `Prefer: resolution=merge-duplicates` into INSERT ... ON CONFLICT DO UPDATE,
+-- and NOT NULL is checked on the proposed row before the conflict is detected, so without the
+-- default every one of them fails -- even when the document already exists. See
+-- docs/auth/REMEDIATION_PLAN.md R5 and tests/migration/run_m07_test.py.
+--
+-- CONTRACT: the default is correct only while GoMax is single-tenant. Before a second workspace
+-- writes documents, update those five writers to send workspace_id explicitly and then
+--   alter table public.docs alter column workspace_id drop default;
+-- Until then a writer that forgets workspace_id lands in gomax, which is where it belongs today.
 
 alter table public.docs add column if not exists workspace_id text
-  references public.workspaces(id);
+  default 'gomax' references public.workspaces(id);
 
--- Require workspace_id on new inserts immediately (prevents NULL rows during backfill window)
+-- Require workspace_id on new inserts immediately (prevents NULL rows during backfill window).
+-- The default satisfies this for every existing writer; the policy still blocks an explicit NULL.
 drop policy if exists docs_insert on public.docs;
 create policy docs_insert on public.docs for insert to authenticated
   with check (public.can_write(collection, id) and workspace_id is not null);
@@ -194,7 +214,8 @@ select count(*) as null_count from public.docs where workspace_id is null;
 -- Expected: 0
 
 select workspace_id, count(*) as n from public.docs group by workspace_id order by workspace_id;
--- Expected: gomax 320, mehshafa 1
+-- Expected: every document in gomax except businesses/mehshafa, which is 1.
+-- (Do not hard-code the gomax count: it grows every day. It was 320 on 17 Dec, 324 on 21 Dec.)
 
 select collection, id, workspace_id from public.docs where collection = 'businesses';
 -- Expected: businesses/gomax → gomax, businesses/mehshafa → mehshafa
@@ -209,11 +230,26 @@ where w.id is null;
 alter table public.docs alter column workspace_id set not null;
 
 -- M-07: Add workspace_id to ig_connections ------------------------------------
--- PREREQUISITE: deploy updated ig.js (workspace_id in INSERT) BEFORE this step.
+-- ORDER: this step comes BEFORE any ig.js deploy, not after. api/ig.js:205 already sends
+-- workspace_id to a column that does not exist, so PostgREST rejects the row (PGRST204) and
+-- Instagram connect is broken in production today. Adding the column fixes it; the default
+-- also keeps the older ig.js, which does not send workspace_id, working during the rollout.
 -- ig_connections has 0 rows in production — no backfill required.
+--
+-- DO NOT RUN THIS STEP WITHOUT M-01 AND M-02. The table is empty, so there is nothing for the
+-- foreign key to validate and both statements below succeed even when public.workspaces does not
+-- yet contain 'gomax'. It looks finished. The failure simply moves to the first Instagram connect,
+-- which inserts workspace_id = 'gomax' and is rejected by the foreign key. M-04 fails loudly in the
+-- same situation because docs has rows; this one does not.
+--
+-- OPEN: account_id is still the whole primary key, so a connection is globally keyed, not keyed
+-- per workspace. Two workspaces cannot both connect an account id of 'main' — the second
+-- overwrites the first one's token through resolution=merge-duplicates. Before a second
+-- workspace connects Instagram, either make the key (workspace_id, account_id) or document
+-- account ids as globally unique. See docs/auth/REMEDIATION_PLAN.md section 4.
 
 alter table public.ig_connections add column if not exists workspace_id text
-  references public.workspaces(id);
+  default 'gomax' references public.workspaces(id);
 alter table public.ig_connections alter column workspace_id set not null;
 
 -- =============================================================================

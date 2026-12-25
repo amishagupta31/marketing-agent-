@@ -1,54 +1,107 @@
-const BASE = process.env.NEXT_PUBLIC_BACKEND_URL ?? "";
+/* The one API client.
+ *
+ * The session lives in HttpOnly cookies set by the backend, so there is no
+ * token in localStorage, no token in JavaScript, and nothing for an injected
+ * script to steal. Requests go to this app's own origin: next.config.ts
+ * rewrites /api/* to the backend, which keeps the cookies first-party.
+ *
+ * When the access token expires the client refreshes once, in a single
+ * in-flight request shared by every caller, and replays the original call.
+ */
+const BASE = process.env.NEXT_PUBLIC_API_BASE ?? "";
 
-export function getToken(): string | null {
-  try { return localStorage.getItem("cr_token") ?? sessionStorage.getItem("cr_token"); } catch { return null; }
+export type Member = { role: string; name: string | null } | null;
+export type Session = {
+  id: string | null;
+  email: string | null;
+  member: Member;
+  role: string | null;
+  permissions: string[];
+};
+
+export class ApiError extends Error {
+  status: number;
+  constructor(status: number, message: string) {
+    super(message);
+    this.status = status;
+    this.name = "ApiError";
+  }
 }
 
-export function saveToken(token: string, remember: boolean = true) {
-  try {
-    if (remember) {
-      sessionStorage.removeItem("cr_token");
-      localStorage.setItem("cr_token", token);
-    } else {
-      localStorage.removeItem("cr_token");
-      sessionStorage.setItem("cr_token", token);
-    }
-  } catch {}
+/* --- session-expiry notification ------------------------------------- */
+type Listener = () => void;
+const sessionEndedListeners = new Set<Listener>();
+
+export function onSessionEnded(fn: Listener): () => void {
+  sessionEndedListeners.add(fn);
+  return () => sessionEndedListeners.delete(fn);
 }
 
-export function clearToken() {
-  try { localStorage.removeItem("cr_token"); sessionStorage.removeItem("cr_token"); } catch {}
+function sessionEnded() {
+  sessionEndedListeners.forEach((fn) => {
+    try { fn(); } catch { /* a listener must never break a request */ }
+  });
 }
 
-async function req<T>(path: string, init: RequestInit = {}): Promise<T> {
-  const token = getToken();
+/* --- single-flight refresh ------------------------------------------- */
+let refreshing: Promise<boolean> | null = null;
+
+async function refreshSession(): Promise<boolean> {
+  if (!refreshing) {
+    refreshing = fetch(BASE + "/api/auth/refresh", { method: "POST", credentials: "include" })
+      .then((res) => res.ok)
+      .catch(() => false)
+      .finally(() => { refreshing = null; });
+  }
+  return refreshing;
+}
+
+const NO_RETRY = ["/api/auth/login", "/api/auth/refresh", "/api/auth/logout", "/api/auth/set-password"];
+
+async function req<T>(path: string, init: RequestInit = {}, retry = true): Promise<T> {
   const headers: Record<string, string> = {
     "Content-Type": "application/json",
-    ...(init.headers as Record<string, string> ?? {}),
+    ...((init.headers as Record<string, string>) ?? {}),
   };
-  if (token) headers["Authorization"] = "Bearer " + token;
 
-  const res = await fetch(BASE + path, { ...init, headers });
+  const res = await fetch(BASE + path, { ...init, headers, credentials: "include" });
+
+  if (res.status === 401 && retry && !NO_RETRY.includes(path)) {
+    if (await refreshSession()) return req<T>(path, init, false);
+    sessionEnded();
+  }
+
   const json = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(json.detail ?? "Request failed");
+  if (!res.ok) {
+    if (res.status === 401) sessionEnded();
+    throw new ApiError(res.status, (json as { detail?: string }).detail ?? "Something went wrong");
+  }
   return json as T;
 }
 
 export const api = {
+  /* --- session --- */
   login: (email: string, password: string) =>
-    req<{ access_token: string; refresh_token: string; user: { email: string; id: string }; member: { role: string; name: string } }>(
-      "/api/auth/login", { method: "POST", body: JSON.stringify({ email, password }) }
+    req<{ ok: boolean; user: { id: string; email: string }; member: Member; role: string }>(
+      "/api/auth/login", { method: "POST", body: JSON.stringify({ email, password }) },
     ),
 
-  logout: () => req("/api/auth/logout", { method: "POST" }),
+  logout: () => req<{ ok: boolean }>("/api/auth/logout", { method: "POST" }),
+
+  refresh: () => req<{ ok: boolean }>("/api/auth/refresh", { method: "POST" }),
+
+  me: () => req<{ ok: boolean } & Session>("/api/auth/me"),
 
   reset: (email: string) =>
-    req("/api/auth/reset", { method: "POST", body: JSON.stringify({ email }) }),
+    req<{ ok: boolean }>("/api/auth/reset", { method: "POST", body: JSON.stringify({ email }) }),
 
-  me: () => req<{ email: string; id: string; member: { role: string; name: string } }>("/api/auth/me"),
+  setPassword: (accessToken: string, password: string) =>
+    req<{ ok: boolean; email: string; member: Member }>("/api/auth/set-password", {
+      method: "POST", body: JSON.stringify({ access_token: accessToken, password }),
+    }),
 
-  getCollection: <T>(collection: string) =>
-    req<T[]>("/api/data/" + collection),
+  /* --- data --- */
+  getCollection: <T>(collection: string) => req<T[]>("/api/data/" + collection),
 
   upsertDoc: (collection: string, id: string, data: Record<string, unknown>) =>
     req("/api/data/" + collection + "/" + id, { method: "PUT", body: JSON.stringify({ data }) }),
@@ -59,11 +112,25 @@ export const api = {
   mergeDoc: (collection: string, id: string, patch: Record<string, unknown>) =>
     req("/api/data/rpc/merge", { method: "POST", body: JSON.stringify({ collection, id, patch }) }),
 
-  getMeta: (id: string) =>
-    req<{ data: unknown }>("/api/data/meta/" + id),
+  getMeta: (id: string) => req<{ data: unknown }>("/api/data/meta/" + id),
 
-  callAction: (action: string, body: Record<string, unknown> = {}) =>
-    req<{ ok: boolean; [k: string]: unknown }>("/api/ig?action=" + action, {
-      method: "POST", body: JSON.stringify(body),
+  /* --- Instagram --- */
+  igConnect: (account: string) =>
+    req<{ ok: boolean; provider: string; url: string }>("/api/ig/connect", {
+      method: "POST", body: JSON.stringify({ account }),
     }),
+
+  igStatus: (account: string) =>
+    req<{ ok: boolean; connected: boolean; handle: string; provider: string }>("/api/ig/status", {
+      method: "POST", body: JSON.stringify({ account }),
+    }),
+
+  igPublish: (postId: string, account: string) =>
+    req<{ ok: boolean; permalink?: string; already?: boolean }>("/api/ig/publish", {
+      method: "POST", body: JSON.stringify({ postId, account }),
+    }),
+
+  /* --- agents --- */
+  nudge: (agent?: string) =>
+    req<{ ok: boolean }>("/api/nudge", { method: "POST", body: JSON.stringify({ agent }) }),
 };

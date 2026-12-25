@@ -2,7 +2,7 @@ import os
 import httpx
 
 OWNER = os.environ.get("GITHUB_OWNER", "Sanidhiaitest")
-REPO = os.environ.get("GITHUB_REPO", "gomax-control-room")
+REPO = os.environ.get("GITHUB_REPO", "gomax_marketing_agent")
 WORKFLOW = os.environ.get("GITHUB_WORKFLOW", "agents.yml")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 

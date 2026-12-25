@@ -55,7 +55,8 @@ await check("team cannot change meta/goal", 0, () => as(TEAM, () => n(merge("met
 await check("owner can write approvals", 1, () => as(OWNER, () =>
   n(`insert into public.docs (collection,id,data) values ('approvals','__probe','{"decision":"yes"}') returning 1 n`)));
 await check("team sees only own member row", 1, () => as(TEAM, () => n("select count(*)::int n from public.members")));
-await check("owner sees all member rows", 2, () => as(OWNER, () => n("select count(*)::int n from public.members")));
+// Every real member in the backup, plus the test team member inserted above.
+await check("owner sees all member rows", counts.members + 1, () => as(OWNER, () => n("select count(*)::int n from public.members")));
 await check("browser roles cannot read ig_connections", v => String(v).startsWith("error: permission denied"), () => as(TEAM, () => n("select count(*)::int n from public.ig_connections")));
 await check("restored kick_watcher is disabled", "D", async () => (await db.query("select tgenabled from pg_trigger where tgname='kick_watcher'")).rows[0].tgenabled);
 await check("change request on restored copy sends nothing", 0, () => as(null, async () => {

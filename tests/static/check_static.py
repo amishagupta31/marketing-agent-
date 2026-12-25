@@ -54,14 +54,38 @@ def main():
     os.unlink(t.name)
     check("page inline script parses", ok and len(inline) > 1000, err)
 
+    backend = sorted(os.path.relpath(f, REPO).replace("\\", "/")
+                     for f in glob.glob(os.path.join(REPO, "backend", "**", "*.py"), recursive=True)
+                     if "__pycache__" not in f)
     for f in ["scripts/cr.py", "scripts/apply_inbox.py", "scripts/import_export.py",
               "scripts/backup/backup_supabase.py", "scripts/backup/restore_lib.py", "scripts/backup/restore_to_staging.py",
-              "scripts/backup/validate_staging.py", "tests/staging/auth_test.py", "tests/staging/invitation_test.py"]:
+              "scripts/backup/validate_staging.py", "tests/staging/auth_test.py", "tests/staging/invitation_test.py"] + backend:
         try:
             compile(open(os.path.join(REPO, f), encoding="utf-8").read(), f, "exec")
             check(f"compile {f}", True)
         except SyntaxError as e:
             check(f"compile {f}", False, str(e))
+
+    # The two existing roles, and the collections only an owner may write.
+    perms = open(os.path.join(REPO, "backend", "core", "permissions.py"), encoding="utf-8").read()
+    check("existing roles are preserved", 'KNOWN_ROLES = (ROLE_OWNER, ROLE_TEAM)' in perms
+          and 'ROLE_OWNER = "owner"' in perms and 'ROLE_TEAM = "team"' in perms)
+    check("owner-only collections match schema.sql",
+          '{"approvals", "aiApprovals", "fixApprovals"}' in perms and '{"goal"}' in perms)
+    check("publish claim migration exists", os.path.exists(os.path.join(REPO, "supabase", "publish_claim.sql")))
+    check("publish claim rollback exists", os.path.exists(os.path.join(REPO, "supabase", "publish_claim_rollback.sql")))
+
+    # Three writers append to a post's history. If they disagree on the cap, the shortest one
+    # silently deletes the oldest lines (it already cost posts/2026-11-30-reel-galti2 three entries).
+    def src(f):
+        return open(os.path.join(REPO, f), encoding="utf-8", errors="ignore").read()
+    caps = {
+        "scripts/cr.py": set(re.findall(r"h\[-(\d+):\]", src("scripts/cr.py"))),
+        "control-room/index.html": set(re.findall(r"history:\[.*?\]\.slice\(-(\d+)\)", src("control-room/index.html"))),
+        "control-room/api/ig.js": set(re.findall(r"history: \[.*?\]\.slice\(-(\d+)\)", src("control-room/api/ig.js"))),
+    }
+    found = sorted({c for v in caps.values() for c in v})
+    check("every writer keeps the same number of history entries", len(found) == 1, f"caps found: {caps}")
 
     data = {}
     for f in sorted(glob.glob(os.path.join(REPO, "data", "export", "*.json"))):

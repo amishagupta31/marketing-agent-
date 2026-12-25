@@ -1,22 +1,19 @@
-from fastapi import APIRouter, Request, HTTPException
-from services.github_service import dispatch_workflow
-from services.supabase_service import verify_token
-from models.schemas import NudgeRequest
+"""Wake the agents on GitHub. Members only; the token stays on the server."""
+from fastapi import APIRouter, Depends, HTTPException, status
 
-router = APIRouter()
+from core import audit
+from core.permissions import P_AGENT_NUDGE
+from dependencies.auth import Principal, require_permission
+from models.schemas import NudgeRequest
+from services.github_service import dispatch_workflow
+
+router = APIRouter(tags=["agents"])
 
 
 @router.post("/api/nudge")
-async def nudge(req: Request, body: NudgeRequest):
-    token = req.headers.get("Authorization", "").replace("Bearer ", "")
-    if not token:
-        raise HTTPException(status_code=401, detail="No token")
-    user = await verify_token(token)
-    if not user:
-        raise HTTPException(status_code=401, detail="Invalid token")
-
+async def nudge(body: NudgeRequest, principal: Principal = Depends(require_permission(P_AGENT_NUDGE))):
     ok = await dispatch_workflow(agent=body.agent, payload=body.payload)
     if not ok:
-        raise HTTPException(status_code=502, detail="GitHub dispatch failed")
-
+        raise HTTPException(status_code=status.HTTP_502_BAD_GATEWAY, detail="GitHub dispatch failed")
+    audit.allowed(principal, "agent:nudge", body.agent or "watcher")
     return {"ok": True}
